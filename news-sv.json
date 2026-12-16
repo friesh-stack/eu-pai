@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T14:33:54.350274+00:00",
+ "aktualisiert": "2026-12-16T14:51:15.193830+00:00",
  "meldungen": [
   {
    "titel": "Nvidia har tillfälligt stoppat leveranser av vissa AI-chipserier till Kina.",
@@ -44,11 +44,12 @@
    "thema": "Datacenter"
   },
   {
-   "titel": "Trump om Huang: Hård behandling kan få honom att jobba för Kina",
-   "quelle": "Affärsvärlden",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMG5xNVI3Vi1Xc1JPcWRmeGVXM2RydjdUZk1Bc09KeXJucThKc2pRSHNVaDcxZnVCZ0xObUlBZVczeUhiaHRaT0hrR21tT0ppY1h1V2V2UG9oUjFMY0NqdDFDcG1XMDlya1NsRGc4OS02aHhrd0dETTJhUEI3YTF5Qll4RWVHcGFfdDFYc1BQQzlfUFVJcjJwNVpjR2hXZERp?oc=5",
-   "datum": "2026-12-16T06:29:31+00:00",
-   "thema": "Handel"
+   "titel": "Fyndet efter biljakt: Nvidiachip värda miljarder",
+   "quelle": "TV4",
+   "link": "https://www.tv4.se/artikel/tt-261216-chipstold1-f4613760/fyndet-efter-biljakt-nvidiachip-varda-miljarder",
+   "datum": "2026-12-16T06:25:00+00:00",
+   "thema": "Handel",
+   "text": "En polisjakt i Kalifornien ledde till att en lastbil kunde stoppas. Enligt myndigheter innehöll den stulna chip från Nvidia till ett angivet värde av 2,1 miljarder kronor, motsvarande 200 miljoner dollar. Lastbilen ska ha stoppats för en vecka sedan. Ytterligare ett fordon har hittats och två personer har gripits. Det är oklart var i USA stölden skedde."
   },
   {
    "titel": "Europas svar på USA:s Patriot placeras i Danmark",
@@ -153,6 +154,13 @@
    "text": "Morgan Stanley behåller betyget neutral för Tesla med en riktkurs på 440 dollar, enligt en rapport. Efter att samtalen med SpaceX upphörde pekar banken på Robotaxi och FSD som nya drivkrafter. Robotaxi står för 141 dollar av riktkursen och nätverkstjänster för 160 dollar. EU:s medlemsländer har stött att Nederländerna beviljar ett EU-omfattande godkännande för Teslas assisterade körsystem."
   },
   {
+   "titel": "马斯克的机器人要开始给汽车打工了! 明年或当洗车工：专门伺候Cybercab",
+   "quelle": "快科技",
+   "link": "https://www.msn.cn/zh-cn/autos/%E9%80%9A%E7%94%A8/%E9%A9%AC%E6%96%AF%E5%85%8B%E9%80%A0%E4%BA%86%E8%BF%99%E4%B9%88%E4%B9%85%E7%9A%84%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA-%E7%BB%93%E6%9E%9C%E5%8E%BB%E6%B4%97%E8%BD%A6-%E4%B8%93%E9%97%A8%E4%BC%BA%E5%80%99cybercab/ar-AA2jGjsv",
+   "datum": "2026-12-16T02:14:24+00:00",
+   "thema": "Självkörande"
+  },
+  {
    "titel": "Debatt: ”Två decennier av valfrihet går i graven”",
    "quelle": "Tidningen Näringslivet",
    "link": "https://www.tn.se/article/50520/debatt-tva-decennier-av-valfrihet-gar-i-graven/",
@@ -211,6 +219,14 @@
    "datum": "2026-12-15T23:11:00+00:00",
    "thema": "Självkörande",
    "text": "Momenta, Mercedes-Benz och LUMO har enligt uppgift genomfört en första provkörning med passagerare i Abu Dhabi med självkörande S-klass-bilar. Bolagen planerar kommersiell drift under första halvåret 2027 på Yas Island. Momenta menar att ett högre pris per resa kan göra affären bärkraftig, eftersom förarkostnaderna står för en stor del av kostnaderna. Företaget uppger även att det testar i sju städer."
+  },
+  {
+   "titel": "日本のロボタクシー「第1号」争いは新局面へ ロボタクシー最新動向白書 【2026年10〜12月更新】",
+   "quelle": "自動運転ラボ",
+   "link": "https://jidounten-lab.com/robotaxi-news-2026-oct-dec",
+   "datum": "2026-12-15T23:00:00+00:00",
+   "thema": "Självkörande",
+   "text": "Toyota uppgav i oktober att samarbetet med Waymo utökas och att initial drift med bZ4X ska starta i Japan 2027. Waymo planerar tillsammans med Nihon Kotsu och GO fullt förarlös kommersiell drift i Tokyo under 2027. Nissan testar i Yokohama med tio fordon fram till 18 december. Kaliforniens DMV förbjöd i november Waymo att köra utan förare på motorvägar."
   },
   {
    "titel": "美股盘前要闻一览：Anthropic联合创始人预计明年AI发展或开“10倍速”；Optimus机器人应用场景再拓展；美银2027年半导体五大精选出炉",
@@ -280,6 +296,13 @@
    "datum": "2026-12-15T16:56:00+00:00",
    "thema": "Självkörande",
    "text": "Tesla-chefen Elon Musk skriver på X att det i framtiden blir ett val att äga bil när robotaxibilar blir vanliga. Enligt honom kan de flesta resa med Cybercab och med Model Y i sällskap. Han delar en passagerares prisuppgift från Austin, där en enkel resa med Cybercab enligt uppgiften kostade 13 dollar."
+  },
+  {
+   "titel": "Google ett steg närmare att bygga enormt datacenter i Torsboda",
+   "quelle": "Swedroid",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY0JETEZXcVdYWkJUb3BGdnktUGVyTkp5bU5VeTdYa0NZdmRoX21aSE00RlBhNnh2aGZ6ZllPSVNxWUhLVERUZHdQUk9Tc0pCekNCLTRUUEt5UXk1NmxiZkZ1LTRSaWtVMlExVVdRQnpfd29RTFNHNXJ2Sm1fR3BtcU55UDVtVW9PZ1lZ?oc=5",
+   "datum": "2026-12-15T16:46:47+00:00",
+   "thema": "Datacenter"
   },
   {
    "titel": "Här är PFAS-risken i Sveriges datacenterboom",
@@ -400,13 +423,6 @@
    "thema": "Robotar"
   },
   {
-   "titel": "Socialdemokraterna kallar till pressträff",
-   "quelle": "Dagens Nyheter",
-   "link": "https://www.dn.se/direkt/2026-12-15/socialdemokraterna-kallar-till-presstraff/",
-   "datum": "2026-12-15T06:51:00+00:00",
-   "thema": "Robotar"
-  },
-  {
    "titel": "Sverige köper Patriot byggda i Bayern",
    "quelle": "Nyheter24",
    "link": "https://nyheter24.se/nyheter/ekonomi/naringsliv/1539525-sverige-koper-patriot-byggda-i-bayern",
@@ -464,6 +480,13 @@
    "datum": "2026-12-15T02:33:00+00:00",
    "thema": "Omsorg och hem",
    "text": "Rådgivaren Simon Beyer beskriver hur AI kan förändra vardagen år 2027. AI-agenter ska ringa samtal och förhandla åt användare, och stilassistenter kan föreslå klädkombinationer utifrån vad man redan äger. Samtal ska kunna översättas medan de pågår. Beyer menar att minnet blir svagare när man slutar använda det. Den bästa AI:n kan vägra ge svaret och ställa motfrågor i stället."
+  },
+  {
+   "titel": "Fabriksarbetarna lär upp AI – som kan ersätta dem",
+   "quelle": "Realtid",
+   "link": "https://www.realtid.se/bors-finans/fabriksarbetarna-lar-upp-ai-som-kan-ersatta-dem/",
+   "datum": "2026-12-15T02:27:00+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "Tesla da los primeros pasos necesarios para iniciar la producción del Cybercab en Europa",
@@ -530,6 +553,14 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb1NUVUhOWFFnQU40MVRuVTU0bnk5dHFGMVhIUll0YnNKQ1FWTzBRWGNrUzJDQkp2Y0tOUkIyTF9iOG1YUUdMZWhWVGxyVnlfekFOZGtuWmJCcmJmNjlvV2ZoY0ZmNzNHZjhDYlhuN2EtVC1NRHpvRGFFN1Y2V1ROXy1qQ0VCUmRpMklZS0NoVzY?oc=5",
    "datum": "2026-12-14T16:00:00+00:00",
    "thema": "Robotar"
+  },
+  {
+   "titel": "Teknikveckans julkalender – vinn en Roborock Saros 20 Neo",
+   "quelle": "teknikveckan",
+   "link": "https://teknikveckan.se/teknikveckans-julkalender-vinn-en-roborock-saros-20-neo",
+   "datum": "2026-12-14T16:00:00+00:00",
+   "thema": "Omsorg och hem",
+   "text": "Teknikveckan lottar ut en robotdammsugare, Roborock Saros 20 Neo, i sin julkalender. Den har 36 000 Pa sugkraft och ett lyftbart chassi som klarar trösklar på upp till 8,8 centimeter. Den tar sig under möbler med knappt åtta centimeters frigång och känner igen hinder som sladdar. En laddning ska räcka till ungefär 350 kvadratmeter."
   },
   {
    "titel": "Världen börjar backa från AI – nu drar även Apple i bromsen",
@@ -712,6 +743,14 @@
    "thema": "Robotar"
   },
   {
+   "titel": "Roborock Saros 20 test – är standardmodellen det mest prisvärda valet?",
+   "quelle": "hurbra",
+   "link": "https://hurbra.se/roborock-saros-20-test/",
+   "datum": "2026-12-13T09:57:00+00:00",
+   "thema": "Omsorg och hem",
+   "text": "Hurbra har jämfört Roborock Saros 20 med andra modeller i serien utan eget fysiskt test. Bedömningen bygger på tillverkarens specifikationer och oberoende tester. Vid priskontrollen den 13 december 2026 kostade modellen från 6 990 kronor hos flera svenska återförsäljare. Den tyska testredaktionen COMPUTER BILD gav den högsta betyg efter att roboten samlat upp 99,4 av 100 gram testsmuts."
+  },
+  {
    "titel": "Dubai-baserat konglomerat investerar 2,8 miljarder dollar i AI-datacenter i Dong Nai.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU0ZybGwwMzNNT3BNQlZueVBvaEpoT1pkb1EwX3FlRUJXbU42MHNlcmNFWTBraU9yaDlHY044WlRfSm9wMEpMNVdVM2lYN3dneGRpZnhNSjc3WnFsbndpd0hKRzVQLWRITVBkZ2ZZQXpQUFFvZkhPQUxsM05KT1ppZVFmTG5fdldvSkdYQV9IRVZTWkpDX0t3?oc=5",
@@ -759,13 +798,6 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQUY2Rm5iclNXOUpEUE1iWDgySHEzR1Foc2xOTWRBMk1vN0NTRnc1UVRkNWdYc0RLZTVleGk5MTVUek5aMEQ1dGNfT2ZpZ1dsRHBGSFU1cEVUNzdXNUJJd1RxQUptc0tMWWZldmExRjNGUGh3U2FRTTNLUG9kQXVYVG9YSDVFN0FSZTRKOFB4RG5OUzNKX2hjYVJFdktjLUlvWXRhUExsb2lsVlhGNkQ1aA?oc=5",
    "datum": "2026-12-12T11:05:31+00:00",
    "thema": "Datacenter"
-  },
-  {
-   "titel": "Debatt: Till priset av en robotdammsugare – vad Sverige bör lära av kriget i Ukraina",
-   "quelle": "Bulletin",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUjF4UjR2WDNWNGxETVZMZnR4S1FNa1RRQmIwSGtjUlh0c1doM2FvX1AtRG1STDBRT015LU90TUNmdXh1TElHbTBnSVh0MGh1VmVlU21JZGZnM3dCd0d2d2xzOEh1Q0lKMDNKTXc1WWNQUHJYLTVkVTkwSjJYTlloVW5rUjhYTGhFc254ZTlkS2RoSldTN0x6S0c0ZTh5UGg0M29n?oc=5",
-   "datum": "2026-12-12T10:00:00+00:00",
-   "thema": "Omsorg och hem"
   },
   {
    "titel": "Robotar spelar schack med människor på gågatan runt Hoan Kiem-sjön.",
@@ -837,6 +869,13 @@
    "quelle": "Kristianstadsbladet",
    "link": "https://www.kristianstadsbladet.se/ledare/nobelprisets-extraordinara-hyllning-av-vetenskapsman-ar-det-finaste-som-finns/",
    "datum": "2026-12-11T21:30:00+00:00",
+   "thema": "Omsorg och hem"
+  },
+  {
+   "titel": "Debatt: Till priset av en robotdammsugare – vad Sverige bör lära av kriget i Ukraina",
+   "quelle": "Bulletin",
+   "link": "https://bulletin.nu/debatt-till-priset-av-en-robotdammsugare-vad-sverige-bor-lara-av-kriget-i-ukraina",
+   "datum": "2026-12-11T18:00:00+00:00",
    "thema": "Omsorg och hem"
   },
   {

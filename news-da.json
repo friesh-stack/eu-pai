@@ -1,11 +1,18 @@
 {
- "aktualisiert": "2026-12-16T14:33:54.350274+00:00",
+ "aktualisiert": "2026-12-16T14:51:15.193830+00:00",
  "meldungen": [
   {
    "titel": "Hvorfor stiger Broadcom-aksjen før børsåpning onsdag?",
    "quelle": "Invezz",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZndjc0hYbzRBb09pZ2M5MXU1UUJqQzVWWkpQaU11UGZ3Q1pZREFRX0dTSG5lWWhkUzQ2UzNrZjNSWm1Kc2ZsMk5USm5HYW14Q3hnSlRJclhpbDZ0NlRJcEZnWmZTTGR2X2pzU29CbmJUQnVIQ1lqMm5pdmEwOUY2bTZIR0hLbWd1ZFg5dE5LU00xU29PRDBnaDJn?oc=5",
    "datum": "2026-12-16T12:31:41+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Svak oppgang i tidlig handel på Wall Street",
+   "quelle": "Dagens Næringsliv",
+   "link": "https://www.dn.no/utenriks/wall-street/usa/bors/svak-oppgang-i-tidlig-handel-pa-wall-street/2-1-2090056",
+   "datum": "2026-12-16T06:32:00+00:00",
    "thema": "Handel"
   },
   {
@@ -21,7 +28,8 @@
    "quelle": "avisen",
    "link": "https://avisen.nu/plejecenter-dropper-sensor-paa-bleen-efter-forsoeg",
    "datum": "2026-12-16T06:01:00+00:00",
-   "thema": "Pleje og hjem"
+   "thema": "Pleje og hjem",
+   "text": "Plejecenter Kløverhaven i Vejle Kommune stopper med en sensor, som fortæller personalet, hvornår en beboers ble skal skiftes. Erfaringsopsamlingen viser færre lækager hos udvalgte borgere, men sensoren blev ikke taget i brug i alle vagtlag. Rådet bevilgede 109.000 kroner, hvoraf 72.000 kroner er brugt. Evalueringen af medicinrobotten Smila ventes klar i marts 2027, og transportrobotten Buddy evalueres senere end planlagt."
   },
   {
    "titel": "Coherent’s Revenue Relies on Data Center Spending. Its Biggest Strength or Its Biggest Risk?",
@@ -79,6 +87,14 @@
    "thema": "Robotter"
   },
   {
+   "titel": "‘More Fake News’: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn",
+   "quelle": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/more-fake-news-elon-musk-111756616.html",
+   "datum": "2026-12-16T03:17:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Elon Musk afviste medierapporteringen om et uheld med en Cybercab i Miami som misvisende. Politiet oplyser, at en pickupfører foretog et forkert venstresving og ramte robottaxaen. Ingen kom til skade. Tesla tilbyder ture med Cybercab i begrænsede områder af Miami, Austin og Dallas. Musk har oplyst, at Tesla forventer at sælge et begrænset antal biler til privatkunder denne måned."
+  },
+  {
    "titel": "Tesla Time News Hosts Cheer EU FSD Vote and Robotaxi-Only Chargers",
    "quelle": "evxl",
    "link": "https://evxl.co/2026/12/16/tesla-time-news-714-eu-fsd-vote-robotaxi-only-superchargers/",
@@ -124,6 +140,13 @@
    "thema": "Robotter"
   },
   {
+   "titel": "马斯克的机器人要开始给汽车打工了! 明年或当洗车工：专门伺候Cybercab",
+   "quelle": "快科技",
+   "link": "https://www.msn.cn/zh-cn/autos/%E9%80%9A%E7%94%A8/%E9%A9%AC%E6%96%AF%E5%85%8B%E9%80%A0%E4%BA%86%E8%BF%99%E4%B9%88%E4%B9%85%E7%9A%84%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA-%E7%BB%93%E6%9E%9C%E5%8E%BB%E6%B4%97%E8%BD%A6-%E4%B8%93%E9%97%A8%E4%BC%BA%E5%80%99cybercab/ar-AA2jGjsv",
+   "datum": "2026-12-16T02:14:24+00:00",
+   "thema": "Selvkørende"
+  },
+  {
    "titel": "Anthropic Lists A Job Opening For Chip Design Verification Engineer, Hinting At Its Own AI Chip Efforts",
    "quelle": "OfficeChai",
    "link": "https://officechai.com/ai/anthropic-lists-a-job-opening-for-chip-design-verification-engineer-hinting-at-its-own-ai-chip-efforts/",
@@ -162,11 +185,39 @@
    "text": "Momenta, Mercedes-Benz og LUMO har ifølge artiklen gennemført en første demonstration med passagerer i Abu Dhabi med en luksus-robotaxi baseret på en ny S-klasse. Parterne planlægger at starte kommerciel drift i første halvdel af 2027 på Yas Island. Momenta oplyser, at over 1,5 million serieproducerede biler bruger dets teknologi, og at de har kørt over 22 milliarder kilometer."
   },
   {
+   "titel": "美股盘前要闻一览：Anthropic联合创始人预计明年AI发展或开“10倍速”；Optimus机器人应用场景再拓展；美银2027年半导体五大精选出炉",
+   "quelle": "财联社",
+   "link": "https://www.cls.cn/detail/2564088",
+   "datum": "2026-12-15T22:50:00+00:00",
+   "thema": "Selvkørende"
+  },
+  {
    "titel": "Elbilen som lille kraftværk: Renault-ejere i Frankrig kan nu sende strøm tilbage og spare på elregningen",
    "quelle": "Trend",
    "link": "https://www.msn.com/da-dk/biler/elektriske-biler/elbilen-som-lille-kraftv%C3%A6rk-renault-ejere-i-frankrig-kan-nu-sende-str%C3%B8m-tilbage-og-spare-p%C3%A5-elregningen/ar-AA2jEyL4",
    "datum": "2026-12-15T22:32:54+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Rødkledd mann tar seg til rette i husene: – Var så redd han",
+   "quelle": "Innherred",
+   "link": "https://www.innherred.no/nyheter/n/lMzzOe/roedkledd-mann-tar-seg-til-rette-i-husene-var-saa-redd-han",
+   "datum": "2026-12-15T21:00:00+00:00",
+   "thema": "Pleje og hjem"
+  },
+  {
+   "titel": "优惠券被曝由司机承担，曹操出行的“大脑”是科技降本还是成本转嫁？",
+   "quelle": "观察者网",
+   "link": "https://www.guancha.cn/CaiJing/2026_12_16_912655.shtml",
+   "datum": "2026-12-15T20:29:00+00:00",
+   "thema": "Selvkørende"
+  },
+  {
+   "titel": "马斯克点头了？Optimus人形机器人下一份工作：给Cybercab当清洁工",
+   "quelle": "腾讯网",
+   "link": "https://news.qq.com/rain/a/20261216A0CY6200",
+   "datum": "2026-12-15T20:00:00+00:00",
+   "thema": "Selvkørende"
   },
   {
    "titel": "Medie: Nvidia-topchef havde affærer med flere udenlandske kvinder",
@@ -175,6 +226,13 @@
    "datum": "2026-12-15T18:33:00+00:00",
    "thema": "Handel",
    "text": "Ifølge The New York Times fortalte Nvidias topchef, Jensen Huang, i en lukket høring i Repræsentanternes Hus, at han havde haft forhold til flere udenlandske kvinder end tidligere oplyst. Nvidia er under pres fra amerikanske lovgivere, efter at myndigheder i USA og Singapore efterforsker Megaspeed for muligvis at have smuglet Nvidia-chips til Kina."
+  },
+  {
+   "titel": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips",
+   "quelle": "The Wall Street Journal",
+   "link": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d",
+   "datum": "2026-12-15T18:00:00+00:00",
+   "thema": "Robotter"
   },
   {
    "titel": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
@@ -372,6 +430,14 @@
    "thema": "Selvkørende"
   },
   {
+   "titel": "Fnyser av anklager om støvsugende spioner",
+   "quelle": "TV 2",
+   "link": "https://www.tv2.no/nyheter/fnyser-av-anklager-om-stovsugende-spioner/19511958/",
+   "datum": "2026-12-14T07:39:00+00:00",
+   "thema": "Pleje og hjem",
+   "text": "Kinas ambassadør i Norge, Zhou Jingxing, kalder beskyldninger om kinesiske spionrobotter for latterlige og mener, at Kina ikke har interesse i at slå støvsugere af i norske hjem. PST beskriver Kina som en af de tre største statslige trusselaktører mod Norge. Ifølge PST er kinesiske selskaber lovpålagt at samarbejde med myndighederne. Ambassadøren hævder, at kinesiske produkter er rimelige."
+  },
+  {
    "titel": "DNP og ATOM inngår intensjonsavtale om utvikling av japanske humanoide roboter",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamNYREZydGZoOXpuaUU0dVBtZDBScFZVbUFvb1Z1ZE9VbE5pdjFFclR5c1ZUSFAybnFtMUQ2ZC1QVXBZdlFxYURhRGRSZW1lZ3loMGJPZy1sbkNDRHlwMS1LNmhfMHNxSGJuNmRHaGtLcWRSd19ibTFiS3BwUjZqUW94UVNVRm00MDhxNDJFVQ?oc=5",
@@ -544,6 +610,13 @@
    "link": "https://www.tv2fyn.dk/odense/bil-med-narkopavirket-kvinde-endte-pa-taget-a90dd",
    "datum": "2026-12-12T02:32:00+00:00",
    "thema": "Robotter"
+  },
+  {
+   "titel": "Norsk legende afslører hemmeligt bold-trick - og danskerne bifalder det",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/sporten/haandbold/em/norsk-legende-afsloerer-hemmeligt-bold-trick-og-danskerne-bifalder-det",
+   "datum": "2026-12-11T22:15:00+00:00",
+   "thema": "Pleje og hjem"
   },
   {
    "titel": "Én i verden – nå kan den bli din",
