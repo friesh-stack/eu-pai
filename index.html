@@ -40,6 +40,12 @@ button,input,select,textarea{font:inherit;font-size:16px;color:var(--ink)}input,
 #kslot #ml{display:none}#kslot #map{height:clamp(340px,56vh,560px);border-radius:14px}#kslot .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}#kslot .chips button{flex:none}
 .nk{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));margin-top:18px}.nk a{display:grid;gap:8px;align-content:start;background:var(--bg);border-radius:14px;padding:16px 18px;text-decoration:none}.nk a:hover b{text-decoration:underline}.nk b{font:700 18px/1.3 "Playfair Display",serif;overflow-wrap:anywhere}.nk h3{grid-column:1/-1;margin-top:10px}.nk i{font-style:normal;font-size:13px;font-weight:600;color:light-dark(#8a3511,#ff9a78)}.nk span{font-size:14px;color:var(--mut);align-self:end}
 .mehr{margin-top:20px}
+
+.lk{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}.lk button{display:grid;gap:8px;align-content:start;text-align:left;border:0;border-radius:14px;padding:22px 20px;min-height:200px;cursor:pointer;color:#111827;font-size:16px;line-height:1.5}
+.lk i{font-style:normal;font-weight:600;font-size:15px}.lk b{font:700 24px/1.15 "Playfair Display",serif;text-wrap:balance}.lk u{align-self:end;font-weight:600;font-size:15px;text-underline-offset:3px}
+.lk button:nth-child(6n+1){background:#f6c3c6}.lk button:nth-child(6n+2){background:#ffd27a}.lk button:nth-child(6n+3){background:#f3df9b}.lk button:nth-child(6n+4){background:#a9dcc4}.lk button:nth-child(6n+5){background:#a8d3ea}.lk button:nth-child(6n){background:#d3c3ec}
+@media(max-width:700px){.lk{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px 6px;scrollbar-width:none}.lk button{flex:0 0 82%;scroll-snap-align:center}}
+#lal article{scroll-margin-top:130px}
 </style></head><body>
 
 <style>
@@ -68,6 +74,7 @@ button,input,select,textarea{font:inherit;font-size:16px;color:var(--ink)}input,
 
 <section class="gelb" id="aktuell"><h2>What’s new in robotics</h2><p class="lead" id="hstand">Collected fresh every morning.</p><div class="chips" id="htab"></div><div class="nk" id="hnk" aria-live="polite"></div><a class="btn mehr" href="#news">All news</a></section>
 <style>.de{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px}.de a{display:block;text-decoration:none;padding:16px 0;border-top:1px solid var(--line)}.de b{display:block;font:700 21px/1.15 "Playfair Display",serif;margin-bottom:5px}.de a:hover b{text-decoration:underline}@media(max-width:900px){.de{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.de{grid-template-columns:minmax(0,1fr)}}</style>
+<section id="berichte"><h2>What AI is changing in six countries</h2><p class="lead">Lost jobs, digital government, data centres on the steppe: tap a country.</p><div class="lk" id="hlk"></div></section>
 <section class="alt"><h2>Europe at a glance</h2><p class="lead">Eight places where robots and AI already work or are being built.</p><div class="de">
 <a href="#self-driving"><b>Zagreb</b>Paying passengers ride in robotaxis by Verne</a><a href="#self-driving"><b>London</b>Wayve cars can be booked through Uber</a><a href="#self-driving"><b>Munich</b>Uber and Momenta carry first passengers</a><a href="#deployments"><b>Leipzig</b>The AEON humanoid helps at the BMW plant</a><a href="#deployments"><b>Stockholm</b>An AI runs a café, and people make the coffee</a><a href="#deployments"><b>Vienna</b>A robot spent four years in a care home</a><a href="#data-centres"><b>Sines</b>Portugal cools its data centre with seawater</a><a href="#data-centres"><b>Narvik</b>Norway computes with hydropower</a></div></section>
 <section><h2>And the rest of the world</h2><p class="lead">As of 16 December 2026. Images were made with AI or by computer unless stated otherwise.</p><div class="mosa">
@@ -227,6 +234,8 @@ const F0=home(KARTE.filter(k=>k.e=='Driving')),fah=s=>$('fll').innerHTML=F0.filt
 const rz=r=>{const a=KARTE.filter(k=>k.mw&&(r=='All'||inR(k,r))).sort((x,y)=>y.mw-x.mw),m=a[0].mw;$('rl').innerHTML=a.map(k=>`<a href="#worldmap" data-i="${KARTE.indexOf(k)}"><span><b>${e(k.n)}</b><br><span class="sm mut">${e(k.o)}</span></span><div><i class="${k.st=='in operation'?'b':k.st=='planned'?'g':''}" style="width:${k.mw/m*100}%"></i></div><em>${k.mw.toLocaleString('en')}</em></a>`).join('')};
 chips('rreg',['All',...uniq([H,...KARTE.filter(k=>k.mw).map(k=>k.r)])],rz);rz('All');
 $('rl').onclick=ev=>{const a=ev.target.closest('a');if(!a)return;const k=KARTE[a.dataset.i];setA('Data centres');setR('World');setTimeout(()=>{if(map){karte(0);zeig(k)}},80)};
+$('hlk').innerHTML=LAENDER.map((l,i)=>`<button type="button" data-i="${i}"><i>${l[0]}</i><b>${l[1]}</b><span>${e(l[2][0].match(/^.*?(?:[A-Za-zäöüß)]{3,}|\d{4})[.](?= |$)/)?.[0]||l[2][0])}</span><u>Read the report</u></button>`).join('');
+$('hlk').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;addEventListener('hashchange',()=>setTimeout(()=>$('lal').children[b.dataset.i].scrollIntoView(),30),{once:true});location.hash='countries'};
 $('lal').innerHTML=LAENDER.map(l=>`<article><div><span class="k">${l[0]}</span><h3>${l[1]}</h3></div><div>${l[2].map(p=>`<p>${e(p)}</p>`).join('')}<span class="sm mut">Sources: ${l[3].map(q=>ext(q[1],q[0])).join(', ')}</span></div></article>`).join('');
 // Zollrechner
 const eur=n=>n.toLocaleString('en-IE',{style:'currency',currency:'EUR'}),calc=()=>{const w=Math.max(0,+$('cp').value||0)+Math.max(0,+$('cv').value||0),z=w*$('cz').value/100,m=$('ct')?+$('ct').value:19,s=(w+z)*m/100;$('co').innerHTML=`<b>${eur(w+z+s)}</b>including ${eur(z)} duty and ${eur(s)} import VAT (${m}%)`};$('calc').oninput=calc;calc();
