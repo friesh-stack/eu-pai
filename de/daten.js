@@ -10,7 +10,7 @@ const KARTE=[
 {e:'Hersteller',r:'China',p:[31.22,121.47],n:'Fourier',o:'Shanghai',t:'Kommt aus der Reha-Technik und baut die Humanoiden der GR-Reihe.',q:['Wikipedia','https://en.wikipedia.org/wiki/Fourier_(company)']},
 {e:'Hersteller',r:'China',p:[39.98,116.31],n:'Galbot',o:'Peking',t:'Roboter mit zwei Armen auf Rollen, die kleine Läden allein bedienen.',q:['China Biz Insider','https://chinabizinsider.com/chinas-humanoid-robot-sector-takes-shape-60-companies-reveal-three-defining-characteristics/']},
 {e:'Hersteller',r:'Deutschland',p:[48.537,9.283],n:'NEURA Robotics',o:'Metzingen, Baden-Württemberg',t:'Deutscher Hersteller von Cobots, Transportrobotern und Humanoiden, über 1.100 Beschäftigte.',q:['Wikipedia','https://en.wikipedia.org/wiki/Neura_Robotics']},
-{e:'Hersteller',r:'Deutschland',p:[48.39,10.94],n:'KUKA',o:'Augsburg, Bayern',t:'Industrieroboter, vor allem für den Karosseriebau.',q:['KUKA','https://www.kuka.com'],b:'schweissen.jpg'},
+{e:'Hersteller',r:'Deutschland',p:[48.39,10.94],n:'KUKA',o:'Augsburg, Bayern',t:'Industrieroboter, vor allem für den Karosseriebau.',q:['KUKA','https://www.kuka.com'],b:'autowerk.jpg'},
 {e:'Hersteller',r:'Europa',p:[59.43,10.66],n:'1X Technologies',o:'Gegründet in Norwegen',t:'Verkauft mit NEO einen Humanoiden für zu Hause.',q:['1X','https://www.1x.tech']},
 {e:'Hersteller',r:'USA',p:[42.39,-71.25],n:'Boston Dynamics',o:'Waltham, Massachusetts',t:'Roboterhund Spot, Humanoid Atlas und der Lagerroboter Stretch.',q:['Boston Dynamics','https://bostondynamics.com'],b:'p_spot.jpg'},
 {e:'Hersteller',r:'USA',p:[30.36,-97.73],n:'Apptronik',o:'Austin, Texas',t:'Baut den Humanoiden Apollo, den Mercedes-Benz und GXO testen.',q:['Apptronik','https://apptronik.com'],b:'apollo.jpg'},

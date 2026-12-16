@@ -1,7 +1,6 @@
 {
  "_hinweis": "Je Thema eine Google-News-Suche. Boersenmeldungen werden aussortiert.",
- "max_alter_tage": 4,
- "max_pro_thema": 10,
+ "max_alter_tage": 7,
  "ausgaben": [
   {
    "datei": "news.json",
@@ -59,5 +58,6 @@
     }
    ]
   }
- ]
+ ],
+ "max_pro_tag": 5
 }

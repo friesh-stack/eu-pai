@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BOERSE = re.compile(r"\b(aktie[n]?|kursziel|börse|stocks?|shares?|price target|investors?|etf|nasdaq)\b", re.I)
+BOERSE = re.compile(r"\b(aktie[n]?|aktien\w+|kursziel|börse|stocks?|shares?|price target|investors?|etf|nasdaq)\b", re.I)
 
 def parse(xml, thema, grenze):
     out = []
@@ -34,12 +34,13 @@ def main():
                     funde = parse(r.read(), t["thema"], grenze)
             except Exception as ex:
                 print("!", t["thema"], ex, file=sys.stderr); continue
-            n = 0
+            n = 0; je_tag = {}
             for m in funde:
                 k = re.sub(r"\W+", "", m["titel"].lower())[:80]
-                if k in gesehen or n >= c["max_pro_thema"]:
+                tag = m["datum"][:10]
+                if k in gesehen or je_tag.get(tag, 0) >= c["max_pro_tag"]:
                     continue
-                gesehen.add(k); alle.append(m); n += 1
+                gesehen.add(k); alle.append(m); n += 1; je_tag[tag] = je_tag.get(tag, 0) + 1
             print(a["datei"], t["thema"], n)
         if not alle:
             print(a["datei"], "nichts gefunden, bleibt unveraendert"); continue
