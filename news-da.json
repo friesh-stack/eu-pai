@@ -1,6 +1,45 @@
 {
- "aktualisiert": "2026-12-16T12:21:41.689161+00:00",
+ "aktualisiert": "2026-12-16T14:12:22.325567+00:00",
  "meldungen": [
+  {
+   "titel": "Hvorfor stiger Broadcom-aksjen før børsåpning onsdag?",
+   "quelle": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZndjc0hYbzRBb09pZ2M5MXU1UUJqQzVWWkpQaU11UGZ3Q1pZREFRX0dTSG5lWWhkUzQ2UzNrZjNSWm1Kc2ZsMk5USm5HYW14Q3hnSlRJclhpbDZ0NlRJcEZnWmZTTGR2X2pzU29CbmJUQnVIQ1lqMm5pdmEwOUY2bTZIR0hLbWd1ZFg5dE5LU00xU29PRDBnaDJn?oc=5",
+   "datum": "2026-12-16T12:31:41+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Coherent’s Revenue Relies on Data Center Spending. Its Biggest Strength or Its Biggest Risk?",
+   "quelle": "24/7 Wall St.",
+   "link": "https://247wallst.com/investing/2026/12/16/coherents-revenue-relies-on-data-center-spending-its-biggest-strength-or-its-biggest-risk/",
+   "datum": "2026-12-16T05:52:00+00:00",
+   "thema": "Datacentre",
+   "text": "Coherent fik 82 procent af sin omsætning fra segmentet Datacenter & Communications i første kvartal i regnskabsåret 2027. Segmentets omsætning lå på 1,9517 milliarder dollar, en stigning på 79 procent. Ifølge CEO Jim Anderson rækker kundeordrerne ind i 2028. Kapitaludgifterne var 775,5 millioner dollar, mens driftscashflowet var minus 92,7 millioner dollar. Artiklen nævner en teknologisk risiko."
+  },
+  {
+   "titel": "Sådan vil ny AI-virksomhed i Odense gøre droner og robotter sikre",
+   "quelle": "TV 2/Fyn",
+   "link": "https://www.tv2fyn.dk/odense/sadan-vil-ny-ai-virksomhed-i-odense-gore-droner-og-robotter-sikre-7a4e8",
+   "datum": "2026-12-16T05:16:00+00:00",
+   "thema": "Robotter",
+   "text": "Den nystartede Uniform Robotics er en del af Teknologisk Institut i Odense. Ifølge pressemeddelelsen vil virksomheden gøre kunstig intelligens i robotter og droner sikker gennem software og ingeniørekspertise. Medstifter Lucas Würzberg kalder validering af fysisk AI en af de største flaskehalse. Virksomheden mener, at nye sikkerhedsmekanismer kan få AI-systemer til at opføre sig lige så sikkert som klassiske maskiner."
+  },
+  {
+   "titel": "WULF delivers 168MW AI datacenter at Lake Mariner, boosts revenue to $500M",
+   "quelle": "Crypto Briefing",
+   "link": "https://cryptobriefing.com/wulf-delivers-168mw-ai-datacenter-at-lake-mariner-boosts-revenue-to-500m/",
+   "datum": "2026-12-16T05:04:00+00:00",
+   "thema": "Datacentre",
+   "text": "TeraWulf har ifølge artiklen taget 168 MW AI-datacenterkapacitet i brug på sit Lake Mariner-sted i New York. Den årlige lejeindtægt er ifølge meldingerne øget til cirka 500 millioner dollar. Hele campus forventes at kunne give omkring 700 millioner dollar i årlig lejeindtægt, når det er udbygget. Lejeaftaler omfatter blandt andet Fluidstack og Anthropic."
+  },
+  {
+   "titel": "China's Humanoid Robots Crawl Into Caves in Daring Rescue Test That Could Change Mining Safety Forever",
+   "quelle": "International Business Times UK",
+   "link": "https://www.ibtimes.co.uk/china-walker-s3-humanoid-robots-cave-rescue-1839133",
+   "datum": "2026-12-16T04:25:00+00:00",
+   "thema": "Robotter",
+   "text": "Kinesiske humanoide robotter har i en simuleret redningsøvelse kravlet gennem snævre huleganger, lokaliseret fangede personer og hjulpet redningsfolk med at bære sårede på båre. Fem Walker S3-robotter fra UBTECH deltog i øvelsen, der er vist i en video udgivet 13. december 2026. UBTECH beskriver øvelsen som en kapacitetstest og ikke som en operativ udrulning."
+  },
   {
    "titel": "Flere forældre deler Aula-data med AI: - Dybt bekymrende",
    "quelle": "TV 2 Nyheder",
@@ -8,6 +47,29 @@
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
    "text": "Flere forældre kobler Aula sammen med AI-modeller for at få overblik over beskeder. Produktet Aula-Assistent koster 39 kroner om måneden og har ifølge udbyderen 80 aktive brugere. Selskabet siger, at et filter fjerner følsomme oplysninger, men dets dokumentation oplyser, at beskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug peger på, at data kan bruges til træning af AI. Undervisningsminister Magnus Heunicke vil efter nytår mødes med KL og Kombit om Aula."
+  },
+  {
+   "titel": "Forældre støvsuger Aula for information: - Dybt bekymrende",
+   "quelle": "TV 2 Nyheder",
+   "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
+   "datum": "2026-12-16T03:54:00+00:00",
+   "thema": "Pleje og hjem",
+   "text": "Aula-Assistent er et kommercielt produkt til 39 kroner om måneden, der kobler AI-tjenester til Aula. Den har været til salg i tre måneder med 80 aktive brugere. Ifølge virksomheden frasorterer et filter følsomme oplysninger, men dens tekniske dokumentation erkender, at databeskyttelsen ikke er 100 procent sikker. Thomas Ploug, professor, mener at filteret ville være bedre, hvis det med sikkerhed virkede."
+  },
+  {
+   "titel": "Virksomhed reklamerer med varer fra dødsbo - men historien er falsk",
+   "quelle": "TjekDet",
+   "link": "https://www.msn.com/da-dk/nyheder/other/virksomhed-reklamerer-med-varer-fra-d%C3%B8dsbo-men-historien-er-falsk/ar-AA2jG3h7",
+   "datum": "2026-12-16T03:25:55+00:00",
+   "thema": "Robotter"
+  },
+  {
+   "titel": "Tesla Time News Hosts Cheer EU FSD Vote and Robotaxi-Only Chargers",
+   "quelle": "evxl",
+   "link": "https://evxl.co/2026/12/16/tesla-time-news-714-eu-fsd-vote-robotaxi-only-superchargers/",
+   "datum": "2026-12-16T03:08:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Ifølge værterne i Tesla Time News 714 har EU-medlemslandene stemt for at godkende Tesla Assisted Driving, det europæiske navn for FSD (Supervised). De påstår, at mindst 15 lande og 65 procent af befolkningen var med, men listen over lande er ikke offentliggjort. Tesla Europe siger, at udrulningen begynder, når Kommissionen offentliggør sin godkendelse."
   },
   {
    "titel": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
@@ -55,6 +117,13 @@
    "text": "Anthropic has posted a job listing for a Chip Design Verification Engineer, paying $405,000 to $485,000 a year. The listing describes a custom silicon team that works with silicon partners. The company has not named the chip, given a timeline or confirmed a manufacturing partner. Reports link Anthropic to Samsung, but no deal is confirmed."
   },
   {
+   "titel": "【美股盘前】三大期指齐涨；OpenAI负责人称Skydive“相当消耗计算资源”，算力股普涨； 特斯拉涨超2%，Optimus被曝明年上岗清洁Cybercab ...",
+   "quelle": "每日经济新闻",
+   "link": "https://www.msn.cn/zh-cn/news/other/%E7%BE%8E%E8%82%A1%E7%9B%98%E5%89%8D-%E4%B8%89%E5%A4%A7%E6%9C%9F%E6%8C%87%E9%BD%90%E6%B6%A8-openai%E8%B4%9F%E8%B4%A3%E4%BA%BA%E7%A7%B0skydive-%E7%9B%B8%E5%BD%93%E6%B6%88%E8%80%97%E8%AE%A1%E7%AE%97%E8%B5%84%E6%BA%90-%E7%AE%97%E5%8A%9B%E8%82%A1%E6%99%AE%E6%B6%A8-%E7%89%B9%E6%96%AF%E6%8B%89%E6%B6%A8%E8%B6%852-optimus%E8%A2%AB%E6%9B%9D%E6%98%8E%E5%B9%B4%E4%B8%8A%E5%B2%97%E6%B8%85%E6%B4%81cybercab-grail%E6%B6%A8%E8%B6%8511-%E6%97%97%E4%B8%8B%E5%A4%9A%E7%99%8C%E7%A7%8D%E8%A1%80%E6%B6%B2%E7%AD%9B%E6%9F%A5%E4%BA%A7%E5%93%81%E8%8E%B7%E7%BE%8Efda%E6%89%B9%E5%87%86/ar-AA2jFWvP",
+   "datum": "2026-12-16T01:51:04+00:00",
+   "thema": "Selvkørende"
+  },
+  {
    "titel": "A Tokyo, un chauffeur de taxi a trouvé un moyen de lutter contre l'IA: le contact humain",
    "quelle": "BFMTV",
    "link": "https://www.bfmtv.com/tech/intelligence-artificielle/a-tokyo-un-chauffeur-de-taxi-a-trouve-un-moyen-de-lutter-contre-l-ia-le-contact-humain_AD-202612160324.html",
@@ -68,6 +137,14 @@
    "link": "https://www.altaposten.no/norgeogverden/n/ezPMxK/epstein-krig-utroskap-og-databrikker-dette-var-nyhetsaaret-2026",
    "datum": "2026-12-16T00:00:00+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Momenta 瞄准「L4高溢价切口」：Robotaxi将第一次以“豪华礼宾”形态进入真实付费场景",
+   "quelle": "腾讯网",
+   "link": "https://news.qq.com/rain/a/20261216A0FK5G00",
+   "datum": "2026-12-15T23:11:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Momenta, Mercedes-Benz og LUMO har ifølge artiklen gennemført en første demonstration med passagerer i Abu Dhabi med en luksus-robotaxi baseret på en ny S-klasse. Parterne planlægger at starte kommerciel drift i første halvdel af 2027 på Yas Island. Momenta oplyser, at over 1,5 million serieproducerede biler bruger dets teknologi, og at de har kørt over 22 milliarder kilometer."
   },
   {
    "titel": "Elbilen som lille kraftværk: Renault-ejere i Frankrig kan nu sende strøm tilbage og spare på elregningen",
@@ -109,6 +186,14 @@
    "text": "Ifølge medier indrømmede Nvidias topchef Jensen Huang under en lukket høring i Repræsentanternes Hus at have haft seksuelle forhold til flere udenlandske statsborgere end tidligere erkendt. Han navngav ikke kvinderne. Samtidig efterforsker myndigheder i USA og Singapore selskabet Megaspeed for muligvis at have smuglet Nvidias avancerede chips til Kina. Huang fratrådte i november, men blev genindsat 11 dage senere."
   },
   {
+   "titel": "GPU power management start-up Neuralwatt raises $7m in seed funding",
+   "quelle": "DatacenterDynamics",
+   "link": "https://www.datacenterdynamics.com/en/news/gpu-power-management-start-up-neuralwatt-raises-7m-in-seed-funding/",
+   "datum": "2026-12-15T16:00:00+00:00",
+   "thema": "Datacentre",
+   "text": "Neuralwatt har rejst 7 millioner dollar i seed-finansiering til at frigøre ubrugt strøm i eksisterende datacentre, og Blue Bear Capital ledede runden. Ifølge virksomheden kan platformen Neuralwatt Optimize måle energiforbrug pr. arbejdsopgave og styre GPU-strøm hvert 100. millisekund. I en pilot reducerede systemet serverparkens strømforbrug med 23,3 procent, ifølge virksomheden. Adm. direktør Chad Gibson mener, at strøm er en begrænsning."
+  },
+  {
    "titel": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
    "quelle": "Berlingske",
    "link": "https://www.berlingske.dk/internationalt/nvidia-har-mistet-halvdelen-af-vaerdien-efter-topchefs-sidespring",
@@ -129,6 +214,13 @@
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkRVUFBhT3lQam41cnA5RVFKczh3bUFlZXBsaWg1eWpFeW5GUjQ2YnlYb2haTEpLZ2JuQ0Q3Y0NXYk9PZXRCLTI2cXJ1TmJGN2loSVJfVVN2WVRoX1RnMGRMeFR1UkpMS3Z5T1F5bjA1X0tkcmZ3dnBOSm1IQVNkNldmazR3M2F2VmcwRklJYmZxVEVuanhmd2pR?oc=5",
    "datum": "2026-12-15T11:58:09+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Nvidia-aksjen: Kan kjøperne ta tilbake 125 dollar etter pausen i Kina-leveransene?",
+   "quelle": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHNIeF81a2hvSHFodk8wYTdZSU1tQ2gtSmxSZFBLMXBlczc1VUpYTFI0emd4R0RxZVc1UFdqRjdxSzA4dndHNTRqZzQtbzNBSE1EbGpPUXpQQ2I1X0JEbm5Ma1lHbVB5eWVGSDQ5Z3ZyMldUeTVBS0ZNeG5qLVB0WkttYm5laWRr?oc=5",
+   "datum": "2026-12-15T11:37:19+00:00",
    "thema": "Handel"
   },
   {
@@ -265,6 +357,13 @@
    "thema": "Selvkørende"
   },
   {
+   "titel": "Dubai lykkedes med test af flyvende taxa",
+   "quelle": "B.T.",
+   "link": "https://www.bt.dk/udland/dubai-lykkedes-med-test-af-flyvende-taxa",
+   "datum": "2026-12-14T09:37:00+00:00",
+   "thema": "Selvkørende"
+  },
+  {
    "titel": "DNP og ATOM inngår intensjonsavtale om utvikling av japanske humanoide roboter",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamNYREZydGZoOXpuaUU0dVBtZDBScFZVbUFvb1Z1ZE9VbE5pdjFFclR5c1ZUSFAybnFtMUQ2ZC1QVXBZdlFxYURhRGRSZW1lZ3loMGJPZy1sbkNDRHlwMS1LNmhfMHNxSGJuNmRHaGtLcWRSd19ibTFiS3BwUjZqUW94UVNVRm00MDhxNDJFVQ?oc=5",
@@ -295,17 +394,17 @@
    "text": "En jury på fem personer har kåret menneskeskabt til Årets Ord i radioprogrammet K-Live på DR. Ordet vandt over staldblind, efter at flere andre forslag var fravalgt. Juryen begrundede valget med, at ordet kan skelne mellem ting skabt af mennesker og ting skabt af kunstig intelligens. Juryen peger også på en dobbelttydighed, fordi kunstig intelligens er skabt af mennesker."
   },
   {
+   "titel": "The S&P 500 Outlook 2027: Recessionary Bear Market With The AI Bubble Burst",
+   "quelle": "Seeking Alpha",
+   "link": "https://seekingalpha.com/article/4977594-sp500-outlook-2027-recessionary-bear-market-with-ai-bubble-burst",
+   "datum": "2026-12-14T05:30:00+00:00",
+   "thema": "Datacentre"
+  },
+  {
    "titel": "Rivian D2: Uber skal kjøpe 10 000 robotaxier uten sjåfør",
    "quelle": "Teknokratiet",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HRjBaX29ETjlqLUJrWHBXRTZhQkJXMllnUUhoRWZuTmhFYXo1MGgxS3FHNHlwZkdLdnZKcW5zendVbGExb3FhUUpWT2EzRjhEU0RFWDE5VXhlNnRBSGllZThmbWp5Mk0?oc=5",
    "datum": "2026-12-14T05:01:43+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "12 spådommer – og et håp for 2027",
-   "quelle": "Computerworld",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZUhzdEpVM05vYzFsSkFVT0NBWHBiWTB3Y0VzYmRKeHZnaUlLSHNXWjJuM1Y5RWJiRXR3TjNON0t1bFI4d0tvU1M3WWV0aW9oMm9KeUhKeDJYcnVQM25zZC1YLU5NVmY5TDl1NE9TbGV3OEdtbjE2eTFnLXRaNDd1UkJoMFU?oc=5",
-   "datum": "2026-12-14T05:00:00+00:00",
    "thema": "Selvkørende"
   },
   {
@@ -468,6 +567,13 @@
    "text": "Aarhus Kommune har vedtaget et sparekatalog for Sundhed og Omsorg med årlige besparelser på over 100 millioner kroner fra 2027 til 2030. Blandt tiltagene er mindre klippekort på plejehjem, der skal spare tre millioner kroner årligt, og plustid til hjemmeboende borgere skal reduceres. Den største besparelse skal findes under tekniske og budgetmæssige tilpasninger. Oplevelsesmedarbejdere er blandt de udgåede forslag."
   },
   {
+   "titel": "iShowSpeed ​​er forbløffet over den kinesiske roboten.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xUUhwOUxDeDZ3WGtIMVhTOTkxWWk3ckE5b2NBRHZmSXFZWEhOSjEtR1RQZ0dZTDZONVRJQkhjdjhPanpkS1FDcERybzU0S0dDVldIV0hlLV9vZ000VzlRWXBuckpGUGFpeEhTM09nbDRnbk5Y?oc=5",
+   "datum": "2026-12-11T08:00:00+00:00",
+   "thema": "Robotter"
+  },
+  {
    "titel": "Spar på dyre AI-tokens med din egen pc",
    "quelle": "inputmag",
    "link": "https://www.inputmag.dk/spar-paa-dyre-ai-tokens-med-din-egen-pc/",
@@ -541,6 +647,13 @@
    "thema": "Handel"
   },
   {
+   "titel": "USA tiltaler en kinesisk forretningsmann i forbindelse med en smuglerring som ulovlig transporterte Nvidia-brikker.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnFKZ1E1TWh0Umx4ZEllTjhWYU9xS21IS0VTaUhXYjg4eFpNbGxPZVl1Yk9KNUNwVDgzUTV1U0EtQnVHa2FTaUVVaWxidGVST21HdGk3LWxtc25iYUJHRGRRaEpLMWs4VnN2cy1tZkNmRldfWUdoSjVxRUd0UjNEQ1hOQ0NJUjlBbWRONW1qeGVlaG1ub2RyTlNtY2VMQkljcGc5UzF5RWlfVm8?oc=5",
+   "datum": "2026-12-10T09:30:36+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Vild melding fra borgmester: Flere SOSUer skal fyres – og de skal tale dansk",
    "quelle": "B.T.",
    "link": "https://www.bt.dk/samfund/vild-melding-fra-borgmester-flere-sosuer-skal-fyres--og-de-skal-tale-dansk",
@@ -581,6 +694,13 @@
    "link": "https://www.boosted.dk/bilbranchen/de-sidste-rester-af-saab-er-solgt-for-lige-under-1-million-kroner/",
    "datum": "2026-12-10T05:00:00+00:00",
    "thema": "Selvkørende"
+  },
+  {
+   "titel": "Kommuner bryder loven i flertal af sager om anbragte børn",
+   "quelle": "Nordjyske",
+   "link": "https://nordjyske.dk/emne/kommunal-forvaltning/3257",
+   "datum": "2026-12-10T04:53:00+00:00",
+   "thema": "Pleje og hjem"
   },
   {
    "titel": "Så sikker er elbilen til 150.000 kr. – fem stjerner i Euro NCAP",
