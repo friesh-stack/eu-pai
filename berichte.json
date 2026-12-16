@@ -71,8 +71,8 @@
  },
  "https://info.newsgd.com/node_a42013034a/87f9a05d76.shtml": {
   "name": "JD Home with robot staff",
-  "de": "Fünf humanoide Roboter vom Typ PM01 des Shenzhener Unternehmens EngineAI arbeiten seit Montag im JD-Home-Laden im Bezirk Futian. Sie arbeiten in wechselnden Schichten, führen Kunden zu Produkten, beantworten Fragen und zeigen Tänze sowie Kampfkunst. Nach Angaben des Unternehmens leisten die Roboter die Arbeit von fast zehn Angestellten. Das Unternehmen erwartet, dass solche Roboter in anderen Geschäften eingesetzt werden.",
-  "en": "Five PM01 humanoid robots from the Shenzhen company EngineAI began work at the JD Home store in Futian on Monday. They work in rotating shifts, guide shoppers to products, answer questions and perform dances and martial arts. The company claims the robots do the work of nearly ten human employees. It expects more such robots in other shops."
+  "de": "Fünf humanoide Roboter vom Typ PM01 des Shenzhener Unternehmens EngineAI arbeiten im JD-Home-Laden im Bezirk Futian. Sie arbeiten in wechselnden Schichten, führen Kunden zu Produkten, beantworten Fragen und zeigen Tänze sowie Kampfkunst. Nach Angaben des Unternehmens leisten die Roboter die Arbeit von fast zehn Angestellten. Das Unternehmen erwartet, dass solche Roboter in anderen Geschäften eingesetzt werden.",
+  "en": "Five PM01 humanoid robots from the Shenzhen company EngineAI work at the JD Home store in Futian. They work in rotating shifts, guide shoppers to products, answer questions and perform dances and martial arts. The company claims the robots do the work of nearly ten human employees. It expects more such robots in other shops."
  },
  "https://cryptobriefing.com/china-humanoid-robot-retail-stores/": {
   "name": "Robot Mall",
@@ -98,5 +98,20 @@
   "name": "Volvo Cars, Ghent",
   "de": "In Volvo Cars' Werk in Gent lernen menschenähnliche Roboter namens AEON, Teile in Vorrichtungen einzusetzen. Mitarbeiter zeigen ihnen die Schritte, später sollen schwierigere Aufgaben folgen. Laut Volvo Cars sollen die Beschäftigten von schweren, sich wiederholenden Arbeiten entlastet werden. Der Roboter ist 1,65 Meter groß und wiegt 60 Kilogramm. Ein Pilotprojekt in der Produktion ist für 2027 geplant.",
   "en": "In Volvo Cars' Ghent plant, humanoid robots called AEON are learning to place parts in fixtures. Staff teach them by demonstration, then harder tasks follow. Volvo Cars says the aim is to relieve workers of repetitive and physically demanding tasks. The robot is 1.65 metres tall, weighs 60 kilograms and can carry 10 kilograms. A pilot is planned for 2027."
+ },
+ "https://www.bmwgroup.com/de/news/allgemein/2026/humanoide-roboter-in-leipzig.html": {
+  "name": "BMW plant, Leipzig",
+  "de": "AEON von Hexagon ist 1,65 Meter groß, wiegt 60 Kilogramm und rollt auf zwei Rädern statt auf Füßen. Im Dezember 2025 fuhr er zum ersten Mal durch das Werk. BMW setzt ihn zunächst bei Hochvoltbatterien und in der Fertigung von Bauteilen ein, wo viele Handgriffe gleichförmig sind. Für den Sommer 2026 war die Pilotphase angekündigt. Ergebnisse hat BMW für Leipzig noch nicht genannt.",
+  "en": "AEON, built by Hexagon, is 1.65 metres tall, weighs 60 kilograms and rolls on two wheels instead of walking on feet. It first moved through the plant in December 2025. BMW uses it at first for high-voltage batteries and component production, where many hand movements are monotonous. The pilot phase was announced for summer 2026. BMW has not yet published results for Leipzig."
+ },
+ "https://www.offis.de/offis/aktuelles/meldung/studie-zur-robotik-akzeptanz-positive-resonanz-in-dritter-pflegeeinrichtung.html": {
+  "name": "Haus Friede, Leer",
+  "de": "Ameca hat ein bewegliches Gesicht, spricht, singt und macht Sitzgymnastik vor. Im Januar 2026 probierten Forschende des Instituts OFFIS aus Oldenburg den Roboter in diesem Pflegeheim aus. Sie wollen wissen, wann Menschen einem Roboter vertrauen und ob Gespräche mit ihm gegen Einsamkeit helfen. Nach ihren Angaben reagierten viele offen und mochten Blickkontakt, Singen und Gymnastik. Es war das dritte Heim der Studie.",
+  "en": "Ameca has an expressive face, talks, sings and leads seated exercises. In January 2026, researchers from the OFFIS institute in Oldenburg tried out the robot in this care home. They want to know when people trust a robot and whether talking to it helps against loneliness. By their account, many residents were open to it and liked the eye contact, singing and exercises. It was the third home in the study."
+ },
+ "https://www.ilsole24ore.com/art/robee-lavoro-fabbrica-terapia-senza-giudizio-ospedale-ecco-l-umanoide-oversonic-AJtpIEVB": {
+  "name": "Fondazione Santa Lucia, Rome",
+  "de": "28 Monate lang übte RoBee in dieser Klinik mit Menschen nach einem Schlaganfall oder mit Parkinson. Der Roboter ersetzt keine Physiotherapie. Er begleitet jeweils eine Person bei Denkaufgaben mit Wörtern, Bildern und Farben und bei Bewegungsübungen, deren Schwierigkeit er anpasst. Dahinter steht die Idee, dass Übungen auch dann weitergehen, wenn Personal fehlt, etwa am Wochenende. Zahlen zur Wirksamkeit fanden wir nicht.",
+  "en": "For 28 months, RoBee practised in this clinic with people who had suffered a stroke or live with Parkinson’s disease. The robot does not replace physiotherapy. It works with one person at a time on thinking tasks with words, pictures and colours, and on movement exercises whose difficulty it adjusts. The idea is that practice continues when staff are short, for example at weekends. We found no figures on how well it works."
  }
 }
