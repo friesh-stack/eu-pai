@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T11:43:06.656213+00:00",
+ "aktualisiert": "2026-12-16T11:51:30.008341+00:00",
  "meldungen": [
   {
    "titel": "Nvidia-Chef könnte für China arbeiten: Trump sorgt mit Aussage über Jensen Huang für Aufsehen",
@@ -555,13 +555,6 @@
    "thema": "Roboter"
   },
   {
-   "titel": "News, Wirtschaft: Nvidia-KI-Chips in China trotz Sanktionen weitverbreitet",
-   "quelle": "tixio - Nachrichten",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tNjVpakZzeDJlbVlXSFpUbHZ2NVdQR3hNZ1habDRQT01wbHdjU0dsbjFqOU51dDZQR0trVzlaWDB4TWNfbEE?oc=5",
-   "datum": "2026-12-11T15:05:44+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "Hochleistungschips aus den USA Technik von Nvidia in Chinas KI-Projekten trotz Sanktionen offenbar weitverbreitet",
    "quelle": "Tagesspiegel",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZTBweW1yd0pCaFc2aXVXb2xTTEVTUnl6T2N1eGRwZDN2d3FXa19vNWNZaVNNV2E4anp4dmhVMS1DYmtRYTNhOWN6dHJOUExUU3NVQVROb1ZXUTFZaU1lQjVHTVk5OWduOVY1clI0RW9tYzY5QnU3Q0JyeE1UMlRXdVZ1eWxtaERqdlRXZ1R1dWpKbUQ3aGRUdGFJRU10T3Q2dFdmTVpyUkkweHItODNBS0R6T0hRdlkzS1BJTjExTUlzZV9PN1NEbngxcmh4bmdKamdVaDFmdHhCdGFkTHlaZnhGdVNaLTd6?oc=5",
@@ -609,6 +602,13 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRldUNVhzNlJ2VTFiWV9vd0FWNUpxWnhGVjhQeTBoRmNNbzQ4WW9MZnJVMEZHR1Z2VVc5T3hPM3ZfeElOOFFQM0FVX0pidWdDTGI1SFFsU3dPc3M2eVM3UENId0Z2QWhWQklVekFQRUpwM1BuclFEZVN3eDR1RjBSSWY2OVpYQWdqUzdUVmZHWlZOQQ?oc=5",
    "datum": "2026-12-11T12:30:00+00:00",
    "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "Nvidia-Chef Jensen Huang nahm private Geräte nach China mit: Wie sicher sind deutsche Geschäftsreisende?",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPczZNNU9PRWRyYkN6LXloanU3c3d4Yi1yYkVTaDNKdFRza2UxVkFXNTVCTGRrUkFDLWFzVlJSNDRKdHI3a3VxSG9pc0hHaGprQS1zaHBaNzM3dExBSUl0RU1FSEpiTUs3dWdOTDBlQVRrWExvdEhWOF92V1NfXzNIdjUyNEx4cGlPSm9GYVE2UWNfdEVFTDMtLVBrNllFeFlOeW5ZdlZ6bnNsby1wNXFPelRLTGI1OXFuX2FnTTRZaWZ2NEZMV004RjBfUUVXaEk3dllzc1d6VnA4Vlhxb1pnb2RnYm9yRXItOVN1SWRtZEJkU2Y2NlpkRGVvNGhHRzhqRllmQzNn?oc=5",
+   "datum": "2026-12-11T12:16:38+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Noch nicht einsatzbereit: Militärroboter aus China bleibt vorerst ein Prototyp",
@@ -730,6 +730,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Statt 1,5 Millionen: Nvidia-Boss Jensen Huang soll jetzt nur noch einen Dollar verdienen",
+   "quelle": "AOL.ca",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aTWhVSUtaMW9USTRJYV9ZZkV5N1l6NkVFcHM4ZElNeThjLVg4UE5kMV84cUx3bzBpRkRmZ1dmTEhqQlpocGlyN1MzeV9WLWE3TC1USVpzbkk3VFFFWUhOQUpOalI5dmJWdHBvQ2F2LU9vMS1MdDR4WA?oc=5",
+   "datum": "2026-12-10T09:17:02+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Humanoide Roboter im Lager: Warum die Integration in die Lager-IT entscheidend ist, Cosys Ident GmbH, Story",
    "quelle": "PresseBox",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcm5maUVkWTNuM1U2VHBLa3B3dDhqSlFZNHB5RURhTnZfVjdTc3dVb3FiY195andhbkp0QV9ZaC1SSm1hV0ZreUUzZ3JwTVdDZEltRmdia2lVNHRVTVJGTkJpMFNvNl84V3hUM0RNUUZxaEp1cUprY1pDOVlzQ0VSUUtqc3JtLXZRS3A0RVJUOUpiSWlfVjEtaWl4RERUbDBQck16ZjZjM0Njdm9UNVJTZEN2MGRXMXctTE9iZk02T1Mxbkl2S2x1bWxBdDBJQlVpSnp1T3dnZm5adFA2NmdOWTg0V2tGc0l0WEE?oc=5",
@@ -744,11 +751,11 @@
    "thema": "Rechenzentren"
   },
   {
-   "titel": "Schmuggelnetzwerk: Nvidia-Chips für China – US-Justiz fahndet nach mutmaßlichem Drahtzieher",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQ0lOU1R6VG9HOHlPa20zcHQxMVJLRkZwT0FEOGFHVmtRbkx0ZEIyazc0ZVozcXFuMjZjemZzTUhTZEV6ZEJNdlBlb3VBMTdqaDJKeVJxdkJiUXc3WUNQNzRPdGdBcU5fWEZCcVNJSUFYWm1vVkhWRDBocndOb2VlX05uQTFoSGFvX3U4b3BMT2NwVTZUV2UxVndPTm9SMVI1YkJFQlZwTXpUY0RUYVlPWXJUb2R3WDZ5OW53anVEdlZKRy1KY1JZZ2tLVnQ0bGZndk44TU93ZTFqanRRdlZTdE9kRHBZdVRLTm5lNFpoYWk1T1Q0VUpmb0VCOXdLY1BSMFhv?oc=5",
-   "datum": "2026-12-10T08:00:00+00:00",
-   "thema": "Handel"
+   "titel": "Wie lange dauert es noch, bis humanoide Roboter auf dem Schlachtfeld erscheinen?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeG5YbXZYR2V5a0V2RnFBSlVPR1hqUWJUenY0eFVHWEYtY0ZEWWhkTHN0MEVEYjBzNGNxZ3lTR3B4bENIak5zc3dXRkxrUGVwNF8wOUhSVlozUnNtU19GZmpLbVpCWGxmUGdiRzZ4RThwYnZzMVNWY216MmtSd2JDUUpJaFh2RnhCeDVaNFQybW1NLUU?oc=5",
+   "datum": "2026-12-10T06:41:01+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Sozialer Roboter im Seniorenheim: Wie \"Felix\" sogar Weihnachtslieder mitsingt",
@@ -756,13 +763,6 @@
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQV9IbnNLaGlZMG94OUpaaXU1T0piREF5RUdfdmpHUTVyT3c1UC1Ra0xZTUdzeVI4dWlmMnZySjh0ZmVTNXRHLXNCVWxwYXZqLTE2RzhKc3FDdFNIMjhLQUxlR1RYS0E3cWFyNW1HaUY4UXJ6dHU5U2ZvRlh2U0ZaOWRSTXotS1VPQlZwTkpyX2hWYTdOTzk4XzV5aUhLZ2NyeWp6eVhwX2pRbVF2bzNrdjFiaWZiM1FvdWhCWEc4dld3bTFQbHJud2ZVeHVrNnZU?oc=5",
    "datum": "2026-12-10T05:07:34+00:00",
    "thema": "Pflege und Alltag"
-  },
-  {
-   "titel": "Menschenähnliche Roboter: Mehr Hype als tatsächliche Erfolgsgeschichte?",
-   "quelle": "SWR",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUERWai1TVWN2U2J3M3BiaUpTVVVDQ2Y2SElPZVBORVVpRUhvYmE0YnJCd0JiUDB5eWhpUVh2a2tlMG9KZ0loVzBobjVmOWhhZUp2WVc5bzVKb25iaUFOUzZYNF9mV3VObUZLMy1mRlRWbEtRaXJVdEtMTXlFbkd2Q1hxOEtyY2hKeUJIOHljbXlJejZOYXVKdXE3LWVVdmRfVnJIdTNoRVpiWi05M0s4cXA3VGg0cWM5VDd6bw?oc=5",
-   "datum": "2026-12-10T05:06:44+00:00",
-   "thema": "Roboter"
   },
   {
    "titel": "Pflegeroboter in Gmünd spricht Schwäbisch – drei Hochschulen erproben KI",
@@ -833,20 +833,6 @@
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZW1QZDFOM2tmWklST054OFRyWjRpVkdsX3lrLU1NbnBNWTd3UElYNEtkczk4bjB5WGJHQlBOQ0xxLXhxOTZzWmZLSmNnTWxGR0ExaWhGcDRXbFlISzdNQ3V4bUxrd1VXOFd5WURkWk9HaTFIdC1xMDZKRWVqU1VvX2tPOEVDRS1vVU5wYk52eTBVWVJWdTVUQWozVjRDMlRucGdxeGxnQ1ZTTEgxU3lWZWl3OEwtUVhwWDJjUVJzVC1ENUVDY2ZhUm5wRTJTTHVQd1JDNklBRV9iT3JDZDI4?oc=5",
    "datum": "2026-12-09T14:42:00+00:00",
    "thema": "Roboter"
-  },
-  {
-   "titel": "Viettel eröffnet zwei Rechenzentren mit 60MW in Vietnam",
-   "quelle": "remio",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94cEszTmdsVmdWc1V6bnhtODE2TFU4c25odUFKV1JaUC11Vm1OQXFOQXRWbmt3SmlxYVphOXdYNzhKdTVUX1pVcEN5T2JvbTdubVYxRUxsT1FyRDBuS1BlSU9HRWpvVHJxZWFsMjA5MFF1WHl0VERJLWtJdlE?oc=5",
-   "datum": "2026-12-09T13:56:52+00:00",
-   "thema": "Rechenzentren"
-  },
-  {
-   "titel": "Erster Verkehrsunfall mit einem Robotaxi in Kroatien registriert",
-   "quelle": "Portal.hr",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM3ozMTNLUkxJS05QVTlXZkNoRnNtN1RKYkptVVdMUlo1Y2lzbXd5RkpRRzRMZW8xTVFSak5Zb2pBd3d4LUFSdkx4UmlwTHhGM0UxRXViNUMwNFVzTWU5OEl5VzUyM0ZqbFBrUzVuN3VCSk5wbUVIYzZ5VjliTEsxb1o3UTJPRnJWOGdnRllCSzRpSGZYUjlBaTBVYkNhei1R?oc=5",
-   "datum": "2026-12-09T11:47:48+00:00",
-   "thema": "Selbstfahrend"
   }
  ]
 }

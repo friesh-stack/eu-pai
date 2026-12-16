@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T11:43:06.656213+00:00",
+ "aktualisiert": "2026-12-16T11:51:30.008341+00:00",
  "meldungen": [
   {
    "titel": "Perro robot Spot empieza a repartir paquetes",
@@ -42,6 +42,13 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTRGbE5yQms3ZUJLX2p6RE9uMzlldXBpSS1rWk9UTzcxc2RfQjRpS21nWUszWXdzazUzQkZBY3U3a0ZXSWplRXM0ZWxFVUNnZ3JxRS1FSlJfa09kbXFGanJvcVhiVEhTaEdQUDZwRy1mLVVuaVlOV1JTM29nVkRuRko5eVZhVmh2amJEdG0yTXVlenFBTVc2R2RHb3ZOZUwyaTZQRWY5XzczUHM?oc=5",
    "datum": "2026-12-16T09:01:15+00:00",
    "thema": "Conducción autónoma"
+  },
+  {
+   "titel": "El Gobierno autoriza un contrato de 50 millones para un centro de datos de Defensa en Jaén",
+   "quelle": "pv magazine España",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVBkQ01hbXFHcF9QUXdieG1aVTdjYy1iWWZkaGt1cW1CZ2sydC02bDZWaFJ6dU8yem8taEFFY2tqcW5OOGRVajY4aklZdDJGRFVWdmt2cjVzMXg3Y0ljTDVtd2JUTzhwNjRBT1NOTHQwNktRdWxsMjM1eEpESU1FbzNzZ1F2ODYyY0Z2OWtQRkpENEpDTWR0aEZQeWRHOGR3dUNjNWllM1F0MlhTSWVMVnhDVTRuYmUtQnpDUXVtVVljdVhocXRtag?oc=5",
+   "datum": "2026-12-16T08:57:00+00:00",
+   "thema": "Centros de datos"
   },
   {
    "titel": "Nvidia frenó el envío de chips a China y profundizó la disputa tecnológica con Estados Unidos",
@@ -170,13 +177,6 @@
    "thema": "Conducción autónoma"
   },
   {
-   "titel": "Pampa y Kaszek preparan un centro de datos de IA en la Patagonia por unos US$10.000 millones, según medios argentinos",
-   "quelle": "FayerWayer",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTjdOcjl2bG40R3Vwa0d2a1prcElYTDNwVjdPbnhhQ3Q4S05QT2lqRFBKVWFjeDlxS2xFQ0tOT3VtT095a0hXWHZrdGxFV1FtVGVTeUJnWGlxMUVBcnBjWURNZlJTT3gtX3MzSm5jSWVQS1ZUem81OVU0aU1NTVEyMW5CVTZVY21OcDNqRG1NT01WWnFnUFJaS2lPUDF2MVpJbF80ejg1NFQ0N080cTc5S2RxSk95S056TktzdWtlOXo5bHBSZW9Zb1AzN2I3eHN6c0xTaTRQWFRmUWYzdjlTS25qX3ZvcUg3OGN4Vko1dnpmVml3?oc=5",
-   "datum": "2026-12-15T21:44:17+00:00",
-   "thema": "Centros de datos"
-  },
-  {
    "titel": "Los robots humanoides Z01 y la plataforma RobotOps de Zoomlion impulsarán el torneo por invitación \"RoboCup Asia-Pacific Changsha 2026\"",
    "quelle": "Yahoo Finanzas",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0h6ckFwa094eU51aU4wRDlIYU12MGJqZGd2VXloRzhpcXhpdUhlR1YxYU1PTkhmdzd0ZXBrTXM1c3pRTnBDSmR6NUlybVY1UmRBVDhjUjB2QXAyQlBjZ0RPMEV5dEswZjlPeFdYMHliVzZpbHRIOUFEanFxdnpsVnRMSmY1ZzBFX09SZHhGN1Jlam5QY2VJSy1YNXN6SmM?oc=5",
@@ -247,6 +247,13 @@
    "thema": "Robots"
   },
   {
+   "titel": "Colombia: AMD lleva su apuesta por la IA desde el escritorio hasta el centro de datos",
+   "quelle": "Prensario TILA",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aWlRJNURkQVlWNlFvS0dzSl9laVFNWWFxc3pNRW5YVUNlaGYxZnhaS0IweXZpU0ltYVl3NnpwRHVldTQ4VnBxQmROYw?oc=5",
+   "datum": "2026-12-15T17:20:51+00:00",
+   "thema": "Centros de datos"
+  },
+  {
    "titel": "Del norte de Virginia al distrito de San Blas, nadie quiere cerca un centro de datos: \"Todo Madrid puede encarecerse\"",
    "quelle": "elDiario.es",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTnJpYmxweVNoMWNjdW1faHh0RG1JM3VJRU1KTENpZnVyM3Q4LXp4UkZCTFBiQmhMT0ZqZVMyVXd1UDhVOEpwUFpacGg1clBJUTJQMC03Y1p1d1FkMmNRa2Z4VGhkLTFWXzE1SVZ1TUxzTTFXUnNxQ3V2aUxBQ1F2UEpvb2NDS3ZtNklZUGVtbDBvT0dhODc0bjBHOXRDX3VVeU1UZ1B0R0lJQ184eVBHUVdaaEo1TnZ6UGdlRVFFLUJDUFFSWDZlLVdLenh3RGJ4UWfSAdcBQVVfeXFMUFJsMEpsSHhWdzljUTZ5OV9Sb3VyZHZRTE5GZUM1UWJEOF9WRW1sb1ota2ZLRHNIaF9NaDVhaDVWY0JIODlwMldoSDRBcDhId0RQN2ppa0VIZ19UemV6QktGanVvbU5FOHdYcnRkaVhfcHA5cFhHUUNGY2liODhENHl3d2NQRExwYlFQVjl5U3ptZ0VydDZVV2w0eTdGcDNZVDN2NjNmQ2FEMkVRYk56S2tSMnV3akQ0Y1RLOWlfaGdDbHMtc0JpZ3FXWDN3ZFJGdUlFZnMzYlE?oc=5",
@@ -273,6 +280,13 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUlXOUNyLVEydkttVTU5Mkpndm5GVmEya3d3S0ZOUlNmbzQ5WXZUV3dLYVNrS2V6Y3JxdTJDcUxNRzV4WDd1OUtHd1A2SzNQUkY4QmdTbVZFbDRsdGxYMFZrWV8xd2V5SzRNcGhIWGIyNEV1YUVVYWN1OHFfdlZsYldPcHhrcE1RdUQtejZsS01maFVUU3JWNHEyeVJxQQ?oc=5",
    "datum": "2026-12-14T22:38:18+00:00",
    "thema": "Conducción autónoma"
+  },
+  {
+   "titel": "El costo ambiental de la IA: data center más grande del mundo emite contaminación visible desde el espacio",
+   "quelle": "ADN Radio",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMS1oTi13S18tdG9ha3VaT2kxSmc5MXNEM2ktNmxOSHktOUNVZzMxc01pXzlyWXM2amZubXRUZGNZaU4xTTZES0NjZDVoTThWelJmVFkwbVN4U1B3UUhQa080TDZsWENCSXFJdVZURVFIVHc2MjFIeGZ5SlI3d3QzcjZtcDZyLVhhZEkyQjBkWjN3OElNakVhMWtIc1IzdWJuVWZRdEZKX3RGS3ZqU094aXdzNk54aUlhazhqVmJYWTdEb3ZwV1FMMGhhQ1d2Nnp5dklKU2JqdVPSAewBQVVfeXFMT25oRm94M25aaU5mR1VpVkZra0VYc3V2d3FvN05KbkdXZDNTR2w5NTNtWEw4RzBicjN0OGpzTDBiX0F2U3Fid25oVF9GU0JkeV9ZUVFGTHptOXVNUkNSVHY5dWxLOFdYVk1IRDl5UkYtM3pqenVPZVJyVUZsY2pKQ3ZnSkZkN2lJb1dwN1RXbVY3MGVNQlJVSmotdXd4SFlIcmJsQnZ3aUZfdHBXcUJYZFVNNnJpOE1mM2IwU1dOMGRhNy1Ta1pkUG4ySDQ2Mzl5MGF2RDl0V2p4Qy1HamxHZzNJQmt5TDBzOTJNZmU?oc=5",
+   "datum": "2026-12-14T22:22:27+00:00",
+   "thema": "Centros de datos"
   },
   {
    "titel": "Conducción autónoma Tesla Colombia: precio y funciones",
@@ -363,13 +377,6 @@
    "quelle": "Expansión",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjczLWRHekFPTWx3VV8xQXA4ZDhNVTh3d1dLV1BVT3FNbzRiM1M1S196OGxwcUk0TmlBbkhTcVlpQlNYNnc5aHJjYjhqek1jN1hIOHlSeGltRUhHU21NTXF4V1dCRlgtNm5NbXk3UGpWRExrZnhXZGZrWDl0TkpkQm5mS1NOTTFvcjlpcUVzU0ZSWHl3ckUyQVRsaW1vOW9XTTNyWlRLZWpoQ2JaYzkyTmNJUndKdjhNTm9wStIBvAFBVV95cUxPLTUwbVJ0MFdHUWVLX2hFeU5iZmhIdlU3QmdSX1N3TkNtV0RJZGt3MjFwQU9uM2h3VWltdHJzS1FNRV9rUG5tcThWdVVOY214aGpCYjBGXzBRZnhmRE9TZXltWU8yQmZPaUJycE9DcFZERzBZTlJaVU9QZVl6czJnUHJsT19rcW4zZThCZjN2RDdxeDhTbkhtcElWTFVTcjc5NDdTdXVsZEVQNVhPY085WnFhYnhQX3FraTcyZQ?oc=5",
    "datum": "2026-12-14T13:02:44+00:00",
-   "thema": "Centros de datos"
-  },
-  {
-   "titel": "Black Box obtiene un contrato récord de USD $500 millones para un centro de datos en EE. UU.",
-   "quelle": "DiarioBitcoin",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmZ4Q0dSb0t5bzQ3REpkZUlTTkNmWVdXMkw5bDF3N0lfWGMwUVRaM0hMWmpQb2pITGdnWFlBZmdpQldYUEplcENkTjM1cDNjM08zUEZmWms4V01CTG5Sam8xeUMwakZuZkRKMnR3ZkFGM0ZJVm1wazg0YUdoNTNKb2RWUjhpcFFSRS1GMlMyUFNTX1I3ekJ6cjNDV0psd3F5NGNjYWhnNC14S19XMHcybllueUVsVmR0ZU9HS1VkV25GeUhi?oc=5",
-   "datum": "2026-12-14T12:20:32+00:00",
    "thema": "Centros de datos"
   },
   {
@@ -912,6 +919,13 @@
    "thema": "Robots"
   },
   {
+   "titel": "Portugal se prepara para la segunda mayor inversión en un centro de datos de IA",
+   "quelle": "The Portugal News",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaEZBNy1TMzU2TWNsdkNnYWc1ODVGQlhyYXhfOGNsQ3ZRbDRPRS1vbmkzOUZ0eEtua3BiSk1oNEdPNVNTelJOT1RYZEp1SmhYQTYySURyUDJYQm9SaU9jWlgxS0sxZldjOXV4X21oTXJGMnI3cklhcjJwQkxaTkp3RWQ3Mkg1dTFaN01KZThjU1p3TVlwcmE4dFRLU1QzTlIwMTR2YjhHZU1IdHI5U05WT3c2UlpoU0V2OUc5UjROekVDSmlKcFJ6S0szR3Zwcm1DZG81WU5WZ19wdw?oc=5",
+   "datum": "2026-12-09T21:20:32+00:00",
+   "thema": "Centros de datos"
+  },
+  {
    "titel": "Así utilizó la Policía un perro robot para neutralizar a un hombre atrincherado en Los Mina",
    "quelle": "El Dia.com.do",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdjYwSUd6aEs3VzR6c0RYZ29yNUNRNEFBbkVVM3AzU3BCdTEzbjBuUERwc0hFcFgtTkdoMjhzNTNoaE8zMDFhV3dWME1yZzJsVHFtUzRUenl1U21YaFJRbzdWdHhKQWw3OVlCRFNwc2psSElTa0dkOGliaWpvM3pjalNlelVCR3h4SWNDMFRhQ1Q1aVo4ZFpWaHlJa1NvbGFraWNySml2TFNtdnIzYmVUSnpoNA?oc=5",
@@ -933,24 +947,10 @@
    "thema": "Robots"
   },
   {
-   "titel": "Arizona exige a SpaceX 42 respuestas por sus centros de datos IA de 6.000 MW y quién paga la red",
-   "quelle": "Merca2.es",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFZXFHLTgtanUySlctQXBJUTZya2hnSlZYLUwtTmcwRDhFbnJHY0pzRDNSdHFoNmxzWUdFeUxDdGlQcDBhVkx2ZmhTa3JKc2lkTE90dk03UHB6SHY0OUZPeW5sX1c2MUM4U0VfQldTaXV5SG5XcEZkRjQ0TWh6UQ?oc=5",
-   "datum": "2026-12-09T20:15:10+00:00",
-   "thema": "Centros de datos"
-  },
-  {
    "titel": "Cuadrado, experto en tecnología: \"Hasta la fecha, la DGT recoge 35 vehículos autorizados para pruebas de conducción autónoma bajo condiciones concretas y con supervisión humana\"",
    "quelle": "COPE",
    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPMmhmZGhzZXZNSkFrY3RpQk9kNERLaEV2aTJ0ZXFSc3hrVzVvSjl3OWxLSk80NGFUQXFmZnc2T3BnY0MzeEpKamwyTWhTSmhpNlhYZHViR0JSMlJLRVAwOGdPUDdpNGJVbm5pTUFKd0s5S3I0ZjFBXzQ5Y3k0VHJMNEdLTnlvV3ktbUtLX2x1WWV0dTAwYU9zTTdqci13Y2cwV1lzX0pnek44OTNmVmhtNVNyYnU4MGJKaUFsXzd5emxRZGRDQWo3OVEzMWVJNU0xenB2WWxUblRObFhaSlJiSHUtdWdqQWpSTjlzY3BUYThXYjZjYmFzUzlkeFZvY0tIVmhPOEQ4TmM1aDJwTWFQNlhqbThPb1ExdjBkMGlUTUxnU21wQ3ZKODJXMkQwNDJWQzhwdnRB0gG7AkFVX3lxTE1mVG1GYUljeHF4TmRHLUFFMUVtOEx3NWxldm0xc1g5M1pxMDFWeWdXb1Q5LUROWUExcnZkaWNKUTJVMlZwZENOS1FRNy1WU0NZSE1kdlU2eV9rMDc0UTFldWZmVkR3bFVYS1NnWmR6QWlTYjZOSUZlTDd3UlZOYk94aC0xZ2lCOXFxYndTMXFtbXoxTHlfNnhtQm1md1J2V3FOSkl0eTVISi1tc1NWMHZLbl9FS09SaTgzcUtuWHB6emhFdlZJbzJXMGtKNXJnenhuVG1ZaThGbEFOUzM3eTFncjNkaFhZeHR6a25FNDl4UUswRGFfaFloa2VfTk1kQl9pOFh3N0tWNEdsM0xpa2gtMjQ1T0ZTS011VXlWUFdJRFBQTWZiUUZXUXZUTGd4ZjloSzZ3QVhBeWJpNA?oc=5",
    "datum": "2026-12-09T19:45:15+00:00",
-   "thema": "Conducción autónoma"
-  },
-  {
-   "titel": "Rivian presenta el D2, su robotaxi para Uber que debutará en 2028",
-   "quelle": "DiarioBitcoin",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWlYR1lBMktpWmtSNDVtQ1hQc2FWS1FLdFh1QVdCdWltQzd5TkRhTVo3Mm1XbGVhUjBvTWNSamtGdG1UY2NWWFFHSklhb180S3NjamNQRzBGR3ZCVHhqRWIydEJnTzZaa2FhUGJVUTdmR0FxcjRoa25oR1VpUmFmQjlLMWh5X2gtUUZhNmhlVF90U21qU2RnS0ZoNUZYaU9sNjhPY3VDb2RlRi00VzRR?oc=5",
-   "datum": "2026-12-09T18:01:50+00:00",
    "thema": "Conducción autónoma"
   },
   {
