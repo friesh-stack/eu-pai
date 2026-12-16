@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T12:06:51.748246+00:00",
+ "aktualisiert": "2026-12-16T12:21:41.689161+00:00",
  "meldungen": [
   {
    "titel": "Syntetiske menneskehjerner kan bli neste skritt for kunstig intelligens",
@@ -78,6 +78,14 @@
    "link": "https://www.chinadaily.com.cn/a/202612/16/WS6b21eb16e4b03ebf851a2851.html",
    "datum": "2026-12-16T01:36:00+00:00",
    "thema": "Roboter"
+  },
+  {
+   "titel": "A Tokyo, un chauffeur de taxi a trouvé un moyen de lutter contre l'IA: le contact humain",
+   "quelle": "BFMTV",
+   "link": "https://www.bfmtv.com/tech/intelligence-artificielle/a-tokyo-un-chauffeur-de-taxi-a-trouve-un-moyen-de-lutter-contre-l-ia-le-contact-humain_AD-202612160324.html",
+   "datum": "2026-12-16T01:08:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "En taxisjåfør i Tokyo tror at mennesker alltid vil ha en plass i bransjen, til tross for robottaxier. Han mener bare mennesker kan gi passasjerene personlig kontakt og fleksibel hjelp. Taxiselskapet Nihon Kotsu og Waymo sier de tar sikte på å starte et helautonomt taxitilbud i Tokyo i 2027, med 100 biler uten sjåfør i begynnelsen."
   },
   {
    "titel": "Epstein, krig, utroskap og databrikker: Dette var nyhetsåret 2026",
@@ -194,19 +202,26 @@
    "text": "Elon Musk svarte med en 💯-emoji på en kommentar fra investor Dave Lee, som mener Optimus-roboter vil rengjøre Cybercabs ved Supercharger-anlegg innen utgangen av 2027. Tesla har ikke kunngjort noen utrulling. Selskapet åpnet nylig to private Supercharger-anlegg i Austin med 120 ladeplasser for Robotaxi-flåten. I januar 2025 viste Tesla en robotarm som rengjorde en Robotaxi-kabin."
   },
   {
-   "titel": "Tror på rentekutt neste år – men tør ikke spå hvor mange",
-   "quelle": "l-a.no",
-   "link": "https://www.l-a.no/nyheter/s/AR3v05/ekspertene-tror-paa-rentekutt-neste-aar-men-toer-ikke-spaa-hvor-mange",
-   "datum": "2026-12-15T16:00:00+00:00",
-   "thema": "Datasentre"
-  },
-  {
    "titel": "Medier: Nvidia-topchef havde affærer med flere udenlandske kvinder",
    "quelle": "Ekstra Bladet",
    "link": "https://ekstrabladet.dk/penge/medier-nvidia-topchef-havde-affaerer-med-flere-udenlandske-kvinder/11386101",
    "datum": "2026-12-15T16:00:00+00:00",
    "thema": "Handel",
    "text": "Nvidias toppsjef Jensen Huang skal i en lukket høring i det amerikanske Representantenes hus ha innrømmet seksuelle forhold til flere utenlandske kvinner enn han tidligere har erkjent. Reuters og The New York Times melder dette fra kilder kjent med saken, og en kvinne i Taiwan nevnes. Huang har tidligere innrømmet et forhold til Alice Huang."
+  },
+  {
+   "titel": "马斯克：未来拥有车辆将变成“可选项” 特斯拉 Robotaxi 出行更省钱",
+   "quelle": "东方财富网财经频道",
+   "link": "https://finance.eastmoney.com/a/202612163956613511.html",
+   "datum": "2026-12-15T16:00:00+00:00",
+   "thema": "Selvkjørende"
+  },
+  {
+   "titel": "Tror på rentekutt neste år – men tør ikke spå hvor mange",
+   "quelle": "l-a.no",
+   "link": "https://www.l-a.no/nyheter/s/AR3v05/ekspertene-tror-paa-rentekutt-neste-aar-men-toer-ikke-spaa-hvor-mange",
+   "datum": "2026-12-15T16:00:00+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
@@ -217,11 +232,18 @@
    "text": "Nvidia-aktien falt 3,6 prosent tirsdag. Siden begynnelsen av oktober har selskapet mistet halvparten av børsverdien, et tap på nesten 2900 milliarder dollar. Tapet startet etter at The New York Times skrev om topplederen Jensen Huangs forhold til Alice Huang fra Megaspeed. Amerikanske myndigheter har beskyldt henne for å være kinesisk spion. Torsdag skal handelsminister Howard Lutnick møte i Kongressen."
   },
   {
-   "titel": "Russia's War On Ukraine, Iran's Military Ties Put Europe & Israel In The Same Danger Zone",
-   "quelle": "The Times of India",
-   "link": "https://timesofindia.indiatimes.com/videos/international/russias-war-on-ukraine-irans-military-ties-put-europe-israel-in-the-same-danger-zone/videoshow/136768213.cms",
-   "datum": "2026-12-15T15:22:00+00:00",
-   "thema": "Roboter"
+   "titel": "Euromillones hoy: comprobar resultados del sorteo del martes 15 de diciembre, en directo",
+   "quelle": "El Confidencial",
+   "link": "https://www.elconfidencial.com/sorteos-y-loterias/2026-12-15/euromillones-comprobar-resultados-15-diciembre-directo_4483724/",
+   "datum": "2026-12-15T15:29:00+00:00",
+   "thema": "Omsorg og hjem"
+  },
+  {
+   "titel": "(+) 110 millioner til forskning på datasenter-spillvarme",
+   "quelle": "digi.no",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa2c4NUN6UjgzZjhYLWRzUEd4STEzMUVYZTI0STM5RWh1eDhvRDFaVXByUThiMHB1ajJBT2dmeFdEdy1GYVlTQ1NhOEhtUGZIX1NVcmN1QnJYX01UZHNQVEdQd09ibWN4d1dXS1hhcmFNMU9GdDdxM05Td2pSazY5djhONmdjT0hGejA3WHdzSlE2WTJIQ1E?oc=5",
+   "datum": "2026-12-15T15:22:11+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Velg mørkt eller lyst utseende på avisen:",
@@ -231,11 +253,32 @@
    "thema": "Omsorg og hjem"
   },
   {
-   "titel": "Illinois pension funding tops 50% for first time since 2008 financial crisis",
-   "quelle": "Herald & Review",
-   "link": "https://herald-review.com/news/state-regional/article_464e96cd-e146-5339-9549-f02565065e70.html",
-   "datum": "2026-12-15T11:59:00+00:00",
-   "thema": "Omsorg og hjem"
+   "titel": "Vil utrede datasenter til nærmere ti milliarder kroner",
+   "quelle": "Ságat",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSm9RWk5MYkhkTE5SRDJ4b0szOW54TFBOc2JzQkRiRFNLUTAyN2E4M3pTTk16V3VhQmItOEFsQTNkUV9WMm13dDFma2ZQR0ZZdS1qX2FNTlQxYXpRRmRLUXA5eUx4dzV1cWJrN3BFVklPcW1hM0ZsU1oyS0lsVVRSbHh5d2ZfcHFUMzB4dg?oc=5",
+   "datum": "2026-12-15T13:22:03+00:00",
+   "thema": "Datasentre"
+  },
+  {
+   "titel": "Grønt lys for delvis selvkjørende Teslaer i EU",
+   "quelle": "Teknisk Ukeblad",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYy1ZTzl4cW1TWjJ3U2FrajY4VURBZ3RPV0NfV1A4MDYtVmF1WlhTdEc3UHBRMUhfeTNGZEpTSlhMY3Z5MXVCc1FvT1pNYW5HblBaZFJtZWVHRnJDamxUeHBZNHBkeGhESGdsd0d0Z1MxNER1a0JHN0I4SUstY3M0cWpka3c?oc=5",
+   "datum": "2026-12-15T12:01:18+00:00",
+   "thema": "Selvkjørende"
+  },
+  {
+   "titel": "Reuters: Nvidia stanser uventet leveranser av noen AI-brikker til Kina.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkRVUFBhT3lQam41cnA5RVFKczh3bUFlZXBsaWg1eWpFeW5GUjQ2YnlYb2haTEpLZ2JuQ0Q3Y0NXYk9PZXRCLTI2cXJ1TmJGN2loSVJfVVN2WVRoX1RnMGRMeFR1UkpMS3Z5T1F5bjA1X0tkcmZ3dnBOSm1IQVNkNldmazR3M2F2VmcwRklJYmZxVEVuanhmd2pR?oc=5",
+   "datum": "2026-12-15T11:58:09+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Stort gjennombrudd for Tesla i Europa i dag: Flertall gir klarsignal for selvkjørende biler",
+   "quelle": "Dagens.no",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYmJUbkpYQTdWWDlGUEtfUGQ0cml4TEtFcjVtNjEzYnpjcklXM19SMWo2aHlmakdRam0wcmplUUpHcXlVMkFObVFBQ3pOMm5NVTdZUi1qdWI5R3hkUWYyNFVweHRPa0ZwcWlyM3o0VktFTzhTZTQ3QXp3cnM0Vkc4U3ZQbng4TmNnajFKX2lhU2l0MGtDNDBocXNhMWFqU2wxMGI5cFZGdFNxaUlQVXZtUXRIc1pnSVFTZUltWg?oc=5",
+   "datum": "2026-12-15T11:52:22+00:00",
+   "thema": "Selvkjørende"
   },
   {
    "titel": "Derfor går nettleien til himmels",
@@ -261,11 +304,74 @@
    "text": "Elon Musk sier at bileierskap vil bli et valg, ettersom Teslas Robotaxi-flåte blir billigere. Han mener Cybercab og Model Y Robotaxi vil være praktisk og rimelig for de fleste. Ifølge artikkelen teller biler i Teslas egen flåte mot Musks lønnspakke på samme måte som biler solgt til kunder. Ifølge fullmaktserklæringen for 2026 er ingen av tranchene opptjent ennå."
   },
   {
+   "titel": "IShowSpeed Takes on China's Humanoid Robots in High Jump, Sprint, and Push-Up Challenges",
+   "quelle": "EarlyGame",
+   "link": "https://earlygame.com/news/influencers/a-robot-beat-ishowspeed-at-the-high-jump-and-he-asked-it-to-go-again",
+   "datum": "2026-12-15T08:00:00+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Nvidia stanser Kina-leveranser av KI-brikker, ifølge kilder",
+   "quelle": "Geopolitika.no",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWpKM2pEcFBZWGptQlpxWUlBaURuNTZZMEdJYTVNUE1xaXVvejRhNHkteHlHelVCanZtZzM5cUswT3pSX2JMTFp0eEFnVVZqOHBYRUE1WTZ2d1BfRmR2Y3ZDX1dwUDJrd2R0eHJ0anhJdDNyOEhzZk44OEJlTzFROEN6VFAwRUtHalE?oc=5",
+   "datum": "2026-12-15T07:51:25+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Zoomlion's Z01 Humanoid Robots and RobotOps Platform to Power RoboCup Asia-Pacific Changsha Invitational 2026",
+   "quelle": "The Manila Times",
+   "link": "https://www.manilatimes.net/2026/12/15/tmt-newswire/pr-newswire/zoomlions-z01-humanoid-robots-and-robotops-platform-to-power-robocup-asia-pacific-changsha-invitational-2026/2490799",
+   "datum": "2026-12-15T07:27:00+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Nvidia stanser leveransene til Kina av fire KI-brikker som oppfyller eksportreglene",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeUV4cTJMdDVoLUZzSVhheU1MeV8tOUFnRmd5UFl3bld1N3R6c3JlN2xWNmlvNGtqdUdVRE96UTByeHZIekVRMUpsWk1XSElxakpsRExLRVMySUQtZG5WTk1ESHRlSWstdWdKdS1TZVY4UHRDSVNrVlZING1MaDRYdVVPNWl3d3ZXTno1d3FRSDRBbXV6?oc=5",
+   "datum": "2026-12-15T07:18:02+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Tankaksjer tynger: Nyttårsraketter til værs på rød børs",
    "quelle": "Finansavisen",
    "link": "https://www.finansavisen.no/finans/2026/12/15/8403634/tankaksjer-tynger-nyttarsraketter-til-vaers-pa-rod-bors",
    "datum": "2026-12-15T07:14:00+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Tesla Assisted Driving wins EU-wide approval, signaling massive expansion",
+   "quelle": "TESLARATI",
+   "link": "https://www.teslarati.com/tesla-assisted-driving-wins-eu-epproval-expansion/",
+   "datum": "2026-12-15T07:07:00+00:00",
+   "thema": "Selvkjørende"
+  },
+  {
+   "titel": "刚刚，重磅数据发布！美联储，加息大消息！",
+   "quelle": "新浪财经",
+   "link": "https://finance.sina.com.cn/wm/2026-12-15/doc-inkefsxi9555500.shtml?r=0&tr=181",
+   "datum": "2026-12-15T06:25:00+00:00",
+   "thema": "Omsorg og hjem"
+  },
+  {
+   "titel": "Agility Robotics to Showcase Next-Generation Humanoid Robot Digit 5 at CES 2027",
+   "quelle": "The Manila Times",
+   "link": "https://www.manilatimes.net/2026/12/15/tmt-newswire/globenewswire/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027/2490420",
+   "datum": "2026-12-15T04:02:00+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Geely Starts UAE Robotaxi Tests, Swappable EVA Cab Due in 2027",
+   "quelle": "eletric-vehicles.com",
+   "link": "https://eletric-vehicles.com/geely/caocao/geely-starts-uae-robotaxi-tests-swappable-eva-cab-due-in-2027/",
+   "datum": "2026-12-15T02:05:00+00:00",
+   "thema": "Selvkjørende"
+  },
+  {
+   "titel": "Det er det mest idiotiske rådet studentene kan få",
+   "quelle": "Adresseavisen",
+   "link": "https://www.adressa.no/nyheter/i/QrxyKP/det-er-det-mest-idiotiske-raadet-studentene-kan-faa",
+   "datum": "2026-12-15T01:00:00+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Oracle løftes på tallslipp – bedre enn ventet KI-vekst",
@@ -312,10 +418,17 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Kinesiske robotselskaper viser frem en rekke nye teknologier på CES 2027.",
+   "titel": "Juleferien 2026 på Exploradôme: molekylær gastronomi, roboter og dinosaurer i Vitry-sur-Seine",
+   "quelle": "Sortir à Paris",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVVkzbFg2bnVROUVMaTZ5UklkLXFrRzhMb1l2LVp6aG9SYTFjN01lc3U0T08xTUp6a0ZxX0xNaXJDZm5OS3h6ZTZ4UVNDMkhBeUw4V0ZVQ0tUZU5jY3drbGd1dFd6TWF1eWVtMmdkSTEzVV80eDhUeGxiWWxPQWtBeVFXZ29icndTTFNzYUVzUU11cWg2cmhjR0pweTVXR2lxYy00Wjl4c19YUmVWd25KWWxQUlgwWDROcEt2UkpBYzJaZGxzMkVaLTRtOFRoN3FFRG5ZaURuU3JTYmswQmpJbm9fX05DVEZK?oc=5",
+   "datum": "2026-12-14T16:55:37+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Roboter laget av kjeks kan bevege seg på egenhånd uten batterier.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1g4clVuckpKVGtobG9GdjVINnlYdTRpWmlNMm1nSFJSb1VyM2R0RjljV3ZuM2FwS0dKbWFHdjFRVTc4Q1lIdzFEa3J6cVQzZUxLMzI1RkJjeTRScW53TEpzUGFRMTVPWVJ4NzRiZjRPQktQcHNEVXZEVTNjS0VwaGlsZE5MSEV5cUU1VkpzOG15djJYZmJpS0FR?oc=5",
-   "datum": "2026-12-14T17:35:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOXpoRHFwV19ZRWNYX2lhVXJ6Qm1HYV9sdndIWnlLUF9qb25BUC1Gc0JBbURCWHBlNllEbG44RnhnS2hUR2FlYmx6UTBZSXVzWE9jdU5hRWVWX3dXVUFUcjZFRkhqdGxVbE10MXZ6TUJIS1lkRmRSclhZNy1lN1k3RW1RNFl5Z2dxeTZyODg3aWNaVDdi?oc=5",
+   "datum": "2026-12-14T16:47:24+00:00",
    "thema": "Roboter"
   },
   {
@@ -325,6 +438,20 @@
    "datum": "2026-12-14T16:00:00+00:00",
    "thema": "Handel",
    "text": "Ifølge Reuters har Nvidia meddelt kinesiske kunder at selskapet stanser leveransene av fire AI-brikker som følger USAs eksportregler. Stansen rammer brikker som hovedsakelig brukes til inferens, altså å kjøre ferdigtrente AI-modeller. Nvidia har også avlyst planlagte leveranser av RTX Pro 5500 i desember 2026. Kilder oppgir ikke årsaken. Nvidia har ikke kommentert saken."
+  },
+  {
+   "titel": "With Nuclear Submarine Deal, Australia Deepens US Militarization of Pacific",
+   "quelle": "Truthout",
+   "link": "https://truthout.org/articles/with-nuclear-submarine-deal-australia-deepens-us-militarization-of-pacific/",
+   "datum": "2026-12-14T14:01:00+00:00",
+   "thema": "Omsorg og hjem"
+  },
+  {
+   "titel": "Nye Linde-løsninger skal senke terskelen for automasjon",
+   "quelle": "MTLogistikk.no",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSnN6aGdvUGNMRzhJLUFjRVhOZnN5WkNnMFR0T25iWW1IZGZja0tCWVlSZFpMVW9EU19CNllKeHN0and3ZzBoUi1rQnJQZlNlcExiNFAzSF9HNFZVbko3OWMzZjExS0hfSm54enRrcmVnTnRHN0JyU2pzM3R3NkF6eFhDVENFVUFzYlEwS2swaWRhQjM2MzB3YUllVVFNQ1RxRDRpaTA4RTlTSXN3T1NLS1VvcDh4ZVE2LS1uNEJXeDkySjBKdVVLaEllVkhqYWRKSnY5X1dPaWgxSjBDbkJ5SXlxMTl5d3hHUHc?oc=5",
+   "datum": "2026-12-14T13:23:38+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Ny datasenter-aktør får nei fra kommunen",
@@ -339,6 +466,13 @@
    "link": "https://www.msn.com/en-us/news/other/win-over-tennessee-can-t-stop-uconn-women-from-falling-out-of-top-10-in-ap-poll/ar-AA2jyx7t",
    "datum": "2026-12-14T11:49:00+00:00",
    "thema": "Omsorg og hjem"
+  },
+  {
+   "titel": "(+) Japans datasenterbehov vokser i rekordfart",
+   "quelle": "Computerworld",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVklxb1RQZnpldS1fMTNqQlM0TzZZcWpxaTRlQk1RcEF1ZlcwVmJHN0FXc09WMzJrb05fcU8wRTNIUnlUankyZF9VT0huYlg2X2R6T1dDSUtJYmNRdG0wTU9xLWlUUDhHcThLUU5hbmc4Ym5MRGlhSHUxQmFjdXFMWGtfU1haM1lvSjJyRmRoUnE0Zw?oc=5",
+   "datum": "2026-12-14T10:25:42+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Nytt avslag: Får ikke snike i køen",
@@ -387,7 +521,7 @@
   {
    "titel": "Børsopptur i Asia",
    "quelle": "Nettavisen",
-   "link": "https://www.msn.com/nb-no/okonomi/toppaksjer/b%C3%B8rsopptur-i-asia/ar-AA2jv235",
+   "link": "https://www.msn.com/nb-no/nyheter/norge/b%C3%B8rsopptur-i-asia/ar-AA2jv235",
    "datum": "2026-12-13T21:57:43+00:00",
    "thema": "Datasentre"
   },
@@ -442,6 +576,13 @@
    "thema": "Omsorg og hjem"
   },
   {
+   "titel": "Dolly Parton's $525 million empire: What's the best way to protect it now?",
+   "quelle": "Richmond Times-Dispatch",
+   "link": "https://richmond.com/news/nation-world/business/article_19cc1c27-d245-5ac7-a261-f74f61c595b8.html",
+   "datum": "2026-12-13T10:30:00+00:00",
+   "thema": "Omsorg og hjem"
+  },
+  {
    "titel": "Fedorov: – Det er neste fase av denne krigen",
    "quelle": "ABC Nyheter",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONHR2TjlUT09vQ3ktazJfSF81bGdzdTRJN21LM0E3V3VCZHJRUlRFUzI3SDl1Q1k4cGkzazM1Z1Q4eFhUMWpiM0w5d3Ezai1vdmxIakdneEFLdzNILS1rVXVRdzJyaFZ1UFdWNGEtZDhqVEVGaDNBNXM3YXdrZ29EaklFSDJNbDBQNE1n?oc=5",
@@ -464,11 +605,32 @@
    "thema": "Datasentre"
   },
   {
+   "titel": "AI46 inngår intensjonsavtale om å bygge Jordans infrastruktur for data til fysisk KI",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnM5bUgzZUh1cWpWWXBvYnk5WTRQY255OHB0X2d3Zi12czFQWFNpYnpkRTVpbWQwSVE3aXpoT1J0UTZpRFFpTXloRVlBN0ZLR0Zzai1wczFsX2poclB6SnZjQkZuYnpfWEVGRllUYWxBQUxkaHZ5WUpqOEJ6aEhjX2xGdzlENUFuYnBnQjd5eXBjUQ?oc=5",
+   "datum": "2026-12-13T07:05:02+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Den riktige tilnærmingen for implementering av AI-agenter",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CRWFUdE1ONXR0WTJsUnl1Y2h3bVdET3AxNDR4S25PMnhKbU5IYXUyVkh0WlhRY1Zoc1Q2VmJLRE5ERHQ2b2ZaZzltMl9keHdwSkpfRGI3RTh3N094V1VDLVRrSG5ENXloRWc2aGkzMnNWUGs?oc=5",
+   "datum": "2026-12-13T06:52:09+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "La KI-gigantene finansiere Norges neste krafteventyr",
    "quelle": "Radio Haugaland",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15czRSSjFGZ0tuN3M1c0tORUx4MDlLT0JvVkprVFJRZGI5OVhoY3pSaEduTm9LV3FKWFE2ajRZb2UyQjB6WmtUcFZNci1BNW5fYWM2V3hmMWZEbGo3eHNMU1BaNkVyWENpTEhSUXJ1OGIyYjd1cjhiQTl2OA?oc=5",
    "datum": "2026-12-12T22:12:04+00:00",
    "thema": "Datasentre"
+  },
+  {
+   "titel": "Arsenal hit four past Bournemouth to go six points clear",
+   "quelle": "BBC",
+   "link": "https://www.bbc.co.uk/sport/football/live/cwdd1pm2359jt?page=31",
+   "datum": "2026-12-12T19:01:00+00:00",
+   "thema": "Omsorg og hjem"
   },
   {
    "titel": "Avtale mellom Canada og India – kutter tollen på nesten alt",
@@ -606,6 +768,13 @@
    "thema": "Datasentre"
   },
   {
+   "titel": "Thứ trưởng Lương Hoàng Thái là thành viên Ban Chỉ đạo các Hội chợ Quốc gia",
+   "quelle": "Báo Công Thương",
+   "link": "https://congthuong.vn/thu-truong-luong-hoang-thai-la-thanh-vien-ban-chi-dao-cac-hoi-cho-quoc-gia-484830.html",
+   "datum": "2026-12-11T12:28:00+00:00",
+   "thema": "Omsorg og hjem"
+  },
+  {
    "titel": "Nscale avviser salg av datasenter",
    "quelle": "TechWatch",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iVnZyN0hHY2VJcE5nWXQwRzJKNURTU0ZBUGRBb3h6YUZnUGlRSENiaGZSWHZiRlFYbmdOWll6Rk12VFk0TUFjYkNZNWYzYU1VN2xBa25aV1BRTGIwem9xdjRjcFdEQ3Jn?oc=5",
@@ -652,13 +821,6 @@
    "quelle": "E24",
    "link": "https://e24.no/bors/nyheter/a/306516",
    "datum": "2026-12-10T21:54:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Trump forlenger våpenhvilen i handelskrigen med Kina",
-   "quelle": "E24",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOU1MTDN6MlFPZ283elZtQk5oRG1JanZkdEt2NC1iUm1tQkQ3elhxcG1LREZkYjl6dHNmNkZCWWFPcExnUl9acGlJQzFHMjJQVmVMaWNfeG5FTThfdVRWM0RKVHdCQUlIdWdCejJOZzExNk9kVUk2NzVLMTZpSVFmcXE3c2M1X291UXl0MXVza0VyTF9iTTNZejYwMFAxbFRETnc?oc=5",
-   "datum": "2026-12-10T21:51:12+00:00",
    "thema": "Handel"
   },
   {
@@ -716,6 +878,13 @@
    "link": "https://www.finansavisen.no/teknologi/2026/12/10/8402429/30-mrd.-i-tap-pa-tre-maneder-det-er-veldig-mye-dritt-om-rokke-sier-erling-neby",
    "datum": "2026-12-10T07:08:00+00:00",
    "thema": "Datasentre"
+  },
+  {
+   "titel": "Var sjef i elleve dager: får spinnvill millionlønn",
+   "quelle": "Nettavisen",
+   "link": "https://www.msn.com/nb-no/okonomi/toppledelse-og-administrasjon/var-sjef-i-11-dager-f%C3%A5r-spinnvill-millionl%C3%B8nn/ar-AA2jhqNA",
+   "datum": "2026-12-10T04:37:53+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Nscale stanser arbeid på gigantisk datasenter i USA",

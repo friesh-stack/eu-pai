@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T12:06:51.748246+00:00",
+ "aktualisiert": "2026-12-16T12:21:41.689161+00:00",
  "meldungen": [
   {
    "titel": "Flere forældre deler Aula-data med AI: - Dybt bekymrende",
@@ -53,6 +53,14 @@
    "datum": "2026-12-16T01:58:00+00:00",
    "thema": "Datacentre",
    "text": "Anthropic has posted a job listing for a Chip Design Verification Engineer, paying $405,000 to $485,000 a year. The listing describes a custom silicon team that works with silicon partners. The company has not named the chip, given a timeline or confirmed a manufacturing partner. Reports link Anthropic to Samsung, but no deal is confirmed."
+  },
+  {
+   "titel": "A Tokyo, un chauffeur de taxi a trouvé un moyen de lutter contre l'IA: le contact humain",
+   "quelle": "BFMTV",
+   "link": "https://www.bfmtv.com/tech/intelligence-artificielle/a-tokyo-un-chauffeur-de-taxi-a-trouve-un-moyen-de-lutter-contre-l-ia-le-contact-humain_AD-202612160324.html",
+   "datum": "2026-12-16T01:08:00+00:00",
+   "thema": "Selvkørende",
+   "text": "En taxichauffør i Tokyo mener, at der altid vil være plads til taxaer med menneskelig kontakt, da kun mennesker kan tilpasse sig passagerernes behov. Waymo og Wayve konkurrerer om at indføre robottaxaer i byen. Ifølge Nihon Kotsu og Waymo er målet en førerløs tjeneste i 2027 med 100 biler. Selskabet siger også, at det bruger AI til administrative opgaver."
   },
   {
    "titel": "Epstein, krig, utroskap og databrikker: Dette var nyhetsåret 2026",
@@ -117,12 +125,34 @@
    "text": "En ny rapport fra Strider påstår, at Alice Huang og Megaspeed var en central vej, Kina brugte til at få fat i Nvidia-chips trods amerikanske eksportrestriktioner. Ifølge rapporten flyttede netværket milliarder i kinesiske statsmidler og byggede datacentre i Sydøstasien. Amerikanske myndigheder påstår, at Alice Huang muligvis er en kinesisk efterretningsagent, og Megaspeed er nu sat på handelsministeriets sortliste."
   },
   {
+   "titel": "Reuters: Nvidia stanser uventet leveranser av noen AI-brikker til Kina.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkRVUFBhT3lQam41cnA5RVFKczh3bUFlZXBsaWg1eWpFeW5GUjQ2YnlYb2haTEpLZ2JuQ0Q3Y0NXYk9PZXRCLTI2cXJ1TmJGN2loSVJfVVN2WVRoX1RnMGRMeFR1UkpMS3Z5T1F5bjA1X0tkcmZ3dnBOSm1IQVNkNldmazR3M2F2VmcwRklJYmZxVEVuanhmd2pR?oc=5",
+   "datum": "2026-12-15T11:58:09+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Sejr for Tesla: EU godkender Teslas delvist selvkørende biler",
    "quelle": "hvilkenbil",
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
    "text": "EU-landene har stemt for at give Tesla Assisted Driving en typegodkendelse, der gælder i hele EU. EU-Kommissionen forventes at udstede den formelle godkendelse i januar. Tesla siger, at softwaren er klar. I Danmark koster TAD 750 kr. om måneden eller 9.000 kr. om året. Tesla hævder, at TAD er over tre gange sikrere end manuel kørsel."
+  },
+  {
+   "titel": "IShowSpeed Takes on China's Humanoid Robots in High Jump, Sprint, and Push-Up Challenges",
+   "quelle": "EarlyGame",
+   "link": "https://earlygame.com/news/influencers/a-robot-beat-ishowspeed-at-the-high-jump-and-he-asked-it-to-go-again",
+   "datum": "2026-12-15T08:00:00+00:00",
+   "thema": "Robotter",
+   "text": "YouTube-streameren IShowSpeed tabte en højdespringskonkurrence mod den humanoide robot Tiangong Ultra under en livestream i Shenzhen i Kina den 10. december, og han bad derefter om en ny runde. Robotten er bygget af Beijing Humanoid Robot Innovation Center. Ved World Humanoid Robot Games i august nåede den 2,88 meter i stående højdespring. Videoen fra udfordringen har over 11 millioner visninger."
+  },
+  {
+   "titel": "Nvidia stanser leveransene til Kina av fire KI-brikker som oppfyller eksportreglene",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeUV4cTJMdDVoLUZzSVhheU1MeV8tOUFnRmd5UFl3bld1N3R6c3JlN2xWNmlvNGtqdUdVRE96UTByeHZIekVRMUpsWk1XSElxakpsRExLRVMySUQtZG5WTk1ESHRlSWstdWdKdS1TZVY4UHRDSVNrVlZING1MaDRYdVVPNWl3d3ZXTno1d3FRSDRBbXV6?oc=5",
+   "datum": "2026-12-15T07:18:02+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Tankaksjer tynger: Nyttårsraketter til værs på rød børs",
@@ -235,13 +265,6 @@
    "thema": "Selvkørende"
   },
   {
-   "titel": "Dubai lykkedes med test af flyvende taxa",
-   "quelle": "B.T.",
-   "link": "https://www.bt.dk/udland/dubai-lykkedes-med-test-af-flyvende-taxa",
-   "datum": "2026-12-14T09:37:00+00:00",
-   "thema": "Selvkørende"
-  },
-  {
    "titel": "DNP og ATOM inngår intensjonsavtale om utvikling av japanske humanoide roboter",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamNYREZydGZoOXpuaUU0dVBtZDBScFZVbUFvb1Z1ZE9VbE5pdjFFclR5c1ZUSFAybnFtMUQ2ZC1QVXBZdlFxYURhRGRSZW1lZ3loMGJPZy1sbkNDRHlwMS1LNmhfMHNxSGJuNmRHaGtLcWRSd19ibTFiS3BwUjZqUW94UVNVRm00MDhxNDJFVQ?oc=5",
@@ -279,6 +302,20 @@
    "thema": "Selvkørende"
   },
   {
+   "titel": "12 spådommer – og et håp for 2027",
+   "quelle": "Computerworld",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZUhzdEpVM05vYzFsSkFVT0NBWHBiWTB3Y0VzYmRKeHZnaUlLSHNXWjJuM1Y5RWJiRXR3TjNON0t1bFI4d0tvU1M3WWV0aW9oMm9KeUhKeDJYcnVQM25zZC1YLU5NVmY5TDl1NE9TbGV3OEdtbjE2eTFnLXRaNDd1UkJoMFU?oc=5",
+   "datum": "2026-12-14T05:00:00+00:00",
+   "thema": "Selvkørende"
+  },
+  {
+   "titel": "The Pro-Chinese Communists Guiding the Data-Center Revolt",
+   "quelle": "The Atlantic",
+   "link": "https://www.theatlantic.com/politics/2026/12/ai-far-left-communists-oppose-data-centers/689757/",
+   "datum": "2026-12-14T04:01:00+00:00",
+   "thema": "Datacentre"
+  },
+  {
    "titel": "Trump kan glemme alt om en stor aftale med Xi – her er hvorfor",
    "quelle": "Berlingske",
    "link": "https://www.berlingske.dk/internationalt/trump-kan-glemme-alt-om-en-stor-aftale-med-xi--her-er-hvorfor",
@@ -311,7 +348,8 @@
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/da/black-box-secures-expanded-hyperscaler-order-for-us-data-center/",
    "datum": "2026-12-13T16:00:00+00:00",
-   "thema": "Datacentre"
+   "thema": "Datacentre",
+   "text": "Black Box har fået ordrer for over 500 millioner dollars fra en unavngiven global hyperscaler til et amerikansk datacenter, ifølge virksomheden. Cirka 200 millioner dollars omdanner tidligere foreløbige ordrer til en endelig ordre, mens over 300 millioner dollars er nye. Arbejdet omfatter fiber og netværk til AI-arbejdsbelastninger og forventes udført over 24 til 36 måneder."
   },
   {
    "titel": "AI-robot hjælper kirurger med at sætte skruer i",
@@ -459,11 +497,19 @@
    "thema": "Selvkørende"
   },
   {
+   "titel": "Medie: Nvidia-chip stiger i pris på det sorte marked i Kina",
+   "quelle": "B.T.",
+   "link": "https://www.msn.com/da-dk/finans/generelt/medie-nvidia-chip-stiger-i-pris-p%C3%A5-det-sorte-marked-i-kina/ar-AA2jkbl7",
+   "datum": "2026-12-10T22:38:49+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Jensen Huang dumpede også sin tredje eksamen",
    "quelle": "Politiken",
    "link": "https://politiken.dk/internationalt/art11094877/Jensen-Huang-dumpede-ogs%C3%A5-sin-tredje-eksamen",
    "datum": "2026-12-10T22:14:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Nvidias direktør Jensen Huang vidnede sent torsdag for et efterretningsudvalg. Politikere, der kom ud fra høringen, fortalte om den og virkede rystede. Det republikanske medlem af Repræsentanternes Hus Pat Fallon sagde, at han havde tilbragt flere timer med Huang, og at dagen havde gjort ham utilpas. Artiklen beskriver høringen som et nyt afsnit i det, den kalder Nvidia-skandalen."
   },
   {
    "titel": "Trump forlenger våpenhvilen i handelskrigen med Kina",
@@ -477,6 +523,14 @@
    "quelle": "Ekstra Bladet",
    "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/vinduesrobot-store-ruder-flytning-station-2026/",
    "datum": "2026-12-10T16:00:00+00:00",
+   "thema": "Pleje og hjem",
+   "text": "Vinduesrobotter varierer i pris og funktioner, men brugeren skal stadig selv flytte dem mellem ruderne. Artiklen sammenligner fire Ecovacs-modeller og viser, at der er over 2.000 kr. mellem de laveste viste priser for Winbot Mini og W3 Omni. Mini er en kompakt model med ledning, mens W3 Omni har en station, der hjælper med at skylle moppepuden."
+  },
+  {
+   "titel": "Får stort ansvar: Kristina er den nye leder på lokalt plejehjem",
+   "quelle": "helsingordagblad",
+   "link": "https://helsingordagblad.dk/espergaerdegl/faar-stort-ansvar-kristina-er-den-nye-leder-paa-lokalt-plejehjem",
+   "datum": "2026-12-10T16:00:00+00:00",
    "thema": "Pleje og hjem"
   },
   {
@@ -487,11 +541,11 @@
    "thema": "Handel"
   },
   {
-   "titel": "USA tiltaler en kinesisk forretningsmann i forbindelse med en smuglerring som ulovlig transporterte Nvidia-brikker.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnFKZ1E1TWh0Umx4ZEllTjhWYU9xS21IS0VTaUhXYjg4eFpNbGxPZVl1Yk9KNUNwVDgzUTV1U0EtQnVHa2FTaUVVaWxidGVST21HdGk3LWxtc25iYUJHRGRRaEpLMWs4VnN2cy1tZkNmRldfWUdoSjVxRUd0UjNEQ1hOQ0NJUjlBbWRONW1qeGVlaG1ub2RyTlNtY2VMQkljcGc5UzF5RWlfVm8?oc=5",
-   "datum": "2026-12-10T09:30:36+00:00",
-   "thema": "Handel"
+   "titel": "Vild melding fra borgmester: Flere SOSUer skal fyres – og de skal tale dansk",
+   "quelle": "B.T.",
+   "link": "https://www.bt.dk/samfund/vild-melding-fra-borgmester-flere-sosuer-skal-fyres--og-de-skal-tale-dansk",
+   "datum": "2026-12-10T08:53:00+00:00",
+   "thema": "Pleje og hjem"
   },
   {
    "titel": "Leapmotor B03X til 149.990 kr. får fem stjerner i crashtest",
@@ -553,6 +607,13 @@
    "titel": "Nvidias topchef får én dollar i årsløn efter genindtræden",
    "quelle": "Jyllands-Posten",
    "link": "https://jyllands-posten.dk/erhverv/ECE19912819/nvidias-topchef-faar-en-dollar-i-aarsloen-efter-genindtraeden/",
+   "datum": "2026-12-09T16:00:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Ekspert reagerer på stor Nvidia-indrømmelse: - Det er sjældent set",
+   "quelle": "Ekstra Bladet",
+   "link": "https://ekstrabladet.dk/penge/ekspert-reagerer-paa-stor-nvidia-indroemmelse-det-er-sjaeldent-set/11380412",
    "datum": "2026-12-09T16:00:00+00:00",
    "thema": "Handel"
   },
