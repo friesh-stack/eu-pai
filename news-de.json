@@ -1,6 +1,13 @@
 {
- "aktualisiert": "2026-12-16T16:34:50.543056+00:00",
+ "aktualisiert": "2026-12-16T16:46:40.581891+00:00",
  "meldungen": [
+  {
+   "titel": "Chip-Kontroverse: Handelsminister Lutnick wird im US-Senat zu Nvidia befragt",
+   "quelle": "Handelsblatt",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU0xZM3I0S2Y1cTNRTExiTk9Wb1QyRU5jVlp5M1ZUTnVidTB4OUgzNUVPRkxsajQ5T21JNnJYV01RbFV5NllLRDNUdnphYm5TU01wT1VDaTkwMWhycDU4RlFKME52ZG1HQnlPXzFtWnZfVzhuS3hpZno0NC1nY0dmM09YWEg3TmNuRVRndmZLTXBFcUhUWTNqX25ITDUxRHVtbzBmYTA2WHVyZHI4UVVidFV0NEk1RjZ5dDBXN3lZTWV2NWpIVWxqeU9mOWprLUpqdVROZEJR?oc=5",
+   "datum": "2026-12-16T16:30:55+00:00",
+   "thema": "Handel"
+  },
   {
    "titel": "Autonomes Fahren: NVIDIA will wissen, was hinter der Kurve liegt",
    "quelle": "mobiFlip",
@@ -44,6 +51,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Nvidia-Chef könnte für China arbeiten: Trump sorgt mit Aussage über Jensen Huang für Aufsehen",
+   "quelle": "Business Insider Deutschland",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaFpWYkowQXc3dVl3d0NZeHo1V0FDZVRyRzRiWUVNeWFmcjJ5czdjUDhETUgxOVh5QTZjaS1tQ3ladWFlX3lWMEFsdVhlZ2s4RG1hZzVWQlhqT0JtQnpzR1FVQ2ZLYjBxc3JndFJpMlZNVjlGczRNRG5kZ0VNbnZqcmw3U3ItellydXpOOHRkTUJVbUE2ZGYySGotR2M2cTk4SlkySlljQUJKNGtvVExCS0hqVTI1U1JjaV9BS3o3RUJRMnF3TUhxSEZwU1o2YkZDbUZwZGpFZmtxejVrTGZmTg?oc=5",
+   "datum": "2026-12-16T11:14:32+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Nvidia stoppt laut Reuters Chip-Lieferungen nach China",
    "quelle": "AskTraders.com",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa2xwRjJsWHpQY3lGZ3pvM3hLVVNhbThIYllqMldKY0RYdFlwT1NqeDE5R3g3dEcwVGpEUkg5cUFqVFgtTFJUY2JwOFpvMTJmX2VpbWstNElwckNmd0JpOE9peE1zR2NhcHdDSXpJT1o4aGkxeC12WTZGWmJfU2JTSFJFbHBMMzJ1dWM4dURHLU1PUmplUHdoS05FMjFfVjRmcExfREpn?oc=5",
@@ -58,13 +72,6 @@
    "thema": "Selbstfahrend"
   },
   {
-   "titel": "Tesla Robotaxi Miami: Cybercab-Fahrten starteten",
-   "quelle": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGg4Yk9XemwtRTFRb0ZZVVF6Tmp5UldMLWN0YVFEUGp1VWZFT3h3cFRQdDRhOVdoR25RVGgzZUxmT2FZV0JQemkwaGtvTUhMSHlDZDJvb2piTXNaS2FVN0RiaHlOWm55ckxMdmp5dHBPbVdELVBjVGsyMXV2WEZhbkNTVnJmbWU2eVE?oc=5",
-   "datum": "2026-12-16T09:49:34+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
    "titel": "Automatica 2027 macht Physical AI zum Leitthema",
    "quelle": "packaging journal",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYy0zeThielYzUVg4RmI3Z0VIVkNlZERMbUJQZ3FpMGZFYWh6ME43QzFqWUROZkdRSWVjb2hHWi1CQnQ5aDg0X2xGYlBjcF9HUVQwOFRwZVFsNmZEbVBrOXdmMFN4MXpPVEdfQmpHUXlQcnZ2VmU4cVRuUzJKMnIzMkZPaw?oc=5",
@@ -72,11 +79,26 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Nvidia hat die Lieferungen einiger KI-Chip-Produktlinien nach China vorübergehend ausgesetzt.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcGM4c2JGVmZMNTJQM1B1LTNEM0w3b2tGVFVDYkQ0VGhFWXNqVHlZSlhaa0tqeU1iTC15cmstZ1dYc3hsdUFMeDU1OVoxZFNYQV9wckUzUzhDUFZDTjV4Ny1ab3dxN2hLT0JDaTU2X1U2cmRyd0Rib3JuRzBENWRJMFo1YXJVVE1oWkE?oc=5",
-   "datum": "2026-12-16T09:11:47+00:00",
+   "titel": "Handelsminister Lutnick wird im US-Senat zu Nvidia befragt",
+   "quelle": "Gießener Allgemeine Zeitung via MSN",
+   "link": "https://www.msn.com/de-de/nachrichten/other/handelsminister-lutnick-wird-im-us-senat-zu-nvidia-befragt/ar-AA2jHggA",
+   "datum": "2026-12-16T08:32:10+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Tesla AI4: Jedes Auto soll zum Robotaxi werden",
+   "quelle": "elektroquatsch",
+   "link": "https://www.elektroquatsch.de/artikel/tesla-ai4-jedes-auto-soll-zum-robotaxi-werden",
+   "datum": "2026-12-16T08:28:00+00:00",
+   "thema": "Selbstfahrend",
+   "text": "Elon Musk behauptet, alle Tesla mit AI4-Hardware seien grundsätzlich für ein Robotaxi-Netz geeignet. Für Besitzer beginnt der Einsatz nicht sofort, da Software, Freigaben und ein Kundennetz fehlen. Der Cybercab ist für fahrerlose Fahrdienste ausgelegt. Für Fahrzeuge mit HW3 gibt es keine Zusage. Ein bestätigter Start für Kundenfahrzeuge steht aus. In Texas waren 2.295 Fahrzeuge für fahrerlosen Betrieb registriert."
+  },
+  {
+   "titel": "Mercado Livre setzt humanoide Roboter in seinen Lagern ein: Digit kommt nach Lateinamerika",
+   "quelle": "YouTube via MSN",
+   "link": "https://www.msn.com/de-de/nachrichten/other/mercado-livre-setzt-humanoide-roboter-in-seinen-lagern-ein-digit-kommt-nach-lateinamerika/vi-AA2jHK4z",
+   "datum": "2026-12-16T08:00:00+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Robotaxis beim BVTM-Treffen: Auch für Einwagenunternehmer eine Chance?",
@@ -87,26 +109,19 @@
    "text": "Beim BVTM-Treffen wurde diskutiert, welche Chancen autonome Taxis kleinen Unternehmen bieten. Verbandspräsident Gregor Beiner sieht das Taxigewerbe gut aufgestellt, autonome Flotten aber zunächst eher bei größeren Betreibern. Geschäftsführer Michael Oppermann beobachtet in Großstädten einen Trend zu selbstfahrenden Einzelunternehmern. Ein Teilnehmer schlug vor, ein Fahrzeug sowohl konventionell als auch autonom einzusetzen. Robotaxis könnten Mobilitätslücken auf dem Land und nachts schließen."
   },
   {
+   "titel": "Elon Musks KI-Rechenzentrum ist so laut, dass jetzt eine fast 20 Meter hohe Mauer helfen soll",
+   "quelle": "GameStar",
+   "link": "https://www.gamestar.de/artikel/elon-musk-ki-rechenzentrum-laermschutzwand,3465246.html",
+   "datum": "2026-12-16T07:33:00+00:00",
+   "thema": "Rechenzentren"
+  },
+  {
    "titel": "Nvidia plant Rechenzentrum von „gigantischem Ausmaß“ in Europa",
    "quelle": "Merkur.de",
    "link": "https://www.merkur.de/wirtschaft/nvidia-plant-neues-ki-rechenzentrum-in-europa-zr-94642445.html",
    "datum": "2026-12-16T07:23:00+00:00",
    "thema": "Rechenzentren",
-   "text": "Laut Premierminister Edi Rama plant der KI-Chiphersteller Nvidia in Albanien ein Rechenzentrum von außergewöhnlicher Größe. Der genaue Standort ist offen, für Medienspekulationen über Elbasan und Durrës gibt es keine Belege. Die Planung erfolgt gemeinsam mit der US-Firma Omnya AI. Albanien bezieht über 90 Prozent seines Stroms aus Wasserkraft. Insgesamt wird eine Kapazität von bis zu einem Gigawatt benötigt."
-  },
-  {
-   "titel": "USA und China vereinbaren offenbar Chip-Kooperation",
-   "quelle": "Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOU0FZd1dtLWxwNDJ2NEJmOFo4b1laREtZdkRNWVdtQ2U4V1ExMDBtZHNudkwzUVE2TUN5WmNsNFltZ2FVOUNZMjI1TzRtLVhoRFMxdkZHbG5zNy1mTGcwaVI3RTFMVDFzSl9ZTThVNDdYem9iVm93OTRxaWhIV2FFb1U0Tk82NUc4SWtYMm5VOEpUY0R3V3NPWDVlTlBDWXJmelJWOFpfdzBPM1E2dGV3d2U2OW1kSDFnWUlGNlVCNHgzb0ptdDdMV1pKWkpPWXhLVDRCSENsTVZNcGVremRVbkZtaWluMWxNbEVnSUYwdjdWX0txUDhDUURXWnFfQWtHakdZb1BtMlM?oc=5",
-   "datum": "2026-12-16T06:29:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "LG entwickelt ein Display, das Gesichtsausdrücke für humanoide Roboter erzeugen kann.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc2czX0hjNlJrMjd6M1djQnJlbHlXX25sM1h2NS1xajBlOXVhQ3dFa1dNaFB1NU5uaHBzVUVXWEpDdmRMMVM4QnFBUml5dGFnRE1mZVFjM0FOYzRaVmRHQVdFNUdiQnQzc2xOVmFDTGRNLWVHMkVIM24tN1dKcVZVWjJjQ3pUdXZKNUtXMy0zRWp0aGc?oc=5",
-   "datum": "2026-12-16T05:16:35+00:00",
-   "thema": "Roboter"
+   "text": "Der KI-Chiphersteller Nvidia plant ein Rechenzentrum in Albanien, wie Premierminister Edi Rama mitteilte. Er bezeichnete das Vorhaben am Dienstag, dem 15. Dezember, als außergewöhnlich groß. Das Projekt befinde sich in einer gemeinsamen Entwicklungsphase, der genaue Standort sei offen. Laut Angaben entsteht es zusammen mit der US-Firma Omnya AI. Dafür wären bis zu ein Gigawatt Strom nötig."
   },
   {
    "titel": "KI-Rechenzentren: So gravierend könnten die Folgen des Bau-Booms werden",
@@ -114,7 +129,7 @@
    "link": "https://netzpolitik.org/2026/ki-rechenzentren-so-gravierend-koennten-die-folgen-des-bau-booms-werden/",
    "datum": "2026-12-16T04:53:00+00:00",
    "thema": "Rechenzentren",
-   "text": "Eine Analyse von Investigate Europe, Data for Good und Hubblo schätzt den jährlichen Strombedarf der Rechenzentren in Europa auf etwa 77 Terawattstunden. Würden geplante Projekte realisiert, läge er bei 733 Terawattstunden pro Jahr. Zum Vergleich nennt Investigate Europe für Deutschland etwa 500 Terawattstunden. Die Recherche-Partner haben Angaben zu mehr als 2.900 aktiven und geplanten Rechenzentren in 32 Ländern gesammelt."
+   "text": "Eine Analyse von Investigate Europe, Data for Good und Hubblo schätzt den jährlichen Strombedarf der Rechenzentren in Europa auf etwa 77 Terawattstunden. Würden alle geplanten Projekte realisiert, stiege er auf 733 Terawattstunden und würde sich damit fast verzehnfachen. Zum Vergleich: Der Stromverbrauch Deutschlands liegt bei etwa 500 Terawattstunden. Erfasst wurden mehr als 2.900 Rechenzentren in 32 Ländern."
   },
   {
    "titel": "Wie die Universitäten sich im KI-Zeitalter verändern müssen",
@@ -125,11 +140,11 @@
    "text": "Der Text fragt, wie sich Universitäten im Zeitalter der Künstlichen Intelligenz selbst verändern müssen. Große Sprachmodelle werden als Wortrechner beschrieben, vergleichbar mit dem Taschenrechner für Zahlen. Betroffen seien Forschung, Lehre und Selbstverwaltung. Laut Artikel stieg beim Europäischen Forschungsrat die Zahl der Anträge auf Starting Grants von 3474 auf 7710. Persönliche Präsentationen und Streitgespräche sollten laut Text wieder stärker zählen."
   },
   {
-   "titel": "Nvidia-Chef könnte für China arbeiten: Trump sorgt mit Aussage über Jensen Huang für Aufsehen",
-   "quelle": "Business Insider Deutschland via MSN",
-   "link": "https://www.msn.com/de-de/nachrichten/other/nvidia-chef-k%C3%B6nnte-f%C3%BCr-china-arbeiten-trump-sorgt-mit-aussage-%C3%BCber-jensen-huang-f%C3%BCr-aufsehen/ar-AA2jFNd8",
-   "datum": "2026-12-16T03:14:32+00:00",
-   "thema": "Handel"
+   "titel": "Autonomes Fahren - Die nächste Revolution im Auto beginnt – und Mercedes ist schneller als Tesla",
+   "quelle": "WELT via MSN",
+   "link": "https://www.msn.com/de-de/nachrichten/other/autonomes-fahren-die-n%C3%A4chste-revolution-im-auto-beginnt-und-mercedes-ist-schneller-als-tesla/ar-AA2jBOav",
+   "datum": "2026-12-16T02:48:13+00:00",
+   "thema": "Selbstfahrend"
   },
   {
    "titel": "Das ist die richtige Aussprache von Nvidia",
@@ -160,7 +175,7 @@
    "link": "https://www.heise.de/news/UBTech-will-humanoiden-Walker-S3-Roboter-in-der-Rettung-einsetzen-11562512.html",
    "datum": "2026-12-16T00:40:00+00:00",
    "thema": "Roboter",
-   "text": "Das chinesische Unternehmen UBTech plant, seinen humanoiden Roboter Walker S3 bei Rettungsmissionen einzusetzen, und zwar an der Seite von Menschen. Ein Demo-Video zeigt laut UBTech eine inszenierte Übung und keinen echten Einsatz. Gezeigt wird, wie der Roboter einen engen Gang durchkriecht und Hilfsgüter transportiert. Nach Angaben des Unternehmens soll er Kontakt zu eingeschlossenen Bergleuten aufnehmen."
+   "text": "Das chinesische Unternehmen UBTech plant, seinen humanoiden Roboter Walker S3 auch bei Rettungseinsätzen einzusetzen, wie ein Video zeigt. Die Aufnahmen stammen von einer inszenierten Übung, in der der Roboter durch einen engen Gang kriecht, Hilfsgüter transportiert und Kontakt zu eingeschlossenen Bergleuten aufnimmt. UBTech spricht von einem Fähigkeitstest. Laut dem Unternehmen könnte der Roboter menschliche Helfer bei gefährlichen Aufgaben entlasten."
   },
   {
    "titel": "LG CLOiD: Der Roboter-Livestream zur CES beginnt um 17 Uhr",
@@ -169,13 +184,6 @@
    "datum": "2026-12-16T00:02:00+00:00",
    "thema": "Roboter",
    "text": "LG zeigt in Las Vegas erstmals eine zweibeinige Version seines Haushaltsroboters CLOiD. Die Präsentation wird am 5. Januar 2027 ab 17 Uhr deutscher Zeit im Livestream übertragen. Ein Preis oder ein Liefertermin für Deutschland wurde laut Ankündigung nicht genannt. Ob der Roboter Aufgaben selbstständig erledigt, lässt sich aus der Ankündigung nicht ableiten."
-  },
-  {
-   "titel": "Nvidia B300 als L20D? Was Protokolle zu China zeigen",
-   "quelle": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM21pa3AwOHZsczMxbVZxMUVsUHNkYWZUN1BqNXQtVHc2enhwZVR6cEx2cE14WEc5TXYxUFlzZ2k3bmQtSHdpSnA5NG5yU0RDN2M3REkxU1E5NzNrTXFmZVhwUjVVeWZjZzM3UXpZaE91ODQtcGV4c2ZnVFhmRWkzV19hYw?oc=5",
-   "datum": "2026-12-15T23:33:36+00:00",
-   "thema": "Handel"
   },
   {
    "titel": "Würden die Hannoveraner einen Roboter für den Haushalt mieten?",
@@ -228,11 +236,18 @@
    "text": "Waymo-Co-Chefin Tekedra Mawakana spricht auf der CES in Las Vegas über die Pläne des Robotaxi-Dienstes. Die Keynote beginnt am 6. Januar 2027 um 3.30 Uhr deutscher Zeit. Angekündigt sind Themen wie Sicherheit, Flotte und neue Märkte. In München testet Waymo die Fahrzeuge noch, Fahrten lassen sich nicht buchen. Die Stadt nennt Ende 2027 als Ziel für die Öffnung."
   },
   {
-   "titel": "Nvidia: Reuters meldet Pause bei China-Lieferungen",
-   "quelle": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2tLNUVIbm80ZnpzS2RScmVCYnFQNXBmUUFZT05hc0VPbkxqTG94ZVB3MW05VHRTYWw1Y3dmM3ppMGl1c2t4b2F0dXdsV1dSYUExaFFpT0txZS1LOVA0aURGSFhEVHhweTYyUUR4Y2FiRHNuUUlWMFk2VW9pZGhPbGFRSXFQM1VNXzRKT0dwSmRxNDVneEt1RVZUMG4zanhwS2c?oc=5",
-   "datum": "2026-12-15T18:49:32+00:00",
-   "thema": "Handel"
+   "titel": "Mein Kollege, der Roboter: „Er sieht uns gerade. Er hört und spürt auch.“",
+   "quelle": "RND",
+   "link": "https://www.rnd.de/panorama/mein-kollege-der-roboter-er-sieht-uns-gerade-er-hoert-und-spuert-auch-Z3VEYYPIOJDERIE7BUO4ODCTH4.html",
+   "datum": "2026-12-15T18:59:00+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Autonomes Fahren: EU-Staaten geben Tesla grünes Licht",
+   "quelle": "ifun.de",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQakt5c1Q4NXl2WXhjbWswVnZ3TmlkendLNVFySkFEM0JqaGhEZDhVSVBxZ0dsNU5Jckx1UzgtSUlZWW1WRzBFaVJYTjhqY2hHZmhnWHBBOGxHUWtMYXpGSC1LeDkzbW9oYnU5emtoVUNvYmswV0V4T0JqZXlrRF9rMDludjJQcGd0?oc=5",
+   "datum": "2026-12-15T18:11:07+00:00",
+   "thema": "Selbstfahrend"
   },
   {
    "titel": "Das von VC für Hype-Zwecke hochgespielte „kleine Wunderkind der Physical AI“ macht kaum nennenswerte Fortschritte – Aktuelle Analyse",
@@ -272,11 +287,11 @@
    "text": "Der Branchenverband Bitkom äußert sich zur im Bundeskabinett vorgestellten Roadmap Robotik vom 16. Dezember 2026. Laut Niklas Veltkamp, Mitglied der Bitkom-Geschäftsleitung, soll Deutschland bis 2031 eigene wettbewerbsfähige KI-Modelle für Roboter entwickeln. Dafür sollten industrielle Daten genutzt und KI-Robotik im Mittelstand gefördert werden. Beschäftigte sollen zudem qualifiziert werden. Ein kostenloser Bitkom-Leitfaden zu Physical AI und Robotik steht zum Download bereit."
   },
   {
-   "titel": "Humanoider Roboter im Test",
-   "quelle": "WDR",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQnE4OGhmd2x3ZkhXWXF0ZGF3QVVzbFdGdl9rTGFvY1ZjREhkVmJnRVlDQ2k4QnJPeVJRTElmY1Bmdm5fb2ZUcWdZZXdKZjFUNXNDS0p0TXJKemJ1X0pnZ3dPbURDd1M5SFB0Ry1PRjB2Sm8zY2FGTkRsZndGUXNfMDBQb2pyck5lUG1Kd1FEMnBIdXVSazR5V05raWl0d9IBnAFBVV95cUxNVDJYTVRseVc4QUxlaGo0Qll2T1JlSVh3eWd5cDhuZEVTY2E4WlM1eG1va1RVMTktd0dETHFXSFdQT3hjM3BnbEdlWGd6Ni1qc1NxZzVpZjNhbVFaazFDZWo3REFhWDVnQ0NibncyZTBwaHRlVE5YT2tkczhSNTRXa3BjN09LSE1Tb3lHd3JtMFFFYU42VklhUDVKTnA?oc=5",
-   "datum": "2026-12-15T15:14:26+00:00",
-   "thema": "Roboter"
+   "titel": "Nvidia stoppt China-Lieferungen exportkonformer KI-Chips",
+   "quelle": "Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTW92R3VrUUVtNHI4UElBVlZ4WHliaHRWRUx2WUo2YkZBT3ZyMy1OblRDVjN6Rl9YSExzblg1YzVnQUdHVWhrNDQ5eFNQNllZOGduLXNtQi1td2ZNQ3RwcG1uLVZRb1NNS3NZQmRkTGxlRzE0ak9JTGdBcjBKVXhuNXdFODI?oc=5",
+   "datum": "2026-12-15T15:43:22+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Ein Rechenzentrum wie ein „Palast“? Forchheim diskutiert über ungewöhnliche Pläne",
@@ -286,12 +301,26 @@
    "thema": "Rechenzentren"
   },
   {
+   "titel": "Reuters: Nvidia stoppt überraschend die Lieferungen einiger KI-Chip-Linien nach China.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcUJxYU5FbmtLSS1WSEE2VWhtNTJmMWlTWUhqV0IxX0E5cmlSUnc5aU1pT2RrUElhWUtpR2tDTlU2T3FlMk5iQnQydVh0UGIzaThtV2pYMTU5VS0zSTNZbFpUOFpZNVBYbzFYZ01JRDJBd3BVU01tX0RIRkN2NnNpdG1hVXBJSzYzYkJYaEdZQVAzYlhpRVY1VUp3?oc=5",
+   "datum": "2026-12-15T11:33:27+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Wie gelangen Nvidias beste KI-Chips trotz US-Exportkontrollen nach China? Wo sind die Schwachstellen in der Nvidia-Lieferkette und wie können die USA den Fernzugriff auf KI ...",
    "quelle": "DW",
    "link": "https://www.dw.com/de/k%C3%B6nnen-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404",
    "datum": "2026-12-15T11:33:00+00:00",
    "thema": "Handel",
    "text": "Nvidia-Chef Jensen Huang trat im November zurück, nachdem Vorwürfe laut wurden, Chips für Milliarden Dollar seien entgegen einem US-Verbot nach China umgeleitet worden. US-Staatsanwälte werfen dem Unternehmen Megaspeed vor, dabei geholfen zu haben. Megaspeed weist die Vorwürfe zurück. Huang kehrte elf Tage später zurück. Wegen drohender US-Zölle hat Nvidia zugesagt, die Produktion in den USA auszuweiten."
+  },
+  {
+   "titel": "Nvidia stoppt KI-Chip-Lieferungen nach China",
+   "quelle": "KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc19FUFJld25LckRNWXJXSmRRRUEwTmsxVV9vRTVHRGY2bUlMQjdhQmVXMXNOUGlnVEZZRHFOdWF5dEE5bDNEeExwNlV1YllKU1VkckVwZG5OaUVrYzc4NkdMVmR5RjVmby0ydG1idmlXaWdsanM2WmFneWFXNk5sekRuaWVHQXRXSVV5UjNGS1FBU1pRUm5MUGowaWdaS1VEcEZOUzM2dklOMndTUWlrQjl0dEU2WXo1TkE?oc=5",
+   "datum": "2026-12-15T11:23:37+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Vantage gibt Rechenzentrumspläne in Groß-Gerau auf",
@@ -336,8 +365,14 @@
    "quelle": "Süddeutsche Zeitung",
    "link": "https://www.sueddeutsche.de/wirtschaft/tesla-fahrassistenzsystem-eu-zulassung-autonomes-fahren-deutschland-li.3596667",
    "datum": "2026-12-15T05:33:00+00:00",
-   "thema": "Selbstfahrend",
-   "text": "Ein Fachausschuss der EU-Kommission empfiehlt eine EU-Typgenehmigung für Tesla Assisted Driving. Noch fehlt die formelle Zustimmung der Kommission, danach kann die niederländische Behörde RDW zulassen. Tesla erklärt, die Software sei startklar. Der Fahrer bleibt verantwortlich. Nutzen lässt sich das System nur mit passender Hardware und gegen ein monatliches Abo. Ältere Fahrzeuge lassen sich nicht ohne Weiteres nachrüsten."
+   "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "Der Winbot W2S Omni braucht dank Akkustation keine Steckdose direkt am Fenster. Bei Amazon ist das Set für 278,55 Euro inklusive Versand gelistet",
+   "quelle": "COMPUTER BILD",
+   "link": "https://www.computerbild.de/artikel/deals-haus-garten-fensterputzroboter-ecovacs-winbot-w2s-omni-amazon.-42516257.html",
+   "datum": "2026-12-15T05:20:00+00:00",
+   "thema": "Pflege und Alltag"
   },
   {
    "titel": "Autonomes Fahren: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
@@ -352,13 +387,6 @@
    "quelle": "Tages-Anzeiger",
    "link": "https://www.tagesanzeiger.ch/tesla-assisted-driving-eu-ausschuss-stimmt-zulassung-zu-772682726946",
    "datum": "2026-12-15T04:30:00+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
-   "titel": "Tesla Cybercab: Elektroautobauer will autonomes Fahren stärken",
-   "quelle": "watson",
-   "link": "https://www.watson.ch/international/auto/803270079-tesla-cybercab-elektroautobauer-will-autonomes-fahren-staerken",
-   "datum": "2026-12-15T00:10:00+00:00",
    "thema": "Selbstfahrend"
   },
   {
@@ -429,13 +457,6 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Rivian D2: Uber-SUV soll 2028 fahrerlos starten",
-   "quelle": "elektroquatsch",
-   "link": "https://www.elektroquatsch.de/artikel/rivian-d2-uber-suv-fahrerlos-2028",
-   "datum": "2026-12-14T16:00:00+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
    "titel": "1.400 Gäste, humanoide Roboter: Das KI-Jahr von dcyphr.®",
    "quelle": "PressNetwork",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNenVjQ3Z5bWFmNHlCR0FJRG1wMFJ3N3gzN0xDRUxVNWo4d0o5VTZ0VkdfakdoUHJjdlU5Q3ZzVXFOcWFHVk9nRWY2bFlKdGQ3aDdEdjBmLXZyRFJDd3p0Qjh0YVNLVEFzeEV5Y0ZXWkJJdHdVRUdKQ19GeXAzelg5bWZ1Z0w?oc=5",
@@ -457,13 +478,6 @@
    "thema": "Handel"
   },
   {
-   "titel": "Nvidia-Exportkontrollen: US-Senatoren planen Vorstoß",
-   "quelle": "NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUE5NWUNDMFJSb1IzV2ZYMnhfaFY1NmpCTEluQmU4cEw4SG5zWEc2MFhhR0ZaQ0swWVlZV0dZeXNybGJYcXFkOXJzazZaZ3JYYXhXMllpZWtJSU5JVU5hVmI1UHI2VnRFX0lIS19qZXRDWFRyb28yUVpmekp3NGF2VGtWUzJnd2U4djNJcjRIVmhVN3VIanAw?oc=5",
-   "datum": "2026-12-14T13:25:31+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "Physical AI im Krankenhaus: imrox nennt vier Robotik-Trends für 2027",
    "quelle": "PresseBox",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVi1CYVQ0d0x4cGRIaWFtc2dkSVRaTUtsTmtHTFhDeWN3SVhHUUdKaFlPT0dybXlTc2N6eWRiOThlREZvSW54dC02ZlA5WXJGbXJFUzFHWGZQdUtGRjRKZHQtbGpOdXROMldGUE8xM1d4ZkY3REhBTFV1M0RDTGQ3S1doQlBvLWJESVUtRWxod3VqSTFhM19hR2lpUlR0VDZSbmxLMFRMRHZMYUpZX0w5T2lhRTVGZVVYYjhQSzFDTTdNRjBjaXZnbXN2N0FjUQ?oc=5",
@@ -476,7 +490,7 @@
    "link": "https://www.diepresse.com/41548471/darum-sind-rechenzentren-in-oesterreich-hochprofitabel-und-zugleich",
    "datum": "2026-12-14T12:09:00+00:00",
    "thema": "Rechenzentren",
-   "text": "In Österreich entstehen einige Rechenzentren, trotz Widerständen. Google baut in Kronstorf in Oberösterreich ein Rechenzentrum, das 2027 in Betrieb gehen soll. Zunächst hat es 150 Megawatt Kapazität, später bis zu 500 Megawatt. Franz Pöltl, Geschäftsführer der EHL Investment Consulting, bezeichnet Rechenzentren als hochprofitable Assetklasse, die jedoch mit Hürden wie hohem Energie- und Platzbedarf verbunden ist."
+   "text": "Ein Google-Rechenzentrum in Kronstorf soll 2027 mit 150 Megawatt starten und später bis zu 500 Megawatt erreichen. Die operative IT-Kapazität Österreichs liegt bei rund 100 Megawatt. Franz Pöltl von EHL Investment Consulting sieht Hürden bei Energie, Netzanschlüssen und Genehmigungen. Eine Studie von Eco Austria nennt für ein Objekt mit 50 Megawatt in Wien Gesamtkosten von 500 Millionen Euro."
   },
   {
    "titel": "Physical AI und Robotik: Vom Konzept zur erfolgreichen Skalierung",
@@ -493,10 +507,10 @@
    "thema": "Handel"
   },
   {
-   "titel": "Die Zukunft des Krieges: Kommt bald die Armee der Kampfroboter?",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://www.wiwo.de/unternehmen/industrie/die-zukunft-des-krieges-kommt-bald-die-armee-der-kampfroboter/100276681.html",
-   "datum": "2026-12-14T08:29:00+00:00",
+   "titel": "Humanoide Roboter: So arbeitet der I-Bot 2.0 bei PIA Automation in Amberg",
+   "quelle": "Oberpfalz TV",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbEhVQmdLbU5GTWFfQ0U2YWZ3RjM0VVFqQ3RwMlV4UDBHMXFkTUZjM2otU1NoYTZ5emZDbHhpU0NTU1pEbm9MZHJvRUtpaEUzMlpPekZLajNpZW9LeDQ4X2lMSkcyMDBzc0xWYkllWHJaSjNJZDJnRVJEWUJwOEo3Qk9WTFpLaXJELUhYTW9rakVfT25yTy1zM3VIZ2tSNUVX?oc=5",
+   "datum": "2026-12-14T09:28:00+00:00",
    "thema": "Roboter"
   },
   {
@@ -546,6 +560,13 @@
    "text": "LG Display zeigt auf der CES 2027 in Las Vegas ein Display für humanoide Roboter mit menschenähnlichem Gesicht und Mimik. Laut Hersteller wechselt die Mimik per Software. Eye-Tracking passt Blick und Ausdruck an das Gegenüber an. Im Gespräch zeigt es ein Gesicht, bei Texten einen scharfen Bildschirm. Außerdem sind neue Versionen zweier Auto-Displays zu sehen, die 2026 ausgezeichnet wurden."
   },
   {
+   "titel": "USA: Der Senat erwägt, Außenminister Rubio und Finanzminister Bessent zur Anhörung im Nvidia-Chip-Fall vorzuladen.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbmZ2cDU4Qm9wV0Q2dWRiWUdHaVZqQUJhanNqMWJaVmhWQWlKdEZLZTV3Q3MtQmo5S3NpaFd6bF9oM0pUOTRubGlEa3hFazB5Q29IVmFCeE9fbVptRFNiQmlHak9JM1FZVEJSQVEtX05kLUVaOHdOWTFReFV3VS1hWnUtdURheXRNazZpNWgwMTBtcG1STlJCMVk5TFhVdExwZ1VUZTQ1Ny1lZGFJR1pwZDlwQWJTVnRtTUJZd01DajhpZG9WUTVj?oc=5",
+   "datum": "2026-12-14T03:29:21+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Leitstelle autonomes Fahren : Hier spricht Manila, wie kann ich helfen?",
    "quelle": "Tagesspiegel Background",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUVvMC1IQ1EteHZFM2hLR19oRmVmbUhKQ0syV2FDMmw2cEpNUV9oaXFfaHQ5ZU93a3RpcUJzR3pZYlRFcFVNdEVSLUl3R3FwcGdtVEVkcnRKZ0MxUmttLU43SGJ3R3BoWF9WZE9vQmRvLTNnRTUzcWZfc2JEczEyZTYzMmRNamxNYVFuSnl6ZTlhS2hjQ1lqZl9kelpEQWlvU3VmeGVMaXByMFdldE40?oc=5",
@@ -573,13 +594,6 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhlSExzd0NqSzBvckxkT3lhTFV3RHZSVUNxRlZtakhMMDBEQnI5T3Jlc3c2NnlSZE1vb0YyRkNnRXp1OGxDcEt6UEx2aDJNaTk0cWlkc0tzYlBIWmhWV3pHWm9qQl9ibkdQWkN3RTBabmxLQlhlcDhQLWZFN1FyZUVLM1pIcHpudWFoZmRXRmdpbFVVaENIOGpvVE85VUNtb3Rua2NTMDNGTk52UjcxYVcxZ0JiR1BMWUVRSlo4Ty1lXzhSdEE?oc=5",
    "datum": "2026-12-13T16:11:28+00:00",
    "thema": "Selbstfahrend"
-  },
-  {
-   "titel": "Humanoide Robotik in der Industrieautomatisierung",
-   "quelle": "MM MaschinenMarkt",
-   "link": "https://www.maschinenmarkt.vogel.de/humanoide-robotik-in-der-industrieautomatisierung-a-cfb067950cdac69919df88bd691f4b66/",
-   "datum": "2026-12-13T16:00:00+00:00",
-   "thema": "Roboter"
   },
   {
    "titel": "Zu wuchtig für den Forchheimer Süden? Wie ein geplantes Rechenzentrum die Gemüter spaltet",
@@ -804,6 +818,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Hochleistungschips aus den USA Technik von Nvidia in Chinas KI-Projekten trotz Sanktionen offenbar weitverbreitet",
+   "quelle": "Tagesspiegel",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZTBweW1yd0pCaFc2aXVXb2xTTEVTUnl6T2N1eGRwZDN2d3FXa19vNWNZaVNNV2E4anp4dmhVMS1DYmtRYTNhOWN6dHJOUExUU3NVQVROb1ZXUTFZaU1lQjVHTVk5OWduOVY1clI0RW9tYzY5QnU3Q0JyeE1UMlRXdVZ1eWxtaERqdlRXZ1R1dWpKbUQ3aGRUdGFJRU10T3Q2dFdmTVpyUkkweHItODNBS0R6T0hRdlkzS1BJTjExTUlzZV9PN1NEbngxcmh4bmdKamdVaDFmdHhCdGFkTHlaZnhGdVNaLTd6?oc=5",
+   "datum": "2026-12-11T14:45:20+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Kein Fahrer, gleicher Preis: Motional-Robotaxis rollen bei Uber in Las Vegas an 🚕",
    "quelle": "Korean Car Blog",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2E3eHFZVW1sSGdzQ0lYNE9FRTdIWnRvdXAwclZOQmZrU2R1WnV0dEpRSWpxYkVvRHozcHcyWmhiTVdZUjY3MVdsd1I3Zkl2ZTRUUkJqVktKa0xoMkVCd083c0lWLUJuWm9KaHl6bFJVejNLdTZUd3VxOVJJSTlWVEROaHktcDBkazVkaQ?oc=5",
@@ -850,7 +871,8 @@
    "quelle": "n-tv",
    "link": "https://www.n-tv.de/wirtschaft/Bericht-Nvidia-Chips-in-China-in-grossem-Stil-im-Einsatz-id31637185.html",
    "datum": "2026-12-11T09:15:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Laut einem Bericht des Spiegels setzt China regelmäßig Hochleistungschips von Nvidia für künstliche Intelligenz ein, obwohl US-Sanktionen und Ausfuhrkontrollen bestehen. Die Recherche stützt sich auf Ausschreibungsdaten und interne Systemprotokolle. Genannt werden unter anderem ein Supercomputer-Zentrum in Tianjin und eine Universität in Nanning. Nvidia beantwortete eine Anfrage nicht. Nvidia-Chef Jensen Huang bestreitet, vom Chipschmuggel gewusst zu haben."
   },
   {
    "titel": "Die versteckten Kosten von KI-Rechenzentren, über die niemand spricht",
@@ -859,13 +881,6 @@
    "datum": "2026-12-11T08:27:00+00:00",
    "thema": "Rechenzentren",
    "text": "Laut Goldman Sachs Commodities Research dürfte sich der Strombedarf von Rechenzentren in den USA von 31 GW im Jahr 2025 auf 66 GW im Jahr 2027 mehr als verdoppeln. Nach Angaben von Nvidia können rund 20 Prozent des eingespeisten Stroms in einem großen KI-Rechenzentrum für Kühlung, Stromverteilung und Umwandlung verbraucht werden, bevor er die IT-Last erreicht."
-  },
-  {
-   "titel": "Hochleistungschips aus den USA: Technik von Nvidia in Chinas KI-Projekten trotz Sanktionen offenbar weitverbreitet",
-   "quelle": "Der Tagesspiegel",
-   "link": "https://www.tagesspiegel.de/wirtschaft/hochleistungschips-aus-den-usa-ki-chips-von-nvidia-in-china-trotz-sanktionen-offenbar-weitverbreitet-16398287.html",
-   "datum": "2026-12-11T06:45:00+00:00",
-   "thema": "Handel"
   },
   {
    "titel": "Chip-Schmuggel nach China: Nvidia will bestimmte KI-Systeme künftig nicht mehr verkaufen",
@@ -981,18 +996,18 @@
    "thema": "Selbstfahrend"
   },
   {
-   "titel": "Verkehrsminister Bilger will Robotaxis - möglichst schnell und möglichst viele",
-   "quelle": "Auto Motor und Sport",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQjZ5WFZ5eEg1WVF6d1pXYXV0cGZoZHpuSExWaldoYVZTTVNjbjQ0Uzc4R3oxS3A1YS1TSnlDS3R3YzZBYWNVdzNTRHhfM2VkOHNuVzJTd1hWMDFaTkpadHFmTFJhaGZ3VXdXc0MxeDE1VmJkU0dCT3VmOWFva0ZCc3g5ZFZZTlpLMUpnQlpsZnp3RmRPb2ZTTVpUUDl6VjJhQnNBUHZGbmdGNmVmQnpCS0dWbmFFSDRCWTB1WEhFaW9heHhIcWNEOXhUem1CbWstMjZuOGxWZU9XWThoMTdxeVVR?oc=5",
-   "datum": "2026-12-10T10:18:33+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
    "titel": "Humanoide Roboter könnten periphere Logistikstandorte aufwerten",
    "quelle": "Institutional Money",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZmlDWWFRRE5BZ3pNbEl2bnhqTFhmRUFROWtmaHFhMThCRTFrTzFzZnZlZEhzV0ZYQUdsNEhXRlktU1ZSRlh0SWdJM1FqSk5jRUl1R2E0Z1pKUGl5dDVXU1JSMTE4NmpTOHpkaFNDVkREbmpHMUFrSEwyOEdqaVdGbi1qY3JLQWJqb1E0cHNOMWVlaktHZ1BjbW8tRmM2eHJqZ04zMg?oc=5",
    "datum": "2026-12-10T09:23:00+00:00",
    "thema": "Roboter"
+  },
+  {
+   "titel": "Statt 1,5 Millionen: Nvidia-Boss Jensen Huang soll jetzt nur noch einen Dollar verdienen",
+   "quelle": "AOL.ca",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aTWhVSUtaMW9USTRJYV9ZZkV5N1l6NkVFcHM4ZElNeThjLVg4UE5kMV84cUx3bzBpRkRmZ1dmTEhqQlpocGlyN1MzeV9WLWE3TC1USVpzbkk3VFFFWUhOQUpOalI5dmJWdHBvQ2F2LU9vMS1MdDR4WA?oc=5",
+   "datum": "2026-12-10T09:17:02+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Humanoide Roboter im Lager: Warum die Integration in die Lager-IT entscheidend ist, Cosys Ident GmbH, Story",
@@ -1009,6 +1024,13 @@
    "thema": "Handel"
   },
   {
+   "titel": "Wie lange dauert es noch, bis humanoide Roboter auf dem Schlachtfeld erscheinen?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeG5YbXZYR2V5a0V2RnFBSlVPR1hqUWJUenY0eFVHWEYtY0ZEWWhkTHN0MEVEYjBzNGNxZ3lTR3B4bENIak5zc3dXRkxrUGVwNF8wOUhSVlozUnNtU19GZmpLbVpCWGxmUGdiRzZ4RThwYnZzMVNWY216MmtSd2JDUUpJaFh2RnhCeDVaNFQybW1NLUU?oc=5",
+   "datum": "2026-12-10T06:41:01+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "Sozialer Roboter im Seniorenheim: Wie \"Felix\" sogar Weihnachtslieder mitsingt",
    "quelle": "SWR",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQV9IbnNLaGlZMG94OUpaaXU1T0piREF5RUdfdmpHUTVyT3c1UC1Ra0xZTUdzeVI4dWlmMnZySjh0ZmVTNXRHLXNCVWxwYXZqLTE2RzhKc3FDdFNIMjhLQUxlR1RYS0E3cWFyNW1HaUY4UXJ6dHU5U2ZvRlh2U0ZaOWRSTXotS1VPQlZwTkpyX2hWYTdOTzk4XzV5aUhLZ2NyeWp6eVhwX2pRbVF2bzNrdjFiaWZiM1FvdWhCWEc4dld3bTFQbHJud2ZVeHVrNnZU?oc=5",
@@ -1016,19 +1038,11 @@
    "thema": "Pflege und Alltag"
   },
   {
-   "titel": "Menschenähnliche Roboter: Mehr Hype als tatsächliche Erfolgsgeschichte?",
-   "quelle": "SWR",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUERWai1TVWN2U2J3M3BiaUpTVVVDQ2Y2SElPZVBORVVpRUhvYmE0YnJCd0JiUDB5eWhpUVh2a2tlMG9KZ0loVzBobjVmOWhhZUp2WVc5bzVKb25iaUFOUzZYNF9mV3VObUZLMy1mRlRWbEtRaXJVdEtMTXlFbkd2Q1hxOEtyY2hKeUJIOHljbXlJejZOYXVKdXE3LWVVdmRfVnJIdTNoRVpiWi05M0s4cXA3VGg0cWM5VDd6bw?oc=5",
-   "datum": "2026-12-10T05:06:44+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Bakterien in Saug-Wisch-Robotern: Belastung laut Studie besonders hoch",
-   "quelle": "Südwestrundfunk",
-   "link": "https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/studie-zu-wisch-saug-robotern-zeigt-besondere-bakterienbelastung-102.html",
-   "datum": "2026-12-10T01:12:00+00:00",
-   "thema": "Pflege und Alltag",
-   "text": "Forschende der Hochschule Furtwangen haben fünf Saug-Wischroboter untersucht, einige davon mehrere Jahre im Einsatz. Im Staub fanden sie Spitzenwerte von 19 Milliarden Bakterien und 340 Millionen Darmbakterien pro Gramm. Studienleiter Markus Egert vermutet, dass die Feuchtigkeit des Wasserbehälters das Wachstum fördert. Auch Staphylokokken und Fäkalbakterien wurden nachgewiesen. Ob die Geräte Keime beim Putzen verteilen, untersuchte die Studie nicht."
+   "titel": "Autonomes Fahren: Schon bei der Ankunft des Verkehrsministers offenbart sich das Problem, das er lösen muss",
+   "quelle": "WELT",
+   "link": "https://www.welt.de/wirtschaft/article6b19707d84185c01b82b7f28/autonomes-fahren-schon-bei-der-ankunft-des-verkehrsministers-offenbart-sich-das-problem-das-er-loesen-muss.html",
+   "datum": "2026-12-10T01:56:00+00:00",
+   "thema": "Selbstfahrend"
   },
   {
    "titel": "Nvidia fürchtet erhebliche Strafen wegen Taiwan-Lieferungen",

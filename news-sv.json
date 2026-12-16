@@ -1,6 +1,13 @@
 {
- "aktualisiert": "2026-12-16T16:34:50.543056+00:00",
+ "aktualisiert": "2026-12-16T16:46:40.581891+00:00",
  "meldungen": [
+  {
+   "titel": "Nvidia-chip för över två miljarder kronor hittade efter biljakt",
+   "quelle": "https://morgonbladet.se/",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdjVTWDhzOWNIMGc5bFhBMjlRYmlMYU5kVGVMb0I4OUs1MjV3dGZDMUxrRDhFNVhoYVdSbzJuTV80Z1lOWVczZDFjWHNubmNla1Z2bjJqNmN1a00tV2hQMFhwTVA1OER6NzhMakptX0VqVi1iaDdnb3Z5WWtLdWtINGRFS3lUVmM1cVRfLWFPcC1FZzlMajh2Vktn?oc=5",
+   "datum": "2026-12-16T15:18:59+00:00",
+   "thema": "Handel"
+  },
   {
    "titel": "Nvidiachip för miljarder hittade efter biljakt",
    "quelle": "Omni – Alla nyheter. Alla perspektiv.",
@@ -16,11 +23,26 @@
    "thema": "Handel"
   },
   {
-   "titel": "Flera döda i Kiev: ”Fyra robotar dundrade ner”",
-   "quelle": "TV4 Nyheterna",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWlTdUt5MVp2Mkg0WGdwNFRGcm5Lcjl6cVFsRENmNGYzUFQ0cUtwbkYtMndiQmFPanU5TExneEFpSUt6YXdqU3RkU1BNT3BsUUJSVlVQMTVUSVVRejFJRFpIV013VzVxSTJJbjdsTk5ZajJPYzlwRzR3QjlNSFJxd1BuM1B3SmRWUWNMQl8yS0IxRkVBNEp5bHJn?oc=5",
-   "datum": "2026-12-16T10:42:19+00:00",
+   "titel": "Oracle tvingas betala 140 miljarder efter nya chipregler",
+   "quelle": "Omni – Alla nyheter. Alla perspektiv.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSVk2OUE1aW1Ga3JrZHZYY21JeXZtbmRLM1JJZC1JNHp6b3M3aVZGTGpRVlUzX0J1a0V1VG83bzBabHE3Z3Qzclc0UGYxN0F2SnpzbndPVWw3U0lfQzBYWC1UTERIemhPVXQtZUozWDI3VmdNb1ZOd2pQSFhROHM2Sk85WjNkcjF5?oc=5",
+   "datum": "2026-12-16T09:42:58+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Utveckling av AI-robotar – en styrka för Sydkorea och möjligheter till samarbete med Vietnam.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZmdCS0wzUjRiOVNxSS1oanJ2NjluN25Fb1RDZW92WWRrSTRubVhxSGxYVUtianloMGYyak9FR0FxU2VfeGZ3d3YwVjJzdnlzaHY4dDlva1VHVHlUSk9ZcXAtaWw2WXVzenh2QnZyNUVzWmgzY0Uta21qR1ZCMXZ0X3VWTTRZYUFVTDh5anZDMVczNUk4RV82VU1Nd0dfcDQ?oc=5",
+   "datum": "2026-12-16T09:34:37+00:00",
    "thema": "Robotar"
+  },
+  {
+   "titel": "Tesla säger att Robotaxi passerat 15 miljoner uppskattade autonoma miles",
+   "quelle": "Tesla North",
+   "link": "https://teslanorth.com/2026/12/16/tesla-robotaxi-counter-15-million-estimated-miles/",
+   "datum": "2026-12-16T08:38:00+00:00",
+   "thema": "Självkörande",
+   "text": "Tesla säger att räknaren för Robotaxi har passerat 15 miljoner uppskattade autonoma miles. Siffran nådde 15 001 642 på onsdagen, upp från 14 616 250 dagen innan. Företaget uppger att räknaren uppskattar körsträckan utifrån flottans nuvarande takt. Den omfattar Model Y och Cybercab, utan att visa modellernas andelar. Säkerhetssiffrorna på samma sida gäller en annan period."
   },
   {
    "titel": "Uppgifter: Nvidias styrelse ska utredas",
@@ -31,12 +53,20 @@
    "text": "Delstaten New Yorks motsvarighet till justitieminister, Letitia James, har inlett en utredning av styrelsen i techbolaget Nvidia. Enligt flera källor till New York Times ska utredningen granska om styrelsemedlemmar kände till att vd Jensen Huang hade en relation med en misstänkt kinesisk spion. Uppgifterna kommer från flera källor och bygger inte på något officiellt beslut i texten."
   },
   {
-   "titel": "Hur mycket framtida tillväxt är inprisad i Teslas aktie?",
+   "titel": "Hur mycket framtida tillväxt ingår i Teslas aktiekurs?",
    "quelle": "NextBigFuture",
    "link": "https://www.nextbigfuture.com/2026/12/exactly-how-much-future-growth-is-priced-into-tesla.html",
    "datum": "2026-12-16T08:25:00+00:00",
    "thema": "Självkörande",
-   "text": "Artikeln analyserar hur mycket framtida tillväxt som redan ingår i Teslas aktiekurs. Bilar, energi, tjänster, FSD och 3 000 robotaxibilar beräknas ge 7,2 miljarder dollar i årlig nettovinst. Vid 50 gångers vinst motsvarar det cirka 90 dollar per aktie. Resterande cirka 260 dollar per aktie ses som optionsvärde för robotaxi och FSD. Waymo värderades i februari till 126 miljarder dollar."
+   "text": "Artikeln analyserar hur mycket framtida tillväxt som enligt skribenten redan ingår i Teslas aktiekurs. Kärnverksamheten beräknas ge 7,2 miljarder dollar i årlig nettovinst, motsvarande cirka 90 dollar per aktie. Resterande cirka 260 dollar per aktie ses enligt artikeln som optionsvärde för robottaxi, FSD, AI-datacenter och Optimus. Waymo värderades i februari till 126 miljarder dollar."
+  },
+  {
+   "titel": "Tesla söker tillstånd för förarlösa testfordon i Kalifornien",
+   "quelle": "AOL",
+   "link": "https://www.aol.com/articles/tesla-seeks-driverless-vehicle-testing-153931000.html",
+   "datum": "2026-12-16T08:24:00+00:00",
+   "thema": "Självkörande",
+   "text": "Tesla har ansökt om tillstånd att testa förarlösa fordon i Kalifornien, uppger myndigheten DMV. Myndigheten granskar ansökan. Tesla har bara tillstånd att testa med förare i fordonet. För att köra förarlöst taxi krävs dessutom godkännande från Public Utilities Commission. Waymo har redan förarlösa tillstånd i delstaten. I Texas hade Tesla 2 295 fordon i registret mot Waymos 1 590 den 16 december."
   },
   {
    "titel": "Burnham: AI-attack kan slå mot uttag av kontanter",
@@ -59,13 +89,6 @@
    "datum": "2026-12-16T07:36:00+00:00",
    "thema": "Självkörande",
    "text": "Kaliforniens trafikmyndighet DMV granskar Teslas ansökan om tillstånd att testa förarlösa fordon på allmänna vägar. Något beslutsdatum har inte angetts. Tesla får bara testa självkörande bilar med säkerhetsförare i bilen. Sex andra företag har redan testtillstånd utan förare, men inte Tesla. DMV kräver normalt minst 50 000 övervakade körmil. Betalda robotaxiturer kräver dessutom separat godkännande från CPUC."
-  },
-  {
-   "titel": "Tech – nyheter och fördjupning • Ny Teknik",
-   "quelle": "Ny Teknik",
-   "link": "https://www.nyteknik.se/amnen/tech",
-   "datum": "2026-12-16T07:11:00+00:00",
-   "thema": "Handel"
   },
   {
    "titel": "DEBATT: \"Varning för techmiljardärerna och deras datacenter\"",
@@ -174,6 +197,13 @@
    "quelle": "TextTV.nu",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44UjBUSG9PbFVLS0RmTldSMk9UTjlwMlJfUS1QRjR6RXFTaE5hencwZVVCaWdTSkxGVjFDcTVjZ3AxRnluSGVTbllDTERaUXpTMHdOR29VTE5kNkZBX2xmSnFvQVNNZWtfeTlNNA?oc=5",
    "datum": "2026-12-15T19:48:03+00:00",
+   "thema": "Robotar"
+  },
+  {
+   "titel": "Robotar går ut på gatorna med barn.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQU09NVzVybjExS19vYlhsWW1DYzNCVk5fQkZrNWpLdmlWZmcxOV9UVzluUGEweDdGd3Ruc0FTVjdXa3NERHZxMW0ycG1MTi10cEMwX2pzbzI2aExySDJGd09OMA?oc=5",
+   "datum": "2026-12-15T19:00:35+00:00",
    "thema": "Robotar"
   },
   {
@@ -302,7 +332,7 @@
   {
    "titel": "Oracles intäkter rusar – men AI-kostnaderna ökar mer",
    "quelle": "Omni",
-   "link": "https://www.msn.com/sv-se/nyheter/other/oracles-int%C3%A4kter-rusar-men-ai-kostnaderna-%C3%B6kar-mer/ar-AA2jB5eT",
+   "link": "https://www.msn.com/sv-se/ekonomi/ekonomi/oracles-int%C3%A4kter-rusar-men-ai-kostnaderna-%C3%B6kar-mer/ar-AA2jB5eT",
    "datum": "2026-12-15T04:15:11+00:00",
    "thema": "Datacenter"
   },
@@ -335,7 +365,7 @@
    "link": "https://www.cafe.se/5-ovantade-saker-ai-kommer-att-gora-at-dig-2027/",
    "datum": "2026-12-15T02:33:00+00:00",
    "thema": "Omsorg och hem",
-   "text": "Rådgivaren Simon Beyer skriver att AI under 2027 kommer att utföra uppgifter åt människor, till exempel att ringa ett försäkringsbolag. Han menar också att stilassistenter kan föreslå klädkombinationer. Han tror att den bästa AI:n ibland vägrar svara och ställer i stället motfrågor."
+   "text": "Simon Beyer, rådgivare inom AI, skriver att AI under 2027 börjar utföra uppgifter åt användarna i stället för att bara svara på frågor. Han nämner en AI-agent som ringer och förhandlar åt en person. Enligt honom kan realtidsöversättning av samtal bli vanligt. Han menar dock att minnet kan försvaga när man lämnar över det till AI."
   },
   {
    "titel": "Fabriksarbetarna lär upp AI – som kan ersätta dem",
@@ -343,20 +373,6 @@
    "link": "https://www.realtid.se/bors-finans/fabriksarbetarna-lar-upp-ai-som-kan-ersatta-dem/",
    "datum": "2026-12-15T02:27:00+00:00",
    "thema": "Robotar"
-  },
-  {
-   "titel": "Sverige beställer nya Patriotrobotar i miljardaffär",
-   "quelle": "Bulletin",
-   "link": "https://bulletin.nu/sverige-bestaller-nya-patriotrobotar-i-miljardaffar-2",
-   "datum": "2026-12-15T02:25:00+00:00",
-   "thema": "Robotar"
-  },
-  {
-   "titel": "Suntrade förhandlar om datacenter – kan behöva nya pengar",
-   "quelle": "Dagens industri",
-   "link": "https://www.di.se/amnen/datacenter/",
-   "datum": "2026-12-14T22:30:00+00:00",
-   "thema": "Datacenter"
   },
   {
    "titel": "Han har byggt robotar i 20 år: Här är de arbeten som först hotas av maskinerna",
@@ -496,6 +512,13 @@
    "thema": "Självkörande"
   },
   {
+   "titel": "Flat Capitals ”nyckel” köper in sig i ”Sveriges Palantir”",
+   "quelle": "Dagens industri",
+   "link": "https://www.di.se/live/flat-capitals-nyckel-koper-in-sig-i-sveriges-palantir/",
+   "datum": "2026-12-14T00:38:00+00:00",
+   "thema": "Datacenter"
+  },
+  {
    "titel": "Daniel ersattes av robotar – har varit arbetslös i snart två år: ”Hopplöst”",
    "quelle": "SVT",
    "link": "https://www.svt.se/nyheter/lokalt/uppsala/daniel-ersattes-av-robotar-har-varit-arbetslos-i-snart-tva-ar-hopplost",
@@ -547,13 +570,6 @@
    "thema": "Omsorg och hem"
   },
   {
-   "titel": "Därför vill Kina förbjuda sexrobotar",
-   "quelle": "DI",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzc0ZwbTQzTDQ4Qm9MU2JxS1JYWXVOZnBUWG1YMWQ1VnBUVGJaekJvenpGTFBkV093eXFzV2ZEdkYwTVZMdmZZU0I5dWJkZ1NROTl6RW9EcllwbWdGaGk2T0lHSTBvN19jQnctREk2VkQ?oc=5",
-   "datum": "2026-12-13T11:00:00+00:00",
-   "thema": "Robotar"
-  },
-  {
    "titel": "Roborock Saros 20 test – är standardmodellen det mest prisvärda valet?",
    "quelle": "hurbra",
    "link": "https://hurbra.se/roborock-saros-20-test/",
@@ -574,6 +590,13 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnVLZHByRVFVakpJNjlGUWdoejJSdkp2SmFQNEhITUk1YzdhZ1RkaS10TGxZVS1XTnNCeXl1V29qYmJfNks0bnFVaVVpZGFuelowTUdIVDhFM0V3Tm4xaFRrSTRsM2JCejBzVTdXdmJqZUFyQ2VJam1YUzJZVWc3a0pMN0FkWjhsamFXZHZxb0ptNGtnZVRfTEUtNngwYWl4RUFoWFNKTHBQa2pLeWpfZVExU1cwaEEy?oc=5",
    "datum": "2026-12-13T05:07:29+00:00",
    "thema": "Självkörande"
+  },
+  {
+   "titel": "Därför vill Kina förbjuda sexrobotar",
+   "quelle": "Dagens industri",
+   "link": "https://www.di.se/nyheter/darfor-vill-kina-forbjuda-sexrobotar/",
+   "datum": "2026-12-13T04:00:00+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "Från algoritm till tillämpning (sista delen): Framtiden för humanoida robotar",
@@ -651,7 +674,7 @@
    "link": "https://www.svd.se/a/oMAdL7/ai-allt-viktigare-i-krig-vacker-etiska-fragor",
    "datum": "2026-12-12T03:49:00+00:00",
    "thema": "Självkörande",
-   "text": "Forskaren Vincent Boulanin vid Sipri säger att AI blir allt viktigare i krig, där datorer behövs för att överblicka slagfältet. Enligt honom har den militära sfären varit avgörande för AI sedan 1950-talet. Enligt ukrainska utredare attackerade en rysk drönare i juli en bensinstation utan mänsklig inblandning. Debatten liknar den om självkörande bilar."
+   "text": "Vincent Boulanin, forskare vid Sipri, säger att AI blir allt viktigare i krig eftersom datorer behövs för att överblicka slagfältet. Enligt ukrainska utredare attackerade en rysk drönare i juli en bensinstation utan mänsklig inblandning, och tre personer dog. Debatten liknar den om självkörande bilar, där frågan är hur kontroll över systemen ska säkerställas."
   },
   {
    "titel": "Att integrera robotar hjälper medelstora tillverkningsföretag att förbättra noggrannheten.",
@@ -868,6 +891,13 @@
    "thema": "Omsorg och hem"
   },
   {
+   "titel": "Nvidia-servrar för 28 miljoner kronor på Kinas svarta marknad",
+   "quelle": "https://morgonbladet.se/",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM0Fxb0tEdVc0RlE2NzctcWE1dkE4NzZNXzBJWXlvY0xVdHVjanBHQlpUUEp4QWhsLVVoOFhlNzI0aGVGaFZZck9aN2liSXA2VG9rRDIyN1oxaVJJcGVMVTBFNmNUZ0w4S1dkZUl0QTVOTi1wZ1VIUWF6V3VMRDR6X2MwWkhqT1puMlFoWGp6SldDUS1UZHRRcg?oc=5",
+   "datum": "2026-12-10T12:42:26+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Källor: Nvidiachip rusar i pris på Kinas svarta marknad",
    "quelle": "Omni – Alla nyheter. Alla perspektiv.",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSWRuX2gybzY3Ym5FdldkRWRUXzl5Szd5OW5ybEUwb1ozajdzU1dWNEJxdXFUT096TV85TWg0N2UwYlVWcV9pZTBUR2xFZGctYjEySXY1ejJvRDExRTlMd2poZExDTlVTdXRIU21tU19ManpQRzhGbUJETHNqRFlwUy1CQW85UQ?oc=5",
@@ -931,7 +961,8 @@
    "quelle": "Expressen",
    "link": "https://www.expressen.se/kultur/kulturdebatt/jag-har-levt-i-symbios--med-ai-sedan-80-talet/",
    "datum": "2026-12-09T22:00:00+00:00",
-   "thema": "Datacenter"
+   "thema": "Datacenter",
+   "text": "Christer Sturmark svarar på en debattartikel av Andreas Tranvik om AI-paranoia. Han berättar att han följt AI nära sedan slutet av 1980-talet och att han använder AI-agenter när han skriver. Verkliga risker är bland annat AI-agenter som agerar bortom avsedda mål och används för biologiska vapen eller hackning. AI har enligt uppgift löst Riemannhypotesen med matematikern Levent Alpöge."
   },
   {
    "titel": "Warren går på för att reglera AI: Techledarna som gudar",
@@ -946,13 +977,6 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU2tCWXdUcVhER0drd0hURW1TR09NUzNtUGVRSURUUVdISnJQbjZfUVZLSnpNMVV6LUVJWkhyU29rSVJSMG1NM1BlZ21PbXc2Q3BfUWg4RzNtdDdUdVhia0NJeHU4bXk1SmZ2X3V4NVBQbjRNNGNGSHJxYnFxeTJYdFVINjZVSVpQZlMwY1NMbWZ3UXAxbHFj?oc=5",
    "datum": "2026-12-09T17:39:03+00:00",
    "thema": "Robotar"
-  },
-  {
-   "titel": "Chipbråket med Kina tar ny vändning – Megaspeed slår tillbaka",
-   "quelle": "Dagens PS",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWlSd0N1Wl9mR2FNUENYNzBXWjg2a2V1X1JpeUVoNXFXMUVBRkpHUUpuMkUxZklnRE95SEdIUmlkWmtlRHVpQno4aUc2ZUE1aEk1THo5WUFENkRrdmpnbHVxRmxJT1gtT2xjbFhnX3Bhc1k3YUZObktBS0FQcDIyX1NKZFdTX0xJN0VHRlRacmpORDBYd3BHMTl2ZW8?oc=5",
-   "datum": "2026-12-09T16:46:18+00:00",
-   "thema": "Handel"
   }
  ]
 }

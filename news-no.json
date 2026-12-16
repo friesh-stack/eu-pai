@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T16:34:50.543056+00:00",
+ "aktualisiert": "2026-12-16T16:46:40.581891+00:00",
  "meldungen": [
   {
    "titel": "Arm hjelper Anthropic med å utvide Model Hardware Standard til flåter av enheter",
@@ -37,12 +37,28 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Hvor mye framtidsvekst er priset inn i Teslas aksje?",
+   "titel": "Teslas Robotaxi-teller passerer 15 millioner anslåtte autonome miler",
+   "quelle": "Tesla North",
+   "link": "https://teslanorth.com/2026/12/16/tesla-robotaxi-counter-15-million-estimated-miles/",
+   "datum": "2026-12-16T08:38:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla North opplyser at Teslas Robotaxi-teller passerte 15 millioner anslåtte autonome miler 16. desember. Ifølge selskapet anslår telleren kjørte miler i flåtens nåværende tempo. Tallet er atskilt fra de 3,1 millioner milene som brukes i Teslas sikkerhetsresultater, som dekker perioden 22. januar til 18. oktober. Tjenesten finnes i åtte byer, og Cybercab er tilgjengelig i Austin, Dallas og Miami."
+  },
+  {
+   "titel": "Hvor mye framtidig vekst er priset inn i Tesla-aksjen?",
    "quelle": "NextBigFuture",
    "link": "https://www.nextbigfuture.com/2026/12/exactly-how-much-future-growth-is-priced-into-tesla.html",
    "datum": "2026-12-16T08:25:00+00:00",
    "thema": "Selvkjørende",
-   "text": "Artikkelen fra NextBigFuture drøfter hvor mye framtidig vekst som ligger i Teslas aksjekurs. Ifølge analysen tilsvarer kjerneinntektene om lag 7,2 milliarder dollar i årlig netto resultat, noe som gir rundt 90 dollar per aksje ved 50 ganger PE. Resten, anslått til over 1000 milliarder dollar, knyttes til robotaxi, FSD og andre muligheter. Dette er analysens antakelser og ikke bekreftede tall."
+   "text": "Artikkelen ser på hvor mye framtidig vekst som er priset inn i Tesla-aksjen. Forfatteren anslår kjerneverdien til rundt 360 milliarder dollar. Resten, om lag 1000 milliarder dollar, regnes som opsjonsverdi for robotaxi, FSD og annet. Waymos februarrunde verdsatte selskapet til 126 milliarder dollar. Forfatteren mener markedet verdsetter Tesla til 8 til 9 ganger Waymo."
+  },
+  {
+   "titel": "Tesla søker om tillatelse til å teste førerløse biler i California",
+   "quelle": "AOL",
+   "link": "https://www.aol.com/articles/tesla-seeks-driverless-vehicle-testing-153931000.html",
+   "datum": "2026-12-16T08:24:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla har søkt om tillatelse til å teste førerløse kjøretøy i California, opplyste delstatens trafikkmyndighet DMV onsdag. DMV vurderer nå søknaden. Tesla har foreløpig bare tillatelse til testing med sikkerhetsfører i California. Selskapet utvider førerløs drift i andre delstater, blant annet Texas og Florida. Førerløs drosjetjeneste i California krever også godkjenning fra delstatens forsyningskommisjon."
   },
   {
    "titel": "Tesla søker om førerløs testing i California, DMV vurderer saken",
@@ -73,7 +89,15 @@
    "link": "https://www.unite.ai/no/meta-says-it-met-its-ai-computing-capacity-goal-before-year-end/",
    "datum": "2026-12-16T05:46:00+00:00",
    "thema": "Datasentre",
-   "text": "Meta sier at selskapet nådde datakapasitetsmålet for 2026 før årets slutt og bygger ut kapasitet for 2027. Målet og kapasiteten er ikke tallfestet. Ifølge selskapet ble en tidligere analyse av mulig kapasitetsmangel senere nedjustert betydelig. Prometheus i Ohio er i drift og har trent Muse-modeller. Hyperion i Louisiana skal levere 5 gigawatt, med investering oppgitt til over 50 milliarder dollar."
+   "text": "Meta sier at selskapet har nådd målet for datakapasitet i 2026 før årets slutt og bygger allerede ut kapasitet for 2027. Målet og den tilførte kapasiteten er ikke tallfestet. Selskapet sier at en tidlig analyse hadde pekt på mulig mangel, men at en senere analyse nedjusterte den betydelig. Prometheus i Ohio er ferdigstilt og har vært brukt til å trene Muse-modeller."
+  },
+  {
+   "titel": "Trump og Xi drøfter AI-utvikling på G20-toppmøtet i Miami",
+   "quelle": "qubit",
+   "link": "https://qubit.hu/2026/12/16/trump-az-ai-fejleszteseket-surgeti-a-nyugati-orszagok-vezetoi-katasztrofatol-tartanak",
+   "datum": "2026-12-16T05:22:00+00:00",
+   "thema": "Handel",
+   "text": "G20-toppmøtet i Miami, som ble avsluttet tirsdag, handlet blant annet om hvordan stormaktene skal dele AI-utviklingen. USAs president Donald Trump og Kinas president Xi Jinping drøftet saken. Finlands president Alexander Stubb spådde en AI-katastrofe innen seks måneder. Storbritannia, som overtar neste G20-presidentskap, varsler strenge AI-regler. Trump avviser internasjonal regulering av superintelligens, mens Xi understreket at teknologien må kontrolleres."
   },
   {
    "titel": "Trump avviser globale AI-regler på G20-møte og åpner for samtaler med Kina",
@@ -82,6 +106,13 @@
    "datum": "2026-12-16T04:38:00+00:00",
    "thema": "Handel",
    "text": "Ved G20-toppmøtet i Miami avviste Trump globale regler for kunstig intelligens. Han sa at USA vil drøfte saken med Xi Jinping og vurdere om regler er nødvendige. Ifølge Trump er USA ledende i sektoren. Storbritannias statsminister Andy Burnham mente at brudd straks må meldes. Australias statsminister Anthony Albanese beskrev kunstig intelligens som en mulighet og understreket behovet for passende regler."
+  },
+  {
+   "titel": "På G20-topmødet i Miami afviser Trump globale regler om kunstig intelligens og åbner for samarbejde med Kina.",
+   "quelle": "lamilano.it",
+   "link": "https://lamilano.it/traduzioni/da/615902/pa-g20-topmodet-i-miami-afviser-trump-globale-regler-om-kunstig-intelligens-og-abner-for-samarbejde-med-kina/",
+   "datum": "2026-12-16T04:38:00+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Hva er det kunstig intelligens, robotikk og hjemmebatterier som omformer energilandskapet?",
@@ -207,6 +238,14 @@
    "text": "Elon Musk hevder på X at det snart blir et valg å eie bil, og at Cybercab eller en Model Y-robotaxi ofte vil være billigere. En bruker i Austin oppga et Cybercab-tilbud på 13 dollar, mens Uber tok 42 dollar i tider med toppris. Ifølge kjøpsdokumenter trenger private Cybercab-kjøpere skriftlig tillatelse for å bruke bilen i robotaxi-nettverket."
   },
   {
+   "titel": "Musk sier bileierskap blir valgfritt, med Tesla-robotaxier som alternativ",
+   "quelle": "TESLARATI",
+   "link": "https://www.teslarati.com/tesla-vehicle-ownership-optional-elon-musk/",
+   "datum": "2026-12-15T08:43:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Elon Musk skrev på X at det å eie bil blir et valg, og hevdet at Cybercab eller en Model Y-robotaxi vil være billigere og praktisk for de fleste. Ifølge kjøpsdokumenter må private kjøpere av Cybercab ha skriftlig tillatelse for å sette bilen inn i robotaxinettet. Ifølge proxyerklæringen er ingen del av Musks lønnspakke ennå opptjent."
+  },
+  {
    "titel": "Nvidia stanser Kina-leveranser av KI-brikker, ifølge kilder",
    "quelle": "Geopolitika.no",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWpKM2pEcFBZWGptQlpxWUlBaURuNTZZMEdJYTVNUE1xaXVvejRhNHkteHlHelVCanZtZzM5cUswT3pSX2JMTFp0eEFnVVZqOHBYRUE1WTZ2d1BfRmR2Y3ZDX1dwUDJrd2R0eHJ0anhJdDNyOEhzZk44OEJlTzFROEN6VFAwRUtHalE?oc=5",
@@ -265,13 +304,6 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Roboter laget av kjeks kan bevege seg på egenhånd uten batterier.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOXpoRHFwV19ZRWNYX2lhVXJ6Qm1HYV9sdndIWnlLUF9qb25BUC1Gc0JBbURCWHBlNllEbG44RnhnS2hUR2FlYmx6UTBZSXVzWE9jdU5hRWVWX3dXVUFUcjZFRkhqdGxVbE10MXZ6TUJIS1lkRmRSclhZNy1lN1k3RW1RNFl5Z2dxeTZyODg3aWNaVDdi?oc=5",
-   "datum": "2026-12-14T16:47:24+00:00",
-   "thema": "Roboter"
-  },
-  {
    "titel": "Ny datasenter-aktør får nei fra kommunen",
    "quelle": "rbnett.no",
    "link": "https://www.rbnett.no/naeringsliv/n/KLpvJ7/ny-datasenter-aktoer-faar-nei-fra-kommunen",
@@ -297,6 +329,13 @@
    "quelle": "Traders Union",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPckhUUjl1cXRmSHlYLXI4MXBsb18xdEdmVG5qNkpiV1NLYnAwdHNMNGxSU3NGcU5iWjZRQzJ2VTZNMDFETGwtbWR2Y2tWRzNfdV9mVlNzQ1BUcG9JejR1em5HaWgzVnZ6YWtlX3FEYmZCSlU0TEhMNk5XLUV4ME84SGw3a3NuSXFVbzZuQV9NaVRWUFZIWnRBbE50QVZucGxGbi05eA?oc=5",
    "datum": "2026-12-14T08:00:00+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "SERES lanserer AIROB for å overføre kjøretøyteknikk til fysisk KI",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2hLU1pLNnh6RmNiV1MzSmg0RmhNZUVNZUdIaEdKR2F2Wi1jQVpWQXd3WERjbkhqSk5JYkNjdFJEVkxnN2lfNXVCYXNTMm9UbTZwd3lSRHJhZTVuTnlFdjdyWkwwVkcxRmNxck9PcTZ1eE03eFFBYnEzbGlFWW5IaEhiczV1RHhLVnRkY21kZTBvSmxWb0hV?oc=5",
+   "datum": "2026-12-14T07:45:02+00:00",
    "thema": "Roboter"
   },
   {
@@ -341,6 +380,14 @@
    "datum": "2026-12-13T10:01:00+00:00",
    "thema": "Roboter",
    "text": "Mikhail Fedorov, tidligere forsvarsminister i Ukraina, mener at utplassering av robotsystemer blir neste fase i krigen. Han sier at fremtiden ligger i spesialiserte militære maskiner, ikke humanoide roboter. Han hevder at ubemannede logistikkplattformer allerede har redusert tap av personell med en tredjedel. Fedorov oppfordret vestlige teknologiselskaper, blant dem Microsoft, Google, Anthropic og OpenAI, til å delta i militær teknologi."
+  },
+  {
+   "titel": "Tidligere ukrainsk forsvarsminister spår masseutbredelse av militære roboter",
+   "quelle": "Voennoe Delo",
+   "link": "https://voennoedelo.com/en/posts/id23435-fedorov-predicts-the-rise-of-frankenstein-robots-in-ukraine",
+   "datum": "2026-12-13T10:01:00+00:00",
+   "thema": "Roboter",
+   "text": "Mikhail Fedorov, tidligere forsvarsminister i Ukraina, spår masseutbredelse av robotsystemer i krigen. Han mener framtiden ligger i spesialiserte militære systemer, ikke i menneskelignende roboter. Ifølge Fedorov har ubemannede logistikkplattformer allerede redusert personelltapene med en tredjedel. Han oppfordrer vestlige teknologiselskaper til å engasjere seg mer i militær innovasjon. Bloomberg meldte i august at bruken av bakkebaserte robotsystemer økte."
   },
   {
    "titel": "Datasenter, Energi | Datasentre: Stortinget med lang kravliste til regjeringen",
@@ -392,12 +439,12 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Test: Roborock Saros 20 Neo kommer inn der andre robotstøvsugere gir opp",
+   "titel": "Roborock Saros 20 Neo: robotstøvsuger med senkbart lidar-tårn",
    "quelle": "recordere",
    "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
    "datum": "2026-12-12T08:47:00+00:00",
    "thema": "Omsorg og hjem",
-   "text": "Roborock Saros 20 Neo har samme sugeevne og klatrechassis som topmodellen Saros 20, men et lidar-tårn som kan senkes ned i robotten. Det gjør at den kommer under kjøkkenskap med lave sokler og under lave møbler som sofaer og senger. Dock-stasjonen tømmer støvbeholderen, vasker vaskeputene og doserer rengjøringsmiddel automatisk. Anmelderen fremhever den automatiske såpedoseringen som særlig viktig."
+   "text": "Roborock Saros 20 Neo har samme sugeevne og klatrechassis som topmodellen Saros 20, men med lidar-tårn som kan senkes ned i robotten. Når tårnet er nede, er robotten 7,98 centimeter høy og kan kjøre under lave møbler. Den har såpedosering, og ifølge Roborock kan støvposen holde i opptil 65 dager. Testen viste at den kommer inn under lave kjøkkenskap."
   },
   {
    "titel": "Fra algoritme til anvendelse (siste del): Fremtiden for humanoide roboter",
@@ -477,10 +524,10 @@
    "thema": "Roboter"
   },
   {
-   "titel": "iShowSpeed ​​er forbløffet over den kinesiske roboten.",
+   "titel": "Robotselskap verdt 3 milliarder dollar takket være evnen til å brette håndklær.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xUUhwOUxDeDZ3WGtIMVhTOTkxWWk3ckE5b2NBRHZmSXFZWEhOSjEtR1RQZ0dZTDZONVRJQkhjdjhPanpkS1FDcERybzU0S0dDVldIV0hlLV9vZ000VzlRWXBuckpGUGFpeEhTM09nbDRnbk5Y?oc=5",
-   "datum": "2026-12-11T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yTWZoYzlwVjQwQkNwaE40YUp4c1ZvNFZtN0NEazBXVTJuNW1xbVozM043RnZ3bzUwRVFXUjlGajhpU1dQRUJIZ2tySkRnVmFfWUZ0V0lROWR3TGZwODVJMmxLSVpQcjFQU1NrUTRFNFZRaTVGanVmZ2plNDY?oc=5",
+   "datum": "2026-12-11T04:54:23+00:00",
    "thema": "Roboter"
   },
   {
@@ -544,6 +591,20 @@
    "quelle": "Sortir à Paris",
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOXlpWF91XzlVSUhSajhuQUx5OEg2LUdDY0o1d1h3THprSEF0YzhZZHJmaU80Tm90aG05ZUVhcTVJenpCVzRZRDZmRzdvSi1zQURBTGpxd1h6ZTc2QU5MSHFVblljcjFzSmE3V0NremE2YmJLU3RRRXhneXRha0JKRm1fVWNnYmxlOF91UkdQWHZUSE4yaVgwSWhCZUZJWFlfLVBhVjVoQmlQaXR4aWRSYUVlUlJSUnh4TEpMTXNWTG1yU3R4YUdQa0I0RlZ6dld0ZHdWcjZ2NlZ5QS14N3Q5OTI2U2MyaDZZOFBQSUpCVTFRbU9RVG5iYU5veGhPNHhYN0VtQ0V3TThKSXNWTzFicjdIdWdwRDg?oc=5",
    "datum": "2026-12-10T14:18:28+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Hvorfor pauser Nvidia-støttede Nscale byggingen av sitt Anthropic-datasenter?",
+   "quelle": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSmlzWkpZQjB0SVZmRFdTU2Z1X2d6MUg1NTMtMllmcEtLWmdzYmI1TUJIR2RFelYzNkNzVTRIRDFKTTFVcl9aN1BVZTZpQ0xHRVl2bllpRkZISGVWM0ZIWWdGS1ViU0NBWG5WZnYzakphbVRwcHFoUmhXYzJQSDNfMDZtRFhlQzR5c2Q2LW5GcFg3X0plWUw4ZXZwRW16SmRWV1JjSDNnYTVVNmllSVdzRjdoc3lndmx5dUE?oc=5",
+   "datum": "2026-12-10T10:20:54+00:00",
+   "thema": "Datasentre"
+  },
+  {
+   "titel": "Nvidia står overfor økende juridisk press.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zdzN0NkNJeHJyYVhSM2l4X2NlWk4zMEhqcVNIU1RPVHJNVHNPb0JjSGo0SXhrVW5MUTQ4eW5Nc2wxZXEzZEJLUDl2OUhnbHE4S0x5cV95dUtnSDVLMkFzMS1OYjlxTjFrdjVFeGdBbnZfUQ?oc=5",
+   "datum": "2026-12-10T08:00:00+00:00",
    "thema": "Roboter"
   },
   {

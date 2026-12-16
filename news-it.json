@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T16:34:50.543056+00:00",
+ "aktualisiert": "2026-12-16T16:46:40.581891+00:00",
  "meldungen": [
   {
    "titel": "Patch management e AI: come ridurre la finestra di esposizione",
@@ -21,6 +21,13 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUTZZR1pXbGNmY3MxSnZQQkVrVC1JUEZtam5RSXJnbnQyRFNjem15Q1g4WXlkYnFzYWN5cUxfTm5FcVJJOVZfcDdCMmRMbDVkc0t4ZHlxRWU0eHNiby1QNlMzY1RaWlZiTGt4aXVGNlkyc3hCZG1RZ2trSnNSLTNLc0VXMGlpRkd5REs2SlJCMHcyTHJtWHFYVGJBcVoyVlhzd1g4bTlobmZ2anFSVlZtNGFsa0xocHJKNUN6dnBiMjZqdFRWOWtSTk9n?oc=5",
    "datum": "2026-12-16T15:05:14+00:00",
    "thema": "Guida autonoma"
+  },
+  {
+   "titel": "La Cina annuncia l'accordo con Trump sui chip. Non ci sono progressi su dazi e terre rare (di M.S. Betti)",
+   "quelle": "HuffPost Italia",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVS1OWnpGTWJybkJVTVVyZTIxVWpFSXBHWG0wRERfbERyMUhaeG5ZTHhYUW9hNVJmWEU4NkNrY2tXNFViSE1GVGlyQ2FHelZrek9LZU1lRklJRlFFZW5UejBxQjdmM281LXcxcVZySC1uM0h0QTl4U3hEQUM2TU8zX2g4ZkU4NFdMZkgydHVla1NvOVNmSV9CRw?oc=5",
+   "datum": "2026-12-16T14:33:00+00:00",
+   "thema": "Commercio"
   },
   {
    "titel": "DATA CENTER LEGATI ALL’IA E INVESTIMENTI NELLE ENERGIE RINNOVABILI: ECCO QUANTI PREMI ASSICURATIVI POTREBBERO GENERARE",
@@ -65,7 +72,7 @@
    "link": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/16/agrusti-confindustria-dobbiamo-avere-cautele-non-paure-su-ia-in-fabbrica_384e6480-45b2-469e-b184-3bdedda97315.html",
    "datum": "2026-12-16T07:28:00+00:00",
    "thema": "Robot",
-   "text": "Al sesto Lef Operations Summit, dedicato alla Physical AI a San Vito al Tagliamento, il presidente di Lef e Confindustria Alto Adriatico Michelangelo Agrusti ha invitato a usare cautela, non paura, verso l'intelligenza artificiale in fabbrica. Nei cantieri navali Fincantieri già impiega robot collaborativi con sistemi di visione, mentre la carenza di manodopera resta un problema."
+   "text": "Al sesto Lef Operations Summit sulla Physical AI, Michelangelo Agrusti, presidente di Lef e Confindustria Alto Adriatico, ha chiesto cautela e non paura. Per Claudio Cisilino, direttore operativo di Fincantieri, la carenza di manodopera nei cantieri è una sfida più urgente dei costi. Robot collaborativi con visione artificiale sono già presenti, mentre l'IA riguarda logistica e manutenzione predittiva."
   },
   {
    "titel": "OpenPilot in versione finale: la guida assistita diventa open source",
@@ -91,7 +98,7 @@
   {
    "titel": "Siglati accordi per portare la robotica umanoide negli ospedali di Genova",
    "quelle": "Ansa",
-   "link": "https://www.msn.com/it-it/tecnologia/intelligenza-artificiale/siglati-accordi-per-portare-la-robotica-umanoide-negli-ospedali-di-genova/ar-AA2jHzZj",
+   "link": "https://www.msn.com/it-it/tecnologia/robotica/siglati-accordi-per-portare-la-robotica-umanoide-negli-ospedali-di-genova/ar-AA2jHzZj",
    "datum": "2026-12-16T07:10:00+00:00",
    "thema": "Robot"
   },
@@ -174,7 +181,7 @@
    "link": "https://www.repubblica.it/economia/native/2026/12/16/news/data_center_e_industria_le_nuove_sfide_delle_costruzioni_in_italia-425798019/",
    "datum": "2026-12-16T04:00:00+00:00",
    "thema": "Data center",
-   "text": "Secondo il Politecnico di Milano, nell'area milanese si trovano 33 dei 49 data center attivi in Lombardia, pari al 68% della potenza nominale italiana. La crescita dell'intelligenza artificiale rende complessi i progetti edili, che devono rispettare tempi e criteri energetici e ambientali rigorosi. Gse Italia ha annunciato nuove nomine, tra cui Carlo Mastrogiacomo per i data center."
+   "text": "Cloud e intelligenza artificiale aumentano la domanda di data center, mentre le imprese investono in stabilimenti automatizzati. Secondo il Politecnico di Milano, nell'area milanese si trovano 33 dei 49 data center in Lombardia, pari al 68% della potenza italiana. Gse Italia ha nominato Carlo Mastrogiacomo responsabile delle attività sui data center e Carlo Sormani responsabile del dipartimento industria."
   },
   {
    "titel": "Home Page [www.firstonline.info]",
@@ -182,6 +189,13 @@
    "link": "https://www.firstonline.info/",
    "datum": "2026-12-16T03:50:00+00:00",
    "thema": "Commercio"
+  },
+  {
+   "titel": "Anthropic, Dario Amodei e il futuro dell’AI: le opportunità e i rischi che preoccupano mister Claude",
+   "quelle": "Milano Finanza",
+   "link": "https://www.milanofinanza.it/news/anthropic-e-la-sfida-della-superintelligenza-rischi-le-opportunita-202612161127446709",
+   "datum": "2026-12-16T03:27:00+00:00",
+   "thema": "Robot"
   },
   {
    "titel": "La valle perturbante dei chatbot",
@@ -285,7 +299,7 @@
    "link": "https://www.repubblica.it/motori/2026/12/16/news/guida_assistita_tesla_via_libera_in_tutta_la_ue_sia_in_citta_che_sulle_strade_extraurbane-425800670/",
    "datum": "2026-12-15T19:10:00+00:00",
    "thema": "Guida autonoma",
-   "text": "Gli Stati membri Ue hanno approvato in tutta l'Unione il Tesla Assisted Driving, noto come Tesla Fsd (Supervised). Il sistema consentirebbe di guidare senza mani sul volante su strade urbane ed extraurbane. L'European transport safety council critica la scarsa trasparenza della procedura. L'autorità olandese Rdw non ha diffuso i criteri di sicurezza. Chiede un registro pubblico degli incidenti."
+   "text": "Gli Stati membri Ue hanno approvato l'introduzione del Tesla Assisted Driving in tutta l'Unione, su strade urbane ed extraurbane. L'European transport safety council critica la scarsa trasparenza, perché la decisione è stata presa in deroga alle norme di omologazione a porte chiuse. L'autorità olandese Rdw non ha reso pubblici i criteri di sicurezza né i dati dei test."
   },
   {
    "titel": "La Cina annuncia l'accordo con Trump sui chip. Non ci sono progressi su dazi e terre rare",
@@ -392,7 +406,16 @@
    "quelle": "Tom's Hardware",
    "link": "https://www.tomshw.it/automotive/tesla-assisted-driving-incassa-il-si-degli-stati-per-tutta-l-ue",
    "datum": "2026-12-15T07:35:00+00:00",
-   "thema": "Guida autonoma"
+   "thema": "Guida autonoma",
+   "text": "Gli Stati membri dell'UE hanno votato a favore dell'estensione di Tesla Assisted Driving. Secondo Tesla Europe, l'attivazione nei nuovi mercati dipende dalla pubblicazione dell'approvazione UE. Il sistema assiste sterzata, accelerazione e frenata, ma il conducente resta responsabile. In Italia il Ministero prescrive di tenere le mani sul volante. L'European Transport Safety Council contesta la trasparenza e solleva obiezioni sulla sicurezza."
+  },
+  {
+   "titel": "Quanto consuma l’AI? I dati su acqua ed elettricità di OpenAI",
+   "quelle": "ZeroUno",
+   "link": "https://www.zerounoweb.it/data-center/quanto-consuma-lai-i-dati-su-acqua-ed-elettricita-di-openai/",
+   "datum": "2026-12-15T06:47:00+00:00",
+   "thema": "Data center",
+   "text": "Una stima di OpenAI indica che nel luglio 2026 una richiesta a ChatGPT o Codex ha consumato in media 2,9 Wh di elettricità e 0,97 millilitri d'acqua nel data center. Per il confronto, questa energia basta a tenere accesa per circa 17 minuti una lampadina LED da 10 watt. Mille richieste corrisponderebbero a circa 11 litri d'acqua."
   },
   {
    "titel": "Tesla ottiene il via libera dei Paesi UE alla guida assistita in tutti i 27 Stati membri",
@@ -401,13 +424,6 @@
    "datum": "2026-12-15T06:14:00+00:00",
    "thema": "Guida autonoma",
    "text": "I Paesi dell'UE hanno dato il via libera alla versione modificata del sistema di guida assistita di Tesla, che in Europa si chiama Tesla Assisted Driving. Secondo Tesla il lancio avverrà dopo l'approvazione formale della Commissione europea, prevista per gennaio 2027. Il conducente deve restare pronto a riprendere il controllo. In Italia il servizio costa 99 euro al mese."
-  },
-  {
-   "titel": "Chi paga il costo dell’IA? Il nodo dei data center e delle risorse",
-   "quelle": "Agenda Digitale",
-   "link": "https://www.agendadigitale.eu/infrastrutture/data-center/chi-paga-il-costo-dellia-il-nodo-dei-data-center-e-delle-risorse/",
-   "datum": "2026-12-15T06:13:00+00:00",
-   "thema": "Data center"
   },
   {
    "titel": "A Milano arriva una navetta a guida autonoma: ecco dove circolerà",
@@ -1095,6 +1111,13 @@
    "thema": "Robot"
   },
   {
+   "titel": "Physical AI e robotica avanzata: la strategia di Italia ed Europa per il rilancio delle PMI",
+   "quelle": "TaorminaNews24",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYTk0TTVUdEt5c1B5Z1h5SUhtT2QxQVVlbWZSekNZakRQVGktZ21FdkFGa0U2RnNSazJoRVdlWDFJZVdIa2JRU296bUlVQ3IwTUQwdHJtNjRaZ0xxT2k2YUFORmg0UW9BaFoyeU9STlp4YlNwU0hDOEhiUjBIc3VDNmd3dUZKUC1yakd5Qi1PZzJNSWNQenpXUmxrVTFVYXRQSlpSVzZ6c3ZZQ1F4dk5xeDBtN2ttYnFTUmc?oc=5",
+   "datum": "2026-12-10T18:57:53+00:00",
+   "thema": "Robot"
+  },
+  {
    "titel": "Il Dubai Future District Fund sostiene il fondo da 150 milioni di dollari di Red Glass Ventures dedicato alla physical AI",
    "quelle": "IndexBox",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYUU4VjR0UTgyTjNDbjZHTUdtNExVTFRrcUgzMXVXMXFCLVB6Uld0QXBjQy1UV0swamhBSndDY1lOY1g0STA5alhLXzNWTmFMYWtzbTNIT1dZOWZTbGcxU194N3VjYnphZDlVdVJxb2lGb0RZOHVXYjVrRm9pTk5SX0lNb2x5S2ozWDFKcVhxcTZsT1FjUTNHSnJYSVBKeDN0dEpsaFBkUTlNQQ?oc=5",
@@ -1106,6 +1129,13 @@
    "quelle": "MarketScreener Italia",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOM3Vtbmxsamk5RlRoT01NbVppU0FfeGlWTjNvVk1oSkhKbE1uem1Zc2xZTGlPWm1BSnQ4bTZtOENLc1BqM3AxbFBPQ3VoMTZUQS0yX3p1Q3Njb3RzTXhFX2VxVWdaRzVndUJuTW5IMk9qX2FyOGU3Zk16em5pVHh6ZDJTajVVODkxLThDLWJzVTlsWlk5TGtURWYtcEdCNlpLUGpvSkVLNkI5cnp2Um1RVmhDMTVybktYQ1BrVDlEZ1BVbm9qREI3NHpYVXRLN2dBQUptX2c1S19oUWxPZTlSX2N4THZuQkJiT3c?oc=5",
    "datum": "2026-12-10T18:05:31+00:00",
+   "thema": "Data center"
+  },
+  {
+   "titel": "Previsioni al 2035 per il mercato delle guide d'onda su silicio su isolante: la domanda di interconnessioni ottiche per data center spinge un CAGR del 18-28%",
+   "quelle": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNUVrOFNxbmVUM09mb0h3ZF9vM2M3czdUSEFNMGRpUG1SZ0MxenZpWHFCYThIRHhNTlVkUWo2dS1XRFNxbDdnTVh2VXgzbjlNaE01WTB3WVRNNktWUDl5cGZ5NTRXZXlHeDdZV2JZdGpOa2FpcUN5d1FKb1c1YmZkMTluN0wyU1lyQjdrWjlWNExBOGlrQkx3VkJpczRsdFdmb1V3bmJIV0EtQmExNnZzRzdSTzhUaVlkdWVDU3ZpNDdac3RTRElVNTEybElOQ09CUnU1Qy1EcEJCVjVqU0VqOA?oc=5",
+   "datum": "2026-12-10T18:01:13+00:00",
    "thema": "Data center"
   },
   {
@@ -1127,13 +1157,6 @@
    "quelle": "MarketScreener Italia",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNXJ3MFRoa3BSUW8yOHI3dGhTVW9hZmpGMzl0SUx6MkthQTBXLVdlZFRMMy1SUWZETTNNVDdoWFlKT3RSNU55MDNCenlHSDRDRWNzQmRTenlRR1dTUGc3clF5TTEzMFdhbjZEc29QalA0OUZRcE1QVVRpTTRYZEdta0pLcmtPazhURktzc0JmbE55c2FuWnYwQ3VZS3VTYnlJWW1sNndrajk0Ukx5eWZ2WUhvRXdZU1hUbzhaNnhEdnYwbGwxWGNkSHJJZUFrZnREZ0NKRmdyOVBFSkI0UDhhUnZaT0s1LUpLTmZV?oc=5",
    "datum": "2026-12-10T15:27:22+00:00",
-   "thema": "Data center"
-  },
-  {
-   "titel": "Data center in Usa, l’inquinamento prodotto per alimentare i server associato a 650 morti premature",
-   "quelle": "RaiNews",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPamsxLWt1Z2V5aWoxaDh0S3VtWWlNcWcwLTk4cTlRWFlMY2ZHR2laV2ExaUlEQXhOWC00dnVtZkdlWnVCbll4ZHpZNWJnRzFzLXVxMF9CRTBkWU5yNXQ1Ry16b3RSVG0zV05aMnExLXM5bVpWU3JQUnVpcXJjdUZYOWJ4ZnlaY1VaY3lMbHJJQ2JmOU82eFhPUUFGU01teXlvZjFUZ29wdHhvcmNQcWlDcVFNbzEyVDFKMmNWWXRXMEZPUDdPamZzLVFFcktkazVqMF9oQ19acEFmNTdLZXpHcFJ5THdpVmdMeGUwVXJXaDRJczFVTk1DdnRhdnFxdDBlbHl6Ymp2TnFBa1ZP0gGSAkFVX3lxTFBQdFpqMzg0RWdzdHdKbV92Tks4cW0tZzhwSW1mWTRxVHBmMjhIUkNRMGdTUXdmOXFPMnpIX2VoZjBhQ3ZZS0RhbW8xYXJNWG13X01IOEE2Uno2b2pfclY2MzJqeVZ2a3g0eEl0VGxPTWNtU1pVVF90ZzlLc3JPbXEwMXB3aE5DTTBEREVzbkJRdzJYbUpXZDJUZ1dmd0JPbkNQOTFxUHdVX3l2eEF4QXFDZTgzQ3NkYVdOeXFqc2J3QmRzYk1BMS0xeDBCWHFmOFFiM3VXSVIzdG40MXFseGZwNm5rWjJWal9LZTFVbjBpaEdDYjNxb1VxZ3ZaZE1KcnpjX0RjNmZkVmVsM2hrRW9JeVE?oc=5",
-   "datum": "2026-12-10T15:24:00+00:00",
    "thema": "Data center"
   },
   {
@@ -1184,13 +1207,6 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMko0ZTlkY2VSODlqdVpiWjctRXdmNU5xLU82QkdmREpnUzdLYnBIakUyalBtTVJFNG9TYXpSZFdmSE4wdEsyN1pLRHIxeDNfWVdsazFNZVBXY0lpV0dMbTkxYmRuSjRyeU12TkRlT0EwZ2ZJUElWaGtNbmw5QXFlWVpvM082dUl5MEdnNDdIc05LNDVuajBJNUpnUmdTeU1Udkhj?oc=5",
    "datum": "2026-12-10T12:10:00+00:00",
    "thema": "Commercio"
-  },
-  {
-   "titel": "L’agente propone, l’operatore decide: la Physical AI applicata ai CNC secondo FANUC",
-   "quelle": "Innovation Post",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSmgydFVwV3RDZ2RwYURUQmlGZEF5NkV6STFQRHRpai1sTkV2by0xcnpxRHZjVEdyWWJIVnFBMWl3c05TTDNBU3hnNHdsdXNib3hmMHJ1VGhIN1hVb2p0RmRXc2t0TVNrdWJqNk9LMllQNmREaWgyS2Y3eFdFenpmb2lTTzZXNGhJdzJaQWVyMEFuWlVkYTN5V2E2eHpiSFRjcE13NTdUZmxaREpRaGRUaHZtS3FQbXpMY094N09IMW1PMUhEb0JzTGZB?oc=5",
-   "datum": "2026-12-10T11:14:02+00:00",
-   "thema": "Robot"
   },
   {
    "titel": "L'inquinamento dei data center AI è visibile anche dallo spazio: lo studio del Mit sulle emissioni di «Colossus 2» negli Usa",
