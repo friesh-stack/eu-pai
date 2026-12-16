@@ -10,7 +10,7 @@ from email.utils import parsedate_to_datetime
 B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOERSE = re.compile(r"\b(aktie\w*|aksje\w*|kursziel|kursmål|børs\w*|börs\w*|stocks?|shares?|price target|bourse|borsa|bolsa|azioni|acciones|investors?|etf|nasdaq)\b", re.I)
 # Klatsch und Fremdes: gehoert nicht auf die Seite
-KLATSCH = re.compile(r"affær|utroskap|sidespring|seitensprung|affäre|\baffairs?\b|infidel|liaison|epstein|otrohet|amant", re.I)
+KLATSCH = re.compile(r"affær|utroskap|sidespring|seitensprung|affäre|\baffairs?\b|infidel|liaison|epstein|otrohet|amant|patriotrobot|robotattack|robotanfall|robotar dundrade|missil|\bkiev\b|\bkyiv\b", re.I)
 FREMD = re.compile(r"[^\x00-\u024f\u1e00-\u1eff\u2000-\u2bff\ufe00-\ufeff\U0001f000-\U0001ffff]")
 THEMA = re.compile(r"rob[oö]t|humano|umano|\bki\b|ki-|\bai\b|ai-|\bia\b|l.ia\b|\bia-|künstlich|kunstig|artifici|konstgjord|intelligen|nvidia|chip|brikke|puce|halbleiter|semicond|datasent|datacent|datahall|data ?cent|centro de datos|centres? de donn|rechenzentr|serverfarm|autonom|selbstfahr|selvkør|selvkjør|själv|sjåfør|driverless|self.driv|guida auto|taxi|tesla|waymo|unitree|optimus|xpeng|drohne|drone|lidar|openai|anthropic|python|hugging|lerobot|coding|programmi", re.I)
 STOPP = {"de": "der die das und ist nicht mit für von auf ein eine im den wird sich bei zu aus nach als wie", "en": "the of and to in is for with on that are by from its as at will new your how has after", "fr": "le la les des et est dans pour sur une du au avec qui par plus ce pas aux son en", "it": "il di che la per un una del con sono della dei le nel alla gli non più è dal si", "es": "el la los las de que en un una por con para del se su al más es como y",
