@@ -1,0 +1,27 @@
+name: Nachrichten taeglich
+on:
+  schedule:
+    - cron: "41 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["quellen.json", "scripts/**"]
+permissions:
+  contents: write
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/news_holen.py
+      - run: |
+          git config user.name "eu-pai-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add news*.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Nachrichten $(date +%F)"
+          git pull --rebase -q
+          git push

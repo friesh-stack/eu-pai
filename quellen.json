@@ -1,0 +1,63 @@
+{
+ "_hinweis": "Je Thema eine Google-News-Suche. Boersenmeldungen werden aussortiert.",
+ "max_alter_tage": 4,
+ "max_pro_thema": 10,
+ "ausgaben": [
+  {
+   "datei": "news.json",
+   "hl": "en-GB",
+   "gl": "GB",
+   "ceid": "GB:en",
+   "themen": [
+    {
+     "thema": "Robots",
+     "suche": "\"humanoid robot\" OR \"humanoid robots\" OR \"physical AI\" OR \"robot dog\""
+    },
+    {
+     "thema": "Self-driving",
+     "suche": "robotaxi OR \"driverless truck\" OR \"autonomous truck\""
+    },
+    {
+     "thema": "Data centres",
+     "suche": "\"AI data centre\" megawatt OR \"AI data centre\" Europe"
+    },
+    {
+     "thema": "Trade",
+     "suche": "\"chip export\" OR \"robot tariff\" OR Nvidia China export"
+    },
+    {
+     "thema": "Care and home",
+     "suche": "\"care robot\" OR \"home robot\" OR \"household robot\""
+    }
+   ]
+  },
+  {
+   "datei": "news-de.json",
+   "hl": "de",
+   "gl": "DE",
+   "ceid": "DE:de",
+   "themen": [
+    {
+     "thema": "Roboter",
+     "suche": "\"humanoider Roboter\" OR \"humanoide Roboter\" OR \"Physical AI\" OR Roboterhund"
+    },
+    {
+     "thema": "Selbstfahrend",
+     "suche": "Robotaxi OR \"autonomes Fahren\" OR \"fahrerloser Lkw\" OR \"autonomer Lkw\""
+    },
+    {
+     "thema": "Rechenzentren",
+     "suche": "Rechenzentrum KI Megawatt"
+    },
+    {
+     "thema": "Handel",
+     "suche": "Exportkontrolle Chips OR Nvidia China Zoll OR Roboter Zoll"
+    },
+    {
+     "thema": "Pflege und Alltag",
+     "suche": "Pflegeroboter OR Haushaltsroboter OR \"Roboter im Pflegeheim\""
+    }
+   ]
+  }
+ ]
+}
