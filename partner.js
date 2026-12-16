@@ -19,4 +19,4 @@ const dl=document.getElementById('dl');
 if(dl){const tu=()=>{let n=0;for(const c of dl.querySelectorAll('.card')){const h=partner(c.querySelector('h3').textContent);if(!h)continue;n++;if(!c.querySelector('.part'))c.querySelector('.ft').insertAdjacentHTML('beforeend',h)}if(n&&!document.getElementById('ph'))dl.insertAdjacentHTML('beforebegin',`<p class="sm mut" id="ph">${w[2]}</p>`)};
 new MutationObserver(tu).observe(dl,{childList:true});tu()}
 const st=document.getElementById('stand');if(st&&link('kurs')&&w[3])document.getElementById('urk').insertAdjacentHTML('afterend',`<p style="margin:22px 0 0">${partner('kurs',w[3])}</p><p class="sm mut">${w[2]}</p>`);
-document.head.insertAdjacentHTML('beforeend','<style>.part{gap:8px;margin:6px 0}.part small{font-size:12px;font-weight:600;border:1px solid #ffffff99;border-radius:6px;padding:1px 6px}</style>')}
+document.head.insertAdjacentHTML('beforeend','<style>.part{gap:8px;margin:6px 0}.part small{flex:none;font-size:12px;font-weight:600;border:1px solid #ffffff99;border-radius:6px;padding:1px 6px}</style>')}
