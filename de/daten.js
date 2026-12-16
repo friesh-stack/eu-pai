@@ -103,6 +103,7 @@ const GERAETE=[
 const D='https://the-decoder.de/';
 // Datum, Land, Thema, Titel, Quelle, Link, Bild
 const NEWS=[
+['16.12.','China','Handel','China meldet: Trump und Xi wollen bei Chips zusammenarbeiten','Bloomberg','https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner',''],
 ['15.12.','USA','Fahren','IKEA lässt jeden Tag einen Lkw ohne Fahrer durch Texas rollen','Robotics & Automation News','https://roboticsandautomationnews.com/2026/12/15/kodiak-begins-daily-driverless-trucking-service-for-ikea-in-texas/108697/','lkw.jpg'],
 ['15.12.','USA','Roboter','Agility Robotics zeigt seinen Humanoiden Digit 5 auf der CES 2027','GlobeNewswire','https://www.globenewswire.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027.html'],
 ['14.12.','China','Handel','Nvidia stoppt Lieferungen nach China, obwohl die Chips erlaubt wären','Political.org','https://political.org/2026/12/14/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/','rechenzentrum.jpg'],
