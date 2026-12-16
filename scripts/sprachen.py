@@ -112,7 +112,7 @@ def bau(k, T):
 # ---------- Skript in index.html ----------
 Q = ["All", "All countries", "Data centres", "Deployments", "Shops", "Driving", "World", "Today", "This week", "driverless", "planned", "in operation", "Computer-generated", "Go to maker", "More on Wikipedia", "Read the paper",
      "No entry here yet.", "The map could not be loaded. The list below still works.", "No story matches. Change the filter or clear the search.", "Robot vacuum", "Robot mower", "Robotaxi", "Copied", "Please select it by hand",
-     " place", " places", " story", " stories", "Read the original at ", "Europe", "Germany", "Austria", "Denmark", "Italy", "Norway", "United Kingdom"]
+     " place", " places", " story", " stories", "Read the original at ", "Europe", "Germany", "Austria", "Denmark", "Italy", "Norway", "United Kingdom", "Sweden"]
 STAND = "Collected fresh every morning, last on ${X}. Headlines are unchecked, links lead to the original."
 AUTO = "Collected automatically from news media, unchecked. Last update: ${X}."
 V = [(">Works<", "Works"), (">Does not work<", "Does not work"), ("Sources: ${", "Sources:"), ("Source: ${ext", "Source:"), (">Read the report<", "Read the report"),
