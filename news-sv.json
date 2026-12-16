@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T20:59:32.511891+00:00",
+ "aktualisiert": "2026-12-16T21:21:24.158722+00:00",
  "meldungen": [
   {
    "titel": "Stormigt möte om nytt datacenter: ”Behöver dra i nödbromsen”",
@@ -44,6 +44,14 @@
    "datum": "2026-12-16T11:03:00+00:00",
    "thema": "Självkörande",
    "text": "Waymo säger att dess robottaxibilar har betydligt färre olyckor med personskador än mänskliga förare. Enligt bolagets senaste kvartalsrapport gäller det 84 procent färre skadeorsakande olyckor per körda mil. Data från Los Angeles County, som omfattar över 82 miljoner obemannade mil, visar 64 procent färre skadeorsakande krockar. Bolaget uppger också 71 procent färre krockar där krockkudde löst ut."
+  },
+  {
+   "titel": "Waymo säger att dess robotaxibilar är säkrare än förare i Los Angeles",
+   "quelle": "Los Angeles Times",
+   "link": "https://www.latimes.com/business/story/2026-12-16/waymo-says-its-robotaxis-are-much-safer-than-la-drivers",
+   "datum": "2026-12-16T11:03:00+00:00",
+   "thema": "Självkörande",
+   "text": "Waymo påstår i sin säkerhetsrapport att robotaxibilarna har 84 procent färre olyckor med skador än mänskliga förare vid samma antal körda miles. Underlaget omfattar 339 miljoner autonoma miles i elva städer, varav 82 miljoner i Los Angeles. Bolaget uppger 64 procent färre skadekrascher i Los Angeles. Kaliforniens trafikmyndighet har beordrat att robotaxibilarna inte längre får köra på delstatens motorvägar."
   },
   {
    "titel": "Utveckling av AI-robotar – en styrka för Sydkorea och möjligheter till samarbete med Vietnam.",
@@ -281,6 +289,13 @@
    "thema": "Datacenter"
   },
   {
+   "titel": "Nya klartecken för Googles datacenter i Torsboda",
+   "quelle": "ENERGInyheter.se",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPalhtMnRmTmdOU2ZXSTlpRG9Xd2pzSjgybFFIMzBFUFRkUXN1cWJXWGJxUU51bVNkbUdvUjN1WTdKcE1IZnRxcEU4OC04VGpNeTdWQzNpVVpGczRQY0FJNnhSaGhWZVJYMlZhU19tTmI3WWxiSTRJN0xDMGx5aG5BaExfRl9hRFFOcVpjRGFqN05IQQ?oc=5",
+   "datum": "2026-12-15T14:18:30+00:00",
+   "thema": "Datacenter"
+  },
+  {
    "titel": "EU säger ja till Teslas självkörande bilar",
    "quelle": "Nyheter24",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONm5QTC14MjhYRDBfa3ZVMW51OTZHN3otVzFmN3lwQUJxRl9DelQ5czUtcU1nWWZZc2NybTJMMlhsR1dzbEVmZGlTUFMtT2tick9kVnVrd3pXV0YyOUYtcDgyaVRhMGxzTjdzbXZBcTV5Vk9XOGpxUmhtUC1sZHNuVWZBZlMzYTZWRGVlcVp3?oc=5",
@@ -345,13 +360,6 @@
    "thema": "Robotar"
   },
   {
-   "titel": "Oracles intäkter rusar – men AI-kostnaderna ökar mer",
-   "quelle": "Omni",
-   "link": "https://www.msn.com/sv-se/ekonomi/allm%C3%A4nt/oracles-int%C3%A4kter-rusar-men-ai-kostnaderna-%C3%B6kar-mer/ar-AA2jB5eT",
-   "datum": "2026-12-15T04:15:11+00:00",
-   "thema": "Datacenter"
-  },
-  {
    "titel": "Sundsvall och Timrå säger ja till Googles datacenter",
    "quelle": "Omni",
    "link": "https://omni.se/sundsvall-och-timra-sager-ja-till-googles-datacenter/a/0v4n0G",
@@ -373,7 +381,7 @@
    "link": "https://www.cafe.se/5-ovantade-saker-ai-kommer-att-gora-at-dig-2027/",
    "datum": "2026-12-15T02:33:00+00:00",
    "thema": "Omsorg och hem",
-   "text": "Simon Beyer, rådgivare och föreläsare inom AI, beskriver sina förutsägelser om AI år 2027. Enligt honom gör AI då saker åt användaren, till exempel ringer ett försäkringsbolag och förhandlar. Stilassistenter kan föreslå klädkombinationer, och samtal kan översättas medan de pågår. Han menar också att AI:n ibland vägrar ge svaret direkt och i stället ställer frågor tillbaka."
+   "text": "Simon Beyer, rådgivare och föreläsare inom AI, skriver att AI 2027 väntas ta över vardagliga uppgifter. Enligt honom kan AI-agenter ringa samtal och förhandla åt användare, medan stilassistenter föreslår klädkombinationer. Samtal kan översättas i realtid. Den smartaste AI:n kommer enligt honom ibland att vägra ge svaret och i stället ställa motfrågor. Han varnar också för att minnet kan försvagas."
   },
   {
    "titel": "Fabriksarbetarna lär upp AI – som kan ersätta dem",
@@ -381,6 +389,13 @@
    "link": "https://www.realtid.se/bors-finans/fabriksarbetarna-lar-upp-ai-som-kan-ersatta-dem/",
    "datum": "2026-12-15T02:27:00+00:00",
    "thema": "Robotar"
+  },
+  {
+   "titel": "Suntrade förhandlar om datacenter – kan behöva nya pengar",
+   "quelle": "Dagens industri",
+   "link": "https://www.di.se/amnen/datacenter/",
+   "datum": "2026-12-14T22:30:00+00:00",
+   "thema": "Datacenter"
   },
   {
    "titel": "Han har byggt robotar i 20 år: Här är de arbeten som först hotas av maskinerna",
@@ -520,13 +535,6 @@
    "thema": "Självkörande"
   },
   {
-   "titel": "Flat Capitals ”nyckel” köper in sig i ”Sveriges Palantir”",
-   "quelle": "Dagens industri",
-   "link": "https://www.di.se/live/flat-capitals-nyckel-koper-in-sig-i-sveriges-palantir/",
-   "datum": "2026-12-14T00:38:00+00:00",
-   "thema": "Datacenter"
-  },
-  {
    "titel": "Daniel ersattes av robotar – har varit arbetslös i snart två år: ”Hopplöst”",
    "quelle": "SVT",
    "link": "https://www.svt.se/nyheter/lokalt/uppsala/daniel-ersattes-av-robotar-har-varit-arbetslos-i-snart-tva-ar-hopplost",
@@ -547,7 +555,8 @@
    "quelle": "Dagens Nyheter",
    "link": "https://www.dn.se/om/norra-sverige/",
    "datum": "2026-12-13T16:00:00+00:00",
-   "thema": "Datacenter"
+   "thema": "Datacenter",
+   "text": "Svenska kraftnät har pausat anslutningen av datacenter till elnätet. Det finns en oro för att datacenter driver upp elpriserna. AI-bolag från hela världen står i kö för billig svensk el. I Jokkmokk vill ett norskt företag etablera ett AI-datacenter. Elpriserna är exceptionellt höga i år, enligt experter som tidningen talat med, och mycket pekar på lägre priser nästa år."
   },
   {
    "titel": "15 000 på raketkandidatens första stora kampanjmöte: ”Ser inga robotar här”",
@@ -689,7 +698,7 @@
    "link": "https://www.svd.se/a/oMAdL7/ai-allt-viktigare-i-krig-vacker-etiska-fragor",
    "datum": "2026-12-12T03:49:00+00:00",
    "thema": "Självkörande",
-   "text": "Vincent Boulanin, programchef vid Sipri, säger att AI blir allt viktigare i krig, eftersom människor inte kan överblicka slagfältet utan datorer. Saab har varit med och investerat i superdatorn Sferical One. Enligt ukrainska utredare attackerade en rysk drönare en bensinstation i juli utan mänsklig inblandning. Debatten liknar den om självkörande bilar. Tre personer dog i attacken."
+   "text": "Forskaren Vincent Boulanin vid Sipri menar att AI blir ett allt viktigare inslag i krig, eftersom människor inte längre kan överblicka slagfältet utan datorer. Enligt honom har militären varit central för AI-forskningen sedan 1950-talet. Ukrainska utredare uppger att en rysk drönare i juli attackerade en bensinstation utan mänsklig inblandning, och tre personer dog. Debatten liknar den om självkörande bilar."
   },
   {
    "titel": "Att integrera robotar hjälper medelstora tillverkningsföretag att förbättra noggrannheten.",
@@ -865,13 +874,6 @@
    "thema": "Handel"
   },
   {
-   "titel": "De står mitt i byggboomen av datacenter",
-   "quelle": "Byggvärlden",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lVGg5SjFVLVdEZ2xEVXNDazRkM1NtODd4NmxhenZpZlg5SHU5OHptYW9sTDBib0loa1NraFJoNl9QM0R5M3RoSVBrT05TN3FiZndGOWJZb0xjcS1fOFMyZzhGcHk0V3BxWW9BMjYtNk5ENWs2a3c?oc=5",
-   "datum": "2026-12-10T19:39:19+00:00",
-   "thema": "Datacenter"
-  },
-  {
    "titel": "Elon Musk förutspår att AI och robotar kommer att överträffa mänsklig intelligens.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3EzbFlGZmVoZEgyWXljN2NIRjgwZEhiTHM4bVhScnVlUHVURUg3clB1R0M4d2E1NUw0alFGSU9QQ29vR3ZxN0Q1Q0pMTllNaWRKLVQ2TFduSFZDZGw0VVNyWHNQMklmTHVJSE4yc1BXY3hOTk1SREk2ZmZGa0hjSDZhNGQyV1hSUEJJ?oc=5",
@@ -886,17 +888,17 @@
    "thema": "Robotar"
   },
   {
+   "titel": "Kamp mot datacenter blossar upp",
+   "quelle": "socialisterna.org",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TV2ptaFJWMTJQQUIyWFk2dHdiV1ozYnI2Y3NjS29UcUk1ZkM1aTYzM2tHRHRNb2stZUV3dGpDU0RWUG9BNm1CelNIU1BfdmNBcEFaVGMzR2t0dGJIXzc3NUYtWkJFd0pjLWJRamt1OA?oc=5",
+   "datum": "2026-12-10T15:24:40+00:00",
+   "thema": "Datacenter"
+  },
+  {
    "titel": "Datacenters ökade elbehov pressar elnäten – Suntrade undersöker nya satsningar",
    "quelle": "ENERGInyheter.se",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGF3Y1FwckhsU1ROTTdfVHhIMGROY2lqSjdjbEgxakQ2dmNpam9EYWtYRUcyY2MxdWRIYWFJRmQxNW0wRUpweXplUngtTkVuYllyb29yTGI3dndGU1ViZGxPRkY4MjZTRU5ib2Uxd3E2NFNVUUlEMzlvUVp6ODgtZGtmeXhpZWNMZWZVSTdkVW5KVDFOS1IwUTF1bVBibGlVSk5yWHpGVDVrMzRjd2RRMUZ0bHZENmVNX2w5Yw?oc=5",
    "datum": "2026-12-10T14:44:38+00:00",
-   "thema": "Datacenter"
-  },
-  {
-   "titel": "Open AI har räknat ut hur mycket el och vatten Chat GPT förbrukar",
-   "quelle": "Computer Sweden",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTk44X1J2ZjFIeGNBLUlUd19Vb19zWDBGR082UUtDbmVZM1p6cDU1QlZLYVJ4NFNLMFRocUxQTTZWYUZPcEdJTU1lSHhwcUVYdE4xTHhRVER0NTBId2YyRkVIZUFFeFl4TGRzT1FwRXlfYUxZZ0dTVVpsVjI3RG5VNHp0ajRvX1NLMmRxUnNYeXJOaExwLS1zcklKbGQtREpWQlpJeGMwZGM0em14S1UwcVRB?oc=5",
-   "datum": "2026-12-10T14:32:23+00:00",
    "thema": "Datacenter"
   },
   {
@@ -919,6 +921,14 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM0Fxb0tEdVc0RlE2NzctcWE1dkE4NzZNXzBJWXlvY0xVdHVjanBHQlpUUEp4QWhsLVVoOFhlNzI0aGVGaFZZck9aN2liSXA2VG9rRDIyN1oxaVJJcGVMVTBFNmNUZ0w4S1dkZUl0QTVOTi1wZ1VIUWF6V3VMRDR6X2MwWkhqT1puMlFoWGp6SldDUS1UZHRRcg?oc=5",
    "datum": "2026-12-10T12:42:26+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Datacenterprojekt i Texas pausas",
+   "quelle": "efn",
+   "link": "https://efn.se/datacenterprojekt-i-texas-pausas",
+   "datum": "2026-12-10T12:22:00+00:00",
+   "thema": "Datacenter",
+   "text": "Det amerikanska datacenterbolaget Rowan Digital Infrastructure pausar arbetet med ett datacenter i Texas på 300 megawatt. En granskning av delstatens elnät försenar en nätverksanslutning för projektet. Vd:n Charley Daitch säger att bolaget redan inlett arbetet och gjort betydande investeringar. Texas guvernör Greg Abbott beordrade i augusti en översyn av alla planerade projekt i delstaten."
   },
   {
    "titel": "Källor: Nvidiachip rusar i pris på Kinas svarta marknad",
@@ -958,6 +968,13 @@
    "text": "Lucidean har tagit in 44 miljoner dollar i en A-runda ledd av Socratic Partners för att utveckla sin optiska förbindelseteknik till en produkt för AI-datacenter. Enligt företaget återställer tekniken signalstyrkan vid 400 gigabit per kanal utan att ändra elektroniken eller nätverket. Tekniken beskrivs som en demonstration, så kommersiell drift är inte klar."
   },
   {
+   "titel": "Lucidean tar in 44 miljoner dollar i en A-runda för att kommersialisera optik för AI-datacenter",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/sv/lucidean-raises-44m-series-a-to-commercialize-ai-data-center-optics/",
+   "datum": "2026-12-10T03:47:00+00:00",
+   "thema": "Datacenter"
+  },
+  {
    "titel": "Rivian visar upp robotaxi för Uber - planerar lansering 2028",
    "quelle": "Dagens industri",
    "link": "https://www.di.se/nyheter/rivian-visar-upp-robotaxi-for-uber-planerar-lansering-2028/",
@@ -987,13 +1004,6 @@
    "datum": "2026-12-09T22:00:00+00:00",
    "thema": "Datacenter",
    "text": "Christer Sturmark svarar på en debattartikel av Andreas Tranvik om AI-paranoia. Han berättar att han följt AI nära sedan slutet av 1980-talet och att han använder AI-agenter när han skriver. Verkliga risker är bland annat AI-agenter som agerar bortom avsedda mål och används för biologiska vapen eller hackning. AI har enligt uppgift löst Riemannhypotesen med matematikern Levent Alpöge."
-  },
-  {
-   "titel": "Warren går på för att reglera AI: Techledarna som gudar",
-   "quelle": "Omni – Alla nyheter. Alla perspektiv.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQekYzRm8wR1hKeXViRE41TDV0UzVueUdfWERSaFB3WXctYVNIZFJxR0tSRzhtYmJOenB2RzhPeEM2Ukh1TjlQQWdlTDR4MWxJS1JncUZ6MzNfQlVWZ2trd0psQVVIOGZ5WW1kQnJuTEZEY1NMbHR1Yklhc3Izeng4dlJlcUpmQQ?oc=5",
-   "datum": "2026-12-09T21:12:02+00:00",
-   "thema": "Omsorg och hem"
   }
  ]
 }

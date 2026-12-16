@@ -1,6 +1,13 @@
 {
- "aktualisiert": "2026-12-16T20:59:32.511891+00:00",
+ "aktualisiert": "2026-12-16T21:21:24.158722+00:00",
  "meldungen": [
+  {
+   "titel": "Cloudflare finner at roboter sto for 60 % av forespørslene etter nettsider på nettverket sitt",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IVTl2NUhpbGQ2Q1h0bFRUMVplUXNFYWdtUFJ4SXFNTVFTcTZJM1NQUW1ra1dXaEtXSVk4ZFBKNEtqYXppS0huYlNGYTNvVWFneUlvWGdZbVJlcHByb3hDTjhRMGZRX1A2VkczM3FBcWxiNVMtZnpjTw?oc=5",
+   "datum": "2026-12-16T21:10:43+00:00",
+   "thema": "Roboter"
+  },
   {
    "titel": "Arm hjelper Anthropic med å utvide Model Hardware Standard til flåter av enheter",
    "quelle": "Unite.AI",
@@ -31,6 +38,21 @@
    "text": "California-myndighetene DMV vurderer en søknad fra Tesla om å teste biler uten sikkerhetssjåfør. Søknaden gir ikke tillatelse til betalte førerløse turer. DMV har ikke oppgitt når det blir avgjort, eller hvor Tesla vil teste. Betalte turer krever en egen utrullingstillatelse og godkjenning fra California Public Utilities Commission. Passasjerene i Bay Area får derfor ingen endring nå."
   },
   {
+   "titel": "Tesla søker om å teste førerløse biler i California",
+   "quelle": "Tesla North",
+   "link": "https://teslanorth.com/2026/12/16/tesla-california-driverless-testing-permit/",
+   "datum": "2026-12-16T11:45:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Kaliforniens kjøretøymyndighet (DMV) vurderer en søknad fra Tesla om tillatelse til å teste biler uten sikkerhetsfører. Myndigheten har ikke oppgitt noen beslutningsdato eller hvor Tesla vil teste. Tillatelsen gir ikke rett til betalte turer uten sjåfør. Slike turer krever en egen tillatelse og godkjenning fra California Public Utilities Commission. Tesla-turene i Bay Area har fortsatt en sjåfør."
+  },
+  {
+   "titel": "Forvalter om datasentre: – Bransjen er fryktelig vanskelig",
+   "quelle": "Dagens Næringsliv | DN",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLW0tUFFoeHNVMXV0RG1lNTl3aTdLallvNTdOT2hUXzlxa0h6eF9HQzJhTkdXcDFNa2FkTy1jMEpjOGxyaHhFVU5fY0pQUW1jWVFXSnd3bDJ2dlVfMHQzR1hWN0dSUDBOZURSb3pXck82czJTQ1FFUWFfVnM3dG1iUXVMZ1hvQ2NaUk5ab1lZLXJBVWpuajk0UWIyRnhybXFXbko0bm5Vb1FuV1BpSk1wa0Z4UF9iRTI4V3R6OTk1QUxhLW5UNXBKa0NqcmxKX3E0a3ZDTHhEVGpORl9n?oc=5",
+   "datum": "2026-12-16T11:13:00+00:00",
+   "thema": "Datasentre"
+  },
+  {
    "titel": "Waymo hevder robotaxiene er tryggere enn menneskelige sjåfører",
    "quelle": "Los Angeles Times",
    "link": "https://www.latimes.com/business/story/2026-12-16/waymo-says-its-robotaxis-are-much-safer-than-la-drivers",
@@ -39,12 +61,28 @@
    "text": "Robotaxi-selskapet Waymo sier i ny kvartalsrapport at bilene har 84 prosent færre ulykker med personskade enn menneskelige sjåfører for samme antall mil. Dataene dekker 339 millioner autonome mil i 11 byer. Kollisjonsraten har falt fra 57 til under 6 per million mil siden 2023. Waymo-bilene kan ikke lenger kjøre på motorveier i California etter et pålegg fra delstatens trafikkmyndighet."
   },
   {
+   "titel": "Waymo sier robotdrosjene deres er langt tryggere enn menneskelige sjåfører",
+   "quelle": "Los Angeles Times",
+   "link": "https://www.latimes.com/business/story/2026-12-16/waymo-says-its-robotaxis-are-much-safer-than-la-drivers",
+   "datum": "2026-12-16T11:03:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Waymo, som eies av Alphabet, hevder at robotdrosjene deres har langt færre ulykker med personskade enn menneskelige sjåfører. Selskapets nyeste data dekker 339 millioner autonome miles i 11 byer. Waymo oppgir 84 prosent færre slike ulykker for samme antall kjørte miles. Ulykkesraten falt fra omtrent 57 per million miles i 2023 til under 6 i år."
+  },
+  {
    "titel": "Datasenter, kraftbehov, grønt skifte og nådeløse naturlover",
    "quelle": "Stavanger Aftenblad",
    "link": "https://www.aftenbladet.no/meninger/debatt/i/wd8ErL/datasenter-kraftbehov-groent-skifte-og-naadeloese-naturlover",
    "datum": "2026-12-16T10:47:00+00:00",
    "thema": "Datasentre",
    "text": "Forfatteren skriver at datasentre skaper et paradoks mellom kraftbehov og grønn omstilling. Dataservere gjør energien om til varme, og varmen er lavverdig. For å bli nyttig må den oppgraderes i varmepumper, noe som krever ekstra kraft og investeringer. Silisiumfotonikk, der data overføres med lys, kan etter forfatterens syn redusere kraft- og kjølebehovet, men utviklingen ligger langt fram i tid."
+  },
+  {
+   "titel": "Tesla søker om tillatelse til å teste førerløse biler i California",
+   "quelle": "TESLARATI",
+   "link": "https://www.teslarati.com/tesla-looks-transition-ride-hailing-service-into-robotaxi-california/",
+   "datum": "2026-12-16T09:49:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla vil gjøre drosjetjenesten sin i California om til en robotaxi-plattform og har søkt om tillatelse til å teste selvkjørende biler uten sjåfør. Ifølge en rapport fra Bloomberg er søknaden sendt til DMV, som ikke kommenterer ventende søknader. Før søknad må produsenter ha kjørt minst 50 000 miles med sjåfør. Seks andre selskaper har slike testtillatelser i California."
   },
   {
    "titel": "Hvilke typer kreft behandles kirurgisk med roboter?",
@@ -130,18 +168,12 @@
    "text": "Ved G20-toppmøtet i Miami avviste Trump globale regler for kunstig intelligens. Han sa at USA vil drøfte saken med Xi Jinping og vurdere om regler er nødvendige. Ifølge Trump er USA ledende i sektoren. Storbritannias statsminister Andy Burnham mente at brudd straks må meldes. Australias statsminister Anthony Albanese beskrev kunstig intelligens som en mulighet og understreket behovet for passende regler."
   },
   {
-   "titel": "På G20-topmødet i Miami afviser Trump globale regler om kunstig intelligens og åbner for samarbejde med Kina.",
+   "titel": "Trump avviser globale AI-regler på G20-toppmøtet i Miami",
    "quelle": "lamilano.it",
    "link": "https://lamilano.it/traduzioni/da/615902/pa-g20-topmodet-i-miami-afviser-trump-globale-regler-om-kunstig-intelligens-og-abner-for-samarbejde-med-kina/",
    "datum": "2026-12-16T04:38:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Hva er det kunstig intelligens, robotikk og hjemmebatterier som omformer energilandskapet?",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGNDUklfdk1ocjBack93NXhmTTlXN3JEV2lHYjkzRlBwbHhZY2NEMXFmdnFpSGY4OG1pa20wZVA0eTZhWk5ocGR3UnBpN0NPTVVrMm5jMzUzZFNjNEx1QnJLS0tEQ0htbXRxZUtXOHVoT0RVdkdkOXgxc24wRHBZVlAyX0xTMUtiQlY1NWNOaENEVVpnV0NSRGxB?oc=5",
-   "datum": "2026-12-16T03:49:29+00:00",
-   "thema": "Roboter"
+   "thema": "Handel",
+   "text": "Ved G20-toppmøtet i Miami avviste Donald Trump globale regler for kunstig intelligens. Han sa at USA vil snakke med Kinas president Xi Jinping, og at han ikke har utelukket felles tiltak. Trump mente at begrensninger kunne svekke amerikanske selskapers konkurranseevne og foretrakk at selskapene regulerer seg. Den britiske statsministeren Andy Burnham understreket behovet for menneskelig kontroll og overvåking."
   },
   {
    "titel": "STMicroelectronics lanserer ST Lumiere for optiske forbindelser med kunstig intelligens",
@@ -428,6 +460,14 @@
    "text": "Ukrainas tidligere forsvarsminister Mikhail Fedorov spår at robotsystemer blir brukt i krigen. Han sier at fremtiden ligger i spesialiserte militære systemer, ikke humanoide roboter. Ifølge ham har ubemannede logistikkplattformer redusert personelltapene med en tredjedel. Han oppfordrer Microsoft, Google, Anthropic og OpenAI til å delta mer i militærteknologi. Bloomberg meldte at de ukrainske væpnede styrkene øker bruken av bakkebaserte roboter."
   },
   {
+   "titel": "Tidligere forsvarsminister i Ukraina venter masseutplassering av robotsystemer",
+   "quelle": "Voennoe Delo",
+   "link": "https://voennoedelo.com/en/posts/id23435-fedorov-predicts-the-rise-of-frankenstein-robots-in-ukraine",
+   "datum": "2026-12-13T10:01:00+00:00",
+   "thema": "Roboter",
+   "text": "Mikhail Fedorov, tidligere forsvarsminister i Ukraina, sier i et intervju med Politico at utbredt bruk av robotsystemer vil bli neste fase i konflikten. Han mener fremtiden ligger i spesialiserte systemer, ikke humanoide roboter. Ifølge ham har ubemannede logistikkplattformer allerede redusert personelltap med en tredjedel. Han oppfordret vestlige teknologiselskaper, blant dem Microsoft, Google, Anthropic og OpenAI, til å delta mer."
+  },
+  {
    "titel": "Datasenter, Energi | Datasentre: Stortinget med lang kravliste til regjeringen",
    "quelle": "Nationen",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2pSWUdYbDBlVGFsNW80cXZoam9FRTBvZDJmV1d5S1BkWk02YTFsTmF3UHZBVERpSGVvN3A0NkFHSDBJOHFhYnd2X0ozMnNzUlFaTUJqb0xFRjlMNXdDT0JSWlcwUVpwc2pDYkFER0RGbWFTUk1QSWhKTGM1cVBYdHRLZmktempIb285RW5RQjZVemdwUFNFc2R1QQ?oc=5",
@@ -485,17 +525,24 @@
    "text": "Roborock Saros 20 Neo har samme sugeevne og klatrechassis som topmodellen Saros 20, men med lidar-tårn som kan senkes ned i robotten. Når tårnet er nede, er robotten 7,98 centimeter høy og kan kjøre under lave møbler. Den har såpedosering, og ifølge Roborock kan støvposen holde i opptil 65 dager. Testen viste at den kommer inn under lave kjøkkenskap."
   },
   {
-   "titel": "Test: Roborock Saros 20 Neo kommer under lave køkkenskap",
+   "titel": "Roborock Saros 20 Neo kan kjøre inn under lave møbler",
    "quelle": "recordere",
    "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
    "datum": "2026-12-12T08:47:00+00:00",
    "thema": "Omsorg og hjem",
-   "text": "Anmelderen tester Roborock Saros 20 Neo, som har samme sugeevne og chassis som Saros 20. Et lidar-tårn kan sænkes ned i robotten, så den kommer under lave møbler og køkkenskabe. Med tårnet nede er robotten 7,98 centimeter høj. Dock'en tømmer støvbeholderen og vasker vaskepuderne med vand på op til 100 grader. Den doserer også rengøringsmiddel automatisk."
+   "text": "Roborock har kommet med Saros 20 Neo, en robotstøvsuger med samme sugeevne og chassis som Saros 20. Den har et lidar-tårn som kan senkes ned i robotten, så den kommer inn under lave møbler, blant annet køkkenskabe med lave sokler. Når tårnet er nede er robotten 7,98 centimeter høy. Ifølge Roborock tømmer dokken støvbeholderen selv."
   },
   {
    "titel": "Fra algoritme til anvendelse (siste del): Fremtiden for humanoide roboter",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGpxQUNSUjBBa3Y1RExhbmp1WjB2ekhfREMwUzZXT3JFVjZka0N4bDRMM3luM2JVLUlVUTFmajQ5c1ZVZDlqZ1JLNHQ5RldEeWZLMWE1Yktob1ozTnNORWs2RDYycDlTaFVweUVlYVVSOWV4N01LaHdLdC1veFZEMS1IQTlpWkxGRC1OUndnaGtGNlNYRFE?oc=5",
+   "datum": "2026-12-12T08:00:00+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Roboter spiller sjakk med folk i gågaten rundt Hoan Kiem-sjøen.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM3E2MmJ6X096WmJ5ODhzUzZTUGRHcURUZktQSklMMm5CcV9CcU9ZX3VVc3JUSnNQTENBSWUtUEZvQ05QbFlrb1FkSFNTQS1hMXFVMkstamxqVGhoUzlfeWplMjV1eHplNDhIS2NkM21lRGFwYjNRbnlUVXcwcW9SalphdmxrQ0k?oc=5",
    "datum": "2026-12-12T08:00:00+00:00",
    "thema": "Roboter"
   },
@@ -570,10 +617,10 @@
    "thema": "Datasentre"
   },
   {
-   "titel": "Robotselskap verdt 3 milliarder dollar takket være evnen til å brette håndklær.",
+   "titel": "iShowSpeed ​​er forbløffet over den kinesiske roboten.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yTWZoYzlwVjQwQkNwaE40YUp4c1ZvNFZtN0NEazBXVTJuNW1xbVozM043RnZ3bzUwRVFXUjlGajhpU1dQRUJIZ2tySkRnVmFfWUZ0V0lROWR3TGZwODVJMmxLSVpQcjFQU1NrUTRFNFZRaTVGanVmZ2plNDY?oc=5",
-   "datum": "2026-12-11T04:54:23+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xUUhwOUxDeDZ3WGtIMVhTOTkxWWk3ckE5b2NBRHZmSXFZWEhOSjEtR1RQZ0dZTDZONVRJQkhjdjhPanpkS1FDcERybzU0S0dDVldIV0hlLV9vZ000VzlRWXBuckpGUGFpeEhTM09nbDRnbk5Y?oc=5",
+   "datum": "2026-12-11T08:00:00+00:00",
    "thema": "Roboter"
   },
   {
@@ -589,13 +636,6 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPREdRUi1fUUp2aE5YYWlkRVNxQm5vaWl3OHZqd3h3LV80eXVQYWtFeVlRcEhKM0Y1UmdyQ0VUSWRZSDVJMmZGTDJrd3hadWptcTlPVVFaTXEyWG9TUHY2d2p2bVBudlRtZk9CME1pcjk1NmJzNDF2aVEwblZVX2xsNFVSRFJmblU0dWNRb1ZNTE8xUXFjM2FwZnBlVnBIMS1UZ1VF?oc=5",
    "datum": "2026-12-11T00:49:39+00:00",
    "thema": "Selvkjørende"
-  },
-  {
-   "titel": "Debatt, Datasenter | Tech-selskapene må følge norsk lov",
-   "quelle": "Sarpsborg Arbeiderblad",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wT1hQd3FNbnpMX2NZRW1zYjdlTnVXdzBwRWVRTXlGeUVGanU3bTZQd1NxODgxUEhtVUdFQ3RnTk56aWREcDBIRUpRQkNHQk5jY2RMbTYtamlpTTNxbDM5UjQtZTA4bkgtNWJkeWU1eU5rY1ZR?oc=5",
-   "datum": "2026-12-10T19:07:41+00:00",
-   "thema": "Datasentre"
   },
   {
    "titel": "Nvidia-sjefen vil begrense Kina-smugling med ny forretningsmodell",
@@ -617,6 +657,13 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tUDdTVkVCamNzNmlJcERCQ1VNaUJfQkpwTHVWcVFQSGNrbHZGVHpZdHBiTzI4UWVGaS11bGxmTTBNbHVnQmpHcjh0b2xrTDJRWUdjS1FpUU1hcWFvQWNJeTVUdHJQSk0wS2VuUjliektzdFlzREtz?oc=5",
    "datum": "2026-12-10T14:59:54+00:00",
    "thema": "Roboter"
+  },
+  {
+   "titel": "CoreWeave planlegger et AI-datasenter på 192,5 megawatt ved et tidligere stålverk",
+   "quelle": "Securities.io",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0JJbUVBY0pKdU5DckVmaHFhQ1E5VGY1UDdfUHNrcWVEZVE0aDdpT1h6WFpwbmZ5MjFLSTlqUFNWekJWaTQwaml2cWVRZkM0X21aVkpRVXQtQlpZNEM1Tmw3akFlTW45cUVDRFkxQjB4cU9wSE9lQjVtYkUwYUd4Xzd1aVVOVGNnamZqVGdtWDhtbGx5bUE?oc=5",
+   "datum": "2026-12-10T14:26:53+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "CoreWeave planlegger et KI-datasenteranlegg på 192,5 MW i Indiantown i Florida",
@@ -674,20 +721,6 @@
    "datum": "2026-12-10T02:13:00+00:00",
    "thema": "Datasentre",
    "text": "Nscale har begynt en kontrollert nedtrapping av arbeidet ved Monarch Compute Campus i Vest-Virginia. Byggingen settes midlertidig på vent mens finansieringen ordnes. Ifølge Nscale er full finansiering ikke sikret. Selskapet sier at det forventer at finansieringen er på plass i første kvartal 2027. Ifølge Bloomberg kan Anthropic trekke seg fra avtalen om Nscale ikke leverer regnekraft i tide."
-  },
-  {
-   "titel": "Hawley foreslår betinget pause på ett år i prosjekter for AI-datasentre",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHRIbDVXdTZlOVNveTNXdGpJQl9XQXVaVjBmc1lEblM1em9LcTloNFNUTVc0TVJwa2JmX0dqVEhFNFB3X1BuSUYtM0xHbHFRa2RCYUN2RUxES2RtaVN4WXN3eWFOOU5BLWlhZHdUS3FncUxMZXYtejZhSDh3R1ZHYk5CZHk2OWVWQXJ5MlZBbEdaU2pfQlpHZzh3?oc=5",
-   "datum": "2026-12-09T21:09:02+00:00",
-   "thema": "Datasentre"
-  },
-  {
-   "titel": "Hawleys lovforslag søker ett års pause for store KI-datasenterprosjekter",
-   "quelle": "Securities.io",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamJDTkg4VmtQNEpmNFNnanhOaGg0MEkwTy1zVzNHRDF6NVc1bVVzbHR3T0VxdEZQTnJKR0RjSVJFWGhsdG9LWHlrdUFyTGJ4UjF4dmNsSFRLRGtCM0NhWkNEYXdCNTE5My1IWlA3QmVqSVZjWVZhWnFWd0NscnVpTks2Ri1ycHJyOXN4dGFMTnJna3JhMWxOOUs1Vy0?oc=5",
-   "datum": "2026-12-09T21:06:04+00:00",
-   "thema": "Datasentre"
   }
  ]
 }
