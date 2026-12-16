@@ -21,7 +21,7 @@ HINT = {"All": "filter button: show everything", "Works": "heading above a list 
         "Shops": "map category: stores", "Ad": "small label: advertisement", "Insights": "menu item: opinions, research, people, videos", "Trade": "news topic: trade policy, export, tariffs", "Devices": "menu item: robots you can buy",
         "Confident": "heading: optimistic opinions", "World": "map region", "Gulf": "map region: Gulf states", "planned": "status of a project (neutral form)", "driverless": "status: vehicle runs without any driver",
         "place": "noun: location on the map", "places": "noun plural: locations on the map", "story": "noun: news item", "stories": "noun plural: news items", "Tariffs": "menu item: customs duties",
-        "Robot mower": "robotic lawn mower", "Companies": "menu item: list of companies", "Future": "menu item"}
+        "Read the news": "button that jumps to the news section", "Robot mower": "robotic lawn mower", "Companies": "menu item: list of companies", "Future": "menu item"}
 BUCH = re.compile(r"[^\W\d_]{2}")
 DOM = re.compile(r"[\w.-]+\.(?:eu|de|at|com|io|net|org|ai)(?:/\S*)?")
 
