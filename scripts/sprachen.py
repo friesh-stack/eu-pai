@@ -21,7 +21,7 @@ HINT = {"All": "filter button: show everything", "Works": "heading above a list 
         "Shops": "map category: stores", "Ad": "small label: advertisement", "Insights": "menu item: opinions, research, people, videos", "Trade": "news topic: trade policy, export, tariffs", "Devices": "menu item: robots you can buy",
         "Confident": "heading: optimistic opinions", "World": "map region", "Gulf": "map region: Gulf states", "planned": "status of a project (neutral form)", "driverless": "status: vehicle runs without any driver",
         "place": "noun: location on the map", "places": "noun plural: locations on the map", "story": "noun: news item", "stories": "noun plural: news items", "Tariffs": "menu item: customs duties",
-        "Read the news": "button that jumps to the news section", "Robot mower": "robotic lawn mower", "Companies": "menu item: list of companies", "Future": "menu item"}
+        "Read the news": "button that jumps to the news section", "Robot mower": "robotic lawn mower", "Companions": "category: robot pets and social robots", "Two-armed": "category: robots with two arms on wheels", "Companies": "menu item: list of companies", "Future": "menu item"}
 BUCH = re.compile(r"[^\W\d_]{2}")
 DOM = re.compile(r"[\w.-]+\.(?:eu|de|at|com|io|net|org|ai)(?:/\S*)?")
 
@@ -112,10 +112,10 @@ def bau(k, T):
 # ---------- Skript in index.html ----------
 Q = ["All", "All countries", "Data centres", "Deployments", "Shops", "Driving", "World", "Today", "This week", "driverless", "planned", "in operation", "Computer-generated", "Go to maker", "More on Wikipedia", "Read the paper",
      "No entry here yet.", "The map could not be loaded. The list below still works.", "No story matches. Change the filter or clear the search.", "Robot vacuum", "Robot mower", "Robotaxi", "Copied", "Please select it by hand",
-     " place", " places", " story", " stories", "Read the original at ", "Read in brief", "Written with the help of AI from the linked source.", "Summary written by AI from the linked article, not checked by us.", "Europe", "Germany", "Austria", "Denmark", "Italy", "Norway", "United Kingdom", "Sweden"]
+     " place", " places", " story", " stories", "Read the original at ", "Read in brief", "Photos at the maker", "Written with the help of AI from the linked source.", "Summary written by AI from the linked article, not checked by us.", "Europe", "Germany", "Austria", "Denmark", "Italy", "Norway", "United Kingdom", "Sweden"]
 STAND = "Collected fresh every morning, last on ${X}. Headlines are unchecked, links lead to the original."
 AUTO = "Collected automatically from news media, unchecked. Last update: ${X}."
-V = [(">Works<", "Works"), (">Does not work<", "Does not work"), ("Sources: ${", "Sources:"), ("Source: ${ext", "Source:"), (">Read the report<", "Read the report"), (">Read more<", "Read more"),
+V = [(">Works<", "Works"), (">Does not work<", "Does not work"), ("Sources: ${", "Sources:"), ("Source: ${ext", "Source:"), (">Read the report<", "Read the report"), (">Read more<", "Read more"), ("<p>No device matches this selection.</p>", "No device matches this selection."),
      ("including ${eur(z)} duty and ${eur(s)} import VAT (${m}%)",) * 2, ("<small>Ad</small>", "Ad"), ("<p>No company found.</p>", "No company found."), (">All countries<", "All countries"),
      ("\\nIn use: ${", "In use:"), ("· buy again: ${", "buy again:"), ("\\n\\nWorks: ${", "Works:"), ("\\n\\nDoes not work: ${", "Does not work:"), ("Purchase not verified", "Purchase not verified"),
      (">Send again<", "Send again"), (">Copy text<", "Copy text"), (">Delete<", "Delete")]
@@ -161,7 +161,7 @@ def dat(D, T, kurz):
         return x if not m or not kurz else f"{m[1]}{'.' if kurz in ('da', 'no') else ''} {MON[kurz].split()[EM.index(m[2])]}"
     return dict(
         KARTE=[{k: t(v) if k in ("e", "r", "n", "o", "t", "st", "l") else v for k, v in x.items()} for x in D["KARTE"]],
-        GERAETE=[{k: ([t(y) for y in v] if k in "pm" else t(v)) if k in ("a", "t", "pr", "p", "m", "v", "bl") else v for k, v in x.items()} for x in D["GERAETE"]],
+        GERAETE=[{k: ([t(y) for y in v] if k in "pm" else t(v)) if k in ("a", "r", "t", "pr", "p", "m", "v", "bl") else v for k, v in x.items()} for x in D["GERAETE"]],
         NEWS=[[tg(n[0]), t(n[1]), t(n[2]), t(n[3]), n[4], n[5], n[6] if len(n) > 6 else "", t(n[7]) if len(n) > 7 else ""] for n in D["NEWS"]],
         LAENDER=[[t(l[0]), t(l[1]), [t(p) for p in l[2]], l[3]] + l[4:] for l in D["LAENDER"]],
         FIRMEN=[[f[0], t(f[1]), t(f[2])] + f[3:] for f in D["FIRMEN"]],
