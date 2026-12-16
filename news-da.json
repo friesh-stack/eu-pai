@@ -1,19 +1,13 @@
 {
- "aktualisiert": "2026-12-16T14:51:15.193830+00:00",
+ "aktualisiert": "2026-12-16T16:34:50.543056+00:00",
  "meldungen": [
   {
-   "titel": "Hvorfor stiger Broadcom-aksjen før børsåpning onsdag?",
-   "quelle": "Invezz",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZndjc0hYbzRBb09pZ2M5MXU1UUJqQzVWWkpQaU11UGZ3Q1pZREFRX0dTSG5lWWhkUzQ2UzNrZjNSWm1Kc2ZsMk5USm5HYW14Q3hnSlRJclhpbDZ0NlRJcEZnWmZTTGR2X2pzU29CbmJUQnVIQ1lqMm5pdmEwOUY2bTZIR0hLbWd1ZFg5dE5LU00xU29PRDBnaDJn?oc=5",
-   "datum": "2026-12-16T12:31:41+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Svak oppgang i tidlig handel på Wall Street",
-   "quelle": "Dagens Næringsliv",
-   "link": "https://www.dn.no/utenriks/wall-street/usa/bors/svak-oppgang-i-tidlig-handel-pa-wall-street/2-1-2090056",
-   "datum": "2026-12-16T06:32:00+00:00",
-   "thema": "Handel"
+   "titel": "Kinesiske humanoide robotter hjælper med trafikken i Hangzhou i regnvejr",
+   "quelle": "Interesting Engineering",
+   "link": "https://interestingengineering.com/ai-robotics/chinese-humanoid-robot-braves-cold-heavy-rain",
+   "datum": "2026-12-16T07:06:00+00:00",
+   "thema": "Robotter",
+   "text": "DEEP Robotics har testet sine humanoide robotter DR02 i Hangzhou, hvor de har hjulpet med trafikken i regnvejr og ved travle helligdage i Xihu-distriktet. Robotterne vejledte fodgængere og turister og gav så vidt muligt råd frem for bøder. De registrerede også overtrædelser, blandt andet cyklister uden hjelm. Prøven fortsætter, og data om trafikflowet er ikke offentliggjort."
   },
   {
    "titel": "Så stor er Microsofts danske datacenter-forretning: Omsætter for næsten en milliard kroner",
@@ -32,14 +26,6 @@
    "text": "Plejecenter Kløverhaven i Vejle Kommune stopper med en sensor, som fortæller personalet, hvornår en beboers ble skal skiftes. Erfaringsopsamlingen viser færre lækager hos udvalgte borgere, men sensoren blev ikke taget i brug i alle vagtlag. Rådet bevilgede 109.000 kroner, hvoraf 72.000 kroner er brugt. Evalueringen af medicinrobotten Smila ventes klar i marts 2027, og transportrobotten Buddy evalueres senere end planlagt."
   },
   {
-   "titel": "Coherent’s Revenue Relies on Data Center Spending. Its Biggest Strength or Its Biggest Risk?",
-   "quelle": "24/7 Wall St.",
-   "link": "https://247wallst.com/investing/2026/12/16/coherents-revenue-relies-on-data-center-spending-its-biggest-strength-or-its-biggest-risk/",
-   "datum": "2026-12-16T05:52:00+00:00",
-   "thema": "Datacentre",
-   "text": "Coherent fik 82 procent af sin omsætning fra segmentet Datacenter & Communications i første kvartal i regnskabsåret 2027. Segmentets omsætning lå på 1,9517 milliarder dollar, en stigning på 79 procent. Ifølge CEO Jim Anderson rækker kundeordrerne ind i 2028. Kapitaludgifterne var 775,5 millioner dollar, mens driftscashflowet var minus 92,7 millioner dollar. Artiklen nævner en teknologisk risiko."
-  },
-  {
    "titel": "Sådan vil ny AI-virksomhed i Odense gøre droner og robotter sikre",
    "quelle": "TV 2/Fyn",
    "link": "https://www.tv2fyn.dk/odense/sadan-vil-ny-ai-virksomhed-i-odense-gore-droner-og-robotter-sikre-7a4e8",
@@ -48,20 +34,28 @@
    "text": "Den nystartede Uniform Robotics er en del af Teknologisk Institut i Odense. Ifølge pressemeddelelsen vil virksomheden gøre kunstig intelligens i robotter og droner sikker gennem software og ingeniørekspertise. Medstifter Lucas Würzberg kalder validering af fysisk AI en af de største flaskehalse. Virksomheden mener, at nye sikkerhedsmekanismer kan få AI-systemer til at opføre sig lige så sikkert som klassiske maskiner."
   },
   {
-   "titel": "WULF delivers 168MW AI datacenter at Lake Mariner, boosts revenue to $500M",
+   "titel": "TeraWulf tager 168 MW AI-datacenter i brug i Lake Mariner",
    "quelle": "Crypto Briefing",
    "link": "https://cryptobriefing.com/wulf-delivers-168mw-ai-datacenter-at-lake-mariner-boosts-revenue-to-500m/",
    "datum": "2026-12-16T05:04:00+00:00",
    "thema": "Datacentre",
-   "text": "TeraWulf har ifølge artiklen taget 168 MW AI-datacenterkapacitet i brug på sit Lake Mariner-sted i New York. Den årlige lejeindtægt er ifølge meldingerne øget til cirka 500 millioner dollar. Hele campus forventes at kunne give omkring 700 millioner dollar i årlig lejeindtægt, når det er udbygget. Lejeaftaler omfatter blandt andet Fluidstack og Anthropic."
+   "text": "TeraWulf har ifølge artiklen taget 168 MW AI-datacenterkapacitet i brug på sit Lake Mariner-sted i New York. Den årlige leieindtægt er ifølge virksomheden steget til cirka 500 millioner dollar. Hele campus ventes at kunne give cirka 700 millioner dollar årligt. Lejeaftaler med Fluidstack og Anthropic nævnes. Prædiktionsmarkeder peger på højere GPU-lejepriser i januar 2027."
   },
   {
-   "titel": "China's Humanoid Robots Crawl Into Caves in Daring Rescue Test That Could Change Mining Safety Forever",
-   "quelle": "International Business Times UK",
-   "link": "https://www.ibtimes.co.uk/china-walker-s3-humanoid-robots-cave-rescue-1839133",
-   "datum": "2026-12-16T04:25:00+00:00",
-   "thema": "Robotter",
-   "text": "Kinesiske humanoide robotter har i en simuleret redningsøvelse kravlet gennem snævre huleganger, lokaliseret fangede personer og hjulpet redningsfolk med at bære sårede på båre. Fem Walker S3-robotter fra UBTECH deltog i øvelsen, der er vist i en video udgivet 13. december 2026. UBTECH beskriver øvelsen som en kapacitetstest og ikke som en operativ udrulning."
+   "titel": "Nye gaskraftværker til amerikanske datacentre kan udlede lige så meget som Tyskland",
+   "quelle": "The Guardian",
+   "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+   "datum": "2026-12-16T04:50:00+00:00",
+   "thema": "Datacentre",
+   "text": "En analyse fra Environmental Integrity Project (EIP) har talt mindst 130 gasfyrede kraftværker, som planlægges i USA for at dække AI-datacentres stigende energibehov. Kraftværkerne kan udlede 864 millioner tons drivhusgasser om året, hvilket EIP vurderer er mere end Canada eller Tyskland udledte i 2024. Greenpixie-direktør John Ridd siger, at væksten bør ske i et overvejet tempo."
+  },
+  {
+   "titel": "Trump afviser globale AI-regler på G20-topmøde i Miami",
+   "quelle": "lamilano.it",
+   "link": "https://lamilano.it/traduzioni/da/615902/pa-g20-topmodet-i-miami-afviser-trump-globale-regler-om-kunstig-intelligens-og-abner-for-samarbejde-med-kina/",
+   "datum": "2026-12-16T04:38:00+00:00",
+   "thema": "Handel",
+   "text": "Ved G20-mødet i Miami afviser Trump globale regler for kunstig intelligens. Ifølge ham afviser USA et globalistisk regime, der kan begrænse superintelligens, og foretrækker virksomheders selvregulering. Han vil tale specifikt med Xi Jinping, fordi USA er førende i sektoren. Den britiske premierminister Andy Burnham understregede behovet for menneskelig kontrol over avancerede systemer. Australiens premierminister Anthony Albanese talte om sikkerhedsforanstaltninger."
   },
   {
    "titel": "Flere forældre deler Aula-data med AI: - Dybt bekymrende",
@@ -77,262 +71,39 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Aula-Assistent er et kommercielt produkt til 39 kroner om måneden, der kobler AI-tjenester til Aula. Den har været til salg i tre måneder med 80 aktive brugere. Ifølge virksomheden frasorterer et filter følsomme oplysninger, men dens tekniske dokumentation erkender, at databeskyttelsen ikke er 100 procent sikker. Thomas Ploug, professor, mener at filteret ville være bedre, hvis det med sikkerhed virkede."
+   "text": "Flere forældre kobler Aula sammen med AI-modeller for at få overblik over ugeplaner og beskeder. En kommerciel tjeneste kaldet Aula-Assistent koster 39 kroner om måneden og har ifølge selskabet 80 aktive brugere. Selskabet hævder, at et filter frasorterer følsomme oplysninger som diagnoser og billeder. Dets tekniske dokumentation siger, at databeskyttelsen ikke er 100 procent sikker."
   },
   {
-   "titel": "Virksomhed reklamerer med varer fra dødsbo - men historien er falsk",
-   "quelle": "TjekDet",
-   "link": "https://www.msn.com/da-dk/nyheder/other/virksomhed-reklamerer-med-varer-fra-d%C3%B8dsbo-men-historien-er-falsk/ar-AA2jG3h7",
-   "datum": "2026-12-16T03:25:55+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "‘More Fake News’: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn",
-   "quelle": "Yahoo Finance",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/more-fake-news-elon-musk-111756616.html",
-   "datum": "2026-12-16T03:17:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Elon Musk afviste medierapporteringen om et uheld med en Cybercab i Miami som misvisende. Politiet oplyser, at en pickupfører foretog et forkert venstresving og ramte robottaxaen. Ingen kom til skade. Tesla tilbyder ture med Cybercab i begrænsede områder af Miami, Austin og Dallas. Musk har oplyst, at Tesla forventer at sælge et begrænset antal biler til privatkunder denne måned."
-  },
-  {
-   "titel": "Tesla Time News Hosts Cheer EU FSD Vote and Robotaxi-Only Chargers",
-   "quelle": "evxl",
-   "link": "https://evxl.co/2026/12/16/tesla-time-news-714-eu-fsd-vote-robotaxi-only-superchargers/",
-   "datum": "2026-12-16T03:08:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Ifølge værterne i Tesla Time News 714 har EU-medlemslandene stemt for at godkende Tesla Assisted Driving, det europæiske navn for FSD (Supervised). De påstår, at mindst 15 lande og 65 procent af befolkningen var med, men listen over lande er ikke offentliggjort. Tesla Europe siger, at udrulningen begynder, når Kommissionen offentliggør sin godkendelse."
-  },
-  {
-   "titel": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-   "quelle": "The Guardian",
-   "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "datum": "2026-12-16T03:04:00+00:00",
-   "thema": "Datacentre",
-   "text": "A new analysis by the Environmental Integrity Project counts at least 130 new gas-fired power plants planned to supply US AI datacenters. At full capacity these plants could release 864 million tons of greenhouse gases a year, which the group says is more than Canada or Germany emitted in 2024. The count rose from 74 plants in April."
-  },
-  {
-   "titel": "Everyone Wants to Copy Spotify Wrapped. Uber’s Version Shows Why It’s So Hard to Duplicate",
-   "quelle": "Inc.com",
-   "link": "https://www.inc.com/connor-jewiss/everyone-wants-to-copy-spotify-wrapped-ubers-version-shows-why-its-so-hard-to-duplicate/91451787",
-   "datum": "2026-12-16T03:00:00+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Zeekr 7X (2027): Flere hestekræfter og hurtigere opladning – men også dyrere",
-   "quelle": "meremobil",
-   "link": "https://meremobil.dk/2026/12/zeekr-7x-2027-flere-hestekrf-hurtigere-lade/",
-   "datum": "2026-12-16T02:46:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Den nye 2027-udgave af Zeekr 7X skal ifølge producenten have 34 hestekræfter og 80 Nm mere samt hurtigere opladning. Core RWD skal kunne lades fra 10 til 80 procent på 10,5 minutter. Prisen stiger dog, og Core RWD koster 399.900 kr. Modellen får syv kameraer og tre Bosch-radarer, der blandt andet muliggør automatisk parkering, som kræver en understøttet smartphone."
-  },
-  {
-   "titel": "马斯克看好无人驾驶出租车 称未来私家车或成可选项",
-   "quelle": "ITBear科技资讯",
-   "link": "https://www.msn.cn/zh-cn/autos/%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6/%E9%A9%AC%E6%96%AF%E5%85%8B%E7%9C%8B%E5%A5%BD%E6%97%A0%E4%BA%BA%E9%A9%BE%E9%A9%B6%E5%87%BA%E7%A7%9F%E8%BD%A6-%E7%A7%B0%E6%9C%AA%E6%9D%A5%E7%A7%81%E5%AE%B6%E8%BD%A6%E6%88%96%E6%88%90%E5%8F%AF%E9%80%89%E9%A1%B9/ar-AA2jFAR8",
-   "datum": "2026-12-16T02:36:26+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Nvidia chips sought for China's military AI research despite US export restrictions: Report",
-   "quelle": "The Times of India",
-   "link": "https://timesofindia.indiatimes.com/world/us/nvidia-chips-sought-for-chinas-military-ai-research-despite-us-export-restrictions-report/articleshow/136785704.cms",
-   "datum": "2026-12-16T02:25:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "马斯克的机器人要开始给汽车打工了! 明年或当洗车工：专门伺候Cybercab",
-   "quelle": "快科技",
-   "link": "https://www.msn.cn/zh-cn/autos/%E9%80%9A%E7%94%A8/%E9%A9%AC%E6%96%AF%E5%85%8B%E9%80%A0%E4%BA%86%E8%BF%99%E4%B9%88%E4%B9%85%E7%9A%84%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA-%E7%BB%93%E6%9E%9C%E5%8E%BB%E6%B4%97%E8%BD%A6-%E4%B8%93%E9%97%A8%E4%BC%BA%E5%80%99cybercab/ar-AA2jGjsv",
-   "datum": "2026-12-16T02:14:24+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Anthropic Lists A Job Opening For Chip Design Verification Engineer, Hinting At Its Own AI Chip Efforts",
+   "titel": "Anthropic søger verifikationsingeniør til chipdesign og antyder egen AI-chip",
    "quelle": "OfficeChai",
    "link": "https://officechai.com/ai/anthropic-lists-a-job-opening-for-chip-design-verification-engineer-hinting-at-its-own-ai-chip-efforts/",
    "datum": "2026-12-16T01:58:00+00:00",
    "thema": "Datacentre",
-   "text": "Anthropic has posted a job listing for a Chip Design Verification Engineer, paying $405,000 to $485,000 a year. The listing describes a custom silicon team that works with silicon partners. The company has not named the chip, given a timeline or confirmed a manufacturing partner. Reports link Anthropic to Samsung, but no deal is confirmed."
+   "text": "Anthropic har offentliggjort en jobannonce for en Chip Design Verification Engineer i San Francisco med en løn på 405.000 til 485.000 dollars om året. Ifølge annoncen arbejder virksomhedens eget chipteam sammen med eksterne silicium-partnere. Annoncen nævner licenseret IP og verifikation før RTL-kode findes. Ifølge The Information har Anthropic drøftet et samarbejde med Samsung Electronics, men ingen aftale er bekræftet."
   },
   {
-   "titel": "【美股盘前】三大期指齐涨；OpenAI负责人称Skydive“相当消耗计算资源”，算力股普涨； 特斯拉涨超2%，Optimus被曝明年上岗清洁Cybercab ...",
-   "quelle": "每日经济新闻",
-   "link": "https://www.msn.cn/zh-cn/news/other/%E7%BE%8E%E8%82%A1%E7%9B%98%E5%89%8D-%E4%B8%89%E5%A4%A7%E6%9C%9F%E6%8C%87%E9%BD%90%E6%B6%A8-openai%E8%B4%9F%E8%B4%A3%E4%BA%BA%E7%A7%B0skydive-%E7%9B%B8%E5%BD%93%E6%B6%88%E8%80%97%E8%AE%A1%E7%AE%97%E8%B5%84%E6%BA%90-%E7%AE%97%E5%8A%9B%E8%82%A1%E6%99%AE%E6%B6%A8-%E7%89%B9%E6%96%AF%E6%8B%89%E6%B6%A8%E8%B6%852-optimus%E8%A2%AB%E6%9B%9D%E6%98%8E%E5%B9%B4%E4%B8%8A%E5%B2%97%E6%B8%85%E6%B4%81cybercab-grail%E6%B6%A8%E8%B6%8511-%E6%97%97%E4%B8%8B%E5%A4%9A%E7%99%8C%E7%A7%8D%E8%A1%80%E6%B6%B2%E7%AD%9B%E6%9F%A5%E4%BA%A7%E5%93%81%E8%8E%B7%E7%BE%8Efda%E6%89%B9%E5%87%86/ar-AA2jFWvP",
-   "datum": "2026-12-16T01:51:04+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "A Tokyo, un chauffeur de taxi a trouvé un moyen de lutter contre l'IA: le contact humain",
-   "quelle": "BFMTV",
-   "link": "https://www.bfmtv.com/tech/intelligence-artificielle/a-tokyo-un-chauffeur-de-taxi-a-trouve-un-moyen-de-lutter-contre-l-ia-le-contact-humain_AD-202612160324.html",
-   "datum": "2026-12-16T01:08:00+00:00",
-   "thema": "Selvkørende",
-   "text": "En taxichauffør i Tokyo mener, at der altid vil være plads til taxaer med menneskelig kontakt, da kun mennesker kan tilpasse sig passagerernes behov. Waymo og Wayve konkurrerer om at indføre robottaxaer i byen. Ifølge Nihon Kotsu og Waymo er målet en førerløs tjeneste i 2027 med 100 biler. Selskabet siger også, at det bruger AI til administrative opgaver."
-  },
-  {
-   "titel": "Epstein, krig, utroskap og databrikker: Dette var nyhetsåret 2026",
-   "quelle": "Altaposten",
-   "link": "https://www.altaposten.no/norgeogverden/n/ezPMxK/epstein-krig-utroskap-og-databrikker-dette-var-nyhetsaaret-2026",
-   "datum": "2026-12-16T00:00:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Momenta 瞄准「L4高溢价切口」：Robotaxi将第一次以“豪华礼宾”形态进入真实付费场景",
-   "quelle": "腾讯网",
-   "link": "https://news.qq.com/rain/a/20261216A0FK5G00",
-   "datum": "2026-12-15T23:11:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Momenta, Mercedes-Benz og LUMO har ifølge artiklen gennemført en første demonstration med passagerer i Abu Dhabi med en luksus-robotaxi baseret på en ny S-klasse. Parterne planlægger at starte kommerciel drift i første halvdel af 2027 på Yas Island. Momenta oplyser, at over 1,5 million serieproducerede biler bruger dets teknologi, og at de har kørt over 22 milliarder kilometer."
-  },
-  {
-   "titel": "美股盘前要闻一览：Anthropic联合创始人预计明年AI发展或开“10倍速”；Optimus机器人应用场景再拓展；美银2027年半导体五大精选出炉",
-   "quelle": "财联社",
-   "link": "https://www.cls.cn/detail/2564088",
-   "datum": "2026-12-15T22:50:00+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Elbilen som lille kraftværk: Renault-ejere i Frankrig kan nu sende strøm tilbage og spare på elregningen",
-   "quelle": "Trend",
-   "link": "https://www.msn.com/da-dk/biler/elektriske-biler/elbilen-som-lille-kraftv%C3%A6rk-renault-ejere-i-frankrig-kan-nu-sende-str%C3%B8m-tilbage-og-spare-p%C3%A5-elregningen/ar-AA2jEyL4",
-   "datum": "2026-12-15T22:32:54+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Rødkledd mann tar seg til rette i husene: – Var så redd han",
-   "quelle": "Innherred",
-   "link": "https://www.innherred.no/nyheter/n/lMzzOe/roedkledd-mann-tar-seg-til-rette-i-husene-var-saa-redd-han",
-   "datum": "2026-12-15T21:00:00+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
-   "titel": "优惠券被曝由司机承担，曹操出行的“大脑”是科技降本还是成本转嫁？",
-   "quelle": "观察者网",
-   "link": "https://www.guancha.cn/CaiJing/2026_12_16_912655.shtml",
-   "datum": "2026-12-15T20:29:00+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "马斯克点头了？Optimus人形机器人下一份工作：给Cybercab当清洁工",
-   "quelle": "腾讯网",
-   "link": "https://news.qq.com/rain/a/20261216A0CY6200",
-   "datum": "2026-12-15T20:00:00+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Medie: Nvidia-topchef havde affærer med flere udenlandske kvinder",
-   "quelle": "Politiken",
-   "link": "https://politiken.dk/internationalt/art11100498/Medie-Nvidia-topchef-havde-aff%C3%A6rer-med-flere-udenlandske-kvinder",
-   "datum": "2026-12-15T18:33:00+00:00",
-   "thema": "Handel",
-   "text": "Ifølge The New York Times fortalte Nvidias topchef, Jensen Huang, i en lukket høring i Repræsentanternes Hus, at han havde haft forhold til flere udenlandske kvinder end tidligere oplyst. Nvidia er under pres fra amerikanske lovgivere, efter at myndigheder i USA og Singapore efterforsker Megaspeed for muligvis at have smuglet Nvidia-chips til Kina."
-  },
-  {
-   "titel": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips",
-   "quelle": "The Wall Street Journal",
-   "link": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d",
-   "datum": "2026-12-15T18:00:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+   "titel": "AWS aftaler at etablere 100 MW datacenterkapacitet i Singapore",
    "quelle": "DatacenterDynamics",
    "link": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
    "datum": "2026-12-15T16:00:00+00:00",
    "thema": "Datacentre",
-   "text": "Amazon Web Services (AWS) og Singapores udviklingsmyndighed EDB har indgået en ikke-bindende aftale om at etablere 100 MW datacenterkapacitet i Singapore. AWS vil bruge kapaciteten til at udvide sin cloud- og AI-kapacitet og betjene virksomheder og offentlige myndigheder i regionen. Ifølge AWS havde dets datacentre i Singapore i 2025 en PUE på 1,3, og de køles alle med genbrugsvand."
+   "text": "Amazon Web Services (AWS) og den singaporeanske myndighed Economic Development Board har underskrevet en ikke-bindende aftale om at etablere 100 MW datacenterkapacitet i Singapore. Kapaciteten skal bruges til at udvide AWS' cloud- og AI-tjenester i regionen. AWS oplyser, at dets datacentre i Singapore i 2025 havde en PUE på 1.3, og at alle køles med genbrugsvand."
   },
   {
-   "titel": "Your Data Center Is Out of Power. Is It Really Out of Capacity?",
-   "quelle": "Data Center Frontier",
-   "link": "https://www.datacenterfrontier.com/sponsored/article/55423783/your-data-center-is-out-of-power-is-it-really-out-of-capacity",
-   "datum": "2026-12-15T16:00:00+00:00",
-   "thema": "Datacentre",
-   "text": "Niklas Panten, CEO i etalyics, mener, at næste skridt for datacentre kan ligge i den infrastruktur, de allerede driver. Han skriver, at et anlæg tæt på sin effektgrænse ikke nødvendigvis er fuldt udnyttet. Ved en grænse på 10 MW giver PUE 1,35 teoretisk 7,41 MW til IT, mod 6,67 MW ved PUE 1,50."
-  },
-  {
-   "titel": "Medier: Nvidia-topchef havde affærer med flere udenlandske kvinder",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/penge/medier-nvidia-topchef-havde-affaerer-med-flere-udenlandske-kvinder/11386101",
-   "datum": "2026-12-15T16:00:00+00:00",
-   "thema": "Handel",
-   "text": "Ifølge medier indrømmede Nvidias topchef Jensen Huang under en lukket høring i Repræsentanternes Hus at have haft seksuelle forhold til flere udenlandske statsborgere end tidligere erkendt. Han navngav ikke kvinderne. Samtidig efterforsker myndigheder i USA og Singapore selskabet Megaspeed for muligvis at have smuglet Nvidias avancerede chips til Kina. Huang fratrådte i november, men blev genindsat 11 dage senere."
-  },
-  {
-   "titel": "GPU power management start-up Neuralwatt raises $7m in seed funding",
-   "quelle": "DatacenterDynamics",
-   "link": "https://www.datacenterdynamics.com/en/news/gpu-power-management-start-up-neuralwatt-raises-7m-in-seed-funding/",
-   "datum": "2026-12-15T16:00:00+00:00",
-   "thema": "Datacentre",
-   "text": "Neuralwatt har rejst 7 millioner dollar i seed-finansiering til at frigøre ubrugt strøm i eksisterende datacentre, og Blue Bear Capital ledede runden. Ifølge virksomheden kan platformen Neuralwatt Optimize måle energiforbrug pr. arbejdsopgave og styre GPU-strøm hvert 100. millisekund. I en pilot reducerede systemet serverparkens strømforbrug med 23,3 procent, ifølge virksomheden. Adm. direktør Chad Gibson mener, at strøm er en begrænsning."
-  },
-  {
-   "titel": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
-   "quelle": "Berlingske",
-   "link": "https://www.berlingske.dk/internationalt/nvidia-har-mistet-halvdelen-af-vaerdien-efter-topchefs-sidespring",
-   "datum": "2026-12-15T15:51:00+00:00",
-   "thema": "Handel",
-   "text": "Den amerikanske chipvirksomhed Nvidia har siden begyndelsen af oktober mistet halvdelen af sin børsværdi, svarende til næsten 2900 milliarder dollar. Tirsdag faldt aktien med 3,6 procent. Faldet begyndte, efter The New York Times skrev om en affære mellem topchef Jensen Huang og Alice Huang, tidligere chef i Megaspeed. Amerikanske myndigheder har beskyldt hende for at være kinesisk spion."
-  },
-  {
-   "titel": "Alice Huang and Megaspeed Were a Central Pipeline of Nvidia Chips for China Despite Denials: Report",
+   "titel": "Rapport: Alice Huang og Megaspeed stod bag leverancer af Nvidia-chips til Kina",
    "quelle": "Yahoo Finance",
    "link": "https://finance.yahoo.com/technology/ai/articles/alice-huang-megaspeed-were-central-234802263.html",
    "datum": "2026-12-15T15:48:00+00:00",
    "thema": "Datacentre",
-   "text": "En ny rapport fra Strider påstår, at Alice Huang og Megaspeed var en central vej, Kina brugte til at få fat i Nvidia-chips trods amerikanske eksportrestriktioner. Ifølge rapporten flyttede netværket milliarder i kinesiske statsmidler og byggede datacentre i Sydøstasien. Amerikanske myndigheder påstår, at Alice Huang muligvis er en kinesisk efterretningsagent, og Megaspeed er nu sat på handelsministeriets sortliste."
+   "text": "Alice Huang, tidligere administrerende direktør i Megaspeed, og tilknyttede selskaber hjalp ifølge en rapport fra Strider kinesiske militære og statslige myndigheder med at få Nvidia-AI-chips trods amerikanske eksportkontroller. Rapporten siger, at netværket flyttede milliarder i kinesisk statsfinansiering og byggede datacentre i Sydøstasien. Amerikanske myndigheder hævder, at Huang sandsynligvis er en kinesisk efterretningsagent."
   },
   {
-   "titel": "Reuters: Nvidia stanser uventet leveranser av noen AI-brikker til Kina.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkRVUFBhT3lQam41cnA5RVFKczh3bUFlZXBsaWg1eWpFeW5GUjQ2YnlYb2haTEpLZ2JuQ0Q3Y0NXYk9PZXRCLTI2cXJ1TmJGN2loSVJfVVN2WVRoX1RnMGRMeFR1UkpMS3Z5T1F5bjA1X0tkcmZ3dnBOSm1IQVNkNldmazR3M2F2VmcwRklJYmZxVEVuanhmd2pR?oc=5",
-   "datum": "2026-12-15T11:58:09+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Nvidia-aksjen: Kan kjøperne ta tilbake 125 dollar etter pausen i Kina-leveransene?",
-   "quelle": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHNIeF81a2hvSHFodk8wYTdZSU1tQ2gtSmxSZFBLMXBlczc1VUpYTFI0emd4R0RxZVc1UFdqRjdxSzA4dndHNTRqZzQtbzNBSE1EbGpPUXpQQ2I1X0JEbm5Ma1lHbVB5eWVGSDQ5Z3ZyMldUeTVBS0ZNeG5qLVB0WkttYm5laWRr?oc=5",
-   "datum": "2026-12-15T11:37:19+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Sejr for Tesla: EU godkender Teslas delvist selvkørende biler",
+   "titel": "EU godkender Teslas delvist selvkørende system Tesla Assisted Driving",
    "quelle": "hvilkenbil",
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at give Tesla Assisted Driving en typegodkendelse, der gælder i hele EU. EU-Kommissionen forventes at udstede den formelle godkendelse i januar. Tesla siger, at softwaren er klar. I Danmark koster TAD 750 kr. om måneden eller 9.000 kr. om året. Tesla hævder, at TAD er over tre gange sikrere end manuel kørsel."
-  },
-  {
-   "titel": "IShowSpeed Takes on China's Humanoid Robots in High Jump, Sprint, and Push-Up Challenges",
-   "quelle": "EarlyGame",
-   "link": "https://earlygame.com/news/influencers/a-robot-beat-ishowspeed-at-the-high-jump-and-he-asked-it-to-go-again",
-   "datum": "2026-12-15T08:00:00+00:00",
-   "thema": "Robotter",
-   "text": "YouTube-streameren IShowSpeed tabte en højdespringskonkurrence mod den humanoide robot Tiangong Ultra under en livestream i Shenzhen i Kina den 10. december, og han bad derefter om en ny runde. Robotten er bygget af Beijing Humanoid Robot Innovation Center. Ved World Humanoid Robot Games i august nåede den 2,88 meter i stående højdespring. Videoen fra udfordringen har over 11 millioner visninger."
-  },
-  {
-   "titel": "Nvidia stanser leveransene til Kina av fire KI-brikker som oppfyller eksportreglene",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeUV4cTJMdDVoLUZzSVhheU1MeV8tOUFnRmd5UFl3bld1N3R6c3JlN2xWNmlvNGtqdUdVRE96UTByeHZIekVRMUpsWk1XSElxakpsRExLRVMySUQtZG5WTk1ESHRlSWstdWdKdS1TZVY4UHRDSVNrVlZING1MaDRYdVVPNWl3d3ZXTno1d3FRSDRBbXV6?oc=5",
-   "datum": "2026-12-15T07:18:02+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Tankaksjer tynger: Nyttårsraketter til værs på rød børs",
-   "quelle": "Finansavisen",
-   "link": "https://www.finansavisen.no/finans/2026/12/15/8403634/tankaksjer-tynger-nyttarsraketter-til-vaers-pa-rod-bors",
-   "datum": "2026-12-15T07:14:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Oracle Says Abilene Data Center Done: Server Load Is 832 MW, Under One Gigawatt",
-   "quelle": "Tech Times",
-   "link": "https://www.techtimes.com/articles/332592/20261215/oracle-says-abilene-data-center-done-server-load-832-mw-under-one-gigawatt.htm",
-   "datum": "2026-12-15T06:31:00+00:00",
-   "thema": "Datacentre",
-   "text": "Oracle siger, at datacentret i Abilene, Texas, er færdigt. Selskabet angiver serverbelastningen til 832 MW fordelt på 455.000 Nvidia GB200 GPU'er, cirka 69 procent af campussens kapacitet på 1,2 GW. Oplysningerne stammer fra selskabet selv. Den uafhængige analyse fra Epoch AI anslår 824 MW i IT-strøm, hvilket ligger tæt på Oracle's tal. Campussen er et AI-campus for OpenAI's Stargate-program."
+   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving, et delvist selvkørende system, som danske Tesla-ejere har brugt siden juni. Godkendelsen gælder i hele EU, og den formelle afgørelse ventes i januar. Ifølge Tesla er softwaren klar. Føreren har stadig ansvaret. Abonnementet koster 750 kr. om måneden. Tesla hævder, at systemet er over tre gange sikrere end manuel kørsel."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
@@ -357,35 +128,6 @@
    "thema": "Robotter"
   },
   {
-   "titel": "Endnu et nyt bilmærke giver op og trækker stikket",
-   "quelle": "Hvilkenbil",
-   "link": "https://www.msn.com/da-dk/biler/generelt/endnu-et-nyt-bilm%C3%A6rke-giver-op-og-tr%C3%A6kker-stikket/ar-AA2jAZRt",
-   "datum": "2026-12-15T04:23:31+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Your way to AI: Dell AI Factory with NVIDIA",
-   "quelle": "TechRepublic",
-   "link": "https://www.techrepublic.com/a/sponsored/desktop-to-datacenter-dell-ai-factory-with-nvidia/",
-   "datum": "2026-12-15T03:26:00+00:00",
-   "thema": "Datacentre"
-  },
-  {
-   "titel": "Sønderlemmende kritik af plejesteder: Vagter brugte magt - og ansat holdt beboer inde",
-   "quelle": "Århus Stiftstidende",
-   "link": "https://stiften.dk/samfund/barsk-kritik-af-plejesteder-vagter-brugte-magt-og-ansat-holdt-beboer-inde",
-   "datum": "2026-12-15T01:20:00+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
-   "titel": "Leverer skelsættende regnskab: Bedre end ventet",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/penge/leverer-skelsaettende-regnskab-bedre-end-ventet/11384942",
-   "datum": "2026-12-14T16:00:00+00:00",
-   "thema": "Datacentre",
-   "text": "Softwareselskabet Oracle offentliggjorde et regnskab for andet kvartal, der var bedre end ventet. Omsætningen blev 22,09 milliarder dollars mod forventede 21,31 milliarder. Forretningen med cloud-infrastruktur, altså udlejning af datacenterkapacitet, steg fra 4,10 til 10,04 milliarder dollars. Oracle oplyser, at dets AI-datacentercampus i Abilene, Texas, er færdiggjort. Aktien steg efter offentliggørelsen, men ifølge investeringsøkonom Per Hansen fra Nordnet er investorerne stadig forsigtige."
-  },
-  {
    "titel": "Macquarie Technology indgår 15-årig lejeaftale med Anthropic om AI-datacenter",
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/da/macquarie-technology-signs-15-year-anthropic-ai-data-center-lease/",
@@ -402,47 +144,11 @@
    "text": "Reuters rapporterede den 15. december 2026, at Nvidia har meddelt kinesiske kunder, at selskabet stopper leverancerne af fire AI-chips, som overholder USA's eksportregler. Chipsene bruges primært til inferens, og produkterne omfatter L20, RTX Pro 5000 og RTX Pro 6000D. De to kilder oplyste ikke grunden eller varigheden. Nvidia svarede ikke på en anmodning om kommentar."
   },
   {
-   "titel": "Nyt plejecenter til 200 millioner skal bygges andetsteds",
-   "quelle": "TV2 Østjylland",
-   "link": "https://www.tv2ostjylland.dk/randers/nyt-plejecenter-til-200-millioner-skal-bygges-andetsteds-2c592",
-   "datum": "2026-12-14T12:55:00+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
    "titel": "Opsigtsvækkende test er lykkedes i Dubai – flyvende taxa kan debutere allerede næste år",
    "quelle": "Berlingske",
    "link": "https://www.berlingske.dk/internationalt/opsigtsvaekkende-test-er-lykkedes-i-dubai--flyvende-taxa-kan-debutere-allerede-naeste-aar",
    "datum": "2026-12-14T11:10:00+00:00",
    "thema": "Selvkørende"
-  },
-  {
-   "titel": "Elektrisk flytaxa gennemfører testflyvning i Dubai",
-   "quelle": "DR",
-   "link": "https://www.dr.dk/nyheder/udland/elektrisk-flytaxa-gennemfoerer-testflyvning-i-dubai",
-   "datum": "2026-12-14T10:27:00+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Test af flyvende taxa lykkedes: Skal fragte kunder i 2027",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/forbrug/Teknologi/test-af-flyvende-taxa-lykkedes-skal-fragte-kunder-i-2027/11384572",
-   "datum": "2026-12-14T09:44:00+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Fnyser av anklager om støvsugende spioner",
-   "quelle": "TV 2",
-   "link": "https://www.tv2.no/nyheter/fnyser-av-anklager-om-stovsugende-spioner/19511958/",
-   "datum": "2026-12-14T07:39:00+00:00",
-   "thema": "Pleje og hjem",
-   "text": "Kinas ambassadør i Norge, Zhou Jingxing, kalder beskyldninger om kinesiske spionrobotter for latterlige og mener, at Kina ikke har interesse i at slå støvsugere af i norske hjem. PST beskriver Kina som en af de tre største statslige trusselaktører mod Norge. Ifølge PST er kinesiske selskaber lovpålagt at samarbejde med myndighederne. Ambassadøren hævder, at kinesiske produkter er rimelige."
-  },
-  {
-   "titel": "DNP og ATOM inngår intensjonsavtale om utvikling av japanske humanoide roboter",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamNYREZydGZoOXpuaUU0dVBtZDBScFZVbUFvb1Z1ZE9VbE5pdjFFclR5c1ZUSFAybnFtMUQ2ZC1QVXBZdlFxYURhRGRSZW1lZ3loMGJPZy1sbkNDRHlwMS1LNmhfMHNxSGJuNmRHaGtLcWRSd19ibTFiS3BwUjZqUW94UVNVRm00MDhxNDJFVQ?oc=5",
-   "datum": "2026-12-14T06:56:02+00:00",
-   "thema": "Robotter"
   },
   {
    "titel": "AI-roboter skapte furore i gågaten Ho Guom på TECHFEST 2026.",
@@ -468,53 +174,11 @@
    "text": "En jury på fem personer har kåret menneskeskabt til Årets Ord i radioprogrammet K-Live på DR. Ordet vandt over staldblind, efter at flere andre forslag var fravalgt. Juryen begrundede valget med, at ordet kan skelne mellem ting skabt af mennesker og ting skabt af kunstig intelligens. Juryen peger også på en dobbelttydighed, fordi kunstig intelligens er skabt af mennesker."
   },
   {
-   "titel": "The S&P 500 Outlook 2027: Recessionary Bear Market With The AI Bubble Burst",
-   "quelle": "Seeking Alpha",
-   "link": "https://seekingalpha.com/article/4977594-sp500-outlook-2027-recessionary-bear-market-with-ai-bubble-burst",
-   "datum": "2026-12-14T05:30:00+00:00",
-   "thema": "Datacentre"
-  },
-  {
    "titel": "Rivian D2: Uber skal kjøpe 10 000 robotaxier uten sjåfør",
    "quelle": "Teknokratiet",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HRjBaX29ETjlqLUJrWHBXRTZhQkJXMllnUUhoRWZuTmhFYXo1MGgxS3FHNHlwZkdLdnZKcW5zendVbGExb3FhUUpWT2EzRjhEU0RFWDE5VXhlNnRBSGllZThmbWp5Mk0?oc=5",
    "datum": "2026-12-14T05:01:43+00:00",
    "thema": "Selvkørende"
-  },
-  {
-   "titel": "12 spådommer – og et håp for 2027",
-   "quelle": "Computerworld",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZUhzdEpVM05vYzFsSkFVT0NBWHBiWTB3Y0VzYmRKeHZnaUlLSHNXWjJuM1Y5RWJiRXR3TjNON0t1bFI4d0tvU1M3WWV0aW9oMm9KeUhKeDJYcnVQM25zZC1YLU5NVmY5TDl1NE9TbGV3OEdtbjE2eTFnLXRaNDd1UkJoMFU?oc=5",
-   "datum": "2026-12-14T05:00:00+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "The Pro-Chinese Communists Guiding the Data-Center Revolt",
-   "quelle": "The Atlantic",
-   "link": "https://www.theatlantic.com/politics/2026/12/ai-far-left-communists-oppose-data-centers/689757/",
-   "datum": "2026-12-14T04:01:00+00:00",
-   "thema": "Datacentre"
-  },
-  {
-   "titel": "Trump kan glemme alt om en stor aftale med Xi – her er hvorfor",
-   "quelle": "Berlingske",
-   "link": "https://www.berlingske.dk/internationalt/trump-kan-glemme-alt-om-en-stor-aftale-med-xi--her-er-hvorfor",
-   "datum": "2026-12-14T02:24:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "HP valgt til å automatisere DreamWorks IT-infrastruktur",
-   "quelle": "StorageReview.com",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY3FkdDZpbG04aEl3cGJsSU14VGNZS2F3NDdlQV8td19tYjZJZmZ2RnBfRFo3QzliMGVBdm44NXdmQURWemlwY2otUVVyUU9kajlZUmtQYVZ4d1FsZ0NSVHRzWTR3RmRJNlhKR3FMTTNlaVV4Nno0S29vcjZ5VVotOEN3QWpIc2pDTnhhdmZncW16c3FUUFdoM2N30gGaAUFVX3lxTE5jcWR0NmlsbThoSXdwYmxJTXhUY1lLYXc0N2VBXy13X21iNklmZnZGcF9EWjdDOWIwZUF2bjg1d2ZBRFZ6aXBjai1RVXJRT2RqOVlSa1BhVnh3UWxnQ1JUdHNZNHdGZEk2WEpHcUxNM2VpVXg2ejRLb29yNnlVWi04Q3dBakhzakNOeGF2ZmdxbXpzcVRQV2gzY3c?oc=5",
-   "datum": "2026-12-14T02:04:51+00:00",
-   "thema": "Datacentre"
-  },
-  {
-   "titel": "HP introduserer nye åpne, hyperskala servere",
-   "quelle": "StorageReview.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONkJHZHJfdG1VVDVDU0Q5aVZwX3M3NzUyelhVdUlOVlVLekxyY1lVc0F1MFY4SkJZMlJqVGhTTjNibTBNY1ZjcXRDZm1JTDZVVlYxSEZUWFlhWWhSQUhHUXZvWnJzcHFWSTlhcGlyZHhtWVg5U3g5em51SFlRMTU1QzFqcWZBaXRxdHB30gGLAUFVX3lxTE42Qkdkcl90bVVUNUNTRDlpVnBfczc3NTJ6WFV1SU5WVUt6THJjWVVzQXUwVjhKQlkyUmpUaFNOM2JtME1jVmNxdENmbUlMNlVWVjFIRlRYWWFZaFJBSEdRdm9acnNwcVZJOWFwaXJkeG1ZWDlTeDl6bnVIWVExNTVDMWpxZkFpdHF0cHc?oc=5",
-   "datum": "2026-12-14T00:15:47+00:00",
-   "thema": "Datacentre"
   },
   {
    "titel": "Dell lanserer ny forretningslinje, skalerbare løsninger for datasentre",
@@ -546,26 +210,12 @@
    "thema": "Robotter"
   },
   {
-   "titel": "Japan: Bruk av kunstig intelligens for å bevare menneskelige minner.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vUGx3WnJrUWs2SEpuWDVIYTJLeTlKa2NnQ1FWcXM0Z0hMSE44aThILUpiQ0Z3dndqeDM0d28zYmtrOUZqWkdWVUd4Y0oxM3NCM1Uya3dBQWhiRm9iRGZhT3pjc3pWeHczR2s3OUFzR0xwMnFS?oc=5",
-   "datum": "2026-12-13T01:38:52+00:00",
-   "thema": "Robotter"
-  },
-  {
    "titel": "Nu rykker kunstig intelligens helt ind under huden på danske rygpatienter som Turan",
    "quelle": "DR",
    "link": "https://www.dr.dk/nyheder/indland/nu-rykker-kunstig-intelligens-helt-ind-under-huden-paa-danske-rygpatienter-som-turan",
    "datum": "2026-12-13T00:30:00+00:00",
    "thema": "Robotter",
    "text": "Aarhus Universitetshospital bruger Nordens første AI-drevne rygrobot ved rygoperationer. Ud fra en 3D-scanning beregner AI-systemet den optimale placering af skruer, og robotarmen låser sig i position, mens kirurgen godkender planen og selv fører boret. Den 45-årige Turan Saleh blev opereret i oktober for to diskusprolapser. Ismail Gögenur mener, at robotten er et konkret eksempel på, at AI er ved at nå ud til patienterne."
-  },
-  {
-   "titel": "Hele internettet skal have nye låse og det haster",
-   "quelle": "inputmag",
-   "link": "https://www.inputmag.dk/hele-internettet-skal-have-nye-laase-og-det-haster/",
-   "datum": "2026-12-12T23:35:00+00:00",
-   "thema": "Pleje og hjem"
   },
   {
    "titel": "Robotplæneklipper under 3.000 kr. med batteri og lader",
@@ -576,83 +226,36 @@
    "text": "Artiklen omtaler robotplæneklippere under 3.000 kr. Bosch Visimow 18V-100 er angivet til op til 100 m² og leveres i en pakke med batteri og oplader. Bosch Visimow 18V-200 er til op til 200 m², men Solo-udgaven er uden batteri og lader. MOVA ViAX 300 bruger kamera, og ifølge producenten kræves ingen afgrænsningsledning. Sunseeker V3 er angivet til 600 m²."
   },
   {
-   "titel": "Hvem er hvem: Sæddonor-kaos på Rigshospitalet",
-   "quelle": "B.T.",
-   "link": "https://www.bt.dk/samfund/hvem-er-hvem-saeddonor-kaos-paa-rigshospitalet",
-   "datum": "2026-12-12T13:43:00+00:00",
-   "thema": "Robotter"
-  },
-  {
    "titel": "VIDEOTEST: Roborock Saros 20 Neo kommer ind, hvor andre robotstøvsugere må give op",
    "quelle": "recordere",
    "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
    "datum": "2026-12-12T08:47:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Roborock Saros 20 Neo har samme sugeevne og klatrechassis som topmodellen Saros 20, men har et lidar-tårn, der kan sænkes ned i robotten. Det gør det muligt at køre ind under lave køkkenskabe og sofaer. Under køkkenskabene, hvor støv og krummer ellers samler sig, gør den rent. Opsætningen i appen tog kun et par minutter. Ifølge Roborock kan støvposen holde i op til 65 dage."
-  },
-  {
-   "titel": "Faktorer som påvirker de globale finansmarkedene neste uke",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUWxablBQODFETm0xa0FhUmRhY0NVZmh1WGFBUm9MWEJ6el9lTlA3Qy1Gb2ZmX0Y1aG1tSUdGUTFjNVFuWDVURXVGY2JhbDUyWGlQekRaQlV3NUpmWXB5M05fTnZVR1dGWWxTVklRc0gxLTh1Q00tTUJWVnV6UU41ZGEtejR6bDFDXy1fUG8xWQ?oc=5",
-   "datum": "2026-12-12T08:00:00+00:00",
-   "thema": "Handel"
+   "text": "Roborock Saros 20 Neo har samme sugeevne og chassis som topmodellen Saros 20, men har fået et lidar-tårn, der kan sænkes ned i robotten. Det gør det muligt at køre ind under lave køkkenskabe, sofaer og senge. Ifølge testen gør robotten rent på steder, andre robotstøvsugere ikke når. Dock'en klarer stort set al vedligeholdelse selv."
   },
   {
    "titel": "Zoox-medstifterens leveringsrobot Roobot skal bringe mad ud uden leveringsgebyr",
    "quelle": "da.martincid",
    "link": "https://da.martincid.com/technology-da/zoox-medstifterens-leveringsrobot-roobot-skal-bringe-mad-ud-uden-leveringsgebyr/",
    "datum": "2026-12-12T03:47:00+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Bil med narkopåvirket kvinde endte på taget",
-   "quelle": "TV 2/Fyn",
-   "link": "https://www.tv2fyn.dk/odense/bil-med-narkopavirket-kvinde-endte-pa-taget-a90dd",
-   "datum": "2026-12-12T02:32:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Norsk legende afslører hemmeligt bold-trick - og danskerne bifalder det",
-   "quelle": "DR",
-   "link": "https://www.dr.dk/sporten/haandbold/em/norsk-legende-afsloerer-hemmeligt-bold-trick-og-danskerne-bifalder-det",
-   "datum": "2026-12-11T22:15:00+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
-   "titel": "Én i verden – nå kan den bli din",
-   "quelle": "ABC Nyheter",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQVc4dWVwWVpsNGJyd200M3NuZE8teTRGSms3U0thbk5ES1ZDR3pnQUlTLTBJNmw1RzVWQVQ0bzBmbVFZUmFjTXF2T0RiYjk5UXpjelpsQm5QcHZwMEJoZ1NaUDB4Q09Vai13djFGbXRNOTVHSzlmUjZnTFFFM2VDbmt3?oc=5",
-   "datum": "2026-12-11T18:27:19+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Sangskriveren Gotye sagsøger sanger for hittet \"Anxiety\"",
-   "quelle": "Berlingske",
-   "link": "https://www.berlingske.dk/internationalt/sangskriveren-gotye-sagsoeger-sanger-for-hittet-anxiety",
-   "datum": "2026-12-11T15:36:00+00:00",
-   "thema": "Datacentre"
+   "thema": "Selvkørende",
+   "text": "Hyprlabs, grundlagt af Tim Kentley-Klay, tidligere Zoox-topchef, har vist den tohjulede leveringsrobot Roobot. Virksomheden lover, at kunderne ikke betaler leveringsgebyr, og at restauranten betaler et platformsgebyr på ti procent. Ifølge virksomheden koster hver tur cirka 20 cent, et skøn der ikke er afprøvet. Roobot kører op til 40 km/t og er stadig en demonstration. Pilot planlagt til 2027."
   },
   {
    "titel": "Australsk universitet blæser til krig mod AI: Sådan vil de snyde dem",
    "quelle": "Ekstra Bladet",
    "link": "https://ekstrabladet.dk/nyheder/Udland/australsk-universitet-blaeser-til-krig-mod-ai-saadan-vil-de-snyde-dem/11382172",
    "datum": "2026-12-11T14:07:00+00:00",
-   "thema": "Robotter"
+   "thema": "Robotter",
+   "text": "Det australske universitet RMIT har udviklet skrifttypen Sans AI, som skal forhindre AI i at kopiere originalt indhold. Ifølge universitetet erstatter hvert tegn en skjult kode, som kun den unikke kopi af skrifttypen kan læse. Vicedekan Lisa Waller kalder den en ny forsvarslinje mod AI. Universitetet erkender, at beskyttelsen kan omgås, for eksempel ved at fotografere teksten."
   },
   {
    "titel": "H.C. Andersen og robotter bringer Odense til Sydkorea",
    "quelle": "TV 2/Fyn",
    "link": "https://www.tv2fyn.dk/odense/hc-andersen-og-robotter-bringer-odense-til-sydkorea-64f83",
    "datum": "2026-12-11T12:42:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Svinger sparekniven: Her skal over 100 millioner findes",
-   "quelle": "TV2 Østjylland",
-   "link": "https://www.tv2ostjylland.dk/aarhus/her-skal-over-100-millioner-findes-2228d",
-   "datum": "2026-12-11T11:09:00+00:00",
-   "thema": "Pleje og hjem",
-   "text": "Aarhus Kommune har vedtaget et sparekatalog for Sundhed og Omsorg med årlige besparelser på over 100 millioner kroner fra 2027 til 2030. Blandt tiltagene er mindre klippekort på plejehjem, der skal spare tre millioner kroner årligt, og plustid til hjemmeboende borgere skal reduceres. Den største besparelse skal findes under tekniske og budgetmæssige tilpasninger. Oplevelsesmedarbejdere er blandt de udgåede forslag."
+   "thema": "Robotter",
+   "text": "En ny særudstilling med robotarme er åbnet på RAIM-museum i Seoul, hvor H.C. Andersens eventyr bliver fortalt gennem skyggespil og papirklip. Udstillingen er et samarbejde mellem Odense Kommune, Teknologisk Institut og H.C. Andersens Hus. Odenses borgmester, Peter Rahbæk Juel (S), deltog i åbningen og håber, at den kan lokke turister og folk fra robotbranchen til Odense."
   },
   {
    "titel": "iShowSpeed ​​er forbløffet over den kinesiske roboten.",
@@ -677,13 +280,6 @@
    "thema": "Robotter"
   },
   {
-   "titel": "USA vil ha makten i Nederland (+)",
-   "quelle": "Dagens Næringsliv | DN",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd09PX1c0V0dIMVZ4SjZMd3VLRUw5M3Q1a3NDZHl2Mk5UTDdDeHVPbjk4TThRZDdFQ0U4NXE2bXVpblB6cWRyaExhbWJxRDduT2t0R3J5TllwTHY3TGxlaGpxUVdNZ0JJQ2VVck5vTkFqWnJoME1oanpWRWVTcG10Q081aTZjcGV6YzJ0azFOWTl6NGtpM0Z5ZVlIekoxdw?oc=5",
-   "datum": "2026-12-11T02:00:00+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "VinFast produserer autonome kjøretøy på nivå 4 for eksport til USA, Midtøsten og Europa.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPREdRUi1fUUp2aE5YYWlkRVNxQm5vaWl3OHZqd3h3LV80eXVQYWtFeVlRcEhKM0Y1UmdyQ0VUSWRZSDVJMmZGTDJrd3hadWptcTlPVVFaTXEyWG9TUHY2d2p2bVBudlRtZk9CME1pcjk1NmJzNDF2aVEwblZVX2xsNFVSRFJmblU0dWNRb1ZNTE8xUXFjM2FwZnBlVnBIMS1UZ1VF?oc=5",
@@ -702,14 +298,6 @@
    "quelle": "Politiken",
    "link": "https://politiken.dk/internationalt/art11094877/Jensen-Huang-dumpede-ogs%C3%A5-sin-tredje-eksamen",
    "datum": "2026-12-10T22:14:00+00:00",
-   "thema": "Handel",
-   "text": "Nvidias direktør Jensen Huang vidnede sent torsdag for et efterretningsudvalg. Politikere, der kom ud fra høringen, fortalte om den og virkede rystede. Det republikanske medlem af Repræsentanternes Hus Pat Fallon sagde, at han havde tilbragt flere timer med Huang, og at dagen havde gjort ham utilpas. Artiklen beskriver høringen som et nyt afsnit i det, den kalder Nvidia-skandalen."
-  },
-  {
-   "titel": "Trump forlenger våpenhvilen i handelskrigen med Kina",
-   "quelle": "E24",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOU1MTDN6MlFPZ283elZtQk5oRG1JanZkdEt2NC1iUm1tQkQ3elhxcG1LREZkYjl6dHNmNkZCWWFPcExnUl9acGlJQzFHMjJQVmVMaWNfeG5FTThfdVRWM0RKVHdCQUlIdWdCejJOZzExNk9kVUk2NzVLMTZpSVFmcXE3c2M1X291UXl0MXVza0VyTF9iTTNZejYwMFAxbFRETnc?oc=5",
-   "datum": "2026-12-10T21:51:12+00:00",
    "thema": "Handel"
   },
   {
@@ -721,34 +309,6 @@
    "text": "Vinduesrobotter varierer i pris og funktioner, men brugeren skal stadig selv flytte dem mellem ruderne. Artiklen sammenligner fire Ecovacs-modeller og viser, at der er over 2.000 kr. mellem de laveste viste priser for Winbot Mini og W3 Omni. Mini er en kompakt model med ledning, mens W3 Omni har en station, der hjælper med at skylle moppepuden."
   },
   {
-   "titel": "Får stort ansvar: Kristina er den nye leder på lokalt plejehjem",
-   "quelle": "helsingordagblad",
-   "link": "https://helsingordagblad.dk/espergaerdegl/faar-stort-ansvar-kristina-er-den-nye-leder-paa-lokalt-plejehjem",
-   "datum": "2026-12-10T16:00:00+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
-   "titel": "Var sjef i elleve dager: Får spinnvill millionlønn",
-   "quelle": "Nettavisen",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeWpoc2RNOGxFUjNIakpIMVE2Nm80blc1VWpXMVMyckxtVzBnT1FKU0tjbjBaVVE2SE8wbUtqTHJKVUE5cHc3RVM3UWVzdTBzdjNBSUctVmhJT0t2Wmk4MFAwcHo2VUlXX2lCbERoVVNHUWJ3c1ZLUmIyYmNLQS1iWUJZV3JONG8xQW1heDhNcGhiSDhfNjQ0aEFObXJ1LTlFMHl6NnRKNlk4ajZCNFdtRkJVcGJHT3BrNzEyRnVoZzdnSGs?oc=5",
-   "datum": "2026-12-10T13:32:30+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Vild melding fra borgmester: Flere SOSUer skal fyres – og de skal tale dansk",
-   "quelle": "B.T.",
-   "link": "https://www.bt.dk/samfund/vild-melding-fra-borgmester-flere-sosuer-skal-fyres--og-de-skal-tale-dansk",
-   "datum": "2026-12-10T08:53:00+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
-   "titel": "Leapmotor B03X til 149.990 kr. får fem stjerner i crashtest",
-   "quelle": "Boosted.dk",
-   "link": "https://www.boosted.dk/nye-biler/leapmotor-b03x-til-149-990-kr-faar-fem-stjerner/",
-   "datum": "2026-12-10T08:18:00+00:00",
-   "thema": "Selvkørende"
-  },
-  {
    "titel": "Nvidia kutter lønnen til administrerende direktør Jensen Huang til 1 dollar og står overfor flere etterforskninger.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVm1uTWthQkJpV0NiM2FRUDl6SmdpUklrVnNjdGdSdlhlZGktVHNyaDZfWGwzRENFcDY4T0o2bkVDQXFKVUVvc1FKdXg0dVBzSW5MQlBFeWdHVTZmQTN2RXpwWjRKWTFKMGRTZ1FpNERRTGJRTjI4QkRkSlA0bmNNcDBpMERBZ3ZVVl9FVUNFczhsYzhnZDRDTHhZSTdvWERJUWc?oc=5",
@@ -756,89 +316,12 @@
    "thema": "Handel"
   },
   {
-   "titel": "Dagens it-nyheder: 10. december 2026",
-   "quelle": "Computerworld",
-   "link": "https://www.computerworld.dk/live/37/dagens-it-nyheder-10-december-2026/?art=298083",
-   "datum": "2026-12-10T07:28:00+00:00",
-   "thema": "Handel",
-   "text": "Time har kåret Anthropics direktør og medstifter Dario Amodei til årets Person of the Year. Bladet beskriver den 43-årige Amodei som et paradoks, en tilbageholdende forretningsmand, der står i spidsen for en af verdens hurtigst voksende virksomheder. Ifølge Time føler han sig ofte misforstået. Han argumenterer for, at AI bør bruges til at beskytte demokratiet."
-  },
-  {
    "titel": "Time kårer topchef fra Anthropic som Årets Person 2026",
    "quelle": "Jyllands-Posten",
    "link": "https://jyllands-posten.dk/kultur/ECE19915913/time-kaarer-topchef-fra-anthropic-som-aarets-person-2026/",
    "datum": "2026-12-10T06:41:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Københavnsk borgmester vil have, at SOSUer skal kunne mestre dansk og gerne have set Matador – og flere skal fyres",
-   "quelle": "Berlingske",
-   "link": "https://www.berlingske.dk/politik/koebenhavnsk-borgmester-vil-have-at-sosuer-skal-kunne-mestre-dansk-og-gerne-have-set-matador--og-flere-skal-fyres",
-   "datum": "2026-12-10T06:31:00+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
-   "titel": "De sidste rester af Saab er solgt for lige under 1 million kroner",
-   "quelle": "Boosted.dk",
-   "link": "https://www.boosted.dk/bilbranchen/de-sidste-rester-af-saab-er-solgt-for-lige-under-1-million-kroner/",
-   "datum": "2026-12-10T05:00:00+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Kommuner bryder loven i flertal af sager om anbragte børn",
-   "quelle": "Nordjyske",
-   "link": "https://nordjyske.dk/emne/kommunal-forvaltning/3257",
-   "datum": "2026-12-10T04:53:00+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
-   "titel": "Så sikker er elbilen til 150.000 kr. – fem stjerner i Euro NCAP",
-   "quelle": "meremobil",
-   "link": "https://meremobil.dk/2026/12/leapmotor-b03x-fem-stjerner-euro-ncap/",
-   "datum": "2026-12-10T03:47:00+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Borgmester med opsigtsvækkende melding: Flere Sosu'er skal fyres",
-   "quelle": "B.T.",
-   "link": "https://www.bt.dk/politik/borgmester-med-opsigtsvaekkende-melding-flere-sosuer-skal-fyres",
-   "datum": "2026-12-10T02:25:00+00:00",
-   "thema": "Pleje og hjem"
-  },
-  {
-   "titel": "Virksomhed i Birkum fik milliongevinst",
-   "quelle": "Fyens Stiftstidende",
-   "link": "https://fyens.dk/odense/virksomhed-i-birkum-fik-milliongevinst",
-   "datum": "2026-12-10T01:45:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Nvidias topchef får én dollar i årsløn efter genindtræden",
-   "quelle": "Jyllands-Posten",
-   "link": "https://jyllands-posten.dk/erhverv/ECE19912819/nvidias-topchef-faar-en-dollar-i-aarsloen-efter-genindtraeden/",
-   "datum": "2026-12-09T16:00:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Nvidia-topchef vender tilbage: Får kun én dollar i årsløn",
-   "quelle": "Presse-fotos.dk",
-   "link": "https://presse-fotos.dk/nvidia-topchef-vender-tilbage-faar-kun-en-dollar-i-aarsloen/",
-   "datum": "2026-12-09T16:00:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Ekspert reagerer på stor Nvidia-indrømmelse: - Det er sjældent set",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/penge/ekspert-reagerer-paa-stor-nvidia-indroemmelse-det-er-sjaeldent-set/11380412",
-   "datum": "2026-12-09T16:00:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Rivian viser robotaxien D2 for Uber og gir eierne håndfri kjøring først",
-   "quelle": "Martin Cid Magazine",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVk3NmNEOUtRdWdqX19FSWxFYlZSSzRydkdFRVFsQURlR1dSNGpTN0otLUc3X2hHZGpOTTFuZTdXblhqM3hKVTdUSGxKRlRWWHlpNnRfUWJuRmE4cllUdVJROXFmblRyX3VSbVU5X1hHeWozMExCai1FMFcwQTY5b1FOMjhTS200M3ZraDBBQmktenVscFZ6bEsxOU5CdVFyNUZnaXFoNWtWQXRpNEJJYQ?oc=5",
-   "datum": "2026-12-09T15:11:49+00:00",
-   "thema": "Selvkørende"
+   "thema": "Robotter",
+   "text": "Time Magazine har kåret Dario Amodei, topchef for AI-virksomheden Anthropic, til årets person 2026. Chefredaktør Sam Jacobs begrunder valget med, at Amodei har banet vej for en ny form for intelligens. Amodei har advaret om, at AI kan komme ud af kontrol, hvis udviklingen ikke bremses. Jacobs skriver, at Amodei erkender, at han ikke kan forudsige følgerne af teknologien."
   }
  ]
 }
