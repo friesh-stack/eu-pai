@@ -1,6 +1,13 @@
 {
- "aktualisiert": "2026-12-16T06:53:11.500931+00:00",
+ "aktualisiert": "2026-12-16T06:56:12.548308+00:00",
  "meldungen": [
+  {
+   "titel": "USA und China vereinbaren offenbar Chip-Kooperation",
+   "quelle": "Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPaDhsTGlYak00blpZWkpRb1l1b3VxMzE3RDU3LXFFcVR0VFBwZm5SSndBdC1HOGt3QXlGZDF4TFNvT1BwcVdocHVLUHZBZHdidnUtM3FIM3U0cjhEcEg2VXFyTWRlcTE1LURIQWotRHlqM2d4ZnU0dmdfNXZ0cXZrSGM2MTFqNlVIOFZUODE5MjZHOE5vWDhwckQ0VjRoZ3d1T09GZGEtaU40QTdRUThzYWRTNXk2T1RaU1JtV1JEZnZhM2YxZFZUNDM3RjBGclo0TU9zQWY2c1BQZWJRaF9lYWN6LVBtRnRzNlpSTm5pRGdseEV2Z3lfcFdDUVRjYUdvaGxMOG02RkVteWp0SHNYMW50VU15N2pF?oc=5",
+   "datum": "2026-12-16T06:29:00+00:00",
+   "thema": "Handel"
+  },
   {
    "titel": "Robotaxi-Rennen Uber gegen Tesla: 30 Partner gegen einen",
    "quelle": "AktienCheck.de",
@@ -9,11 +16,11 @@
    "thema": "Selbstfahrend"
   },
   {
-   "titel": "LG entwickelt ein Display, das Gesichtsausdrücke für humanoide Roboter erzeugen kann.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc2czX0hjNlJrMjd6M1djQnJlbHlXX25sM1h2NS1xajBlOXVhQ3dFa1dNaFB1NU5uaHBzVUVXWEpDdmRMMVM4QnFBUml5dGFnRE1mZVFjM0FOYzRaVmRHQVdFNUdiQnQzc2xOVmFDTGRNLWVHMkVIM24tN1dKcVZVWjJjQ3pUdXZKNUtXMy0zRWp0aGc?oc=5",
-   "datum": "2026-12-16T05:16:35+00:00",
-   "thema": "Roboter"
+   "titel": "Chip-Einigung Trump-Xi: USA wollen laut China mehr Chips liefern",
+   "quelle": "AktienCheck.de",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sZEpONXhIWnFWQXBVSGhOV0Y3YmZ5RVlPM3ctYW5nLVh3V1lHZHBBVWZ2a2doYjhodmpGNHpQYWZPenJzR19zcUtwem9QSWFSVjc1U1JHQkJIekR3MFhJSi1JZllRSDNWdVU4?oc=5",
+   "datum": "2026-12-16T05:58:03+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Schlüsselbegriffe für den Automobilmarkt im kommenden Jahr: Unternehmensumstrukturierung, autonomes Fahren und physische KI",
@@ -44,11 +51,53 @@
    "thema": "Selbstfahrend"
   },
   {
+   "titel": "Nvidia B300 als L20D? Was Protokolle zu China zeigen",
+   "quelle": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM21pa3AwOHZsczMxbVZxMUVsUHNkYWZUN1BqNXQtVHc2enhwZVR6cEx2cE14WEc5TXYxUFlzZ2k3bmQtSHdpSnA5NG5yU0RDN2M3REkxU1E5NzNrTXFmZVhwUjVVeWZjZzM3UXpZaE91ODQtcGV4c2ZnVFhmRWkzV19hYw?oc=5",
+   "datum": "2026-12-15T23:33:36+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Roboter lernt Zahnmedizin: Zahnarzt bildet humanoiden „Shiamo“ aus",
    "quelle": "LokalKlick",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnpIY240Y005MlVZZkJ6cG15aGRXV2Y5U0dXd2ZSSmk3VTVsZ1RWTHdpelNmMFJ3c1dILXRWSDNZNDZkTWY5amRHUm5uUkM3T29HSndVbzZndmUyTzVHSmpESDByR0VGZXpXbkRLRFB5VGtuWUNEdUlMTjd0bUppcEdFM1IzaEJueGlGaFNkdDNOWk0?oc=5",
    "datum": "2026-12-15T21:46:58+00:00",
    "thema": "Roboter"
+  },
+  {
+   "titel": "Wie die USA versuchen, den Schmuggel von hochwertigen KI-Chips von Nvidia nach China zu verhindern",
+   "quelle": "DW.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc1g2amdSLVM3enJrYzdSWW40VDhxQTJZQ3ktbFVKVzNvOV9LVkNER0xBNlg1elJxaEppZkM5ZWZMU1ZLOHY1eWNJTTE3X05vXzhoTTctRUhUMjVXTG92c19jSkZ1Z0tEWEg0NjJSeDJRMGUxbnI5bXVBNDVHdDFxdjRFOXEtY3hsN1dQT2toWnNXR25xVVpVYUNXLXFlRmxuQ01HcW5SUnHSAagBQVVfeXFMUGc4X21UTzJ4TXZnNVgxREpoYkRWWVlwM2J4Y0xxazZrYkdlNUFFNnBMOTVrYXNRRVVHelRQSGVHZlNsdDBNLVF5LVRNcVk5MTFmSU5xX25VVld4Yy1scEgwaEprcEVEbmxfS3E0U01sTlRWZ21OZzlnQmZDX3VMbk04TGNtUGEybEFxX0kxUklhNWdOVmprUnhBRWxHem5QWWdvLTQtckN0?oc=5",
+   "datum": "2026-12-15T21:15:36+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Huawei nutzt das US-Veto gegen NVIDIA-GPUs in China aus",
+   "quelle": "Foro3D",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLU1DRG91TC16VDIyTUtlYW1zXzVBbXlxeERwMzkxajJZQWIwS0lMVzdjMFhwRks0SUE5bEZmaHU2endLc1BhUGpjeHFSMXVGaVl0N2M1LVVkdWlpbm0wbklDemotV0RHVzhOZGpKd3FLVTlvU2J0S3poMDBJano0ZFE3empOdHA3STNpVy1WUDNMVUVUa3p3SGJ2dWt6RXJDVUU4UXVPR3U?oc=5",
+   "datum": "2026-12-15T20:20:19+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Nvidia stoppt selbst erlaubte China-Lieferungen, Oracle kauft sich Zeit",
+   "quelle": "Kapitalmarktexperten",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVVBVzVKVkdMdm04SHVMczFsc2pSX1F4a05KLVBfUHVPeVRvX29XRnp1WmNMOWd5SjVERkJ1VXYzNHQxNUt6MGdva28zMmQwV0U3cmpVNmdxaW9nMVZwejVTcm9KSmxIWElDLUtld2VOSmxGMUNGQm5SVWc2a2FHdFFKdzE4S3FZUVMzanVhTDRoZk9SRV9BMzFuUFY3TmlYNEtGTDZBT1RXZ1U?oc=5",
+   "datum": "2026-12-15T20:04:45+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Nvidia: Reuters meldet Pause bei China-Lieferungen",
+   "quelle": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2tLNUVIbm80ZnpzS2RScmVCYnFQNXBmUUFZT05hc0VPbkxqTG94ZVB3MW05VHRTYWw1Y3dmM3ppMGl1c2t4b2F0dXdsV1dSYUExaFFpT0txZS1LOVA0aURGSFhEVHhweTYyUUR4Y2FiRHNuUUlWMFk2VW9pZGhPbGFRSXFQM1VNXzRKT0dwSmRxNDVneEt1RVZUMG4zanhwS2c?oc=5",
+   "datum": "2026-12-15T18:49:32+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Nvidia Halts AI Chip Shipments To China Despite U.S. Export Compliance",
+   "quelle": "Finanzen.ch",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWdkR0FzT3lwcUZBWHZCeHBITFZjcUVRLWVDUVVDd25yd2JJdjhFVTRLa0h4c3RDNzJmTFRkTFFqS3JiSHVzbFF6X2lCRWVEcUFuVmJnOWhrdlBpUldNLWg0REhFOElDSmoxZWY2RXBOTFE5WkRfYURPeTRaYlJ6WGlHd2syNmhzU3FBSVpCZXR4ZzB1RnRuYldpTkJOOFFfbEZlenlVUDh0SXhZX0Fodmd2Z3Q4NlhveDBLSjBndG8?oc=5",
+   "datum": "2026-12-15T18:43:57+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Autonomes Fahren: EU-Staaten geben Tesla grünes Licht",
@@ -58,11 +107,25 @@
    "thema": "Selbstfahrend"
   },
   {
+   "titel": "Nvidia setzt Lieferung von KI-Chips nach China aus",
+   "quelle": "Gazeta Express",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdHFoV2l6dVpJa1ZIeFpWUTYxZ0drRy05ZDVzbnlZVGRoeFdGZ2pwbHZvenE5bVJGeVBPLTJCdkpqdkxvUXJNaU5jaEJYUjR2VUNRQUxpenltLWZNWHVMWk1BOWJDeVdSdGx2S3dmTkZFcUZtTjgwM3dnUEt4SUw5NkhqQVFKSGdtOXdzalU2R1hmVk1QOU1ya0l1cG9SQVRVanRpd3hnSEw2RWstRzg0YkhWYks5aGM?oc=5",
+   "datum": "2026-12-15T17:21:00+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Das von VC für Hype-Zwecke hochgespielte „kleine Wunderkind der Physical AI“ macht kaum nennenswerte Fortschritte – Aktuelle Analyse",
    "quelle": "36Kr",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nYVM3U2Z4ZHhicVZqV1RTZXRFNGQzRkZwZmczV3QyZllMTnJDa3FFVDVEWWdkRUZMQWRKako0c3lkdlE2cEVkN2xsSkU1OWxaWGlz?oc=5",
    "datum": "2026-12-15T17:10:00+00:00",
    "thema": "Roboter"
+  },
+  {
+   "titel": "Top-Meldungen zur Mittagszeit: Nvidia stoppt Lieferungen weniger leistungsfähiger Chips nach China; Oracle übertrifft im 2. Quartal Gewinn- und Prognoseerwartungen",
+   "quelle": "MarketScreener Deutschland",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNS3pCaTZhTWRaN3U4ei15QnlzZkZoLTFGdlRIbFBfVm1WY0duTmZLWTdsR05iTzRRZ0ZjMklHTjRLQ2JGaXF0SGNIVjFGb2h4b05rZ3hhRFlhSjViZklYdVNVdW5lSTRMdkNUdm15X2gwRFNVOGxBZVZOeTFYWi1VSVdLLWpHQWRaM2VRMzBlZjQ4TUZMZmkwZlR4Tl9EME9NTTdodm4zRGFGVEtnWUlsTHdjdWxUZ1FhUjNlREtJR1J1R1Fwb3JkRmJ1SG5PSG9NbGtxODdpYVpUWnJUWnRmYU1uTndGc2pvZ0c4UENxOWo2REpGa0RR?oc=5",
+   "datum": "2026-12-15T16:46:25+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Autonomes Fahren: Mercedes noch vor Tesla – jetzt kommt der Autopilot nach Deutschland",
@@ -131,6 +194,13 @@
    "titel": "Barcelona: Humanoider Roboter im Alltagstest",
    "quelle": "ORF ON",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkQtTzhrY3U3OHJLcGthNm1QUEhMS2twbG05WXc4YXdfTDR1SGVCbWhYNE9XbVFPeGFXNnV3SUR5YmRNWTAxbzJ5SUpfdnZydzR6MlN6RDJyTFV6TEp3SHNtUnIweXJkZUR1aV9CVXVfOTJmMHg0S3dPdFpjTlRwRHVtSFN5MTJIaDJmRHVyYlRwTTFKeGR4VmR0UlhBS1dwUm1YQk9HWFM2VmdheE51MlV3dTJHZzQ?oc=5",
+   "datum": "2026-12-15T12:40:39+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Erster humanoider Roboter aus Österreich",
+   "quelle": "ORF ON",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWVlQVNnNS1WUHVrWDZUSXpjY2RzWGhlNjZTYkpYeUN4R0VJTGRzYzlRVzZ4amJnWnpoQTI3cHB1cEtHb1dyYk5GREVBcmFJaTdkUnNnRzBkS2QtV0c1anZ2a2tfelBmcXVkVzFOeGxoNzh2OGJhZzF3dVNLdzFSZG8tNHpQblNXNUF6ZHYwQ2YxV25kdjAyMnJoUFloenB1V3hETUdaS2JIVmRUYUk1ZUZmM0g?oc=5",
    "datum": "2026-12-15T12:40:39+00:00",
    "thema": "Roboter"
   },

@@ -1,6 +1,13 @@
 {
- "aktualisiert": "2026-12-16T06:53:11.500931+00:00",
+ "aktualisiert": "2026-12-16T06:56:12.548308+00:00",
  "meldungen": [
+  {
+   "titel": "Korea among 10 markets under U.S. congressional scrutiny over suspected Nvidia chip diversion to China",
+   "quelle": "Korea JoongAng Daily",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOEdxMklENkNGakRQaFFtelJkd1lwallvai1IQmUyMThuREQ2R2ZLeXczdVF3VzhwRWRZR1ZXMXZhX0VuUWRuZWFNV0x6X29rdEZ5d3pEamFsckc3R0YtVE9Od2ViUVZvREo4Smt2QkNOS19BRFN1MW9mV296dHdGd0ZzZGZnREM1Mllqb1JYeEJRRlNHX2dHTGwwdTBnQktxNURvak5EbE5VMHBTS0o2UnpJTVhRV25rT3U0VWluVVlRY0VwS09wbFJNQzY2YTFBZ1JMdnJQU3FCaXpkaFhVVGMweko?oc=5",
+   "datum": "2026-12-16T06:52:17+00:00",
+   "thema": "Trade"
+  },
   {
    "titel": "The physical AI hardware stack: sensors, compute and data collection, and who supplies each layer",
    "quelle": "finchannel",
@@ -100,6 +107,13 @@
    "thema": "Data centres"
   },
   {
+   "titel": "Hyundai's Robot Dog Spot Takes On Package Delivery",
+   "quelle": "Seoul Economic Daily",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVVh6YmFXMm9kSmVGNVBhTzJkZnYyMDdzQzBIUjkwcWQwQkF3RVRTcVh2NmJCR0xCY2p0UFVKUXlLTG14dFpNZjNwcC1RbU5FQnVUdGxUd1ZQLUVweTJpTHJsN0xERXV5aXVPemoyOHU4akQ2VkNWbjNQY2prV0JNakVDTUpuTjdvNWdWRHBIUklzTlBw?oc=5",
+   "datum": "2026-12-16T04:08:10+00:00",
+   "thema": "Robots"
+  },
+  {
    "titel": "Lutnick Faces Congress as Nvidia China Probe Expands",
    "quelle": "cwibc.co.id",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FTVk2R3pUcW1VcTZnQUJSQjVJek4yN0hDSm9ESTAyaGNYRW9nR3NFQzdjTlg0OGJBaHA5TFF0dnhGMHVlWTd4U0VGWHRnWTJEeTRBSDQ3dWpUaWpXN3c?oc=5",
@@ -119,20 +133,6 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUENwMlM0RHk4NC1COVJBYUMtLUUyZlAwdkhURXJhUWs5aXk5bHlvMGFPMWgzLVE2UWtJZUZHUjFaNERKeFRubUpZT2VvN0FfZnR6bXRNd1BzMFBZclJQNU53V0JFTy1UOXU5TGxoTDA0Z0FId3ZMWHQwTTJfSWc2ekhfMVZMZDBmdl9HdXF0ZXo4NVRhNUR2cF80am9GeVBPRl9sWlFoOXNsNEdGSi1Fd0I2aTA2dVF3U0E?oc=5",
    "datum": "2026-12-16T03:47:27+00:00",
    "thema": "Self-driving"
-  },
-  {
-   "titel": "LG is developing a display that can create facial expressions for humanoid robots.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRmlQdWgtSU1XbHZDdlRjSFdDSHVrYktTNTlGTVVfZkU3OTVpRk50UnVndEUxenM5dERUQVltYmsybjBFUm1QLTlRcXpHTEJQSHYwelhEY0hpeHpuWVN5dFNFZUNkNkxaeEtucnlxVmdaekU2cU0wZzFfX3o5cnJDUUp4b1hiSlFnRFl3UFlZbWpadmM?oc=5",
-   "datum": "2026-12-16T03:36:17+00:00",
-   "thema": "Robots"
-  },
-  {
-   "titel": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
-   "quelle": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnpPUzZVMzRXWnRVUU9fdVdQazhkVVdRNmNFSm9zQm4wN3h4QXlMQ3g0SjNTVVk5M0lTQnlFTzJpUU5CaExxa1I0c0d2ZF9xNFFuR1ItV2NQOWVhNzF5X190SmhzS1g0bGJ5cXkyR25wdVFzU2tRdWlzQTNNcGQzYVllZVZWNkM5NnNBbFJ4cUNjUUlPRjFleDRkbWpKQ3c?oc=5",
-   "datum": "2026-12-16T03:09:35+00:00",
-   "thema": "Trade"
   },
   {
    "titel": "Video: Design More Reliable Humanoid Robot Systems",
@@ -261,13 +261,6 @@
    "thema": "Data centres"
   },
   {
-   "titel": "Calcore Raises $36 Million to Build AI Data Centers Next to European Power Plants",
-   "quelle": "Ventureburn",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVotdGtPb3hjbEpRYW1qSUluTnhFdkI4dER1RWJHTzY1RjFmQUxpbjF4VnNWTmhCeS01WXdlN2MtaTJLd2NELTRmcTlUOTFoUG12YkhfWXluenl3TU1NQjBFMnF0RHRTX0dPSFNBVm9GazQyeFI1TFhGVTdXZzY3NFVsa0lZVTdDeEFUT3pMRndwd9IBkgFBVV95cUxNTVotdGtPb3hjbEpRYW1qSUluTnhFdkI4dER1RWJHTzY1RjFmQUxpbjF4VnNWTmhCeS01WXdlN2MtaTJLd2NELTRmcTlUOTFoUG12YkhfWXluenl3TU1NQjBFMnF0RHRTX0dPSFNBVm9GazQyeFI1TFhGVTdXZzY3NFVsa0lZVTdDeEFUT3pMRndwdw?oc=5",
-   "datum": "2026-12-15T13:17:45+00:00",
-   "thema": "Data centres"
-  },
-  {
    "titel": "JinkoSolar's Storage Ambitions Meet a Thin-Margin Reality",
    "quelle": "AD HOC NEWS",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRUFDb1NrYkJWeVdKZktiaFoxaFhPaUJMZ004aDBCdnhNNDREcGlEMVVzM1NfcG1zbFZYZmFVeFFPU0RqaVM2cWh2bkFIeHV6VEVhTkRMUVdPRTNnN0xWN0RGVVcxc0p1eWhIY3ZfRDhhdVAwRzdVVlJ6eFc4OWtiamx2MHRCX0ZoMk1uR0xaVWlRMmVxdWJIMURLdUFabV9NMS14V3FlZm1XSjAxeVllNjhVZF83QWRTd2JoS3JhTHQzN3AydzVyTg?oc=5",
@@ -293,6 +286,13 @@
    "quelle": "Data Centre Solutions",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSE9ZNmpNWDlIaWllVVF0LVJ4VVdHbUFiYXBrcjlqUTRVLWdYd2FrUVRNblIxVHd3cm1OS0EteTk5ajg3eWQtbHNWcTU4UDNnSG16RkdPdTBmUllwZWNUTG5tR1hEY0hDaXh1VHRsQ0tyMHRrQ1o4NEJmWHV5VGVxdmlhWGhaaVFqUHgyRUxmMVBlUzBKcXZGTDFiTEJicXUyRnYtZGY0ZDBoYWV6aGJVMzRZUXRkeklhM2lyWUpycHI5QjZGMnFicDZuQzBLUDQ?oc=5",
    "datum": "2026-12-15T09:33:27+00:00",
+   "thema": "Data centres"
+  },
+  {
+   "titel": "Anthropic Signs $1.9bn Australian Data Centre Deal",
+   "quelle": "Arise News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lLXNaZllEZnJIYzVPc0NqYm9hNENaREJDVHhvdzJLOV9XbUxtRTZiX2R0QnY4NTdUZWpveWdTT2t3azZ0cHFiRkJRWnBtaHZDS005bTREd216YXZ5RmRCNkMzRmhOazI2UE9icW1CNTc0V2FkYkZsT1o2RQ?oc=5",
+   "datum": "2026-12-15T09:03:01+00:00",
    "thema": "Data centres"
   },
   {
