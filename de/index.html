@@ -287,4 +287,4 @@ const senden=b=>{location.href='mailto:friesh@gmx.de?subject='+encodeURIComponen
 $('f').onsubmit=ev=>{ev.preventDefault();const b=Object.fromEntries(new FormData(ev.target));B.unshift(b);save();mine();ev.target.reset();for(const c of $('tipp').children)c.setAttribute('aria-pressed',false);$('fm').textContent='Bitte jetzt in Ihrem E-Mail-Programm auf Senden tippen, erst dann kommt der Bericht an. Hat sich nichts geöffnet? Dann kopieren Sie den Text und schicken ihn an friesh@gmx.de.';senden(b)};
 $('mein').onclick=async ev=>{const d=ev.target.dataset;if(d.s)senden(B[+d.s]);if(d.d){B.splice(+d.d,1);save();mine()}if(d.c){try{await navigator.clipboard.writeText(txt(B[+d.c]));ev.target.textContent='Kopiert'}catch{ev.target.textContent='Bitte von Hand markieren'}}};
 zeigV();
-}</script><script src="../finder.js"></script></body></html>
+}</script><script src="../partner.js"></script><script src="../finder.js"></script></body></html>
