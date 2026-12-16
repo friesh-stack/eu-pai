@@ -141,6 +141,7 @@ def skript(s, T, loc, kurz):
     for x in ("Makers", "Deployments", "Shops", "Driving"):
         s = re.sub(r"([{,])" + x + ":'#", lambda m: m[1] + json.dumps(T(x), ensure_ascii=False) + ":'#", s)
     s = re.sub(r"([{,])([A-Z]\w+):\[\[", lambda m: m[1] + json.dumps(T(m[2]), ensure_ascii=False) + ":[[", s)
+    s = s.replace("REG.World", "REG[" + json.dumps(T("World"), ensure_ascii=False) + "]")
     s = s.replace("(?:[A-Za-zäöüß)]{3,}|\\d{4})[.](?= |$)/", "(?:[\\p{L})]{3,}|\\d{4})[.](?= |$)/u")
     return s.replace("'en-GB'", f"'{loc}'").replace("'en-IE'", f"'{loc}'").replace("toLocaleString('en')", f"toLocaleString('{loc}')").replace("fetch('news.json')", f"fetch('../news-{kurz}.json')")
 

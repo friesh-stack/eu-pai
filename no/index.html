@@ -205,7 +205,7 @@ const pop=k=>`${k.b?`<img src="../bilder/${k.b}" alt="">`:''}<div><b>${e(k.n)}</
 const sicht=()=>KARTE.filter(k=>(ea=="Alle"||k.e==ea)&&(re=="Verden"||inR(k,re)));
 const liste=()=>{const s=sicht();$('mz').textContent=s.length?s.length+(s.length==1?" sted":" steder"):"Ingen oppføringer her ennå.";$('ml').innerHTML=s.map(k=>`<button type="button" data-i="${KARTE.indexOf(k)}"><b><i class="dot" style="background:${FARB[k.e]}"></i>${e(k.n)}</b><span class="sm mut">${e(k.o)}${k.mw?' · '+k.mw.toLocaleString('nb-NO')+' MW':''}</span></button>`).join('')};
 function karte(fit=1){if(!map){if(!window.L){$('map').textContent="Kartet kunne ikke lastes. Listen under fungerer fortsatt.";return liste()}
-map=L.map('map',{attributionControl:false,minZoom:1,maxZoom:9,zoomSnap:.25,worldCopyJump:true});map.fitBounds(REG.World);
+map=L.map('map',{attributionControl:false,minZoom:1,maxZoom:9,zoomSnap:.25,worldCopyJump:true});map.fitBounds(REG["Verden"]);
 if(window.WELT)land=L.geoJSON(WELT,{interactive:false,style:{className:'lnd',weight:.7}}).addTo(map);gr=L.layerGroup().addTo(map)}
 gr.clearLayers();ms=[];for(const k of sicht()){const c=FARB[k.e];if(k.w)L.polyline(k.w,{color:c,weight:4,dashArray:'2 8'}).addTo(gr);const m=L.circleMarker(k.p,{radius:k.mw?Math.max(7,Math.min(24,Math.sqrt(k.mw)/4.4)):8,color:'#fff',weight:2,fillColor:c,fillOpacity:k.mw?.72:.95}).bindPopup(pop(k),{maxWidth:270,minWidth:230}).bindTooltip(e(k.n));m.addTo(gr);ms.push([k,m])}
 if(fit)map.fitBounds(REG[re]);liste()}
