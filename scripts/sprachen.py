@@ -253,7 +253,7 @@ def bauen():
             return W.get(x, x)
         for f in ("index.html", "legal.html", "future.html"):
             h = kopf(seite(f, T, kurz, loc), kurz, f).replace('<html lang="en">', f'<html lang="{la}">', 1)
-            h = re.sub(r'((?:src|href|poster)=")(bilder/|fonts/|lib/|flags/|welt\.js)', r"\1../\2", h)
+            h = re.sub(r'((?:src|href|poster)=")(bilder/|fonts/|lib/|flags/|welt\.js|finder\.js)', r"\1../\2", h)
             h = re.sub(r'(srcset=")([^"]*)', lambda m: m[1] + m[2].replace("bilder/", "../bilder/"), h)
             h = re.sub(r'(rel="canonical" href="https://eu-pai\.eu/|og:url" content="https://eu-pai\.eu/)', lambda m: m[1] + kurz + "/", h)
             schreib(f"{kurz}/{f}", alt(h, f))
