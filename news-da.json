@@ -1,13 +1,13 @@
 {
- "aktualisiert": "2026-12-16T16:46:40.581891+00:00",
+ "aktualisiert": "2026-12-16T20:59:32.511891+00:00",
  "meldungen": [
   {
-   "titel": "Teslas Robotaxi-tæller passerer 15 millioner estimerede miles",
-   "quelle": "Tesla North",
-   "link": "https://teslanorth.com/2026/12/16/tesla-robotaxi-counter-15-million-estimated-miles/",
-   "datum": "2026-12-16T08:38:00+00:00",
+   "titel": "Waymo oplyser, at dens robotaxier har færre ulykker end menneskelige førere",
+   "quelle": "Los Angeles Times",
+   "link": "https://www.latimes.com/business/story/2026-12-16/waymo-says-its-robotaxis-are-much-safer-than-la-drivers",
+   "datum": "2026-12-16T11:03:00+00:00",
    "thema": "Selvkørende",
-   "text": "Teslas Robotaxi-tæller passerede 15 millioner estimerede autonome miles den 16. december, ifølge Tesla North. Tælleren viste 15.001.642 miles mod 14.616.250 dagen før. Tesla siger, at tallet estimerer kørte miles i flådens nuværende tempo. Tallet dækker Model Y og Cybercab, men viser ikke deres andel. Tesla's sikkerhedsresultater dækker en anden periode, 22. januar til 18. oktober, med cirka 3,1 millioner miles."
+   "text": "Waymo har offentliggjort sikkerhedsdata, som bygger på 339 millioner selvkørende miles i 11 byer. Ifølge virksomheden har dens robotaxier 84 procent færre ulykker med personskade end menneskelige førere ved samme antal miles. For Los Angeles angiver Waymo 64 procent færre ulykker med personskade. Kris Kusano siger, at ulykkesraten er faldet. Californiens motorkøretøjsstyrelse har forbudt robotaxierne på motorveje."
   },
   {
    "titel": "Kinesiske humanoide robotter hjælper med trafikken i Hangzhou i regnvejr",
@@ -34,6 +34,14 @@
    "text": "Plejecenter Kløverhaven i Vejle Kommune stopper med en sensor, som fortæller personalet, hvornår en beboers ble skal skiftes. Erfaringsopsamlingen viser færre lækager hos udvalgte borgere, men sensoren blev ikke taget i brug i alle vagtlag. Rådet bevilgede 109.000 kroner, hvoraf 72.000 kroner er brugt. Evalueringen af medicinrobotten Smila ventes klar i marts 2027, og transportrobotten Buddy evalueres senere end planlagt."
   },
   {
+   "titel": "Coherent er afhængig af udgifter til AI-datacentre",
+   "quelle": "24/7 Wall St.",
+   "link": "https://247wallst.com/investing/2026/12/16/coherents-revenue-relies-on-data-center-spending-its-biggest-strength-or-its-biggest-risk/",
+   "datum": "2026-12-16T05:52:00+00:00",
+   "thema": "Datacentre",
+   "text": "Coherent henter 82 procent af sin omsætning fra segmentet for datacentre og kommunikation i første kvartal i regnskabsåret 2027. Selskabet siger, at ordrerne rækker ind i 2028. Aktien er steget 36,1 procent i år til et markedsværdi på omkring 49,47 mia. dollar. Artiklen peger på risici: høj afhængighed af få kunder, negativ operationel pengestrøm og mulige ændringer i teknologien."
+  },
+  {
    "titel": "Sådan vil ny AI-virksomhed i Odense gøre droner og robotter sikre",
    "quelle": "TV 2/Fyn",
    "link": "https://www.tv2fyn.dk/odense/sadan-vil-ny-ai-virksomhed-i-odense-gore-droner-og-robotter-sikre-7a4e8",
@@ -42,12 +50,12 @@
    "text": "Den nystartede Uniform Robotics er en del af Teknologisk Institut i Odense. Ifølge pressemeddelelsen vil virksomheden gøre kunstig intelligens i robotter og droner sikker gennem software og ingeniørekspertise. Medstifter Lucas Würzberg kalder validering af fysisk AI en af de største flaskehalse. Virksomheden mener, at nye sikkerhedsmekanismer kan få AI-systemer til at opføre sig lige så sikkert som klassiske maskiner."
   },
   {
-   "titel": "TeraWulf tager 168 MW AI-datacenter i brug i New York",
+   "titel": "TeraWulf leverer 168 MW AI-datacenter i New York og øger lejeindtægten",
    "quelle": "Crypto Briefing",
    "link": "https://cryptobriefing.com/wulf-delivers-168mw-ai-datacenter-at-lake-mariner-boosts-revenue-to-500m/",
    "datum": "2026-12-16T05:04:00+00:00",
    "thema": "Datacentre",
-   "text": "Selskabet TeraWulf har ifølge artiklen leveret 168 MW AI-datacenterkapacitet på sit Lake Mariner-sted i New York. Det skulle have hævet den årlige lejeindtægt til cirka 500 millioner dollar. TeraWulf skifter fra bitcoin-minedrift mod AI og højtydende computing. Det samlede kampus projiceres at kunne give cirka 700 millioner dollar i årlig leje ved fuld udbygning. Lejeaftaler omfatter Fluidstack og Anthropic."
+   "text": "TeraWulf har leveret et AI-datacenter på 168 MW på sin lokation Lake Mariner i New York. Det oplyses, at virksomhedens årlige lejeindtægtsrate nu er cirka 500 millioner dollars. Det fulde campus ventes at give cirka 700 millioner dollars i årlig lejeindtægt. Lejemål omfatter Fluidstack og Anthropic. Prisen på GPU'er som Ornn H200 og H100 kan stige."
   },
   {
    "titel": "Nye gaskraftværker til amerikanske datacentre kan udlede lige så meget som Tyskland",
@@ -94,7 +102,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Forældre kobler Aula sammen med AI-modeller for at få overblik over beskeder. Aula-Assistent koster 39 kr. om måneden og har 80 aktive brugere, oplyser tjenesten. Et filter skal frasortere følsomme oplysninger, men selskabets tekniske dokumentation siger, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug mener, at et filter kun hjælper, hvis det med sikkerhed virker."
+   "text": "Forældre kan købe adgang til en AI-assistent, Aula-Assistent, der henter oplysninger fra Aula og sender dem til AI-tjenester som ChatGPT, Claude og Mistral. Abonnementet koster 39 kroner om måneden. Tjenesten har 80 aktive brugere og filtrerer følsomme oplysninger fra. Selskabet oplyser, at databeskyttelsen ikke er 100 procent sikker. Flere eksperter er bekymrede over, at data om andres børn hentes."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til chipdesign og antyder egen AI-chip",
@@ -126,7 +134,7 @@
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving, et delvist selvkørende system, som danske Tesla-ejere allerede har kunnet bruge siden juni. Den formelle godkendelse forventes i januar. Tesla oplyser, at softwaren er klar og at udrulningen starter efter offentliggørelsen. Systemet kræver stadig, at føreren har ansvaret. Abonnementet koster 750 kr. om måneden i Danmark."
+   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving, et delvist selvkørende system, som danske Tesla-ejere allerede bruger. Ifølge Tesla er softwaren klar, og udrulningen starter, når EU-Kommissionen har offentliggjort den formelle godkendelse, som ventes i januar. Føreren har stadig ansvaret. Ifølge tal fra Tesla Danmark er systemet over tre gange sikrere end manuel kørsel."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
@@ -254,7 +262,7 @@
    "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
    "datum": "2026-12-12T08:47:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Roborock Saros 20 Neo har samme sugeevne og klatrechassis som Saros 20, men et lidar-tårn der kan sænkes ned i robotten. Det gør det muligt at køre ind under lave møbler, herunder køkkenskabe. Når tårnet er nede, er robotten 7,98 centimeter høj. Dock'en klarer tømning, vask af vaskepuder og automatisk sæbedosering, og der følger 200 milliliter rengøringsmiddel med."
+   "text": "Roborock Saros 20 Neo har samme sugeevne og klatrechassis som topmodellen Saros 20, men har et lidar-tårn, der kan sænkes ned i robotten. Det gør den i stand til at køre ind under lave køkkenskabe og sofaer. Dock'en tager sig selv af vedligeholdelsen og doserer rengøringsmiddel automatisk. Roborock oplyser, at støvsugerposen kan holde i op til 65 dage."
   },
   {
    "titel": "Zoox-medstifterens leveringsrobot Roobot skal bringe mad ud uden leveringsgebyr",
@@ -344,7 +352,7 @@
    "link": "https://www.computerworld.dk/live/37/dagens-it-nyheder-10-december-2026/?art=298083",
    "datum": "2026-12-10T07:28:00+00:00",
    "thema": "Handel",
-   "text": "Time har kåret Anthropic-direktør Dario Amodei til Person of the Year. Bladet beskriver ham som en tilbageholdende forretningsmand. Ifølge to personer med kendskab til planerne sigter den kinesiske AI-virksomhed DeepSeek efter en værdiansættelse på omkring 250 milliarder dollar. Virksomheden vil søge om børsnotering i Shanghai senest i begyndelsen af februar 2027."
+   "text": "Time har kåret Anthropics direktør og medstifter Dario Amodei til årets Person of the Year, og bladet beskriver ham som et paradoks. Den kinesiske AI-virksomhed DeepSeek vil ifølge to personer med kendskab til planerne søge om børsnotering i Shanghai senest i begyndelsen af februar 2027. Virksomheden sigter efter en værdiansættelse på omkring 250 mia. dollar."
   },
   {
    "titel": "Time kårer topchef fra Anthropic som Årets Person 2026",

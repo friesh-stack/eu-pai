@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T16:46:40.581891+00:00",
+ "aktualisiert": "2026-12-16T20:59:32.511891+00:00",
  "meldungen": [
   {
    "titel": "Arm hjelper Anthropic med å utvide Model Hardware Standard til flåter av enheter",
@@ -23,6 +23,30 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Tesla søker om testing av førerløse biler i California",
+   "quelle": "Tesla North",
+   "link": "https://teslanorth.com/2026/12/16/tesla-california-driverless-testing-permit/",
+   "datum": "2026-12-16T11:45:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "California-myndighetene DMV vurderer en søknad fra Tesla om å teste biler uten sikkerhetssjåfør. Søknaden gir ikke tillatelse til betalte førerløse turer. DMV har ikke oppgitt når det blir avgjort, eller hvor Tesla vil teste. Betalte turer krever en egen utrullingstillatelse og godkjenning fra California Public Utilities Commission. Passasjerene i Bay Area får derfor ingen endring nå."
+  },
+  {
+   "titel": "Waymo hevder robotaxiene er tryggere enn menneskelige sjåfører",
+   "quelle": "Los Angeles Times",
+   "link": "https://www.latimes.com/business/story/2026-12-16/waymo-says-its-robotaxis-are-much-safer-than-la-drivers",
+   "datum": "2026-12-16T11:03:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Robotaxi-selskapet Waymo sier i ny kvartalsrapport at bilene har 84 prosent færre ulykker med personskade enn menneskelige sjåfører for samme antall mil. Dataene dekker 339 millioner autonome mil i 11 byer. Kollisjonsraten har falt fra 57 til under 6 per million mil siden 2023. Waymo-bilene kan ikke lenger kjøre på motorveier i California etter et pålegg fra delstatens trafikkmyndighet."
+  },
+  {
+   "titel": "Datasenter, kraftbehov, grønt skifte og nådeløse naturlover",
+   "quelle": "Stavanger Aftenblad",
+   "link": "https://www.aftenbladet.no/meninger/debatt/i/wd8ErL/datasenter-kraftbehov-groent-skifte-og-naadeloese-naturlover",
+   "datum": "2026-12-16T10:47:00+00:00",
+   "thema": "Datasentre",
+   "text": "Forfatteren skriver at datasentre skaper et paradoks mellom kraftbehov og grønn omstilling. Dataservere gjør energien om til varme, og varmen er lavverdig. For å bli nyttig må den oppgraderes i varmepumper, noe som krever ekstra kraft og investeringer. Silisiumfotonikk, der data overføres med lys, kan etter forfatterens syn redusere kraft- og kjølebehovet, men utviklingen ligger langt fram i tid."
+  },
+  {
    "titel": "Hvilke typer kreft behandles kirurgisk med roboter?",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaDJ6RGR2NDR2MVpkRzBhU0hyYXVIa0N1Xzhfak5hY1lkTnoyY1F2SXQyVkdvbHFJWW9fZS1oQmVFZXVLb3J4T3VqeG8xalVaOUVIdHNqeXQweFA3Rk9UM08ycTIxM1RZME95ZTE1ZnhNSDZva0RFRWZTZ1Q4TUdXWTBjRW56UQ?oc=5",
@@ -37,20 +61,11 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Teslas Robotaxi-teller passerer 15 millioner anslåtte autonome miler",
-   "quelle": "Tesla North",
-   "link": "https://teslanorth.com/2026/12/16/tesla-robotaxi-counter-15-million-estimated-miles/",
-   "datum": "2026-12-16T08:38:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla North opplyser at Teslas Robotaxi-teller passerte 15 millioner anslåtte autonome miler 16. desember. Ifølge selskapet anslår telleren kjørte miler i flåtens nåværende tempo. Tallet er atskilt fra de 3,1 millioner milene som brukes i Teslas sikkerhetsresultater, som dekker perioden 22. januar til 18. oktober. Tjenesten finnes i åtte byer, og Cybercab er tilgjengelig i Austin, Dallas og Miami."
-  },
-  {
-   "titel": "Hvor mye framtidig vekst er priset inn i Tesla-aksjen?",
-   "quelle": "NextBigFuture",
-   "link": "https://www.nextbigfuture.com/2026/12/exactly-how-much-future-growth-is-priced-into-tesla.html",
-   "datum": "2026-12-16T08:25:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Artikkelen ser på hvor mye framtidig vekst som er priset inn i Tesla-aksjen. Forfatteren anslår kjerneverdien til rundt 360 milliarder dollar. Resten, om lag 1000 milliarder dollar, regnes som opsjonsverdi for robotaxi, FSD og annet. Waymos februarrunde verdsatte selskapet til 126 milliarder dollar. Forfatteren mener markedet verdsetter Tesla til 8 til 9 ganger Waymo."
+   "titel": "Disse vil inn for Rødt",
+   "quelle": "l-a.no",
+   "link": "https://www.l-a.no/nyheter/s/xJ4lbp/disse-vil-inn-for-roedt",
+   "datum": "2026-12-16T08:47:00+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Tesla søker om tillatelse til å teste førerløse biler i California",
@@ -59,6 +74,21 @@
    "datum": "2026-12-16T08:24:00+00:00",
    "thema": "Selvkjørende",
    "text": "Tesla har søkt om tillatelse til å teste førerløse kjøretøy i California, opplyste delstatens trafikkmyndighet DMV onsdag. DMV vurderer nå søknaden. Tesla har foreløpig bare tillatelse til testing med sikkerhetsfører i California. Selskapet utvider førerløs drift i andre delstater, blant annet Texas og Florida. Førerløs drosjetjeneste i California krever også godkjenning fra delstatens forsyningskommisjon."
+  },
+  {
+   "titel": "Fed-topp med advarsel om KI-investeringer",
+   "quelle": "Nettavisen",
+   "link": "https://www.nettavisen.no/okonomi/fed-topp-med-advarsel-om-ki-investeringer-borsfall-og-ki-smell-fed-advarer-mot-datasenter-gjeld/s/80-95-345055",
+   "datum": "2026-12-16T08:12:00+00:00",
+   "thema": "Datasentre",
+   "text": "En av styremedlemmene i Federal Reserve, Michelle Bowman, advarer om at et stort fall i aksjemarkedet kan komme dersom KI-investeringene ikke gir forventet avkastning. Hun er bekymret for finansiell stabilitet etter den store utbyggingen av lånefinansierte datasentre. Hun peker på økende forpliktelser utenfor regnskapet, sirkulær finansiering og styringsproblemer i store teknologiselskaper. Bowman er oppnevnt av president Donald Trump."
+  },
+  {
+   "titel": "Datasenter-motstander forklarer hvorfor han bruker KI",
+   "quelle": "Porsgrunns Dagblad",
+   "link": "https://www.pd.no/datasenter-motstander-forklarer-hvorfor-han-bruker-ki/s/80-40-39570",
+   "datum": "2026-12-16T08:12:00+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Tesla søker om førerløs testing i California, DMV vurderer saken",
@@ -82,14 +112,6 @@
    "datum": "2026-12-16T06:12:00+00:00",
    "thema": "Selvkjørende",
    "text": "Tesla hevder at systemet Assisted Driving er godkjent i hele EU. Minst 15 av 27 medlemsland har stemt for. Navnet ble endret fra Full Self-Driving etter innvendinger fra tyske myndigheter. Føreren må holde hendene på rattet over 130 km/t, og fartsmarginen er 10 prosent mot 50 prosent for FSD. Utrulling starter når EU-kommisjonen publiserer godkjenningen."
-  },
-  {
-   "titel": "Meta sier at selskapet nådde målet for KI-datakapasitet før årets slutt",
-   "quelle": "Unite.AI",
-   "link": "https://www.unite.ai/no/meta-says-it-met-its-ai-computing-capacity-goal-before-year-end/",
-   "datum": "2026-12-16T05:46:00+00:00",
-   "thema": "Datasentre",
-   "text": "Meta sier at selskapet har nådd målet for datakapasitet i 2026 før årets slutt og bygger allerede ut kapasitet for 2027. Målet og den tilførte kapasiteten er ikke tallfestet. Selskapet sier at en tidlig analyse hadde pekt på mulig mangel, men at en senere analyse nedjusterte den betydelig. Prometheus i Ohio er ferdigstilt og har vært brukt til å trene Muse-modeller."
   },
   {
    "titel": "Trump og Xi drøfter AI-utvikling på G20-toppmøtet i Miami",
@@ -290,6 +312,13 @@
    "thema": "Datasentre"
   },
   {
+   "titel": "Ny datasenter-aktør får nei fra kommunen",
+   "quelle": "rbnett.no",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNclZRUGJEbkwycVBVaHRFMkNadlhhTXhPVERYX1pDcFBEcU1YLUwteUpaUjRmbTRhNXc3bVpiX0hjY1N5SnBEeTk5a1pwaWdtQUx2YXMySHIyVGtwZFR1NVhHeUYyZWtrbXlCSkVOdjhzbmNRVGtZcTU1eG9RQVFkamY0UlR3LU5DTloybC1n?oc=5",
+   "datum": "2026-12-14T19:55:39+00:00",
+   "thema": "Datasentre"
+  },
+  {
    "titel": "Han har bygget roboter i 20 år: Her er jobbene som først vil bli truet av maskinene",
    "quelle": "Illustrert Vitenskap",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVjFVbWRDUWxpUjVtTHk4bU90TDRzc3RJSGVWd1ZSMm5pcUNNY2dONFNHY3pqcng1THlNT1QzRTd3TmFkTU1PNDhQSHdvemdPazZMXzFTd0hFWUt2SjVud0hRSUh4eHIwM0prN21jVHUzbkpYOHhnWnd2bUVHVWxBNnVHd3dlZjYyc0JHQ1dUV1JLLS1pY0wyOFNmTFVlWGlSWkV0S0NSYlM3WnJFUUJ3?oc=5",
@@ -304,11 +333,12 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Ny datasenter-aktør får nei fra kommunen",
-   "quelle": "rbnett.no",
-   "link": "https://www.rbnett.no/naeringsliv/n/KLpvJ7/ny-datasenter-aktoer-faar-nei-fra-kommunen",
-   "datum": "2026-12-14T11:55:00+00:00",
-   "thema": "Datasentre"
+   "titel": "Nvidia stanser leveranser av fire AI-brikker til Kina",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/da/nvidia-suspends-china-shipments-of-four-export-compliant-ai-chips/",
+   "datum": "2026-12-14T16:00:00+00:00",
+   "thema": "Handel",
+   "text": "Reuters melder at Nvidia har informert kinesiske kunder om at selskapet stanser leveransene av fire AI-brikker som følger USAs eksportregler. Brikkene brukes hovedsakelig til inferens, altså å kjøre ferdige AI-modeller. Nvidia svarte ikke umiddelbart på forespørselen om kommentar. To personer med kjennskap til saken oppgir ikke årsaken eller hvor lenge stoppet varer. Selskapet avlyste også leveranser av RTX Pro 5500 i desember 2026."
   },
   {
    "titel": "(+) Japans datasenterbehov vokser i rekordfart",
@@ -390,6 +420,14 @@
    "text": "Mikhail Fedorov, tidligere forsvarsminister i Ukraina, spår masseutbredelse av robotsystemer i krigen. Han mener framtiden ligger i spesialiserte militære systemer, ikke i menneskelignende roboter. Ifølge Fedorov har ubemannede logistikkplattformer allerede redusert personelltapene med en tredjedel. Han oppfordrer vestlige teknologiselskaper til å engasjere seg mer i militær innovasjon. Bloomberg meldte i august at bruken av bakkebaserte robotsystemer økte."
   },
   {
+   "titel": "Ukrainas tidligere forsvarsminister spår ny krigføring med robotsystemer",
+   "quelle": "Voennoe Delo",
+   "link": "https://voennoedelo.com/en/posts/id23435-fedorov-predicts-the-rise-of-frankenstein-robots-in-ukraine",
+   "datum": "2026-12-13T10:01:00+00:00",
+   "thema": "Roboter",
+   "text": "Ukrainas tidligere forsvarsminister Mikhail Fedorov spår at robotsystemer blir brukt i krigen. Han sier at fremtiden ligger i spesialiserte militære systemer, ikke humanoide roboter. Ifølge ham har ubemannede logistikkplattformer redusert personelltapene med en tredjedel. Han oppfordrer Microsoft, Google, Anthropic og OpenAI til å delta mer i militærteknologi. Bloomberg meldte at de ukrainske væpnede styrkene øker bruken av bakkebaserte roboter."
+  },
+  {
    "titel": "Datasenter, Energi | Datasentre: Stortinget med lang kravliste til regjeringen",
    "quelle": "Nationen",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2pSWUdYbDBlVGFsNW80cXZoam9FRTBvZDJmV1d5S1BkWk02YTFsTmF3UHZBVERpSGVvN3A0NkFHSDBJOHFhYnd2X0ozMnNzUlFaTUJqb0xFRjlMNXdDT0JSWlcwUVpwc2pDYkFER0RGbWFTUk1QSWhKTGM1cVBYdHRLZmktempIb285RW5RQjZVemdwUFNFc2R1QQ?oc=5",
@@ -447,6 +485,14 @@
    "text": "Roborock Saros 20 Neo har samme sugeevne og klatrechassis som topmodellen Saros 20, men med lidar-tårn som kan senkes ned i robotten. Når tårnet er nede, er robotten 7,98 centimeter høy og kan kjøre under lave møbler. Den har såpedosering, og ifølge Roborock kan støvposen holde i opptil 65 dager. Testen viste at den kommer inn under lave kjøkkenskap."
   },
   {
+   "titel": "Test: Roborock Saros 20 Neo kommer under lave køkkenskap",
+   "quelle": "recordere",
+   "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
+   "datum": "2026-12-12T08:47:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "Anmelderen tester Roborock Saros 20 Neo, som har samme sugeevne og chassis som Saros 20. Et lidar-tårn kan sænkes ned i robotten, så den kommer under lave møbler og køkkenskabe. Med tårnet nede er robotten 7,98 centimeter høj. Dock'en tømmer støvbeholderen og vasker vaskepuderne med vand på op til 100 grader. Den doserer også rengøringsmiddel automatisk."
+  },
+  {
    "titel": "Fra algoritme til anvendelse (siste del): Fremtiden for humanoide roboter",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGpxQUNSUjBBa3Y1RExhbmp1WjB2ekhfREMwUzZXT3JFVjZka0N4bDRMM3luM2JVLUlVUTFmajQ5c1ZVZDlqZ1JLNHQ5RldEeWZLMWE1Yktob1ozTnNORWs2RDYycDlTaFVweUVlYVVSOWV4N01LaHdLdC1veFZEMS1IQTlpWkxGRC1OUndnaGtGNlNYRFE?oc=5",
@@ -458,13 +504,6 @@
    "quelle": "Nettavisen",
    "link": "https://www.msn.com/nb-no/okonomi/teknologi/ki-smell-for-r%C3%B8kke-30-milliarder-forduftet/ar-AA2jpp8w",
    "datum": "2026-12-12T01:22:50+00:00",
-   "thema": "Datasentre"
-  },
-  {
-   "titel": "Fitch advarer om risikoen for økonomisk smitte fra bølgen av lån for å investere i AI-infrastruktur.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWTRlZWRUQ3paZFUycnR2cVdURW9sYnJheDVsRXZLY3M2TWZSM1QwbGwtUXhiWHM0RldmeDhudUlxVVhQbHRKU0RKR2RGQk1HLU1PTzhpdEU5VFVEYlJOWlFWMDVWdFU1d0hPb0lSOVktbGFOMHQ4bEtZdXZzX3djdkNpbWstSVdMOWRlc1pKbF92RHRhZEtWbVpzRDllWlhxWGRqWUJUc2JSVUVSVEFz?oc=5",
-   "datum": "2026-12-11T23:38:34+00:00",
    "thema": "Datasentre"
   },
   {
@@ -524,6 +563,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Datasenterstriden på Tau havner hos Statsforvalteren",
+   "quelle": "Stavanger Aftenblad",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS1BadThwQU9nV2RXdWNWd0xoNGhpWnIySmt1b1A5QTlsa3FfQmdydENVbS1WR0pBd3V1bmZwa0U4c1Bhc0tNYU1WeENCQWo3cS1OVWZZdEgtNmFGWXZTZk91SUVSeVN1UFl4QzlyeDZwUU41QVZkQ044U3QwbzdPNkVDSDFiVnQyLVFzRlpqUjRhY3NYSlRncFlCWmE?oc=5",
+   "datum": "2026-12-11T10:45:24+00:00",
+   "thema": "Datasentre"
+  },
+  {
    "titel": "Robotselskap verdt 3 milliarder dollar takket være evnen til å brette håndklær.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yTWZoYzlwVjQwQkNwaE40YUp4c1ZvNFZtN0NEazBXVTJuNW1xbVozM043RnZ3bzUwRVFXUjlGajhpU1dQRUJIZ2tySkRnVmFfWUZ0V0lROWR3TGZwODVJMmxLSVpQcjFQU1NrUTRFNFZRaTVGanVmZ2plNDY?oc=5",
@@ -573,13 +619,6 @@
    "thema": "Roboter"
   },
   {
-   "titel": "CoreWeave planlegger et AI-datasenter på 192,5 megawatt ved et tidligere stålverk",
-   "quelle": "Securities.io",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0JJbUVBY0pKdU5DckVmaHFhQ1E5VGY1UDdfUHNrcWVEZVE0aDdpT1h6WFpwbmZ5MjFLSTlqUFNWekJWaTQwaml2cWVRZkM0X21aVkpRVXQtQlpZNEM1Tmw3akFlTW45cUVDRFkxQjB4cU9wSE9lQjVtYkUwYUd4Xzd1aVVOVGNnamZqVGdtWDhtbGx5bUE?oc=5",
-   "datum": "2026-12-10T14:26:53+00:00",
-   "thema": "Datasentre"
-  },
-  {
    "titel": "CoreWeave planlegger et KI-datasenteranlegg på 192,5 MW i Indiantown i Florida",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9MSElqTEl6WmF4Vzc1VV9pcVNYRzNyTDBaWDl0X21fMjNsblYxcUctb2tONmpoVVV3YTRlV0tTLU9ySjhrTWJ5T2xZTFltZ3h2Snk5dncxc01XWXhWbkxYS0xFcUpIU0pRWTBMSE9iV3c1NFRQVGpMX0xMMXU3Z2YyeTRBd3lzQVByLVhuYnFyT3M1RENzWQ?oc=5",
@@ -598,6 +637,13 @@
    "quelle": "Invezz",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSmlzWkpZQjB0SVZmRFdTU2Z1X2d6MUg1NTMtMllmcEtLWmdzYmI1TUJIR2RFelYzNkNzVTRIRDFKTTFVcl9aN1BVZTZpQ0xHRVl2bllpRkZISGVWM0ZIWWdGS1ViU0NBWG5WZnYzakphbVRwcHFoUmhXYzJQSDNfMDZtRFhlQzR5c2Q2LW5GcFg3X0plWUw4ZXZwRW16SmRWV1JjSDNnYTVVNmllSVdzRjdoc3lndmx5dUE?oc=5",
    "datum": "2026-12-10T10:20:54+00:00",
+   "thema": "Datasentre"
+  },
+  {
+   "titel": "(+) Nscale stanser arbeid på datasenter etter manglende finansiering",
+   "quelle": "digi.no",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUNOTWUyZEVKWi13b2hfX1lzTkNycUJ0eUFkUnlBZktwQ09JbWNuZXh1VW1Ib29ORXNCZ3M5djBSSHYzbkNhUjdDRDZQMkRQZVIwbWZvcTNSaWhBM3RaalljZ2hEeGQ1Ty1NRGttTVZ2YkhJRFg4SkNvdWJ3ZU5LRFJUN3ZMQUZyLUhTQ3ZDcEZCM0E5TWloWVFnT0RUTUItVXloTGl3?oc=5",
+   "datum": "2026-12-10T09:57:02+00:00",
    "thema": "Datasentre"
   },
   {
@@ -642,27 +688,6 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamJDTkg4VmtQNEpmNFNnanhOaGg0MEkwTy1zVzNHRDF6NVc1bVVzbHR3T0VxdEZQTnJKR0RjSVJFWGhsdG9LWHlrdUFyTGJ4UjF4dmNsSFRLRGtCM0NhWkNEYXdCNTE5My1IWlA3QmVqSVZjWVZhWnFWd0NscnVpTks2Ri1ycHJyOXN4dGFMTnJna3JhMWxOOUs1Vy0?oc=5",
    "datum": "2026-12-09T21:06:04+00:00",
    "thema": "Datasentre"
-  },
-  {
-   "titel": "Måling: Over halvparten sier nei til nye datasentre",
-   "quelle": "lp.no",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRnVMdWQ2M1h3eG5xLXdsYVNVcGZaX0t6MTA3aV9jdXZLcUk3V093bC1OMlVjNXB3SDZXc0k5Y3l0eHZ1WWl5NGNiWjZ5ZHB4ZUJiX1J6cmQ2TzREeDNWdUxyRzNWenVKcHBaVzZFMk9yaURZR3l4ZkNSMjZoNlRHbnRvLWsxckRnYmd1empjYw?oc=5",
-   "datum": "2026-12-09T18:45:00+00:00",
-   "thema": "Datasentre"
-  },
-  {
-   "titel": "Fujitsu utvikler fysisk KI-plattform for koordinering av flere roboter",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFRwQTdTNE50R0tuN21UNlhYWWFrTFVPWGV5ZWpESEdqRFQ0MXcwazlDRVJGeE1TWFp4YzNsVDM5VzBnbzVNeFJRZkpEUGYxYTBzZGIzVEdFQVR3QkNvSzJHTnBBMFJZZ0tBUWk1QTFLemxELWNPYTRUdE1WMVdxTmc3TzRLZDRvRHF4LWxoUFdnVzdNUGVj?oc=5",
-   "datum": "2026-12-09T17:39:03+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Mener super inteligense roboter vil redde verdensøkonomien",
-   "quelle": "VGTV",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JcUZaS0V4OTNoSTI3Q2lWUlBjTXllVFduQVZtOUw3WmUyS285amhjSVFHV2oyUVVpWVRla2NmS3ZISTByRmo3bzd3anpLZkhoa1ZkeENiemJueWdOeDJUZE1CR2pBa2FZM29ic1Bzb2ZUUEtMd1YzRWdDRDA?oc=5",
-   "datum": "2026-12-09T16:46:49+00:00",
-   "thema": "Roboter"
   }
  ]
 }
