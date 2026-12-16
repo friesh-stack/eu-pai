@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T14:12:22.325567+00:00",
+ "aktualisiert": "2026-12-16T14:33:54.350274+00:00",
  "meldungen": [
   {
    "titel": "Nvidia har tillfälligt stoppat leveranser av vissa AI-chipserier till Kina.",
@@ -190,6 +190,13 @@
    "text": "Enligt BBC får 100 AI-termer nu särskilda tecken på brittiskt teckenspråk, bland dem deepfakes och maskininlärning. Hittills har döva och hörselskadade bokstaverat de ofta komplexa termerna med handalfabetet. Audrey Cameron, som lett projektet vid Edinburghs universitet, säger att många kan stängas ute från viktiga diskussioner om AI, etik och arbetsmarknaden om teckenspråket inte utvecklas i takt med tekniken."
   },
   {
+   "titel": "京东方携手腾竞体育成为2027 VCT CN官方合作伙伴，AGP257FT成唯一",
+   "quelle": "一点资讯",
+   "link": "https://www.msn.cn/zh-cn/%E6%8A%80%E6%9C%AF/%E9%80%9A%E7%94%A8/%E4%BA%AC%E4%B8%9C%E6%96%B9%E6%90%BA%E6%89%8B%E8%85%BE%E7%AB%9E%E4%BD%93%E8%82%B2%E6%88%90%E4%B8%BA2027-vct-cn%E5%AE%98%E6%96%B9%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4-agp257ft%E6%88%90%E5%94%AF%E4%B8%80/ar-AA2jETQH",
+   "datum": "2026-12-16T00:11:57+00:00",
+   "thema": "Självkörande"
+  },
+  {
    "titel": "Myndighet: Befinner oss i ett exceptionellt läge",
    "quelle": "Omni",
    "link": "https://omni.se/myndighet-befinner-oss-i-ett-exceptionellt-lage/a/7P5319",
@@ -256,7 +263,8 @@
    "quelle": "腾讯网",
    "link": "https://news.qq.com/rain/a/20261216A0CY6200",
    "datum": "2026-12-15T20:00:00+00:00",
-   "thema": "Självkörande"
+   "thema": "Självkörande",
+   "text": "Investeraren Dave Lee skriver på X att Teslas Optimus-robotar kan börja städa Cybercab-bilar vid bolagets superladdare senast i slutet av 2027. Elon Musk svarade med en 100-poängsemoji, vilket verkar tyda på godkännande. Tesla har inte angett någon tidsplan. I Austin har bolaget två privata laddstationer med totalt 120 platser för Robotaxi-flottan. Städsystemet i bilarna är inte Optimus."
   },
   {
    "titel": "IEA: Datacenters elanvändning kan fördubblas till 2030",
@@ -278,7 +286,8 @@
    "quelle": "Dagens industri",
    "link": "https://www.di.se/nyheter/har-ar-pfas-risken-i-sveriges-datacenterboom/",
    "datum": "2026-12-15T16:45:00+00:00",
-   "thema": "Datacenter"
+   "thema": "Datacenter",
+   "text": "I en artikel i Dagens industri uppges att flera svenska datacenter använder fluorerade köldmedier. Dessa kan omvandlas till evighetskemikalien TFA, och även läckor har registrerats. Fler anläggningar planeras också med liknande ämnen i kylsystemen, vilket enligt tidningen kan bidra till PFAS-utsläpp. Bland bolagen finns EQT-ägda Edgeconnex, som planerar ett jättedatacenter i Skellefteå."
   },
   {
    "titel": "马斯克：未来拥有车辆将变成“可选项” 特斯拉 Robotaxi 出行更省钱",
@@ -355,6 +364,13 @@
    "thema": "Handel"
   },
   {
+   "titel": "Källor: Amazon får ett år på sig att betala Nvidia",
+   "quelle": "Omni – Alla nyheter. Alla perspektiv.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXZTFISTdGd1NXS3ozazdrSTBrZ2d4NUstQ3N6bVRaODlxVGNEUEFmY3hzTS1JRzQzRmZ1clUxV0V2c19ac0VlTXJNcjFLaEs2VExjSGFSYVNzVkNyNC1ZQUlMTDkxdV9MRVpxdFlwbGQwX0RnSzd3RGhqcm5oR2M?oc=5",
+   "datum": "2026-12-15T08:52:20+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "A. H. úgy távozott a Megaspeedtől, hogy nem távozott",
    "quelle": "Minuszos",
    "link": "https://www.minuszos.hu/a-h-ugy-tavozott-a-megaspeedtol-hogy-nem-tavozott/",
@@ -375,6 +391,20 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zRWQtVkFabFlITHE2UDBkNDRpZFhLNXhFdzdTei1zRFJUX1VoX2hqaHVyQ2tKWVB2WjFLVnJfclhhZ1BrMDI0U3JwaHFlMDBHTmEyeGJVU3lRLW4tM2Fjb2hhUUNDZnNHNGtBMWl5NG1YbjROSkhCRUN3?oc=5",
    "datum": "2026-12-15T08:08:19+00:00",
    "thema": "Omsorg och hem"
+  },
+  {
+   "titel": "Tidigare spansk minister döms till tolv års fängelse",
+   "quelle": "Dagens Nyheter",
+   "link": "https://www.dn.se/direkt/2026-12-15/tidigare-spansk-minister-doms-till-tolv-ars-fangelse/",
+   "datum": "2026-12-15T07:31:00+00:00",
+   "thema": "Robotar"
+  },
+  {
+   "titel": "Socialdemokraterna kallar till pressträff",
+   "quelle": "Dagens Nyheter",
+   "link": "https://www.dn.se/direkt/2026-12-15/socialdemokraterna-kallar-till-presstraff/",
+   "datum": "2026-12-15T06:51:00+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "Sverige köper Patriot byggda i Bayern",
@@ -398,16 +428,9 @@
    "thema": "Robotar"
   },
   {
-   "titel": "EU:s handelschef till USA – vill stoppa förslag",
-   "quelle": "Dagens industri",
-   "link": "https://www.di.se/amnen/varlden/",
-   "datum": "2026-12-15T04:44:00+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "Oracles intäkter rusar – men AI-kostnaderna ökar mer",
    "quelle": "Omni",
-   "link": "https://www.msn.com/sv-se/nyheter/other/oracles-int%C3%A4kter-rusar-men-ai-kostnaderna-%C3%B6kar-mer/ar-AA2jB5eT",
+   "link": "https://www.msn.com/sv-se/ekonomi/ekonomi/oracles-int%C3%A4kter-rusar-men-ai-kostnaderna-%C3%B6kar-mer/ar-AA2jB5eT",
    "datum": "2026-12-15T04:15:11+00:00",
    "thema": "Datacenter"
   },
@@ -441,27 +464,6 @@
    "datum": "2026-12-15T02:33:00+00:00",
    "thema": "Omsorg och hem",
    "text": "Rådgivaren Simon Beyer beskriver hur AI kan förändra vardagen år 2027. AI-agenter ska ringa samtal och förhandla åt användare, och stilassistenter kan föreslå klädkombinationer utifrån vad man redan äger. Samtal ska kunna översättas medan de pågår. Beyer menar att minnet blir svagare när man slutar använda det. Den bästa AI:n kan vägra ge svaret och ställa motfrågor i stället."
-  },
-  {
-   "titel": "Fabriksarbetarna lär upp AI – som kan ersätta dem",
-   "quelle": "Realtid",
-   "link": "https://www.realtid.se/bors-finans/fabriksarbetarna-lar-upp-ai-som-kan-ersatta-dem/",
-   "datum": "2026-12-15T02:27:00+00:00",
-   "thema": "Robotar"
-  },
-  {
-   "titel": "Sverige beställer nya Patriotrobotar i miljardaffär",
-   "quelle": "Bulletin",
-   "link": "https://bulletin.nu/sverige-bestaller-nya-patriotrobotar-i-miljardaffar-2",
-   "datum": "2026-12-15T02:25:00+00:00",
-   "thema": "Robotar"
-  },
-  {
-   "titel": "Suntrade förhandlar om datacenter – kan behöva nya pengar",
-   "quelle": "Dagens industri",
-   "link": "https://www.di.se/amnen/datacenter/",
-   "datum": "2026-12-14T22:30:00+00:00",
-   "thema": "Datacenter"
   },
   {
    "titel": "Tesla da los primeros pasos necesarios para iniciar la producción del Cybercab en Europa",
@@ -623,6 +625,13 @@
    "thema": "Självkörande"
   },
   {
+   "titel": "Flat Capitals ”nyckel” köper in sig i ”Sveriges Palantir”",
+   "quelle": "Dagens industri",
+   "link": "https://www.di.se/live/flat-capitals-nyckel-koper-in-sig-i-sveriges-palantir/",
+   "datum": "2026-12-14T00:38:00+00:00",
+   "thema": "Datacenter"
+  },
+  {
    "titel": "\"Bieffekterna\" av den amerikanska politiken att kontrollera exporten av halvledarteknik.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMGFOd2pVTnZCX1l2a2k2ZEp3LVE3R0dBemZjajZxNEJ3cnlHWi1mbFJ1aE1iLXFqelBmcTc4YnoxQnp4ajdmbmJicVNoUkhYcDRLTTFmSnNwZWd1TU95Q0Qyb18tQ3NKUmRkZ0pIeTAwNjJYc3RqZ3p6TmtiOGp3cnAydi05QWdncE42NE1lN0gzRWJpTEhNSTEtOG1xRVR5VzZqY3B3?oc=5",
@@ -642,7 +651,8 @@
    "quelle": "SVT",
    "link": "https://www.svt.se/nyheter/lokalt/uppsala/daniel-ersattes-av-robotar-har-varit-arbetslos-i-snart-tva-ar-hopplost",
    "datum": "2026-12-13T21:30:00+00:00",
-   "thema": "Omsorg och hem"
+   "thema": "Omsorg och hem",
+   "text": "En man på 36 år från Uppsala arbetade i sju år på ett lager, tills lagret i mars 2025 valde att ersätta delar av personalen med automatiserade lösningar, till exempel robotar. Han har sedan dess varit arbetslös i 20 månader och har sökt över 500 jobb. Enligt Arbetsförmedlingens statistik från november är drygt 144 700 personer långtidsarbetslösa i Sverige."
   },
   {
    "titel": "Därför är det så svårt för vanliga sparare att tjäna på robotboomen",
@@ -695,6 +705,13 @@
    "thema": "Omsorg och hem"
   },
   {
+   "titel": "Därför vill Kina förbjuda sexrobotar",
+   "quelle": "DI",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzc0ZwbTQzTDQ4Qm9MU2JxS1JYWXVOZnBUWG1YMWQ1VnBUVGJaekJvenpGTFBkV093eXFzV2ZEdkYwTVZMdmZZU0I5dWJkZ1NROTl6RW9EcllwbWdGaGk2T0lHSTBvN19jQnctREk2VkQ?oc=5",
+   "datum": "2026-12-13T11:00:00+00:00",
+   "thema": "Robotar"
+  },
+  {
    "titel": "Dubai-baserat konglomerat investerar 2,8 miljarder dollar i AI-datacenter i Dong Nai.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU0ZybGwwMzNNT3BNQlZueVBvaEpoT1pkb1EwX3FlRUJXbU42MHNlcmNFWTBraU9yaDlHY044WlRfSm9wMEpMNVdVM2lYN3dneGRpZnhNSjc3WnFsbndpd0hKRzVQLWRITVBkZ2ZZQXpQUFFvZkhPQUxsM05KT1ppZVFmTG5fdldvSkdYQV9IRVZTWkpDX0t3?oc=5",
@@ -707,13 +724,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnVLZHByRVFVakpJNjlGUWdoejJSdkp2SmFQNEhITUk1YzdhZ1RkaS10TGxZVS1XTnNCeXl1V29qYmJfNks0bnFVaVVpZGFuelowTUdIVDhFM0V3Tm4xaFRrSTRsM2JCejBzVTdXdmJqZUFyQ2VJam1YUzJZVWc3a0pMN0FkWjhsamFXZHZxb0ptNGtnZVRfTEUtNngwYWl4RUFoWFNKTHBQa2pLeWpfZVExU1cwaEEy?oc=5",
    "datum": "2026-12-13T05:07:29+00:00",
    "thema": "Självkörande"
-  },
-  {
-   "titel": "Därför vill Kina förbjuda sexrobotar",
-   "quelle": "Dagens industri",
-   "link": "https://www.di.se/nyheter/darfor-vill-kina-forbjuda-sexrobotar/",
-   "datum": "2026-12-13T04:00:00+00:00",
-   "thema": "Robotar"
   },
   {
    "titel": "Från algoritm till tillämpning (sista delen): Framtiden för humanoida robotar",
@@ -980,6 +990,13 @@
    "thema": "Handel"
   },
   {
+   "titel": "De står mitt i byggboomen av datacenter",
+   "quelle": "Byggvärlden",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lVGg5SjFVLVdEZ2xEVXNDazRkM1NtODd4NmxhenZpZlg5SHU5OHptYW9sTDBib0loa1NraFJoNl9QM0R5M3RoSVBrT05TN3FiZndGOWJZb0xjcS1fOFMyZzhGcHk0V3BxWW9BMjYtNk5ENWs2a3c?oc=5",
+   "datum": "2026-12-10T19:39:19+00:00",
+   "thema": "Datacenter"
+  },
+  {
    "titel": "Huang i dagens utfrågning: ”Hade dåligt omdöme”",
    "quelle": "Omni – Alla nyheter. Alla perspektiv.",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSEtwZlc4ZExla0UwT29DblNZb1BlRG5JYVRaTGJJMmE1blZFWUhIWUNaUVg3VllzUmZkbTdqRldzcXdGOXh0b0RmRC1LZXRoS3NFYkdTbXhaa2J2RHJCUnJIbXpDZlNjeXJLc0FWYzBwUFVLTm14eTNuMlNwUTMxTFJB?oc=5",
@@ -1051,13 +1068,6 @@
    "thema": "Handel"
   },
   {
-   "titel": "📡 SpaceX får bygga datacenter i rymden med en miljon satelliter",
-   "quelle": "www.theangryoptimist.se",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JVnBkeVRSb09HbDFtWVl3QWpHTHFZa1pidFZmeEZOZk10UEVreTZmZ2pOX0ljQkZaN2IzN3RDUUZUZkZzWmhPOTR0dERTcUJmUmhCT0QzcmhpLTNzSlo1UnRqQ3U0cXZkLURiN0xOOUh6NEV1UzJid0V3?oc=5",
-   "datum": "2026-12-10T12:08:29+00:00",
-   "thema": "Datacenter"
-  },
-  {
    "titel": "Larmet: Uranmarknaden står inför ett långvarigt underskott",
    "quelle": "Realtid",
    "link": "https://www.realtid.se/bors-finans/larmet-uranmarknaden-star-infor-ett-langvarigt-underskott/",
@@ -1087,17 +1097,17 @@
    "thema": "Handel"
   },
   {
-   "titel": "15 kontroller som visar om din e-handel är redo för AI-agenterna",
-   "quelle": "Mynewsdesk",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQjMxNHNneTlnLThDX3Q5UWdPX3hwaDNDWG1kRnAwMEpvRFhEQ3RkOXJjeFZWNUxLcFU1LWRkRU9xLUNWOWE3UkZxLXJiZ0pJQTBDenZ6a3BWNkwxalh3dGZBQjRiUEwzRTRoQV9MME9SSEdHOFgzNEtqSGlZQ0xuVG9xd0JfaGRFMnVFb1ZveXFKNkVNdERyQV9Zc0F6SXBQeHllZUtKZTZtN1pKOUpZcVlhcWlTd2JFWDl4YTJFSEI4N0ZtQWhnNkZtMWJjZExDQ3Fr?oc=5",
-   "datum": "2026-12-10T06:00:00+00:00",
-   "thema": "Robotar"
-  },
-  {
    "titel": "Hur länge dröjer det innan humanoida robotar dyker upp på slagfältet?",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNlAxWGFhN3F5cmRjRzZnZm1LQ1J5MnRDeUkyOVhkSG1OM2owWGpjbkZvU3M5VllUZHZ0d2xjR3REYVFpSm12bzg0cWFYdTlNM0pCbS1tOGhuMEltX1hfZVNOYU5fTENWS1RzRXlHSGZOeG9UblM0bGZYd2kyQXBzcTR6NVR6T0xNalNySnNUTDRCR3c?oc=5",
    "datum": "2026-12-10T05:58:21+00:00",
+   "thema": "Robotar"
+  },
+  {
+   "titel": "Robotföretag värt 3 miljarder dollar tack vare sin förmåga att vika handdukar.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tdXgyYnRPai1QRXpBaFFTbHpQOWh5OHdRSGl1MXlOTnlsU0VENzg2NW9FTG12MDdqUG92YUJMNUhNbG9xbzUyU3hOcDJOS2x6eS1EWjZadnhlM0RyRDVfVjVUVEljYmJ4WndlTU02OEhNck1ad2FWWWpydHQ?oc=5",
+   "datum": "2026-12-10T03:29:28+00:00",
    "thema": "Robotar"
   },
   {
@@ -1171,13 +1181,6 @@
    "link": "https://www.swedbank-aktiellt.se/telegram/1kkDL9Oq",
    "datum": "2026-12-09T16:00:00+00:00",
    "thema": "Handel"
-  },
-  {
-   "titel": "Avtal klart för Googles AI-datacenter i Torsboda",
-   "quelle": "Computer Sweden",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUxVSnhaTmpOTWlfazU2RDJXaGk1Z1kxTVdyQm1NUmtTYzMtYVRPdGdSVGZQRDZvVkVjek9Jb0dzOEpueFFJcmNHZlZWRUFJX3NENkowMHczamhtR2ppUDQ3Snh5eHBXYkJKZklTSjNqOGo0ZVpZZkp0eVhZMFR2VGs4OW5DTUlZb0hYODl1QTZkTl9Xa3lGd0EzUQ?oc=5",
-   "datum": "2026-12-09T14:14:04+00:00",
-   "thema": "Datacenter"
   }
  ]
 }
