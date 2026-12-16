@@ -57,6 +57,174 @@
      "suche": "Pflegeroboter OR Haushaltsroboter OR \"Roboter im Pflegeheim\""
     }
    ]
+  },
+  {
+   "datei": "news-fr.json",
+   "hl": "fr",
+   "gl": "FR",
+   "ceid": "FR:fr",
+   "themen": [
+    {
+     "thema": "Robots",
+     "suche": "\"robot humanoïde\" OR \"robots humanoïdes\" OR \"chien robot\" OR \"IA physique\""
+    },
+    {
+     "thema": "Conduite autonome",
+     "suche": "robotaxi OR \"camion autonome\" OR \"véhicule autonome\""
+    },
+    {
+     "thema": "Centres de données",
+     "suche": "\"centre de données\" IA mégawatts OR \"data center\" IA"
+    },
+    {
+     "thema": "Commerce",
+     "suche": "Nvidia Chine export OR \"puces IA\" Chine"
+    },
+    {
+     "thema": "Soins et maison",
+     "suche": "\"robot\" EHPAD OR \"robot domestique\" OR \"robot aspirateur\""
+    }
+   ]
+  },
+  {
+   "datei": "news-it.json",
+   "hl": "it",
+   "gl": "IT",
+   "ceid": "IT:it",
+   "themen": [
+    {
+     "thema": "Robot",
+     "suche": "\"robot umanoide\" OR \"robot umanoidi\" OR \"cane robot\" OR \"physical AI\""
+    },
+    {
+     "thema": "Guida autonoma",
+     "suche": "robotaxi OR \"guida autonoma\""
+    },
+    {
+     "thema": "Data center",
+     "suche": "\"data center\" megawatt OR \"data center\" intelligenza artificiale"
+    },
+    {
+     "thema": "Commercio",
+     "suche": "Nvidia Cina export OR \"chip AI\" Cina"
+    },
+    {
+     "thema": "Cura e casa",
+     "suche": "robot RSA anziani OR \"robot domestico\" OR \"robot aspirapolvere\""
+    }
+   ]
+  },
+  {
+   "datei": "news-es.json",
+   "hl": "es",
+   "gl": "ES",
+   "ceid": "ES:es",
+   "themen": [
+    {
+     "thema": "Robots",
+     "suche": "\"robot humanoide\" OR \"robots humanoides\" OR \"perro robot\" OR \"IA física\""
+    },
+    {
+     "thema": "Conducción autónoma",
+     "suche": "robotaxi OR \"conducción autónoma\" OR \"camión autónomo\""
+    },
+    {
+     "thema": "Centros de datos",
+     "suche": "\"centro de datos\" megavatios OR \"centro de datos\" IA"
+    },
+    {
+     "thema": "Comercio",
+     "suche": "Nvidia China exportación OR \"chips de IA\" China"
+    },
+    {
+     "thema": "Cuidados y hogar",
+     "suche": "robot residencia mayores OR \"robot doméstico\" OR \"robot aspirador\""
+    }
+   ]
+  },
+  {
+   "datei": "news-da.json",
+   "hl": "da",
+   "gl": "DK",
+   "ceid": "DK:da",
+   "themen": [
+    {
+     "thema": "Robotter",
+     "suche": "\"humanoid robot\" OR \"humanoide robotter\" OR robothund OR robotter"
+    },
+    {
+     "thema": "Selvkørende",
+     "suche": "robotaxi OR \"selvkørende biler\" OR \"selvkørende bus\""
+    },
+    {
+     "thema": "Datacentre",
+     "suche": "datacenter megawatt OR datacenter AI"
+    },
+    {
+     "thema": "Handel",
+     "suche": "Nvidia Kina eksport OR \"AI-chips\""
+    },
+    {
+     "thema": "Pleje og hjem",
+     "suche": "robot plejehjem OR robotstøvsuger OR robotplæneklipper"
+    }
+   ]
+  },
+  {
+   "datei": "news-sv.json",
+   "hl": "sv",
+   "gl": "SE",
+   "ceid": "SE:sv",
+   "themen": [
+    {
+     "thema": "Robotar",
+     "suche": "\"humanoid robot\" OR \"humanoida robotar\" OR robothund OR robotar"
+    },
+    {
+     "thema": "Självkörande",
+     "suche": "robotaxi OR \"självkörande bilar\" OR \"självkörande lastbil\""
+    },
+    {
+     "thema": "Datacenter",
+     "suche": "datacenter megawatt OR datacenter AI"
+    },
+    {
+     "thema": "Handel",
+     "suche": "Nvidia Kina export OR \"AI-chip\" Kina"
+    },
+    {
+     "thema": "Omsorg och hem",
+     "suche": "robot äldreboende OR robotdammsugare OR robotgräsklippare"
+    }
+   ]
+  },
+  {
+   "datei": "news-no.json",
+   "hl": "no",
+   "gl": "NO",
+   "ceid": "NO:no",
+   "themen": [
+    {
+     "thema": "Roboter",
+     "suche": "\"humanoid robot\" OR \"humanoide roboter\" OR robothund OR roboter"
+    },
+    {
+     "thema": "Selvkjørende",
+     "suche": "robotaxi OR \"selvkjørende buss\" OR \"selvkjørende biler\""
+    },
+    {
+     "thema": "Datasentre",
+     "suche": "datasenter megawatt OR datasenter KI"
+    },
+    {
+     "thema": "Handel",
+     "suche": "Nvidia Kina eksport OR \"KI-brikker\""
+    },
+    {
+     "thema": "Omsorg og hjem",
+     "suche": "robot sykehjem OR robotstøvsuger OR robotgressklipper"
+    }
+   ]
   }
  ],
  "max_pro_tag": 5

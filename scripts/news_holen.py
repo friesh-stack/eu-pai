@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BOERSE = re.compile(r"\b(aktie[n]?|aktien\w+|kursziel|börse|stocks?|shares?|price target|investors?|etf|nasdaq)\b", re.I)
+BOERSE = re.compile(r"\b(aktie[n]?|aktien\w+|kursziel|börse|stocks?|shares?|price target|bourse|borsa|bolsa|azioni|acciones|aktier?|aksjer?|børsen|börsen|investors?|etf|nasdaq)\b", re.I)
 
 def parse(xml, thema, grenze):
     out = []

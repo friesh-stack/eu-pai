@@ -1,0 +1,28 @@
+name: Sprachen
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["index.html", "legal.html", "future.html", "daten.js", "scripts/sprachen.py", "i18n/**"]
+permissions:
+  contents: write
+concurrency: sprachen
+jobs:
+  sprachen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -u scripts/sprachen.py uebersetzen
+      - run: python scripts/sprachen.py bauen
+      - run: |
+          git config user.name "eu-pai-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A . ':!scripts/__pycache__'
+          git diff --cached --quiet && exit 0
+          git commit -m "Sprachfassungen $(date +%F)"
+          git pull --rebase -q
+          git push
