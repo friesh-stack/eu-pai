@@ -1,6 +1,20 @@
 {
- "aktualisiert": "2026-12-17T11:15:18.130976+00:00",
+ "aktualisiert": "2026-12-17T15:56:05.743304+00:00",
  "meldungen": [
+  {
+   "titel": "Reuters: Senatet vil innkalle Nvidias styreleder til høring",
+   "quelle": "Radio Haugaland",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM3lGT2hwZmloVzA5TWlIZms5MHRScHVZbXd1MGEteGYyeUhNMnRaUm9UNWgzQmRYTFZOU2xBeUZ3XzZUb0NyODBqbXptNkYtTG9Ca0hSWFduYlRrSHNQX2dudlN4WGVjYmZkTk1NcHBtY2NVZG9RVWMyVmZ3emt4SkctNA?oc=5",
+   "datum": "2026-12-17T13:32:11+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Handelsministeren i Nvidia-grilling",
+   "quelle": "NRK",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RbWstRnA2SDVBb2d0UmVKdXZlNEVIZkNkX3MycFZ0cEdfcjlGM3RENzBKcVdnNEs3VnpTOF9OaTlhbXFHdHhDend4cDRZSDR6TTlVNjBYYVVuakJ0cTJFWHFJV3VZalg4WTg0dzBmV1FLUVpISVRHYks0OA?oc=5",
+   "datum": "2026-12-17T13:17:30+00:00",
+   "thema": "Handel"
+  },
   {
    "titel": "Syklist stoppet Teslas førerløse Cybercab på strandpromenaden i Miami",
    "quelle": "Martin Cid Magazine",
@@ -16,6 +30,46 @@
    "thema": "Selvkørende"
   },
   {
+   "titel": "Lutnick forsvarer eksportkontrollen med AI-chips, mens senatorer kræver håndhævelse",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/da/lutnick-defends-ai-chip-export-controls-as-senators-demand-enforcement/",
+   "datum": "2026-12-17T06:55:00+00:00",
+   "thema": "Handel",
+   "text": "Handelsminister Howard Lutnick forsvarede eksportkontrollen med AI-chips ved en høring i Senatet 17. december 2026. Forud havde fire senatorer krævet tilbagekaldelse af licenser for Nvidia-chips. Ifølge Lutnick producerede USA cirka 2 % af de nødvendige avancerede chips ved Trumps tiltrædelse i 2025. Bøderne steg fra 16 millioner dollars i 2024 til 324 millioner dollars i 2025."
+  },
+  {
+   "titel": "Pudu Robotics viser nye humanoide robotter på CES 2027",
+   "quelle": "The Manila Times",
+   "link": "https://www.manilatimes.net/2026/12/17/tmt-newswire/pr-newswire/pudu-robotics-to-return-to-ces-2027-with-north-american-debuts-of-humanoid-and-semi-humanoid-robots-showcasing-expanded-robotics-portfolio/2493700",
+   "datum": "2026-12-17T06:47:00+00:00",
+   "thema": "Robotter",
+   "text": "Den kinesiske robotvirksomhed Pudu Robotics oplyser, at den deltager i CES 2027 med seks produktlinjer. Højdepunkterne omfatter den nordamerikanske debut af humanoide robotten PUDU D9 og semi-humanoide PUDU D7. Virksomheden oplyser, at den har leveret over 150.000 robotter i mere end 100 lande. Ifølge virksomheden, baseret på Frost & Sullivan, er den nr. 1 globalt inden for kommerciel servicerobotik."
+  },
+  {
+   "titel": "Lutnick skal forklare sig i Senatet om smugling af Nvidia-brikker til Kina",
+   "quelle": "Dagbladet",
+   "link": "https://www.dagbladet.no/nyheter/venter-tidenes-grilling-vil-kjore-pa/85565957",
+   "datum": "2026-12-17T06:12:00+00:00",
+   "thema": "Handel",
+   "text": "USA's handelsminister Howard Lutnick skal torsdag forklare sig under ed i Senatets bankkomité om, hvordan avancerede Nvidia-databrikker alligevel nåede Kina. Han siger, at han forventer en snar tiltale i sagen om selskabet Megaspeed i Singapore, som nægter anklagerne. Lutnick afviser at have ignoreret advarsler. Flere kongresmedlemmer mener, at han bør gå af."
+  },
+  {
+   "titel": "Mailen begrundede, hvorfor min barndomsegn var velvalgt for et datacenter: Ingen betydningsfuld natur eller fortidsminder",
+   "quelle": "Politiken",
+   "link": "https://politiken.dk/debat/debatindlaeg/art11065644/Mailen-begrundede-hvorfor-min-barndomsegn-var-velvalgt-for-et-datacenter-Ingen-betydningsfuld-natur-eller-fortidsminder",
+   "datum": "2026-12-17T03:28:00+00:00",
+   "thema": "Datacentre",
+   "text": "Skribenten skriver om en skov fra sin barndom nær Ølgod, som bliver omdannet til et datacenter i Krageris. Centret skal sikre AI-genererede videoer og tekster. Skribenten ser entreprenører, lastbiler der sidder fast i mudderet og et forladt hus, hvor en mand tidligere boede. Teksten stiller spørgsmål ved, om datacenteret er mere værd end stjernehimmel og fuglesang."
+  },
+  {
+   "titel": "Lutnick siger, at Alice Huang forventes anklaget i Nvidia-sag",
+   "quelle": "The Guardian",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "datum": "2026-12-17T03:00:00+00:00",
+   "thema": "Datacentre",
+   "text": "US-handelsminister Howard Lutnick fortalte senatorer, at han forventer, at Alice Huang snart bliver anklaget. Høringen i Senatets bankudvalg handler om, hvordan Kina fik adgang til avancerede AI-chips, og om Lutnick traf politiske beslutninger, der gavnede hans familie. Senator Elizabeth Warren anklagede ham for at fremme Nvidia og ikke håndhæve eksportkontrol. Lutnick afviser at have noget at skjule."
+  },
+  {
    "titel": "Tim Scotts spørgsmål til Lutnick vil fokusere på omdirigering af Nvidias AI-chips",
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/da/tim-scotts-lutnick-questions-to-focus-on-nvidia-ai-chip-diversion/",
@@ -24,12 +78,12 @@
    "text": "Formanden for Senatets bankudvalg, Tim Scott, vil spørge handelsminister Howard Lutnick, om ministeriet handlede hurtigt nok for at forhindre, at avancerede Nvidia-AI-chips nåede Kina via mellemmænd. Senatorer har bedt om, at licenser til chips bestemt til Kina og mellemmænd tilbagekaldes eller suspenderes. Høringen den 17. december 2026 handler om tilsyn med USA's eksportkontrol."
   },
   {
-   "titel": "Deltagere i workshop besøgte robotvirksomheden Unitree i Hangzhou",
-   "quelle": "People's Daily Online",
-   "link": "https://en.people.cn/n3/2026/1217/c90000-20530398.html",
-   "datum": "2026-12-17T01:48:00+00:00",
-   "thema": "Robotter",
-   "text": "Deltagere i den tredje workshop om økonomiske, sociale og kulturelle rettigheder besøgte robotproducenten Unitree Robotics i Hangzhou i Zhejiang-provinsen i det østlige Kina onsdag den 16. december 2026. Gæsterne så demonstrationer af en humanoid robot og en firbenet robot samt en robotkamp. De tog selfies med en humanoid robot. Besøget gav ifølge artiklen indtryk af udviklingen i AI-industrien."
+   "titel": "AI sender millioner af nye apps mod mobilen – det skal du tjekke, før du henter dem",
+   "quelle": "meremobil",
+   "link": "https://meremobil.dk/2026/12/ai-byggede-apps-tjek-foer-du-henter-ny-app/",
+   "datum": "2026-12-17T02:31:00+00:00",
+   "thema": "Selvkørende",
+   "text": "AI hjælper med at skrive kode til et stort antal nye apps. En rapport fra Sensor Tower (december 2026) viser, at udviklerne er på vej mod over en million nye apps i fjerde kvartal 2026. Prognosen for 2027 lyder på over 6,7 millioner. Undersøgelser fra 2026 af AI-byggede webapps har afsløret hundredvis af sårbarheder. Artiklen anbefaler officielle app-butikker."
   },
   {
    "titel": "Tesla-robotaxi kørte ind på strandpromenade i Miami",
@@ -52,7 +106,7 @@
    "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
    "datum": "2026-12-16T17:11:00+00:00",
    "thema": "Datacentre",
-   "text": "Louisianas Public Service Commission har godkendt strømforsyningen til Metas datacenter i Richland Parish. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars, når centret er i drift. Kommissionen godkendte også syv produktionsenheder og tre batterier med cirka 5.300 megawatt. Ifølge Entergy får andre kunder fordele for over 4 mia. dollars over to årtier."
+   "text": "Louisianas Public Service Commission har godkendt strømforsyningsinfrastruktur, der skal forsyne Metas datacenter i Richland Parish. Entergy Louisiana forventer, at private kunder får en årlig gevinst på omkring 100 dollars, når centret er færdigt. Kommissionen godkendte også syv produktionsenheder og tre batterier med cirka 5.300 megawatt. Meta skal betale minimumsbeløb i 20 år. Lodsejere har gjort indsigelse mod dele af en planlagt transmissionsledning."
   },
   {
    "titel": "Datacenter i Varde Kommune: Jeg kan ikke gøre noget ved det, men jeg kan fortælle jer, at det sker",
@@ -172,7 +226,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Forældre kobler Aula til selvvalgte AI-modeller for at få overblik over beskeder. Produktet Aula-Assistent koster 39 kroner om måneden og giver adgang til barnets kalender, opgaver og opslag. Ifølge udbyderen filtrerer systemet følsomme oplysninger fra, men dokumentationen siger, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug siger, at et filter kun hjælper, hvis det med sikkerhed virker."
+   "text": "En AI-assistent til Aula kan nu købes af forældre for 39 kroner om måneden. Et filter skal frasortere følsomme oplysninger som diagnoser og billeder. Selskabet oplyser i sin tekniske dokumentation, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug fra Aalborg Universitet siger, at et filter er fint, men sikkerhed for, at det virker, ville være bedre."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til chipdesign og antyder egen AI-chip",
@@ -204,7 +258,7 @@
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving, et delvist selvkørende system, som danske Tesla-ejere har brugt siden juni. Godkendelsen gælder i hele EU, og EU-Kommissionen forventes at udstede den formelle afgørelse i januar. Tesla siger, at softwaren er klar. Føreren har ansvaret. Tesla oplyser, at systemet er over tre gange sikrere end manuel kørsel."
+   "text": "EU-landene har stemt ja til Tesla Assisted Driving, som danske Tesla-ejere har kunnet bruge siden juni. EU-Kommissionen forventes at udstede den formelle godkendelse i januar. Føreren har stadig ansvaret. Hastighedsmargenen er nu begrænset til 10 procent. I Danmark koster systemet 750 kroner om måneden. Kunder med InsureMyTesla hos Tryg kan få 10 procent rabat, hvis de bruger assistenten."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
@@ -229,14 +283,6 @@
    "thema": "Robotter"
   },
   {
-   "titel": "Tesla fik EU's ja – men Xpeng-kunderne i Danmark venter stadig",
-   "quelle": "meremobil",
-   "link": "https://meremobil.dk/2026/12/tesla-eu-ja-xpeng-kunder-danmark-venter/",
-   "datum": "2026-12-15T03:12:00+00:00",
-   "thema": "Selvkørende",
-   "text": "EU-medlemslandene har godkendt Teslas førerassistent Tesla Assisted Driving, som ifølge Reuters er den første avancerede løsning, der kan køre håndfrit på alle veje. Føreren skal stadig holde øje med trafikken. I Danmark godkendte Færdselsstyrelsen systemet foreløbigt 9. juni 2026. Xpeng forventer at få sit NGP-system godkendt i første halvår af 2027. Kun Ultra-udgaverne har de nødvendige chips."
-  },
-  {
    "titel": "Macquarie Technology indgår 15-årig lejeaftale med Anthropic om AI-datacenter",
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/da/macquarie-technology-signs-15-year-anthropic-ai-data-center-lease/",
@@ -251,6 +297,14 @@
    "datum": "2026-12-14T16:00:00+00:00",
    "thema": "Handel",
    "text": "Reuters rapporterede den 15. december 2026, at Nvidia har meddelt kinesiske kunder, at selskabet stopper leverancerne af fire AI-chips, som overholder USA's eksportregler. Chipsene bruges primært til inferens, og produkterne omfatter L20, RTX Pro 5000 og RTX Pro 6000D. De to kilder oplyste ikke grunden eller varigheden. Nvidia svarede ikke på en anmodning om kommentar."
+  },
+  {
+   "titel": "Opsigtsvækkende test er lykkedes i Dubai – flyvende taxa kan debutere allerede næste år",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/internationalt/opsigtsvaekkende-test-er-lykkedes-i-dubai--flyvende-taxa-kan-debutere-allerede-naeste-aar",
+   "datum": "2026-12-14T11:10:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Myndighederne i Dubai har gennemført den første bemandede testflyvning med flyvende taxaer, skriver landets vej- og transportmyndighed, RTA, på platformen X. Det fremgår ikke, hvornår taxaerne kan tages i brug. Artiklen nævner desuden, at Elon Musk stadig arbejder på sin flyvende Tesla. Teksten er kort og bygger på et opslag på sociale medier."
   },
   {
    "titel": "AI-roboter skapte furore i gågaten Ho Guom på TECHFEST 2026.",
@@ -298,6 +352,14 @@
    "text": "Black Box har fået ordrer for over 500 millioner dollars fra en unavngiven global hyperscaler til et amerikansk datacenter, ifølge virksomheden. Cirka 200 millioner dollars omdanner tidligere foreløbige ordrer til en endelig ordre, mens over 300 millioner dollars er nye. Arbejdet omfatter fiber og netværk til AI-arbejdsbelastninger og forventes udført over 24 til 36 måneder."
   },
   {
+   "titel": "VIDEOTEST: Roborock Saros 20 gør rent under lave møbler og kravler over høje dørtrin",
+   "quelle": "recordere",
+   "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
+   "datum": "2026-12-13T05:00:00+00:00",
+   "thema": "Pleje og hjem",
+   "text": "Roborock Saros 20 Neo har samme sugeevne og klatrechassis som topmodellen Saros 20, men har et lidar-tårn, der kan sænkes ned i robotten. Tårnet sænkes, når robotten skal under lave møbler. Testeren fremhæver, at robotten kommer ind under køkkenskabe med lave sokler. En automatisk sæbedosering er med, og dock’en tømmer støvbeholderen og vasker vaskepuderne."
+  },
+  {
    "titel": "LG Displays Real Face gir humanoide roboter programvarestyrte ansiktsuttrykk",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQTNkaWVsaWduS1VjaUtPcTk2LUgwZUxpZHE1cE5sbGNMQ0o4SmNhYkpNa1l2Wk40eFRuRTZGNTNQLXd2eEFKLXpYY0lCa24yNDRRUVMyd1BuWWtjLTQzUlNIeUM4d3JhNGdKcmhMQmxfalNPRTg2Rk9LVEFndm5ub25Ya1JIRFYzWW03cy1mc0U5ankzbWhJ?oc=5",
@@ -327,13 +389,6 @@
    "datum": "2026-12-12T08:47:00+00:00",
    "thema": "Pleje og hjem",
    "text": "Roborock Saros 20 Neo er en robotstøvsuger med samme sugeevne og chassis som topmodellen Saros 20. Den har et lidar-tårn, der kan sænke sig, så robotten kommer ind under lave møbler og køkkenskabe. Dock'en tømmer støvbeholderen selv, vasker vaskepuderne og doserer rengøringsmiddel automatisk. Anmelderen har testet den derhjemme og oplyser, at den gør pænt rent."
-  },
-  {
-   "titel": "VIDEOTEST: Roborock Saros 20 Neo kommer ind, hvor andre robotstøvsugere må give op",
-   "quelle": "recordere",
-   "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
-   "datum": "2026-12-12T08:47:00+00:00",
-   "thema": "Pleje og hjem"
   },
   {
    "titel": "Zoox-medstifterens leveringsrobot Roobot skal bringe mad ud uden leveringsgebyr",
