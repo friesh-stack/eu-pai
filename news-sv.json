@@ -1,12 +1,47 @@
 {
- "aktualisiert": "2026-12-17T15:56:05.743304+00:00",
+ "aktualisiert": "2026-12-17T19:25:27.854748+00:00",
  "meldungen": [
+  {
+   "titel": "”Straffbeskatta datacenter för att hindra skenande elpriser”",
+   "quelle": "Dagens Nyheter",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0FXaVJXNFFWS1hlTUZab21YNzNqMUp1c1k5RUc2d0E3S1UtYS1TVnRvdWxVcDJEY0JSUWtURFNzQ1p5YUwydkE4YzNhOGlPMDl4VVZVTGpNNk1nb2piRHFtY3ZXVGt0bGJBWktYaFMwYnhZX05BdEZubm14dlViTHJLNUxtZ1ZJYnotUDQzQnFsakFY?oc=5",
+   "datum": "2026-12-17T19:00:00+00:00",
+   "thema": "Datacenter"
+  },
+  {
+   "titel": "Handelsministerns taktik i utfrågningen lyfte Nvidia: ”Fake news”",
+   "quelle": "EFN",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYjYycU9aOUZoTHNSU01GWDh6dlVUNmNBd0pYX2d3OUxrSmJPdFBjYThvNFVxenhWVDgtMlBndGZIcGljVFFma2ZaUW83ZEVGZWVnUWVFc0I2LXNaSFNTb2lnNzdxUVZyUWhQNmZVMW5zaTlYYXBhV29nR3VXcTZxY044MA?oc=5",
+   "datum": "2026-12-17T18:18:16+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Kinas AI-chipindustri står inför press från USA.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10TWFsX3o2OFlLNjBuVGJfRnRUUTd6ZGoxanVRTFIwblhLY3BnZXJXMWxZVWxCcUZnak04dDQ2Nkc0OW1CSnpFdU0wR1pWaHJXQUNpRWU2R0NPSUVySTBOSzdQOFVIa1N1RTdvd0VueWF4eFVScU9mbA?oc=5",
+   "datum": "2026-12-17T17:29:06+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Tesla pausar Robotaxi-verksamhet efter olycka. En Cybercab krockade med ett räcke.",
+   "quelle": "Feber",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdC1oMzdFUVlic0hPRjJnMTY1SDZCRi1RV2x2V3RjLTI4VzRCaklNRmp3RmpkdXVyNDJWanlYVUp1cG01Y0NKQVRSM1dOWS1WdGh4U01XSVJfak9OOFloNHBIMzZ0UFBCWV92dFNFOXYxN2tfWURSNjQ0a3FJTFk?oc=5",
+   "datum": "2026-12-17T15:56:15+00:00",
+   "thema": "Självkörande"
+  },
   {
    "titel": "Dow Jones stiger när chipaktier rusar – Nvidia upp 7 %",
    "quelle": "Invezz",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFYyX1ZkbEJXVWVjcHJUdmFDUGNKcTVJYkdKajJzU1BmdVBHSHdlZnVyZ2NHWHhrb2JSdmw5Q1UzR1Jfd3FBVGZpZEVxXzhSb3dLaFNHVHZ3TDFzS0lSUFNoekl5d20tcFBWbmVvR2lhdkNkTUJscXlhVlFwWFotOHN4c21qRHVQckVfcEFXbGxKaGRqQ0hIWlBEYko1U29sclE?oc=5",
    "datum": "2026-12-17T14:46:23+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Merz AI-satsning ökar trycket på Europas datacenter",
+   "quelle": "ENERGInyheter.se",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN3Z5SHJ3ZHhtT3RUbGd0MU9YLVI5eGNmbWZVQjgxSGRpckI5TEo3a2lCVVhRZzhqZ0Q3MlJnWDZBZTZ0Q0FLdjhZclhBQlczdnpfUlJZLTBKLVRROHluellnbVVxckc0S1dMdkJSYm1MWmFnSXlDVXpESmw4cTFmUkcyV1NqQTBzXy16TVhBUDhnR3VXb3F1bHA1VDdnMjhjM0hpYWdHcEpIZGtrdDQ3N3dlVFQ3SlpqV3dYTW1jbDJzbFEydDBaTkdmaENRZkxrSEF2b053U21zOVRrS1E?oc=5",
+   "datum": "2026-12-17T14:10:57+00:00",
+   "thema": "Datacenter"
   },
   {
    "titel": "Stortinget vill skärpa kraven på norska datacenter",
@@ -37,11 +72,26 @@
    "thema": "Självkörande"
   },
   {
-   "titel": "Tesla pausar Robotaxi-verksamhet efter olycka. En Cybercab krockade med ett räcke.",
+   "titel": "Nu finns Muse till Windows",
    "quelle": "Feber",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdC1oMzdFUVlic0hPRjJnMTY1SDZCRi1RV2x2V3RjLTI4VzRCaklNRmp3RmpkdXVyNDJWanlYVUp1cG01Y0NKQVRSM1dOWS1WdGh4U01XSVJfak9OOFloNHBIMzZ0UFBCWV92dFNFOXYxN2tfWURSNjQ0a3FJTFk?oc=5",
-   "datum": "2026-12-17T10:45:34+00:00",
-   "thema": "Självkörande"
+   "link": "https://feber.se/internet/nu-finns-muse-till-windows/500960/",
+   "datum": "2026-12-17T11:01:00+00:00",
+   "thema": "Omsorg och hem"
+  },
+  {
+   "titel": "Teslas prisbomb – privatleasa Model Y från 2 995 kr/mån",
+   "quelle": "M3",
+   "link": "https://www.m3.se/article/3316542/tesla-privatleasing-2.html",
+   "datum": "2026-12-17T10:53:00+00:00",
+   "thema": "Omsorg och hem"
+  },
+  {
+   "titel": "Senatorer vill höra Nvidias styrelse vittna om misstänkt smuggling av AI-chip",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/sv/senators-seek-nvidia-board-testimony-on-alleged-ai-chip-smuggling/",
+   "datum": "2026-12-17T10:08:00+00:00",
+   "thema": "Handel",
+   "text": "Senatorerna Tim Scott och Elizabeth Warren har begärt offentliga vittnesmål i januari från Nvidias styrelseordförande Harvey Jones och tre styrelseledamöter. Begäran gäller misstänkt smuggling av avancerade AI-chip till Kina. Senatorerna säger att de skulle utfärda stämningar om ledamöterna inte kommer frivilligt. Även Nvidias chefsjurist Tim Teter och Jeffrey Kessler vid handelsdepartementet ombads vittna. TechCrunch rapporterade detta den 17 december 2026."
   },
   {
    "titel": "Med tanke på att AI har både en \"hjärna\" och en \"kropp\", är dagen då robotar dominerar världen inte långt borta?",
@@ -72,17 +122,10 @@
    "thema": "Robotar"
   },
   {
-   "titel": "Analytiker: Datacenter ger köpläge i AQ",
-   "quelle": "DI",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hT1JuUXVvYjR6ZjNqVDk5RXV3VWlSQ3kwMTVVRjNMZUVldElCV3haNC03T1poVldOTW4wQl8wcHhDZHByVS01bnNXdWVfZ1lhNjU5dFlJbDBwdkRhd0RQaGxzME9hdTdfNDI1RGxkbw?oc=5",
-   "datum": "2026-12-17T07:53:02+00:00",
-   "thema": "Datacenter"
-  },
-  {
-   "titel": "Sydkorea använder AI och robotar för att bevaka sin gräns i takt med att antalet trupper minskar.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMmRkaEw1dERHWThtOGJCdGNCTmw0dWVZMWc3dVFWSmRacEJOa1hWdGJfOXRvN3c0M0JBR2sweVRPQjlRMUZWNjQ2OEJyX280TFFXYTFNaEhDMEI4cXJWakR3NG5jNTJwS05iTmp1ZVhGYTJ3Mzc4QVoyX1VtMkg3REJDb2J5NHI0Q1E?oc=5",
-   "datum": "2026-12-17T07:22:45+00:00",
+   "titel": "Tyskland köper robotar av Israel för miljarder",
+   "quelle": "Göteborgs-Posten",
+   "link": "https://www.gp.se/ekonomi/tyskland-koper-robotar-av-israel-for-miljarder.8ee553f1-5213-50b2-9cd0-a64cf5523570",
+   "datum": "2026-12-17T08:13:00+00:00",
    "thema": "Robotar"
   },
   {
@@ -100,13 +143,6 @@
    "datum": "2026-12-17T06:55:00+00:00",
    "thema": "Handel",
    "text": "Handelsminister Howard Lutnick försvarade exportkontrollerna för AI-chip vid en utfrågning i senatens bankutskott den 17 december 2026. Fyra senatorer hade krävt att licenser återkallades efter misstankar om avledning av Nvidia-chip. Lutnick sade att USA producerade omkring 2 procent av de avancerade chip landet behövde när president Trump tillträdde 2025. Straffen för exportbrott ökade till 324 miljoner dollar 2025, enligt Lutnick."
-  },
-  {
-   "titel": "Nvidia skärper kontrollen över världens AI-servrar",
-   "quelle": "DagensNaringsliv.se",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQkJ0Yy1GemFqTGNOanBqcWRTV3FmMUFqanVDMkFfbzRlajlXMnk1WHprVjFhQWx5Z3c5MUFYMGRoWWJFMFNsMkxCczVpQmc5XzF5YTFodkVEY01kcDBiYUR6b0lRSlROTGsxRkZESENIcTQzemFUZGFGVDBpcmJXN2VPdXpYTDhNUGlObGFBNXQ3bFJHajEwV19mX2FqelU?oc=5",
-   "datum": "2026-12-17T06:24:59+00:00",
-   "thema": "Handel"
   },
   {
    "titel": "Tesla stoppar rattlös robottaxi efter krasch",
@@ -135,7 +171,8 @@
    "quelle": "Forskning & Framsteg",
    "link": "https://fof.se/artikel/klarar-ai-svensktestet/",
    "datum": "2026-12-17T02:58:00+00:00",
-   "thema": "Robotar"
+   "thema": "Robotar",
+   "text": "Några få företag dominerar AI-marknaden, och svenska myndigheter vill använda språkmodeller. Erik Lindahl, föreståndare för Naiss, varnar för att Sverige blir beroende av amerikanska techbolag. Projektet Se.llma får upp till 30 miljoner kronor från Knut och Alice Wallenbergs stiftelse. Forskarna planerar att ladda ner en öppen grundmodell och bygga vidare på den. Jonas Unger är projektledare."
   },
   {
    "titel": "Tim Scotts frågor till Lutnick kommer att fokusera på omdirigeringen av Nvidias AI-chip",
@@ -169,11 +206,26 @@
    "thema": "Datacenter"
   },
   {
+   "titel": "Förarlös Tesla Cybercab stoppades av cyklist på Beachwalk i Miami Beach",
+   "quelle": "Martin Cid Magazine",
+   "link": "https://www.martincid.com/technology-sv/tesla-cybercab-miami-beach-beachwalk-round-rock-robotaxi-paused/",
+   "datum": "2026-12-16T22:09:00+00:00",
+   "thema": "Självkörande",
+   "text": "En Tesla Cybercab, en tvåsitsig robotaxi utan ratt och pedaler, körde på Beachwalk i Miami Beach tills en cyklist stoppade den genom att ställa sin cykel på motorhuven. Ingen skadades. Polisen bad Tesla spärra området i systemet. Tesla har inte förklarat varför bilen valde gångstråket. Dagen innan krockade en annan Cybercab med ett räcke i Round Rock, och Tesla pausade där servicen."
+  },
+  {
    "titel": "”Bank of Nvidia” jagar ny megaaffär – Saylors bitcoinförlust större än hela Strategy",
    "quelle": "Investornytt",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc3VOa0tpczFObjE1Ml9sSUdSbXk0a1ROLXBlalVXV0ZBQnY5eTBnR1ZrdWNhM2dvRHM2V1hDczJXMzJDdjNIS29ZS3ZIX1JneEFDbkIta1UyUi04MGZHcGRjbDdabkFLc0tfbGdTZ1RueF9ZbnVFdTNWZjM5b25lSDVVNjFDbElWWDZiMkJFaWNsaDZvdFNvaU9pcXE0d0xXU1hpSWZPWmxfaVdrX2FSM1RuRHllYTB4dEZGNw?oc=5",
    "datum": "2026-12-16T22:07:49+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Ryssland provskjuter robotar vid Sveriges kust i dag",
+   "quelle": "TV4 Nyheterna",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcDZhbUo0Y1hWa1NXc1Z2VDhlbWktS1YtdHlnX0RTemdQTDJsLW9pdzJneFk1OUs4VWd2SUZoX01XSGtwYlN5Vlo3V0JITGhhS0R0a2lIalNwZDhFV2NRd2hQQnR5dDEzaVN1XzBCa1JQMXdIR0NQQ0pSX0RzNldjWUtUbm5pY0hDT3JUNU1WVE1mY3BtTzdqRk9BREdvQnFoZ0dJ?oc=5",
+   "datum": "2026-12-16T21:12:58+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "Cloudflare upptäcker att robotar stod för 60 % av sidförfrågningarna på nätverket",
@@ -190,6 +242,13 @@
    "thema": "Robotar"
   },
   {
+   "titel": "Saudiarabien: Skjutit ned robotar",
+   "quelle": "Dagens Nyheter",
+   "link": "https://www.dn.se/direkt/mellanostern/2026-12-17/saudiarabien-skjutit-ned-robotar/",
+   "datum": "2026-12-16T20:08:00+00:00",
+   "thema": "Robotar"
+  },
+  {
    "titel": "Louisianas kommission för allmännyttiga tjänster godkänner Metas energiplan för datacenter",
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/sv/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
@@ -198,25 +257,12 @@
    "text": "Louisianas kommission för allmännyttiga tjänster har godkänt elförsörjningen till Metas datacenter i Richland Parish. Kommissionen godkände sju produktionsenheter och tre batterier med ny kapacitet på omkring 5 300 megawatt. Entergy Louisiana räknar med att hushållskunderna får förmåner på omkring 100 dollar om året. Metas avtal innehåller åtaganden om minimifakturering under 20 år. Godkännandet följer på ett tidigare beslut."
   },
   {
-   "titel": "Stormigt möte om nytt datacenter: ”Behöver dra i nödbromsen”",
-   "quelle": "Tidningen Ångermanland",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXdGQk9nSkhkNDUzb0F4ZG1rZWdvVWRGMEFEUkJNS3h5bEljQ0ExVGVBOVFrdkdsRk1LdHc5VGJSSlk0RWpfb1FtbGZpVG95ZXZINVluV0RwekVUNkZEWkR5dTdZanB0RE03RDhiOFAzTkNTLXdFLWJYYkE3MDA3UExYdDJobGpPOVBQbE9ULTJPRHVnWkk5bHhNUXV3UF81a3dvdw?oc=5",
-   "datum": "2026-12-16T16:32:33+00:00",
-   "thema": "Datacenter"
-  },
-  {
-   "titel": "Saudiarabien: Skjutit ned robotar",
-   "quelle": "Dagens Nyheter",
-   "link": "https://www.dn.se/direkt/mellanostern/2026-12-17/saudiarabien-skjutit-ned-robotar/",
-   "datum": "2026-12-16T16:00:00+00:00",
-   "thema": "Robotar"
-  },
-  {
    "titel": "AI:n såg aldrig skärmen – gissade ändå rätt pinkod i fyra av fem fall",
    "quelle": "Realtid",
    "link": "https://www.realtid.se/it-tech/",
    "datum": "2026-12-16T16:00:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Ett litet test visade att Open AI:s nya modell kunde lista ut pinkoder genom att studera handens rörelser på film. Bakom testet står startupbolaget Intelligence, som driver AI-jämförelsen Design Arena. Bolaget uppger i ett inlägg på X, vilket är ett påstående från företaget, att GPT-6.3 Astra hittade rätt kod i testet."
   },
   {
    "titel": "Nvidia-chip för över två miljarder kronor hittade efter biljakt",
@@ -231,13 +277,6 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xdEE3YzF6eURqQ2ZzYnpSbnU3TXJzaThmVmpIa0l5MTVkeHkwUktQSDJPMjlJdk05ZWFCQlRWOEZEck1fa0xpN3RoUkpwaFB5NmsxTElDMk9qYWoxckMxZEFvVTNSZDVUOFV0WEtiblp0YlpUVzN3QjBKVQ?oc=5",
    "datum": "2026-12-16T14:55:59+00:00",
    "thema": "Handel"
-  },
-  {
-   "titel": "Danmark miljardbeställer robotar från Kongsberg",
-   "quelle": "DI",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHdmZRRjhOSG9nbTV0eUR3OHVGYldkYkhYaTU4UEtTYmgxZTgtU2swTGRvcU5GUm1kUTd2X0dKeVEwRnJWd2s1eWpHeFNUYUpBZjBQaF92bnI4azFYNU85dXMzU01WNFJjRDBIRFFxSmFtbUlJS01QS2k4TQ?oc=5",
-   "datum": "2026-12-16T14:45:13+00:00",
-   "thema": "Robotar"
   },
   {
    "titel": "AI-center till Timrå – överens med Google",
@@ -321,6 +360,13 @@
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmVUc0VoZ1ZBLUVVRkdTUTlOTDdiaUJORU9MaVZlSEZ0b19MUzBjTVlUVHJzZ3lkU3Q0TjR0U2VTcmtldG5GRGZUaXphYm95a0EwRElPU2Y0UW5QV0lzd3M1MnIzVUVqT1VGTDBwYUVMOUNQdFVOV1FPc0l5RXJjejVHa04xMUlEbFpvc01CTzg4UQ?oc=5",
    "datum": "2026-12-16T06:37:03+00:00",
+   "thema": "Datacenter"
+  },
+  {
+   "titel": "Verizon säljer datacenter i Spånga till nLighten",
+   "quelle": "DagensNaringsliv.se",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNWU2THk1VVhNYjZ0dW10RTFmeEFXMDhfcHJsLTVmUk5tU2Jva0Z1T3dhWHlBRFVVMUpEdGRNYnZCV3BzZFVUMFYzT0VUbjJHeGJ4WlFGVV9vU1AxaGZMRWpiSUE0R3VWdVM4OUhCdUNyRVVTa0RDS3RHcWxjTW4xbjJ2T0F4RUxjeUZNUUFvUnRsLVhDcmRrWVoyNzU?oc=5",
+   "datum": "2026-12-16T06:33:42+00:00",
    "thema": "Datacenter"
   },
   {
@@ -443,11 +489,11 @@
    "thema": "Handel"
   },
   {
-   "titel": "DeepSeek AI tränas för första gången på Huawei Ascend-chip när Kina minskar sitt beroende av Nvidia",
-   "quelle": "notebookcheck.se",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOWZuVlBRR2NsVnRWaEFKOGxZNEZ0dVlUS1RVZFBMeVBUVzZYUDc3bXpVN1dmbkFsbldqM2t2VXZEZW1kX2JkQUEtc1kzQmxDZGE1ZHFmQzZyclBnU1RSdVUwWGttbmw0WElqdnhqa2tVN2Y1bnZnN3FGRGZkTE11dldCejAzQ0pnRklGYzNDbzlYXzl0bUtfS1VTTmhLMUJaUHVWSUxxQU0tWklQdGdWYXJ3TDBZOXlycmpvX2VIY2VxQ0NCQTB1VVR2djRGZmVob2NCeG5yMkV3RG53VjN1YnZqVQ?oc=5",
-   "datum": "2026-12-15T15:22:00+00:00",
-   "thema": "Handel"
+   "titel": "Dak Lak introducerar robotar i produktionslinjer för tunneltegel.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ285dThkejZsYzJobjVEWWd0eDV0RUVuWFBuN2h6aDhOTWNaTWZvM2dHckdOVDNUMTkzRm9jQUIycHdwdWY1OTkwam5vamR2N1k3bkFxYjA5ZHhtVXVaN2M1dlNRcjAxbDZjd0tLdnU5UmJfMDRDblBiUnJKY21BcDVUWlZNZw?oc=5",
+   "datum": "2026-12-15T15:31:25+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "Timrå och Sundsvall säger ja till Googles AI-datacenter",
@@ -465,9 +511,9 @@
   },
   {
    "titel": "Nya klartecken för Googles datacenter i Torsboda",
-   "quelle": "ENERGInyheter.se",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPalhtMnRmTmdOU2ZXSTlpRG9Xd2pzSjgybFFIMzBFUFRkUXN1cWJXWGJxUU51bVNkbUdvUjN1WTdKcE1IZnRxcEU4OC04VGpNeTdWQzNpVVpGczRQY0FJNnhSaGhWZVJYMlZhU19tTmI3WWxiSTRJN0xDMGx5aG5BaExfRl9hRFFOcVpjRGFqN05IQQ?oc=5",
-   "datum": "2026-12-15T14:18:30+00:00",
+   "quelle": "DagensNaringsliv.se",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWdqN2VwT0NzdnV3b2ZyZUg4RGp6ckRzOVNkeHpXSDJPWmxydkc5NFVUbWFxZzJzVjVXTWRtOGpkeDBFZ3NuNTQ4WWtIZklOUktGeU1Ma3dxNFpfMGszZzN0XzYzWFpMaGVfME1WYWhsQXVreF93NnNZNUptNFR6YXpUeHZKdmF2Y1lmZHgxQjhzZnVPazNZ?oc=5",
+   "datum": "2026-12-15T14:18:31+00:00",
    "thema": "Datacenter"
   },
   {
@@ -476,13 +522,6 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3lTaWF0TGJ3aXM2NVo2Ykh3eVZtQlUyMGdTWWVxdHN3VXVEYmM5dmU1aGZqc0MtSThZX1g5Tm5ueGxfV1MxOGItSV83eldyWVpEeklIS3Y4YkJwZmFKTzZxT0hPdG9TclJVX2p3MDRhclQ3bVktNTMyb05MZGw1Z3dtTHlHaEYtNlJSUFVEWkdVMnJMRmFJZVg5OTU?oc=5",
    "datum": "2026-12-15T12:06:21+00:00",
    "thema": "Självkörande"
-  },
-  {
-   "titel": "Shuwei Shao avgår som Lettalls styrelseordförande efter åtal om Nvidia-chip",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWHlzNkl5ZXE4ZVFraVhUcEJBVlhHRHNwQW1QYjJBb0lmZFl3Y3MzS3k5Rk9MSXB2RG4xUmtYMnZ0ZjlOZkRYNEVBQ2ZPOExGTzROeFpDVEY2VmZScC1NMXF6YkNwV2ZoZ0lEOW9XcmtZUWd0d2tlby03Y0RZV1BmdkpIaXRSNU0wN3NJZTlMRW1QMnYySXgzVg?oc=5",
-   "datum": "2026-12-15T11:42:03+00:00",
-   "thema": "Handel"
   },
   {
    "titel": "EU säger ja till Teslas självkörande bilar",
@@ -521,11 +560,18 @@
    "thema": "Omsorg och hem"
   },
   {
-   "titel": "Sverige köper Patriot byggda i Bayern",
-   "quelle": "Nyheter24",
-   "link": "https://nyheter24.se/nyheter/ekonomi/naringsliv/1539525-sverige-koper-patriot-byggda-i-bayern",
-   "datum": "2026-12-15T06:45:00+00:00",
-   "thema": "Robotar"
+   "titel": "Nvidia pausar leveranser av AI-chip till Kina trots tillåtna exportregler",
+   "quelle": "https://morgonbladet.se/",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGxERk11QmhDX2NSQ182akw3N1ptSEJtdnBSUG91QlJ1cDZKNk1uNHp5Y3lmYWc2OHB6Q1dWRG8xRTJZTXBQVW1GbldFdEg1Vlk0eTJ6SUpZR0VRVEoyenNsTnhVbW0yQjFaUFhTamo3NzlsR245cktUb0tBVnphN1AxbEZaT1Z3cC1zTjJIOEI1NG9oeVY0SGlsRWxNNFdWVVBEVzh3V20?oc=5",
+   "datum": "2026-12-15T06:57:59+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Källor: Nvidia stoppar även tillåtna AI-chip till Kina",
+   "quelle": "Omni – Alla nyheter. Alla perspektiv.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0VlWUZHb1VVY3lsODU2MUY1WFFDODYyVWFMUGREVUwwclhkcGN5X2l6aUhPUnRZaEdVVXBOakE3ZTRFMWhKaW15YXY1Rko0a2hPdHhxWElMZ0g5LVJlV29palM3c3J1RXhFbFZmREE2UTc4MThPeU1kc2FlNjVjUDZtUnc?oc=5",
+   "datum": "2026-12-15T06:41:59+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Envirologic: Grisen i säcken?",
@@ -549,14 +595,6 @@
    "datum": "2026-12-15T03:05:00+00:00",
    "thema": "Omsorg och hem",
    "text": "Roborock uppger att priserna sänkts på två robotdammsugare inför julen, med rabatter på upp till 53 procent. Erbjudandet gäller till den 20 december. Qrevo 2 Pro har 25 000 Pa sugkraft och sparar 3 390 kronor, omkring 45 procent. Saros 20 har 36 000 Pa, AI-baserad navigering och kostar under halva rekommenderade priset, besparing på 8 000 kronor."
-  },
-  {
-   "titel": "Fem oväntade saker AI kommer att göra åt dig 2027",
-   "quelle": "Café",
-   "link": "https://www.cafe.se/5-ovantade-saker-ai-kommer-att-gora-at-dig-2027/",
-   "datum": "2026-12-15T02:33:00+00:00",
-   "thema": "Omsorg och hem",
-   "text": "Artikeln beskriver fem sätt AI enligt texten kan förändra vardagen 2027. Det handlar om agenter som ringer och förhandlar åt användaren, stilassistenter som föreslår klädkombinationer och översättning av samtal. Rådgivaren Simon Beyer varnar för att minnet kan försvagas när man lämnar uppgifter till AI. Slutligen nämns att AI ibland kan vägra ge svar och i stället ställa motfrågor."
   },
   {
    "titel": "Fabriksarbetarna lär upp AI – som kan ersätta dem",
@@ -637,6 +675,13 @@
    "quelle": "Dagens.se",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU21WYWVUR1g2bzU0d2FzTUxfTDhZd1huNklicEhXbzZkcHZHWGd1ZlhXWTRnM2FYeWVPQkV0TElYZVBJYjdtVG90VnRvS2RXWDhNY1UzdVI0YnJIUHpBa0hxOThVT3M3bVBrTEd2V2xIMVJrMElkek1zUlBIVmZCZ2ZWQWVYWDNPaG04OUtrRWQxUVc1dkRLWFl0aWpDQkhuMG1n?oc=5",
    "datum": "2026-12-14T12:47:16+00:00",
+   "thema": "Datacenter"
+  },
+  {
+   "titel": "Expert: Motståndet mot datacenter i USA lär få konsekvenser",
+   "quelle": "EFN",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85bVdBdnRCVWNZNzVEbWV6RmJzdV94NXB1dS1odjN0NlhULW1NdmtYbXlOanBieDI3UUFjZzFBUkQ0Y1ZUMDk1MndoZm5LRUNGY0cwTV9scjRGSHZyQlVSaGI4ZERRd0pnZ3BmaFA1Y0JqdHZuZkZTdmZuSjZZZw?oc=5",
+   "datum": "2026-12-14T12:19:47+00:00",
    "thema": "Datacenter"
   },
   {
@@ -880,7 +925,7 @@
    "link": "https://www.svd.se/a/oMAdL7/ai-allt-viktigare-i-krig-vacker-etiska-fragor",
    "datum": "2026-12-12T03:49:00+00:00",
    "thema": "Självkörande",
-   "text": "Vincent Boulanin, forskare vid Sipri, säger att AI blir allt viktigare i krigföring eftersom människor inte längre kan överblicka slagfältet utan datorer. Frågor om kontroll över autonoma vapensystem väcks i en debatt som liknar den om självkörande bilar. Enligt ukrainska utredare attackerade en rysk drönare en bensinstation utan mänsklig inblandning, och tre personer dog."
+   "text": "AI blir viktigare i krig, eftersom människor inte kan överblicka slagfältet utan datorer. Sipris Vincent Boulanin säger att militären länge varit intresserad av AI. USA uppges med hjälp av AI ha valt ut tusen mål i Iran under krigets första dygn. Vissa ser fördelar med autonoma system, medan andra betonar mänskliga beslut om liv och död."
   },
   {
    "titel": "Över 100 ryska robotar avfyrade: ”Explosioner hörs i flera städer”",
@@ -956,11 +1001,11 @@
    "thema": "Datacenter"
   },
   {
-   "titel": "PharmAssIst: Sociala robotar som stöd för apotekspersonalens arbetshälsa",
-   "quelle": "Åbo Akademi",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWVZRcU5LU0hNU0lVWUo4cllhRUhLQy1JX1p6anR1U09nbVFSaGF4b05PcTFOcDNLUERVSjJUSWJ1Y1VoOXlLa0JxN053b2lPQmxjYTVWdWJrNl9BWFBRVm1wYlFOc3YzNUdVNmJOOTRVUlE4bEZMYWw3WHMwU2pPcmxZSy1MSnpYUTRjVTRzT2xYaXVmalg2Qk1lV051LWty?oc=5",
-   "datum": "2026-12-11T09:05:00+00:00",
-   "thema": "Robotar"
+   "titel": "Kapitalbrist tvingar Nscale att pausa AI-datacenter",
+   "quelle": "Techtidningen",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM0pWeXUwR3Z1azRvQWxzWGd1YlFlTGVDX2NlaEFjV0dXVV9CYThEdnh5RWcyTTBtVkJzRVhVY3hYa21PZUJjM2kxbllnSlI2TTJYOW9SUXBoN3NsUkJuUXFmX1I4N3BXb3ZHeXUxc1h6YkIycXhwbHpjSG5PXzNOVVJaZw?oc=5",
+   "datum": "2026-12-11T12:44:15+00:00",
+   "thema": "Datacenter"
   },
   {
    "titel": "Krönika- Datacenter – goda nyheter",
@@ -998,19 +1043,19 @@
    "thema": "Robotar"
   },
   {
-   "titel": "AI-drift och energibehov lyfter kärnkraften i energidebatten",
-   "quelle": "ENERGInyheter.se",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3AtUmFlMWtEd3NjNXl4VENGYTR1Q1k4ZkxOYzVtQ0ltb1hDMzlUczl0X01NNHJtN19RVVNMcFlxWUNaNXY4dUxaZ3RxRVNjVjc5Y3U2QUQyMzRkazN5MFVJbU50TmZUcnpqYjJEY05fSnVqN1NQSVlqMDRxTjlkZkFfd3pNVm1EYXBJcUN1WGdyQUR4SVllODh2WVgtdjBiQW95eUlQWQ?oc=5",
-   "datum": "2026-12-11T08:00:00+00:00",
-   "thema": "Datacenter"
-  },
-  {
    "titel": "Kina – nyheter och fördjupning • Ny Teknik",
    "quelle": "Ny Teknik",
    "link": "https://www.nyteknik.se/amnen/teknikvisionarerna/kina",
    "datum": "2026-12-11T07:12:00+00:00",
    "thema": "Handel",
    "text": "Nvidias vd Jensen Huang vittnade i tolv timmar inför det amerikanska representanthusets utrikesutskott. Enligt USA:s handelsrepresentant Jamieson Greer överväger Trumpregeringen nya licenser för export av datorchip till Kina. Kina kan stoppa Softbanks köp av ABB Robotics verksamhet i landet, vilket berör 950 anställda i Västerås. Financial Times rapporterar att Kina överväger att skärpa exportkontrollerna av halvledare och AI-teknik."
+  },
+  {
+   "titel": "FLUX-skaparen Black Forest Labs köper mimic, vars robotar redan jobbar hos Audi",
+   "quelle": "Martin Cid Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR2JQNXJSSFVnSFJlWjhqUExNWGdwOG5kZnFHeGJrWThfV3lzY1NUdGh6QlVwMV9qcXVzTTM5eEFlQldibjRLUWIwdjcwVUwycEFuZlI1TGlIX2gwVGlieC10OTdBWEFCeEVQTXEzMUZNWGQ5dWowS0x5X3Mwd0dKUF9uN20yZFFKOEU4a2RFTl9hLU9hTEVOaDYzTm9zUTlYNGNOWVZrQ1VQQm5Mb2JxdFE2bHhnSUhNTVJN?oc=5",
+   "datum": "2026-12-11T07:11:42+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "Nvidia vill hyra ut AI-chip för att stoppa smuggling",
@@ -1069,20 +1114,6 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV09DQ213VUU0TXBvRWtZd004SDNTYUFaOGhSNnlXcnFHM1FMLTRHRHo4VFowRGxTZWlLSURhLUlsXzZIb1lxME8wbGVxVTljXzlKT3VkcUItRnVXTkkwXzIzcE1xNFFwQlQxdE85ZjR4OGpUcUxYQ3o5NUVEaHVIRGRXLVpMRmZDTHRMUXJGYnUwU25rZlNGdlpFTlpKTWZB?oc=5",
    "datum": "2026-12-10T19:45:22+00:00",
    "thema": "Handel"
-  },
-  {
-   "titel": "Elon Musk förutspår att AI och robotar kommer att överträffa mänsklig intelligens.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3EzbFlGZmVoZEgyWXljN2NIRjgwZEhiTHM4bVhScnVlUHVURUg3clB1R0M4d2E1NUw0alFGSU9QQ29vR3ZxN0Q1Q0pMTllNaWRKLVQ2TFduSFZDZGw0VVNyWHNQMklmTHVJSE4yc1BXY3hOTk1SREk2ZmZGa0hjSDZhNGQyV1hSUEJJ?oc=5",
-   "datum": "2026-12-10T16:27:35+00:00",
-   "thema": "Robotar"
-  },
-  {
-   "titel": "Personalbrist i äldreomsorgen – då hjälper robotarna till",
-   "quelle": "News55",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2FUVFRKN1FLVl9TNDBwNmF5b2xaaVo3cndpNDBjLVhoeWZxMlZfM0VGUUlWVm4yOUFacFRyeXpwUkF0a3NCMEVyc2loYmdLeWtzWEF4UjJtMGptcFpwRnB3VjN3ZFVfZDR3M0syVTRFZmxXamFmdWFiOEVPc25IeTU5NS1TOXpwakV4UFVPeHA?oc=5",
-   "datum": "2026-12-10T16:00:00+00:00",
-   "thema": "Robotar"
   }
  ]
 }

@@ -1,6 +1,13 @@
 {
- "aktualisiert": "2026-12-17T15:56:05.743304+00:00",
+ "aktualisiert": "2026-12-17T19:25:27.854748+00:00",
  "meldungen": [
+  {
+   "titel": "Lutnick forsvarer eksportkontroll for KI-brikker mens senatorer krever håndheving",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGpTSGdLb1l5MFpXQ0xER3Jucm83THgwR29SSnk5cFp4NjJNUFQ0bG5JYWxYX3pnWWxBdmIwcDJ5dGtMWGo0ZHNTU3J2cjJYMkQ0bU1YdDBOakh0cDVXZ0FnWkwwbjhaVlVZd3Z3ZksxOXUyUks1VHV4RkJMaHdGMHR2RGtKM2FaeGY3SEZ2aFlTTG9iTllyZG5Bdw?oc=5",
+   "datum": "2026-12-17T14:55:04+00:00",
+   "thema": "Handel"
+  },
   {
    "titel": "Howard Lutnick grilles i ny Nvidia-høring: – Jeg nekter å sitte stille",
    "quelle": "VG",
@@ -9,11 +16,25 @@
    "thema": "Handel"
   },
   {
+   "titel": "Dow Jones stiger etter oppgang for chipaksjer, Nvidia opp 7%",
+   "quelle": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjJLUVZhZXhiVHB6ZjBIVGtHMG9vWUN0ZVpsT2NabkR6OTRYNllVb0RYSTBIeEVTeHdJM2xTa2sxbUotdWVrUnc3ZjkweVh3d1dqUFo1RnBKMTRGVUN6azJaN1FNWGZPNkxnWUJHOEc2WV9tOE5oOV9LQkJhT2dOYzZyaXZDekZpd3E4VUhJc2JWOEVOWW5ieVF5UXJVS2V4WUJTT0pEYjJOVVU?oc=5",
+   "datum": "2026-12-17T14:47:22+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Artly henter 8,8 millioner dollar i en ny finansieringsrunde for å skalere plattformen for robotopplæring",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWozTG4wa2g2VmRrRmhwemhvVXYzdlNJNUtkVEZucXFkaDdzcVNOVG5UX2pKZllrRHlfMGlUbHhPT054S0RiT0hUQzNRZUhQQTREOGhpRUcxVW9nckM1anlRcnlPUl9mY2MzT2VEakhmS1B6dGtBQkhZb1hVVkd1aVY5R2JUMnduX0RVM25xNTNXZw?oc=5",
    "datum": "2026-12-17T14:23:05+00:00",
    "thema": "Roboter"
+  },
+  {
+   "titel": "Nepal satser på «grønne» AI-sentre i fjellene.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkY1R2FZMnVCLUFXX0xmc0RkQ0pXNVdqZzhrU0JIMzVjVEtJNVJiNTlZcVBad0oyYjF3eXdMY1FFQVB6ZUJfV3RXbE5rQVhlcGw2dTZzV1B4cjVJeGdLeG9LcnJoc09yVzltZnAyYVJJYTl4bE5Xbk5xbXV5ektSNw?oc=5",
+   "datum": "2026-12-17T11:45:39+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Syklist stoppet Teslas førerløse Cybercab på strandpromenaden i Miami",
@@ -28,6 +49,29 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6a3VPNHR2VHRRYmw5NU92aUhKTHdjMUhZWE03cmVoenF1amtxQUxZYkpLY3ZiYmVRVy14YTBFZ1FRckVCV1JzTFpiS0hxVHlGcVhoN0pYR2lDb2pDcklfUlg0ZUNlYmQtd1E?oc=5",
    "datum": "2026-12-17T11:02:19+00:00",
    "thema": "Roboter"
+  },
+  {
+   "titel": "Khi AI có cả ‘bộ não’ lẫn ‘cơ thể’, ngày robot thống trị thế giới liệu có còn xa?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSTdINnNhZm00OW5ZdmNacXJEX2NrTmNqYWUxMVE5V2xwT2RvZ3JSdC1MMnZPa1V4a014dGNoYWYzTlFXalBndk9qNlJLaGhCdnJBSnZFbFpCek9VSTBkMEVaSjAxc1hlejBuN083SmU4ODhNdXJuNXc2VjRackF3ZWxxQThiUkRLTHg0Ylk0NVdEZGlqcnJaVEQxRkV6T21TNTFF?oc=5",
+   "datum": "2026-12-17T10:33:18+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Teslas robotaxi-tjeneste i Texas blokkert etter krasj med Cybercab",
+   "quelle": "Yahoo",
+   "link": "https://www.yahoo.com/news/us/articles/tesla-blocks-robotaxi-texas-cybercab-181233318.html",
+   "datum": "2026-12-17T10:12:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Teslas robotaxi-tjeneste var 16. desember merket som blokkert i Round Rock og Pflugerville i Texas. Ifølge Electrek traff en Cybercab en autovern 15. desember. Årsak, fart og om kjøretøyet kjørte autonomt er ikke bekreftet, og Tesla har ikke kommentert. Tesla har også søkt om tillatelse i California til å teste førerløse kjøretøyer uten sikkerhetsfører, og DMV bekrefter at søknaden vurderes."
+  },
+  {
+   "titel": "Senatorer ber Nvidia-styret vitne om påstått smugling av KI-brikker",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/no/senators-seek-nvidia-board-testimony-on-alleged-ai-chip-smuggling/",
+   "datum": "2026-12-17T10:08:00+00:00",
+   "thema": "Handel",
+   "text": "Senatorene Tim Scott og Elizabeth Warren har bedt Nvidias advokat om at styreleder Harvey Jones og styremedlemmer forklarer seg offentlig i januar. Anmodningen gjelder påstander om at selskapets avanserte KI-brikker ble smuglet inn i Kina. Også Nvidias juridiske direktør Tim Teter og viseundersekretær Jeffrey Kessler ble bedt om å vitne. Hvis styremedlemmene ikke møter frivillig, vil senatorene utstede stevninger."
   },
   {
    "titel": "Sør-Korea bruker kunstig intelligens og roboter for å vokte grensen ettersom antallet tropper synker.",
@@ -51,11 +95,12 @@
    "thema": "Roboter"
   },
   {
-   "titel": "NEURA Robotics planlegger senter for opplæring av industriroboter i Stuttgart",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSTcta0FfXzk4MDhRMm1QWEl1WVdoWnpCOTRsV2xRVzZEVW5QRWVEZHYzY3RqajNrX1NwMXRLUlA5eUR5Y0xOeUhZQ0ZoM3lra0lYRGZ1VTJSYVJQZEtHbkRWaGJ2WWpqYjNlVEotNEZRVjFzaGJUaG1PWl93R1EtVnhzay1WYnFDem1YOGU1X05xZ1RhUXJv?oc=5",
-   "datum": "2026-12-17T08:15:06+00:00",
-   "thema": "Roboter"
+   "titel": "Tesla planlegger å stanse produksjonen av Cybertruck etter sommeren 2027",
+   "quelle": "Stéphane Larue",
+   "link": "https://stephanelarue.com/cybertruck-tesla-vise-larret-a-lete-2027-le-pick-up-toujours-interdit-au-permis-b/",
+   "datum": "2026-12-17T09:05:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla planlegger å stanse produksjonen av Cybertruck etter sommeren 2027. Elon Musk har først varslet en gradvis nedtrapping, men senere utsatt fristen og vist til ventende bestillinger. Fabrikken i Austin skal i stedet produsere Cybercab, en robotaxi uten ratt og pedaler. Musk hevder at fabrikken kan lage fem ganger så mange Cybercab som Cybertruck. Pickupen selges ikke i Frankrike."
   },
   {
    "titel": "Tesla begrenser Robotaxi på veier med høy fart i Austin etter Cybercab-ulykke",
@@ -74,29 +119,6 @@
    "text": "Tesla har stanset robotaxi-tjenesten i Round Rock i Texas, ifølge Electrek. Stansen kommer etter at en Cybercab kjørte inn i en autovern 15. desember. Electrek viser til innlegg i sosiale medier om ulykken. Det er ikke oppgitt om en passasjer var om bord. Tesla søker også om tillatelse til førerløs testing i California, og saken vurderes av DMV."
   },
   {
-   "titel": "Lutnick forsvarer eksportkontroll for KI-brikker mens senatorer krever håndheving",
-   "quelle": "Unite.AI",
-   "link": "https://www.unite.ai/no/lutnick-defends-ai-chip-export-controls-as-senators-demand-enforcement/",
-   "datum": "2026-12-17T06:55:00+00:00",
-   "thema": "Handel",
-   "text": "Handelsminister Howard Lutnick forsvarte eksportkontrollen for KI-brikker under en høring i Senatets bankkomité 17. desember 2026. Fire senatorer hadde krevd tilbakekalling av lisenser på grunn av mistanke om omdirigering av Nvidia-brikker. Lutnick sa at USA produserte om lag 2 % av de avanserte brikkene da president Trump tiltrådte i 2025. Han ga ingen tidsplan for oppføring av Megaspeed-enhetene."
-  },
-  {
-   "titel": "Førerløs Tesla Cybercab kjørte inn i fotgjengerområde i Miami Beach",
-   "quelle": "shattered.io",
-   "link": "https://shattered.io/tesla-cybercab-miami-beach-two-time-accounts-citywide-geofence-plan-dec-17/",
-   "datum": "2026-12-17T06:45:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "En førerløs Tesla Cybercab kjørte inn på Beachwalk i Miami Beach, et område for fotgjengere, onsdag 16. desember 2026. Politiet oppga at ingen ble skadet. En representant for Tesla tok over kontrollen, og politifolk fulgte bilen ut av området. Politiet i Miami Beach sier at de samarbeider med Tesla om geofencing-begrensninger for alle fotgjengerområder i byen. Klokkeslettet er ikke bekreftet."
-  },
-  {
-   "titel": "PJM foreslår å utsette kapasitetsauksjonen på grunn av etterspørselen fra AI-datasentre",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMjlnRnhPYWhtQUEwVTYwMU50RWJqUlp0WURWNmIyVVg4YmFtSGRRNC1rVmpSTkt2dnlmaGxYblVHc25ZWGxMb2RwWjlZOUQ0T1VGcFhOeTNaamNfeFczTVV3c3lsT3I0ZDQ3R3EtRHEybkF4UFlQM2J1QURIYVUxUkFPc2ZRN3hsQ29yN1FqZ3otdktj?oc=5",
-   "datum": "2026-12-17T06:13:02+00:00",
-   "thema": "Datasentre"
-  },
-  {
    "titel": "Venter «tidenes grilling»: - Vil kjøre på",
    "quelle": "Dagbladet",
    "link": "https://www.dagbladet.no/nyheter/venter-tidenes-grilling-vil-kjore-pa/85565957",
@@ -105,19 +127,12 @@
    "text": "Handelsminister Howard Lutnick skal torsdag forklare seg for Senatets bankkomité om smugling av avanserte Nvidia-brikker til Kina. Han sier han forventer at en kinesisk forretningskvinne og en kollega snart blir tiltalt. Selskapet Megaspeed, som etterforskes, har avvist anklagene. Lutnick avviser at han har ignorert tidligere advarsler. Flere kongressmedlemmer mener han bør gå av, og republikanere ventes å stille skarpe spørsmål."
   },
   {
-   "titel": "Handelsministeren i Nvidia-grilling",
-   "quelle": "NRK",
-   "link": "https://www.nrk.no/artikkel/handelsministeren-i-nvidia-grilling-1536305",
-   "datum": "2026-12-17T05:18:00+00:00",
+   "titel": "Kinas KI-satsing viser tegn til slitasje",
+   "quelle": "geopolitika.no",
+   "link": "https://geopolitika.no/kinas-ki-satsing-viser-tegn-til-slitasje/",
+   "datum": "2026-12-17T04:23:00+00:00",
    "thema": "Handel",
-   "text": "Handelsminister Howard Lutnick ble utspurt i en åpen høring om Nvidia-saken. Han var ansvarlig for eksportreglene som skulle hindre at avanserte KI-brikker fra Nvidia nådde Kina. Lutnick nekter for å ha mottatt advarsler fra amerikansk etterretning. Demokraten Elisabeth Warren hevder at reglene ble svekket. Verdien på Nvidia-aksjen er nesten halvert siden oktober, men steg over åtte prosent under høringen."
-  },
-  {
-   "titel": "Var det inkompetanse eller korrupsjon?",
-   "quelle": "NRK",
-   "link": "https://www.nrk.no/artikkel/var-det-inkompetanse-eller-korrupsjon-1536305",
-   "datum": "2026-12-17T05:18:00+00:00",
-   "thema": "Handel"
+   "text": "Teknologiindeksen STAR 50 har falt nesten 40 prosent fra toppen i juni, men Beijing fortsetter å investere i kunstig intelligens. Økonom Diana Choyleva i Enodo Economics mener fallet ikke varsler slutten på satsingen. Industridepartementet har som mål å mer enn firedoble datakraften til KI innen 2030. USAs sperrer mot de mest avanserte brikkene gjør likevel datakraften til mangelvare."
   },
   {
    "titel": "Subtle Medical får ANVISA-godkjenning for to KI-verktøy for bildediagnostikk",
@@ -125,7 +140,15 @@
    "link": "https://www.unite.ai/no/subtle-medical-receives-anvisa-approval-for-two-ai-imaging-tools/",
    "datum": "2026-12-17T04:12:00+00:00",
    "thema": "Datasentre",
-   "text": "Subtle Medical har fått godkjenning fra ANVISA, og programvarene SubtleHD og SubtleSYNTH er nå kommersielt tilgjengelige i Brasil. Selskapet opplyser at SubtleHD kan gjøre PET-undersøkelser opptil 75 % raskere på eksisterende systemer. SubtleSYNTH lager et STIR-bilde av ryggraden fra T1- og T2-sekvenser, og selskapet sier at dette ikke krever ekstra opptakstid. Oppsettet tar ifølge selskapet omtrent én time."
+   "text": "Subtle Medical kunngjorde 17. desember 2026 at SubtleHD og SubtleSYNTH nå er tilgjengelige for bildediagnostiske tilbydere i Brasil etter godkjenning fra ANVISA. SubtleHD er KI-programvare som reduserer støy i PET-opptak og skal kunne kutte opptakstiden opptil 75 prosent, ifølge selskapet. SubtleSYNTH genererer et STIR-bilde av ryggraden fra T1- og T2-sekvenser, slik at det ekstra opptaket ikke trengs."
+  },
+  {
+   "titel": "Eg er sikker på at han tuller med tallan. Eg håper iallfall det",
+   "quelle": "Framtid i Nord",
+   "link": "https://www.framtidinord.no/meninger/o/kM30BB/eg-er-sikker-paa-at-han-tuller-med-tallan-eg-haaper-iallfall-det",
+   "datum": "2026-12-17T04:01:00+00:00",
+   "thema": "Datasentre",
+   "text": "Forfatteren av artikkelen snakker med en venn om strømforbruket til Nscales datasenter i Narvik. Selskapet har fått tilsagn om 230 megawatt strøm og lån på 2,2 milliarder kroner fra staten. Vennen regner ut at forbruket i ett år tilsvarer nesten tre ganger Alta kraftverk, som ifølge NVE produserer 0,74 TWh. Første trinn er 230 megawatt, totalt 520 megawatt."
   },
   {
    "titel": "Musikkselskaper vil ha omgjort kjennelse om OpenAIs trening i India",
@@ -196,7 +219,7 @@
    "link": "https://itavisen.no/2026/12/17/tesla-forerlose-robotaxi-california/",
    "datum": "2026-12-17T00:50:00+00:00",
    "thema": "Selvkjørende",
-   "text": "Tesla har søkt om tillatelse til å teste helt førerløse biler i California, og myndighetene behandler søknaden. Selskapet har i dag bare lov til å teste med sikkerhetssjåfør bak rattet. Nye regler krever minst 80 467 km slik testing før en søknad kan sendes. En godkjenning gir ikke i seg selv rett til å ta betalt for turer."
+   "text": "Tesla har søkt om tillatelse til å teste helt førerløse biler i California. Californias motorkjøretøymyndigheter bekrefter overfor Reuters at søknaden behandles. Selskapet har foreløpig bare tillatelse til testing med sikkerhetssjåfør bak rattet. En eventuell godkjenning gir ikke umiddelbar rett til å ta betalt for førerløse turer, som krever en egen tillatelse fra California Public Utilities Commission."
   },
   {
    "titel": "Meta utvider utrullingen av sin personlige KI-agent Muse til Israel",
@@ -222,11 +245,19 @@
    "text": "En førerløs Cybercab-robotaxi fra Tesla kjørte inn på en gangsti langs stranden i Miami Beach. Fotgjengere og joggere måtte flytte seg. Et vitne sa at en syklist stoppet bilen ved å legge sykkelen foran den, og den stoppet. Politiet uttalte at det kunne endt tragisk. Tesla kommenterte ikke hendelsen først. Politiet ba selskapet blokkere området i navigasjonskartene."
   },
   {
+   "titel": "Teknologirådet: Nytte må avgjøre plassen i strømkøen",
+   "quelle": "Computerworld",
+   "link": "https://www.cw.no/datasenter-politikk-samfunn/teknologiradet-nytte-ma-avgjore-plassen-i-stromkoen/2480415",
+   "datum": "2026-12-16T22:00:00+00:00",
+   "thema": "Datasentre"
+  },
+  {
    "titel": "Reuters: Senatet vil innkalle Nvidias styreleder til høring",
    "quelle": "Adresseavisen",
    "link": "https://www.adressa.no/nyheter/innenriks/i/nLwvMx/reuters-senatet-vil-innkalle-nvidias-styreleder-til-hoering",
    "datum": "2026-12-16T21:18:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Senatskomiteen som har stilt spørsmål til Nvidia-sjef Jensen Huang, vil ifølge Reuters kalle inn styreleder Harvey Jones og tre direktører som har hatt ansvar for eksport. Komiteen vil også spørre ut juridisk direktør Tim Teter og Jeffrey Kessler i handelsdepartementet. Opplysningene er ikke bekreftet. Folkevalgte er bekymret for at avanserte databrikker fra Nvidia har havnet i Kina."
   },
   {
    "titel": "Cloudflare finner at roboter sto for 60 % av forespørslene etter nettsider på nettverket sitt",
@@ -241,6 +272,13 @@
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUkJZTS1kRXkwTDJ0RV91dFN4cFd3UWZUSnV5M3R0aVhUT1NlRjhNUnlQdGEyZzhKUXhaREJ3ZFptUU5nZFMtZGNObjlzd2JJdU9lZ3J2UDg5dXpIQmZOQTdOSk9vSW5PcHI0ZEhSRFpOel85SFJMZGg4Q2tQQlBRYnhjckd6TTlKOW13SXh2UFhoUk9veTU0Z1FDR2ZDUmp6ZTNSSVR4b1dLaDdwU21IYlQ4Y3MxMmV6VGx4bzBrNmdIWEhzM2Y0RVBsc2ZiOXJRWXc4UERoVVNIX0hZX04xMw?oc=5",
    "datum": "2026-12-16T18:09:00+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Datasenter-motstander forklarer hvorfor han bruker KI",
+   "quelle": "Porsgrunns Dagblad",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZFpVcnZHTk9mUEhGZEJzOGRyX2w5M0I5N0s1TFJ3MXpWN1RVU0tkay0tTzFsbzMwRHZIM2FMWE1Ob19BM3huX3pGeTRvbUdlYm1ZclFyMTB1el90bEstRFprYVdKTnM0U3NjaFVsRkFjSEsxSWxvQTBpMGFHbW1lYVkyMzBlVmVFZnEtSnZn?oc=5",
+   "datum": "2026-12-16T17:01:51+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Arm hjelper Anthropic med å utvide Model Hardware Standard til flåter av enheter",
@@ -365,11 +403,12 @@
    "text": "En av styremedlemmene i Federal Reserve, Michelle Bowman, advarer om at et stort fall i aksjemarkedet kan komme dersom KI-investeringene ikke gir forventet avkastning. Hun er bekymret for finansiell stabilitet etter den store utbyggingen av lånefinansierte datasentre. Hun peker på økende forpliktelser utenfor regnskapet, sirkulær finansiering og styringsproblemer i store teknologiselskaper. Bowman er oppnevnt av president Donald Trump."
   },
   {
-   "titel": "Datasenter-motstander forklarer hvorfor han bruker KI",
-   "quelle": "Porsgrunns Dagblad",
-   "link": "https://www.pd.no/datasenter-motstander-forklarer-hvorfor-han-bruker-ki/s/80-40-39570",
-   "datum": "2026-12-16T08:12:00+00:00",
-   "thema": "Datasentre"
+   "titel": "Tesla søker om tillatelse til å teste førerløse biler i California",
+   "quelle": "Electrek",
+   "link": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
+   "datum": "2026-12-16T07:59:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla har søkt om tillatelse til å teste selvkjørende biler uten sjåfør i California. Delstatens trafikkmyndighet DMV bekrefter overfor Bloomberg at søknaden vurderes. Tesla har i dag bare en grunnleggende testtillatelse som krever sikkerhetssjåfør. Ifølge artikkelen må selskapet gi myndighetene data om kjørte kilometer, systemfeil, ulykker og hard bremsing. Seks andre selskaper har allerede tillatelse til tester uten sjåfør."
   },
   {
    "titel": "Tesla søker om førerløs testing i California, DMV vurderer saken",
@@ -433,6 +472,14 @@
    "datum": "2026-12-15T18:12:00+00:00",
    "thema": "Datasentre",
    "text": "Et debattinnlegg i Tidens Krav tar for seg datasenterplaner på Nordmøre. Skribenten viser til at Statnett varsler at datasentre, elektrifisering og hydrogen vil ta to tredjedeler av planlagt strømkapasitet i regionen. En rapport for regjeringen viser at 94 prosent av verdiskapingen i store datasentre går til utenlandske eiere. Næringen gir bare rundt 600 direkte arbeidsplasser i landet."
+  },
+  {
+   "titel": "Xi Jinping vil styrke samarbeidet med Brasil innen kunstig intelligens",
+   "quelle": "Brasil 247",
+   "link": "https://www.brasil247.com/diario-do-povo/china-esta-disposta-a-aprofundar-cooperacao-com-o-brasil-em-ia-minerais-criticos-comunicacoes-por-satelite-e-financas-diz-xi-jinping-em-encontro-com-lula/",
+   "datum": "2026-12-15T17:16:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "Kinas president Xi Jinping sa i et møte med Brasils president Luiz Inácio Lula da Silva at Kina er villig til å styrke samarbeidet med Brasil innen kunstig intelligens, kritiske mineraler, satellittkommunikasjon og finans. Møtet fant sted på sidelinjen av G20-toppmøtet i Miami i USA. Opplysningene er hentet fra den kinesiske avisen Diário do Povo, som gjengir uttalelsene."
   },
   {
    "titel": "[Video] AI-robot bistår i patruljering av strømnett i Hanoi",
@@ -587,6 +634,13 @@
    "thema": "Datasentre"
   },
   {
+   "titel": "Ny datasenter-aktør får nei fra kommunen",
+   "quelle": "rbnett.no",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNclZRUGJEbkwycVBVaHRFMkNadlhhTXhPVERYX1pDcFBEcU1YLUwteUpaUjRmbTRhNXc3bVpiX0hjY1N5SnBEeTk5a1pwaWdtQUx2YXMySHIyVGtwZFR1NVhHeUYyZWtrbXlCSkVOdjhzbmNRVGtZcTU1eG9RQVFkamY0UlR3LU5DTloybC1n?oc=5",
+   "datum": "2026-12-14T19:55:39+00:00",
+   "thema": "Datasentre"
+  },
+  {
    "titel": "Han har bygget roboter i 20 år: Her er jobbene som først vil bli truet av maskinene",
    "quelle": "Illustrert Vitenskap",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVjFVbWRDUWxpUjVtTHk4bU90TDRzc3RJSGVWd1ZSMm5pcUNNY2dONFNHY3pqcng1THlNT1QzRTd3TmFkTU1PNDhQSHdvemdPazZMXzFTd0hFWUt2SjVud0hRSUh4eHIwM0prN21jVHUzbkpYOHhnWnd2bUVHVWxBNnVHd3dlZjYyc0JHQ1dUV1JLLS1pY0wyOFNmTFVlWGlSWkV0S0NSYlM3WnJFUUJ3?oc=5",
@@ -615,13 +669,6 @@
    "datum": "2026-12-14T16:00:00+00:00",
    "thema": "Handel",
    "text": "Ifølge Reuters, som siterer to personer med kjennskap til saken, har Nvidia meddelt kinesiske kunder at selskapet stanser leveransene av fire AI-brikker som følger USAs eksportregler. Brikkene brukes primært til inferens, altså å kjøre ferdigtrente modeller. Produktene omfatter L20, RTX Pro 5000 og RTX Pro 6000D. Nvidia har avlyst leveranser av RTX Pro 5500 i desember 2026."
-  },
-  {
-   "titel": "Ny datasenter-aktør får nei fra kommunen",
-   "quelle": "rbnett.no",
-   "link": "https://www.rbnett.no/naeringsliv/n/KLpvJ7/ny-datasenter-aktoer-faar-nei-fra-kommunen",
-   "datum": "2026-12-14T11:55:00+00:00",
-   "thema": "Datasentre"
   },
   {
    "titel": "(+) Japans datasenterbehov vokser i rekordfart",
@@ -770,6 +817,14 @@
    "datum": "2026-12-13T05:00:00+00:00",
    "thema": "Omsorg og hjem",
    "text": "Roborock Saros 20 Neo har samme sugeevne og klatrechassis som topmodellen Saros 20, men har fått et lidar-tårn som kan sænkes ned i robotten. Testeren mener, at støvsugeren kommer inn under lave køkkenskabe og gjør rent der, hvor støv og krummer samler seg. Dokken tømmer støvbeholderen og vasker vaskepudene. Automatisk såpedosering er ifølge testeren en av de viktigste funksjonene."
+  },
+  {
+   "titel": "Roborock Saros 20 Neo kan gjøre rent under lave møbler",
+   "quelle": "recordere",
+   "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
+   "datum": "2026-12-13T05:00:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "Roborock Saros 20 Neo er en robotstøvsuger med samme sugeevne og chassis som Saros 20, men med et lidartårn som kan sænkes. Tårnet gjør det mulig å kjøre under lave møbler, og robotten kom under køkkenskabe. Robotten er 7,98 centimeter høy når tårnet er nede. Dokken doserer rengjøringsmiddel automatisk, og ifølge Roborock kan støvposen holde i opp til 65 dager."
   },
   {
    "titel": "LG Displays Real Face gir humanoide roboter programvarestyrte ansiktsuttrykk",
@@ -945,18 +1000,19 @@
    "text": "GIGABYTE sin Radeon AI PRO R9700 AI TOP 32G har 32 GB grafikhukommelse og bygger på AMD-brikken R9700. Ifølge artikkelen gjør minnet det mulig å kjøre større språkmodeller lokalt, oppsummere dokumenter og lage bildeutkast uten betaling per token. Kortet kan kombineres med en AMD Ryzen-prosessor og bundkortet GIGABYTE X870E AORUS XTREME AI TOP. Strøm og grafikkortet har fortsatt en pris."
   },
   {
+   "titel": "GIGABYTE Radeon-kort med 32 GB for lokal AI på egen pc",
+   "quelle": "inputmag",
+   "link": "https://www.inputmag.dk/spar-paa-dyre-ai-tokens-med-din-egen-pc/",
+   "datum": "2026-12-11T04:10:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "GIGABYTE presenterer Radeon AI PRO R9700 AI TOP 32G med 32 GB grafikhukommelse, som ifølge selskapet gir plass til større AI-modeller på egen pc. Dermed kan dokumenter opsummeres og bilder lages lokalt, uten betaling pr. token og uten å sende filer til en skytjeneste. Kortet bygger på AMDs R9700-brikke. Artikkelen nevner at en lokal AI-agent kan sortere feriebilder i mapper."
+  },
+  {
    "titel": "VinFast produserer autonome kjøretøy på nivå 4 for eksport til USA, Midtøsten og Europa.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPREdRUi1fUUp2aE5YYWlkRVNxQm5vaWl3OHZqd3h3LV80eXVQYWtFeVlRcEhKM0Y1UmdyQ0VUSWRZSDVJMmZGTDJrd3hadWptcTlPVVFaTXEyWG9TUHY2d2p2bVBudlRtZk9CME1pcjk1NmJzNDF2aVEwblZVX2xsNFVSRFJmblU0dWNRb1ZNTE8xUXFjM2FwZnBlVnBIMS1UZ1VF?oc=5",
    "datum": "2026-12-11T00:49:39+00:00",
    "thema": "Selvkjørende"
-  },
-  {
-   "titel": "Nvidia-sjefen vil begrense Kina-smugling med ny forretningsmodell",
-   "quelle": "Dagens Næringsliv | DN",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRzdlMHczNTNQV2c0SmI1bWVxblNhc1JUZzdUdFVIZVlydjJaY0ZaNV93WEd1aXI4d0Vqck1WSTNUUXFzMVVBX0tSY1IwYzI3ZnlfSVltQ0Z1cERqTExxWll3aUgwb1FQaHZnWk5LN0tjTXFmeHgyWmF5TS00cUV5VHg1Z0hkVXJMQlZDN3hTNHA5Y1p4NEozTTUzTkxnNkRrd1p4TXN6b0dlUjUwMTZhUWRDQk1Hc2dFR2EtOFRWUlBnYUlOS0JZY3E5c0tpQUhmM1dlOHZ5MWg1XzNw?oc=5",
-   "datum": "2026-12-10T18:00:00+00:00",
-   "thema": "Handel"
   }
  ]
 }
