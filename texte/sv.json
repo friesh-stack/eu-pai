@@ -401,7 +401,7 @@
 "How long": "Hur länge",
 "one week, results published 16 December 2026": "en vecka, resultaten publicerades den 16 december 2026",
 "Task": "Uppgift",
-"putting trim parts in the right order": "lägga prydnadsdelar i rätt ordning",
+"putting trim parts in the right order": "lägga klädseldelar i rätt ordning",
 "Success": "Framgång",
 "98 per cent of parts in the right slot": "98 procent av delarna på rätt plats",
 "Human help": "Mänsklig hjälp",
@@ -409,7 +409,7 @@
 "Speed": "Hastighet",
 "one to two minutes per part": "en till två minuter per del",
 "What the robot did": "Vad roboten gjorde",
-"Cars come down the line in a fixed order, and each one needs its own trim parts. Someone has to collect them in exactly that order. Atlas took its orders straight from the factory’s computer, found the right part, scanned the barcode and placed it in a cart. Each job covered 10 to 20 parts.": "Bilarna kommer längs linjen i en fast ordning, och varje bil behöver sina egna prydnadsdelar. Någon måste samla ihop dem i exakt den ordningen. Atlas fick sina order direkt från fabrikens dator, hittade rätt del, skannade streckkoden och lade den i en vagn. Varje uppdrag omfattade 10 till 20 delar.",
+"Cars come down the line in a fixed order, and each one needs its own trim parts. Someone has to collect them in exactly that order. Atlas took its orders straight from the factory’s computer, found the right part, scanned the barcode and placed it in a cart. Each job covered 10 to 20 parts.": "Bilarna kommer längs linjen i en fast ordning, och varje bil behöver sina egna klädseldelar. Någon måste samla ihop dem i exakt den ordningen. Atlas fick sina order direkt från fabrikens dator, hittade rätt del, skannade streckkoden och lade den i en vagn. Varje uppdrag omfattade 10 till 20 delar.",
 "If it dropped a part, it picked it up and put it aside.": "Om den tappade en del plockade den upp den och lade den åt sidan.",
 "What still goes wrong": "Vad som fortfarande går fel",
 "Roughly every 20 minutes a person had to help. Usually a written or spoken instruction was enough. The bigger problem is speed: Boston Dynamics itself says Atlas needs to work about twice as fast for real production.": "Ungefär var 20:e minut behövde en människa hjälpa till. Oftast räckte det med en skriven eller muntlig instruktion. Det större problemet är hastigheten: Boston Dynamics säger själva att Atlas behöver arbeta ungefär dubbelt så snabbt för verklig produktion.",
@@ -437,7 +437,7 @@
 "eleven months in 2025": "elva månader under 2025",
 "first trial finished, follow-up unclear": "första testet avslutat, uppföljningen oklar",
 "What came out of it": "Vad det ledde till",
-"In 2025 the plant in South Carolina ran the first long trial. The robot Figure 02 loaded metal sheets into a welding fixture for eleven months:": "Under 2025 genomförde fabriken i South Carolina det första långa testet. Roboten Figure 02 lastade plåtar i ett svetsfixtur under elva månader:",
+"In 2025 the plant in South Carolina ran the first long trial. The robot Figure 02 loaded metal sheets into a welding fixture for eleven months:": "Under 2025 genomförde fabriken i South Carolina det första långa testet. Roboten Figure 02 lastade plåtar i en svetsfixtur under elva månader:",
 "more than 90,000 parts loaded": "mer än 90 000 delar lastades",
 "over 1,250 hours of operation": "över 1 250 drifttimmar",
 "more than 99 per cent placed correctly": "mer än 99 procent rätt placerade",
@@ -586,5 +586,9 @@
 "The robots are still training and do not build any cars yet. The same model has been at work at BMW in Leipzig since June 2026. BMW has not published any results either.": "Robotarna tränar fortfarande och bygger inga bilar ännu. Samma modell har arbetat hos BMW i Leipzig sedan juni 2026. BMW har inte heller publicerat några resultat.",
 "Ny Teknik, 26 November 2026 (Swedish)": "Ny Teknik, 26 november 2026 (svenska)",
 "Boosted, 27 November 2026 (Danish)": "Boosted, 27 november 2026 (danska)",
-"See the overview": "Se översikten"
+"See the overview": "Se översikten",
+"In June 2026 BMW announced the newer Figure 03 for a different job: putting parts in the right order for the line. No results have been published. One report from October says the trial had already ended in June, while other sources still list it as a pilot.": "I juni 2026 presenterade BMW den nyare Figure 03 för en annan uppgift: att lägga delar i rätt ordning för monteringslinjen. Inga resultat har publicerats. Enligt en artikel från oktober avslutades försöket redan i juni, medan andra källor fortfarande beskriver det som ett pilotprojekt.",
+"about 25,000 totes, job: loading baskets of bearing parts into a washer": "ungefär 25 000 lådor, uppgift: lasta korgar med kullagerdelar i en tvättmaskin",
+"Borsa&Finanza, 15 December 2026 (Italian)": "Borsa&Finanza, 15 december 2026 (på italienska)",
+"Truck on a road": "Lastbil på en väg"
 }
