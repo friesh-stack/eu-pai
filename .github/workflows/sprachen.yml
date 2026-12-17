@@ -18,6 +18,7 @@ jobs:
           python-version: "3.12"
       - run: python -u scripts/sprachen.py uebersetzen
       - run: python scripts/sprachen.py bauen
+      - run: python scripts/nachbau.py
       - run: |
           git config user.name "eu-pai-bot"
           git config user.email "actions@users.noreply.github.com"
