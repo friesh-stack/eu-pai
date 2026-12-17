@@ -1,13 +1,43 @@
 {
- "aktualisiert": "2026-12-16T21:21:24.158722+00:00",
+ "aktualisiert": "2026-12-17T10:15:43.147210+00:00",
  "meldungen": [
   {
-   "titel": "Waymo oplyser, at dets robottaxaer har færre ulykker end menneskelige chauffører",
-   "quelle": "Los Angeles Times",
-   "link": "https://www.latimes.com/business/story/2026-12-16/waymo-says-its-robotaxis-are-much-safer-than-la-drivers",
-   "datum": "2026-12-16T11:03:00+00:00",
+   "titel": "Tesla tar neste steg mot full selvkjøring",
+   "quelle": "ITavisen",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQVEJvY0hoMTJsdDloSUg2VDJialJkcUh5QzhJSEZjeDl1SFBHbkk0c0RLRWwtM3BEQl9JbXNhQUk5aDQtMGJOYWUtdklwSVg0Z1hfN1hGMWVCZ1hhdjFsdmNuQ0NoMHpGWnNpVFdyNlRwM1dHUWc?oc=5",
+   "datum": "2026-12-17T07:50:03+00:00",
+   "thema": "Selvkørende"
+  },
+  {
+   "titel": "Tesla-robotaxi kørte ind på strandpromenade i Miami",
+   "quelle": "Kronen Zeitung",
+   "link": "https://www.krone.at/4417204",
+   "datum": "2026-12-17T01:23:00+00:00",
    "thema": "Selvkørende",
-   "text": "Robottaxi-selskabet Waymo oplyser, at dets køretøjer har 84 procent færre ulykker med personskade end menneskelige chauffører. Tallene bygger på 339 millioner autonome miles i 11 byer. Ifølge virksomheden er ulykkesraten faldet fra cirka 57 pr. million miles i 2023 til under 6 i år. Waymo må dog ikke længere køre på Californiens motorveje, efter en ordre fra delstatens trafikmyndighed."
+   "text": "En Tesla-robotaxi kørte få dage efter start i Miami ind på en strandpromenade for fodgængere og cyklister. Politiets talsmand sagde, at det kunne have endt tragisk. Ingen blev såret. En cyklist stillede sig foran bilen, og den stoppede. Politiet bad Tesla spærre promenaden i navigationskortene. Bilen blev eskorteret af politibiler, og en medarbejder kom for at styre den manuelt."
+  },
+  {
+   "titel": "Nvidia-skandalen kan koste Trump-vennen jobben: – Tar ofte feil – aldri i tvil",
+   "quelle": "Dagens Næringsliv | DN",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUkJZTS1kRXkwTDJ0RV91dFN4cFd3UWZUSnV5M3R0aVhUT1NlRjhNUnlQdGEyZzhKUXhaREJ3ZFptUU5nZFMtZGNObjlzd2JJdU9lZ3J2UDg5dXpIQmZOQTdOSk9vSW5PcHI0ZEhSRFpOel85SFJMZGg4Q2tQQlBRYnhjckd6TTlKOW13SXh2UFhoUk9veTU0Z1FDR2ZDUmp6ZTNSSVR4b1dLaDdwU21IYlQ4Y3MxMmV6VGx4bzBrNmdIWEhzM2Y0RVBsc2ZiOXJRWXc4UERoVVNIX0hZX04xMw?oc=5",
+   "datum": "2026-12-16T18:09:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Louisianas Public Service Commission godkender Metas strømplan for datacenter",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
+   "datum": "2026-12-16T17:11:00+00:00",
+   "thema": "Datacentre",
+   "text": "Louisianas Public Service Commission godkendte den 16. december 2026 forsyningsinfrastrukturen til Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, der ventes at levere cirka 5.300 megawatt. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Entergy oplyser, at støtten inklusive aktionærmidler når op på 120 mio. dollars."
+  },
+  {
+   "titel": "Gasværker til AI-datacentre i USA kan udlede store mængder drivhusgasser",
+   "quelle": "The Guardian",
+   "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+   "datum": "2026-12-16T08:56:00+00:00",
+   "thema": "Datacentre",
+   "text": "En ny analyse fra Environmental Integrity Project viser, at mindst 130 gasfyrede kraftværker planlægges i USA for at forsyne AI-datacentre med strøm. Værkerne kan ifølge analysen udlede 864 millioner tons drivhusgasser om året, hvilket ifølge organisationen er mere end Canada eller Tyskland udledte i 2024. Analysen nævner også skadelige luftforurenende stoffer."
   },
   {
    "titel": "Demokrater vil beskatte elforbrug fra AI-datacentre",
@@ -111,7 +141,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Flere forældre kobler Aula sammen med AI-modeller for at få overblik over ugeplaner og beskeder. Produktet Aula-Assistent koster 39 kroner om måneden og har ifølge udbyderen 80 aktive brugere. Udbyderen siger, at et filter frasorterer følsomme oplysninger, men selskabets dokumentation oplyser, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug efterlyser sikkerhed for, at filteret virker."
+   "text": "Nogle forældre kobler Aula til AI-modeller. Produktet Aula-Assistent koster 39 kroner om måneden og har ifølge selskabet 80 aktive brugere. Selskabet siger, at et filter fjerner følsomme oplysninger, men den tekniske dokumentation nævner, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug siger, at et filter kun ville være bedre, hvis det virkede med sikkerhed."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til chipdesign og antyder egen AI-chip",
@@ -143,7 +173,7 @@
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at give Teslas delvist selvkørende system Tesla Assisted Driving en typegodkendelse, der gælder i hele EU. Den formelle godkendelse ventes udstedt af EU-Kommissionen i januar. Tesla siger, at softwaren er klar. Ifølge Tesla er kørsel med systemet over tre gange sikrere end manuel kørsel, men det er virksomhedens egen påstand."
+   "text": "EU-landene har stemt ja til Tesla Assisted Driving, et delvist selvkørende system, som danske Tesla-ejere har kunnet bruge siden juni. Godkendelsen gælder i hele EU, og EU-Kommissionen forventes at udstede den formelle afgørelse i januar. Tesla siger, at softwaren er klar. Ifølge Tesla Danmark er kørsel med systemet over tre gange sikrere end manuel kørsel, en påstand fra selskabet."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
@@ -154,16 +184,16 @@
    "text": "EU-landene har godkendt, at Tesla må indføre sit avancerede køreassistancesystem i biler i EU. Det oplyser en talskvinde for EU-Kommissionen til AFP. Den formelle godkendelse mangler dog at blive offentliggjort. Tesla siger, at softwaren er klar, og at udrulningen begynder, når godkendelsen offentliggøres. Systemet findes i omkring 1,7 millioner biler på verdensplan. Føreren har fortsat ansvaret for kørslen."
   },
   {
-   "titel": "Hverdagsanalysen: »Ja, vi har noget ai inde over«",
+   "titel": "Jeg blev så irriteret, at jeg sendte firmaet en mail. Svaret gjorde mig nærmest rasende",
    "quelle": "Politiken",
-   "link": "https://politiken.dk/danmark/art10969072/%C2%BBJa-vi-har-noget-ai-inde-over%C2%AB",
+   "link": "https://politiken.dk/danmark/art10969072/Jeg-blev-s%C3%A5-irriteret-at-jeg-sendte-firmaet-en-mail.-Svaret-gjorde-mig-n%C3%A6rmest-rasende",
    "datum": "2026-12-15T04:58:00+00:00",
    "thema": "Robotter"
   },
   {
-   "titel": "Jeg blev så irriteret, at jeg sendte firmaet en mail. Svaret gjorde mig nærmest rasende",
+   "titel": "Hverdagsanalysen: »Ja, vi har noget ai inde over«",
    "quelle": "Politiken",
-   "link": "https://politiken.dk/danmark/art10969072/Jeg-blev-s%C3%A5-irriteret-at-jeg-sendte-firmaet-en-mail.-Svaret-gjorde-mig-n%C3%A6rmest-rasende",
+   "link": "https://politiken.dk/danmark/art10969072/%C2%BBJa-vi-har-noget-ai-inde-over%C2%AB",
    "datum": "2026-12-15T04:58:00+00:00",
    "thema": "Robotter"
   },
@@ -274,6 +304,14 @@
    "text": "Roborock Saros 20 Neo er en robotstøvsuger med samme sugeevne og chassis som topmodellen Saros 20. Den har et lidar-tårn, der kan sænke sig, så robotten kommer ind under lave møbler og køkkenskabe. Dock'en tømmer støvbeholderen selv, vasker vaskepuderne og doserer rengøringsmiddel automatisk. Anmelderen har testet den derhjemme og oplyser, at den gør pænt rent."
   },
   {
+   "titel": "VIDEOTEST: Roborock Saros 20 Neo kommer ind, hvor andre robotstøvsugere må give op",
+   "quelle": "recordere",
+   "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
+   "datum": "2026-12-12T08:47:00+00:00",
+   "thema": "Pleje og hjem",
+   "text": "Roborock Saros 20 Neo har samme sugeevne og klatrechassis som Saros 20, men har et lidar-tårn, der kan sænkes ned i robotten. Når tårnet er nede, er robotten 7,98 centimeter høj og kan køre ind under lave møbler som køkkenskabe med lave sokler. Dock'en tømmer støvbeholderen i en pose på 2,7 liter og vasker mopperne med vand op til 100 grader."
+  },
+  {
    "titel": "Zoox-medstifterens leveringsrobot Roobot skal bringe mad ud uden leveringsgebyr",
    "quelle": "da.martincid",
    "link": "https://da.martincid.com/technology-da/zoox-medstifterens-leveringsrobot-roobot-skal-bringe-mad-ud-uden-leveringsgebyr/",
@@ -327,6 +365,14 @@
    "thema": "Selvkørende"
   },
   {
+   "titel": "Musik-forbund kritiserer DR: Hvorfor er AI ikke forbudt til Melodi Grand Prix?",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/musik/musik-forbund-kritiserer-dr-hvorfor-er-ai-ikke-forbudt-til-melodi-grand-prix",
+   "datum": "2026-12-10T23:21:00+00:00",
+   "thema": "Robotter",
+   "text": "Dansk Melodi Grand Prix 2027 tillader kunstig intelligens, så længe nummeret fremstår som et originalt, menneskeskabt værk. Organisationerne Autor og Dansk Musikerforbund kritiserer DR og vil have klarere regler. De henviser til næsten 200 retssager verden over mod AI-tjenester. DR's redaktionschef for musik, Gustav Lützhøft, mener, at debatten er overdrevet, og at DR støtter menneskeskabte værker."
+  },
+  {
    "titel": "Medie: Nvidia-chip stiger i pris på det sorte marked i Kina",
    "quelle": "B.T.",
    "link": "https://www.msn.com/da-dk/finans/generelt/medie-nvidia-chip-stiger-i-pris-p%C3%A5-det-sorte-marked-i-kina/ar-AA2jkbl7",
@@ -347,21 +393,6 @@
    "datum": "2026-12-10T16:00:00+00:00",
    "thema": "Pleje og hjem",
    "text": "Vinduesrobotter varierer i pris og funktioner, men brugeren skal stadig selv flytte dem mellem ruderne. Artiklen sammenligner fire Ecovacs-modeller og viser, at der er over 2.000 kr. mellem de laveste viste priser for Winbot Mini og W3 Omni. Mini er en kompakt model med ledning, mens W3 Omni har en station, der hjælper med at skylle moppepuden."
-  },
-  {
-   "titel": "Nvidia kutter lønnen til administrerende direktør Jensen Huang til 1 dollar og står overfor flere etterforskninger.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVm1uTWthQkJpV0NiM2FRUDl6SmdpUklrVnNjdGdSdlhlZGktVHNyaDZfWGwzRENFcDY4T0o2bkVDQXFKVUVvc1FKdXg0dVBzSW5MQlBFeWdHVTZmQTN2RXpwWjRKWTFKMGRTZ1FpNERRTGJRTjI4QkRkSlA0bmNNcDBpMERBZ3ZVVl9FVUNFczhsYzhnZDRDTHhZSTdvWERJUWc?oc=5",
-   "datum": "2026-12-10T08:00:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Time kårer topchef fra Anthropic som Årets Person 2026",
-   "quelle": "Jyllands-Posten",
-   "link": "https://jyllands-posten.dk/kultur/ECE19915913/time-kaarer-topchef-fra-anthropic-som-aarets-person-2026/",
-   "datum": "2026-12-10T06:41:00+00:00",
-   "thema": "Robotter",
-   "text": "Time Magazine har kåret Dario Amodei, topchef for AI-virksomheden Anthropic, til årets person 2026. Chefredaktør Sam Jacobs begrunder valget med, at Amodei har banet vej for en ny form for intelligens. Amodei har advaret om, at AI kan komme ud af kontrol, hvis udviklingen ikke bremses. Jacobs skriver, at Amodei erkender, at han ikke kan forudsige følgerne af teknologien."
   }
  ]
 }
