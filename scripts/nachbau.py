@@ -1,4 +1,4 @@
-"""Letzter Schritt nach jedem Bau: geordneter Abspann und anonymer Zaehler auf allen Seiten. Kann beliebig oft laufen."""
+"""Letzter Schritt nach jedem Bau: Schriftzug und Startknopf im Kopf, geordneter Abspann und anonymer Zaehler auf allen Seiten. Kann beliebig oft laufen."""
 import glob, os, re
 B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Laenderseiten, Mehr von uns, Rechtliches
@@ -32,6 +32,39 @@ def fuss(m, t):
             f'<nav><b class="ft">{t[1]}</b>{mehr}</nav><nav><b class="ft">{t[2]}</b>{recht}</nav></div></footer>')
 
 
+KCSS = ('<style id="ko">header .logo small,header.kopf a small{display:block;font:500 13px/1.3 Inter,sans-serif;color:#fff!important}header .logo img.fl,header.kopf img.fl{display:inline-block;width:24px;height:16px;border-radius:3px;margin-left:8px;vertical-align:2px}'
+        'header.top .logo{display:block!important;line-height:1.05!important;padding:5px 0}header.kopf{display:flex;align-items:center;gap:12px;justify-content:flex-start!important}header.kopf>a:first-child{line-height:1.05;margin-right:auto}'
+        'header a.hm .hw{color:inherit!important}header a.hm{display:inline-flex!important;align-items:center;gap:7px;flex:none;min-height:44px!important;padding:0 15px;border-radius:22px;background:#fff;color:#1148d6!important;font:700 15px Inter,sans-serif!important;text-decoration:none}header a.hm svg{width:18px;height:18px;flex:none}header a.hm:hover{background:#dfe9ff}'
+        'header.top:has(.menu) a.hm{margin-left:auto}header a.hm~.spr{margin-left:10px!important}.brk{display:none}@media(max-width:760px){header a.hm:has(~.spr) .hw,header.kopf:has(select) .hw{display:none}header.top .brk{display:block;flex:0 0 100%;height:0;margin-top:-6px}header a.hm{padding:0 12px}}@media(max-width:420px){header .logo small,header.kopf a small{font-size:12px}}</style>')
+HAUS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>'
+STARTW = {"de": "Start", "en": "Home", "da": "Forside", "it": "Home", "no": "Hjem", "nb": "Hjem", "sv": "Hem", "fr": "Accueil", "es": "Inicio"}
+
+
+def kopf(s, f, sp):
+    """Unterseiten: unter der Adresse steht dieselbe Zeile wie auf der Hauptseite, daneben ein Knopf zurueck zum Start."""
+    rel = os.path.relpath(f, B).split(os.sep)
+    wurzel = rel[0] if len(rel) > 1 and len(rel[0]) == 2 else ""
+    start = os.path.join(B, wurzel, "index.html")
+    h = re.search(r"<header.*?</header>", s, re.S)
+    if not h or os.path.abspath(f) == os.path.abspath(start) or rel[-1] == "zahlen.html":
+        return s
+    haupt = re.search(r'<a class="logo".*?</a>', open(start, encoding="utf-8").read(), re.S)[0]
+    zeile = re.search(r"<small>.*?</small>", haupt, re.S)[0]
+    fl = re.search(r'<img class="fl" src="([^"]*)"', haupt)
+    hoch = "../" * (len(rel) - 1 - bool(wurzel)) or "./"
+    k = h[0]
+    k = re.sub(r'<a class="hm".*?</a>(<i class="brk"></i>)?', "", k, flags=re.S)
+    m = re.search(r'<a (class="logo" )?href="[^"]*">.*?</a>', k, re.S)
+    innen = re.sub(r"<small>.*?</small>|<img[^>]*>", "", m[0][:-4], flags=re.S)
+    if fl:
+        innen += f'<img class="fl" src="{fl[1] if hoch == "./" or fl[1].startswith("/") else hoch + fl[1]}" alt="">'
+    menue = 'class="menu"' in k
+    knopf = f'<a class="hm" href="{hoch}" aria-label="{STARTW.get(sp, "Home")}">{HAUS}<span class="hw">{STARTW.get(sp, "Home")}</span></a>' + ("" if menue or "<nav" not in k else '<i class="brk"></i>')
+    k = k.replace(m[0], innen + zeile + "</a>" + knopf, 1)
+    k = re.sub(r'(<div class="menu"[^>]*>)<a href="[^"]*#[^"]*">' + STARTW.get(sp, "Home") + "</a>", r"\1", k)
+    return s.replace(h[0], k, 1)
+
+
 def main():
     n = 0
     for f in glob.glob(os.path.join(B, "**", "*.html"), recursive=True):
@@ -42,8 +75,9 @@ def main():
             continue
         k = re.search(r'<html[^>]*lang="(\w\w)', s)
         s = re.sub(r"<footer.*?</footer>", lambda m: fuss(m, T.get(k and k[1], T["en"])), s, flags=re.S)
-        s = re.sub(r'<style id="fu">.*?</style>', "", s, flags=re.S).replace('<script defer src="/zaehler.js"></script>', "")
-        z = (CSS if "<footer" in s else "") + ("" if os.path.basename(f) == "zahlen.html" else '<script defer src="/zaehler.js"></script>')
+        s = kopf(s, f, k[1] if k else "en")
+        s = re.sub(r'<style id="(?:fu|ko)">.*?</style>', "", s, flags=re.S).replace('<script defer src="/zaehler.js"></script>', "")
+        z = (KCSS if 'class="hm"' in s else "") + (CSS if "<footer" in s else "") + ("" if os.path.basename(f) == "zahlen.html" else '<script defer src="/zaehler.js"></script>')
         s = s.replace("</head>", z + "</head>", 1)
         if s != a:
             open(f, "w", encoding="utf-8").write(s)
