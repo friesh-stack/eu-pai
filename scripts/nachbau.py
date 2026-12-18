@@ -65,6 +65,19 @@ def kopf(s, f, sp):
     return s.replace(h[0], k, 1)
 
 
+FORSCH = {"de": "Forschung", "en": "Research", "da": "Forskning", "it": "Ricerca", "no": "Forskning", "nb": "Forskning", "sv": "Forskning", "fr": "Recherche", "es": "Investigación"}
+
+
+def forschung(s, f, sp):
+    """Kartenebene Forschung: Skript einbinden und Farbe ergaenzen, wenn forschung.js daneben liegt."""
+    if '<script src="daten.js"></script>' not in s or not os.path.exists(os.path.join(os.path.dirname(f), "forschung.js")):
+        return s
+    if '<script src="forschung.js">' not in s:
+        s = s.replace('<script src="daten.js"></script>', '<script src="daten.js"></script><script src="forschung.js"></script>', 1)
+    w = FORSCH.get(sp, "Research")
+    return re.sub(r"const FARB=\{(.*?)\}", lambda m: m[0] if w in m[1] else "const FARB={" + m[1] + ',"' + w + '":\'#d63384\'}', s, count=1)
+
+
 def main():
     n = 0
     for f in glob.glob(os.path.join(B, "**", "*.html"), recursive=True):
@@ -76,6 +89,7 @@ def main():
         k = re.search(r'<html[^>]*lang="(\w\w)', s)
         s = re.sub(r"<footer.*?</footer>", lambda m: fuss(m, T.get(k and k[1], T["en"])), s, flags=re.S)
         s = kopf(s, f, k[1] if k else "en")
+        s = forschung(s, f, k[1] if k else "en")
         s = re.sub(r'<style id="(?:fu|ko)">.*?</style>', "", s, flags=re.S).replace('<script defer src="/zaehler.js"></script>', "")
         z = (KCSS if 'class="hm"' in s else "") + (CSS if "<footer" in s else "") + ("" if os.path.basename(f) == "zahlen.html" else '<script defer src="/zaehler.js"></script>')
         s = s.replace("</head>", z + "</head>", 1)
