@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T10:48:02.627243+00:00",
+ "aktualisiert": "2026-12-18T11:06:54.000062+00:00",
  "meldungen": [
   {
    "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
@@ -25,11 +25,27 @@
    "text": "WeRide oplyser, at den første fabriksmonterede og masseproducerede robotaxi med højrestyret førerplads, GXR, er kommet ud af produktionen. Virksomheden mener at være den første selvkørende virksomhed med masseproducerede robotaxier i både venstre- og højrestyrede udgaver. Første udrulning sker i Singapore og Hong Kong. Selskabet forventer en flåde på 200-300 køretøjer i 2027 og op mod titusindvis i 2032."
   },
   {
+   "titel": "WeRide præsenterer første masseproducerede robotaxi med højrestyret førerplads",
+   "quelle": "The Manila Times",
+   "link": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191",
+   "datum": "2026-12-18T01:48:00+00:00",
+   "thema": "Selvkørende",
+   "text": "WeRide har meddelt, at første fabriksinstallerede og masseproducerede robotaxi med højresiddende førerplads, GXR, er rullet ud af produktionslinjen. Ifølge virksomheden er den første selvkørende aktør med fabriksbyggede robotaxier i både venstre- og højrestyrede udgaver. Første udrulning sker i Singapore og Hong Kong. Selskabet forventer en flåde på 200 til 300 køretøjer i 2027 og op til titusindvis i 2032."
+  },
+  {
    "titel": "5 bemerkelsesverdige robotstøvsugere under 10 millioner VND",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzhjc2NBMEk0YThNeWZ5Mnk2OE16aFVMVlJuN0ZuS3hacXNxSEgteTNOWHlKZ1BZUlRsQlByTWJSajhJeXVnei1MY3htTkp1aTJaMGdubGd6NC1iVFhQbDRFS0lyVGhJN2lOUzB1N0ZfQ0VmNVM5ZE02ODlOejJzOV90UEpZdw?oc=5",
    "datum": "2026-12-18T01:25:19+00:00",
    "thema": "Pleje og hjem"
+  },
+  {
+   "titel": "Endúr køber svensk datacenterentreprenør for 620 millioner svenske kroner",
+   "quelle": "Investornytt",
+   "link": "https://www.investornytt.no/artikkel/end-r-gjor-svensk-storkjop-micron-bremser-ai-festen-etter-nvidia-rally",
+   "datum": "2026-12-18T00:51:00+00:00",
+   "thema": "Handel",
+   "text": "Ifølge Endúr køber selskabet svenske Bäckström Anläggning for en selskabsværdi på 620 millioner svenske kroner. Yderligere 400 millioner kroner kan betales afhængigt af resultatet. Entreprenøren venter en årsomsetning på 1,1 milliarder svenske kroner og et driftsresultat på 110 til 115 millioner. Datacentre udgør 50 til 60 procent af omsetningen. Gennemførelsen ventes omkring skiftet januar februar, forudsat godkendelser."
   },
   {
    "titel": "Roborock rykker ind på Fisketorvet med robotdemoer og ekstra rabat på to modeller",
@@ -47,6 +63,14 @@
    "text": "Rivian har lanceret Point to Point, som ifølge virksomheden kan køre hele turen til en adresse, mens en fører overvåger. Systemet er et Level 2-system, så føreren har stadig ansvaret. Rivian oplyser, at Autonomy+ koster 49,99 dollar om måneden. Ifølge CNBC koster Teslas FSD (Supervised) 99 dollar om måneden. Den tidlige adgang starter i Californien og Florida."
   },
   {
+   "titel": "Rivian Point to Point mod Tesla FSD: halv pris, men med en kendt grænse",
+   "quelle": "Martin Cid Magazine",
+   "link": "https://www.martincid.com/analysis/rivian-point-to-point-vs-tesla-fsd-price-hands-free-ceiling/",
+   "datum": "2026-12-17T20:42:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Rivian siger, at Point to Point lader bilen køre til en adresse under opsyn af en fører. Systemet kan sammenlignes med Teslas FSD (Supervised). Ifølge CNBC koster Autonomy+ 49,99 dollar om måneden og Tesla 99 dollar. Rivian siger også, at de nuværende biler mangler hardware til kørsel uden opsyn. Funktionen starter for få kunder i Californien og Florida."
+  },
+  {
    "titel": "Lutnick foreslår regel for å deaktivere KI-brikker smuglet til Kina",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLWxlM053clpvY0dnM3k5anZ3cDBOODFMUU95eDlsbmdvdUxMZ2FRNndrYUM5eTJuMGltQlVYZG8zZ3Vnd0pqRTBUZ3BvOVhXUFZ1aW1rUXYtS24zMnVoX0RDdEhKOXFzX1NzdFd4MVU4V1doYzVDWHhsXzZXMWdveHNCS241Rm4ydmVSMGg2bw?oc=5",
@@ -62,11 +86,27 @@
    "text": "Drashti Patel fra Deloitte Consulting beskriver, hvordan automatisering af regelbaserede trin ved nedtagning af datacenterracks reducerede det manuelle arbejde med over 50 procent. Ifølge hende blev 22.000 racks udfaset under flere hardwarecyklusser hos en hyperscale-kunde. Tiden pr. rack faldt fra cirka 95 til cirka 45 timer. Undtagelser og overdragelser til driftsteams blev stadig håndteret af mennesker."
   },
   {
+   "titel": "Deloitte-leder automatiserede nedtagning af 22.000 datacenterracks",
+   "quelle": "International Business Times Singapore",
+   "link": "https://www.ibtimes.sg/what-twenty-two-thousand-rack-decommissions-one-helper-actually-taught-her-97711",
+   "datum": "2026-12-17T20:04:00+00:00",
+   "thema": "Datacentre",
+   "text": "Drashti Patel fra Deloitte Consulting automatiserede regelbaserede trin i nedtagningen af racks i datacentre. Ifølge hende faldt arbejdstiden pr. rack fra cirka 95 timer til cirka 45 timer. Teamet nedtog 22.000 racks i forbindelse med hardwarefornyelser hos en hyperscale-kunde. Programmet blev varetaget af to personer sammen med kundens egen programleder. Undtagelser og overdragelser blev fortsat håndteret af en kontraktansat."
+  },
+  {
    "titel": "Hva en suksessrate på 96 % ikke forteller deg om humanoide roboter",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GT0JIbjJ6RThDZnVaY0xNQkN2UmV4cV9KNTBKTTNvcWJBTC1pbWMzaFRFa1hVNGwtUTRnM3pGLTJYNUxQMVVaZkNfZmVFLURCbEJvQzEtckM1b3VRZ2xHdzZWVGJqaXJOa2k0SEhnN3Zydm82cW13eg?oc=5",
    "datum": "2026-12-17T19:14:31+00:00",
    "thema": "Robotter"
+  },
+  {
+   "titel": "UBTech øger omsætningen markant, men er stadig bag Agibot og Unitree",
+   "quelle": "eu.36kr",
+   "link": "https://eu.36kr.com/en/p/4117397452838528",
+   "datum": "2026-12-17T17:19:00+00:00",
+   "thema": "Robotter",
+   "text": "UBTech sigter efter en større andel af humanoide robotter. Counterpoint Research placerede selskabet på tredjepladsen i 2025 med en leverancesandel på 5,2 procent, bag Agibot og Unitree. Omsætningen steg 104,2 procent i første halvdel af 2026, og andelen af humanoide leverancer nåede 19,8 procent i tredje kvartal. Det overtog Zhejiang Fenglong og åbnede en robotfabrik på ti tusind enheders niveau."
   },
   {
    "titel": "Sangrix indgår aftaler for 36,3 mio. dollar til AI-omstilling",
@@ -81,7 +121,8 @@
    "quelle": "Ekstra Bladet",
    "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotstoevsuger-station-plads-lille-hjem-2027/",
    "datum": "2026-12-17T16:00:00+00:00",
-   "thema": "Pleje og hjem"
+   "thema": "Pleje og hjem",
+   "text": "Artiklen giver råd om, hvor ladestationen til en robotstøvsuger bør placeres. Robotten kan komme ind under sofaen, men stationen fylder ofte meget i entréen. Man bør finde stedet til opladning, tømning og eventuel vand. Der nævnes fire indretninger, fra en enkel ladestation til en station med vandtanke og moppevask. Roomba 115 Combo med AutoEmpty tømmer selv støvet."
   },
   {
    "titel": "Lutnick gav de andre skylden for Nvidia-kaos",
@@ -166,6 +207,14 @@
    "datum": "2026-12-17T06:47:00+00:00",
    "thema": "Robotter",
    "text": "Pudu Robotics deltager i CES 2027 i Las Vegas og viser en udvidet portefølje med seks produktlinjer. Ifølge virksomheden får humanoiden PUDU D9 og semi-humanoiden PUDU D7 deres nordamerikanske debut. Desuden vises PUDU TOMO S-serien, virksomhedens første forbrugerprodukt inden for plæneklipning i hjemmet. Virksomheden oplyser, at den har leveret over 150.000 robotter i mere end 100 lande og regioner."
+  },
+  {
+   "titel": "Senatet vil kalde Nvidias formand til høring",
+   "quelle": "ABC Nyheter",
+   "link": "https://www.abcnyheter.no/nyheter/reuters-senatet-vil-innkalle-nvidias-styreleder-til-horing/1766739",
+   "datum": "2026-12-17T06:17:00+00:00",
+   "thema": "Handel",
+   "text": "Ifølge Reuters vil en senatskomité i USA kalde Nvidias formand Harvey Jones og tre direktører til høring, men det er ikke bekræftet. Bankkomiteens leder Tim Scott og Elizabeth Warren vil torsdag bede dem om at møde op. Komiteen vil også spørge Nvidias juridiske direktør Tim Teter og Jeffrey Kessler. Politikerne er bekymrede for, at Nvidias avancerede chips er havnet i Kina."
   },
   {
    "titel": "Lutnick skal forklare sig i Senatet om smugling af Nvidia-brikker til Kina",
@@ -259,7 +308,7 @@
    "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
    "datum": "2026-12-16T17:11:00+00:00",
    "thema": "Datacentre",
-   "text": "Louisianas Public Service Commission har den 16. december 2026 godkendt den strøminfrastruktur, der skal understøtte Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, der forventes at levere cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Metas aftale omfatter minimumsbetalinger i 20 år."
+   "text": "Louisianas Public Service Commission har den 16. december 2026 godkendt den understøttende strømforsyningsinfrastruktur til Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier med cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Meta skal sikre minimumsbetalinger i 20 år, der dækker omkostningerne."
   },
   {
    "titel": "Musk afviser rapport om SpaceX-chip udviklet sammen med Broadcom",
@@ -387,7 +436,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "En kommerciel tjeneste, Aula-Assistent, koster 39 kroner om måneden og kobler forældres valgte AI-modeller til Aula. Ifølge selskabet skal et filter frasortere følsomme oplysninger som diagnoser og billeder, men selskabets tekniske dokumentation siger, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug fra Aalborg Universitet siger, at et filter kun er bedre, hvis det med sikkerhed virker."
+   "text": "Flere forældre kobler selvvalgte AI-modeller som ChatGPT, Claude og Mistral til Aula for at få overblik over beskeder. Et kommercielt produkt, Aula-Assistent, koster 39 kroner om måneden og har ifølge selskabet 80 aktive brugere. Selskabet siger, at et filter skal fjerne følsomme oplysninger som diagnoser og billeder, men det skriver også, at databeskyttelsen ikke er 100 procent sikker."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til chipdesign og antyder egen AI-chip",
@@ -419,7 +468,7 @@
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at give Tesla Assisted Driving en typegodkendelse i hele EU. Den formelle godkendelse fra EU-Kommissionen forventes i januar. Systemet kan følge en rute og skifte vognbane, men føreren har stadig ansvaret. Tesla har sænket den højeste fartmargen til 10 procent over fartgrænsen. Tesla oplyser, at kørsel med systemet er over tre gange sikrere end manuel kørsel."
+   "text": "EU-landene har stemt for at godkende Teslas delvist selvkørende system Tesla Assisted Driving med en typegodkendelse for hele EU. Den formelle godkendelse ventes i januar. Tesla oplyser, at softwaren er klar. Danske Tesla-ejere har brugt systemet siden juni. Tesla har sænket fartmarginen til højst 10 procent over fartgrænsen. Forsikringsselskabet Tryg tilbyder kunder 10 procent rabat, hvis de bruger systemet."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
@@ -511,6 +560,13 @@
    "datum": "2026-12-13T16:00:00+00:00",
    "thema": "Datacentre",
    "text": "Black Box har fået ordrer for over 500 millioner dollars fra en unavngiven global hyperscaler til et amerikansk datacenter, ifølge virksomheden. Cirka 200 millioner dollars omdanner tidligere foreløbige ordrer til en endelig ordre, mens over 300 millioner dollars er nye. Arbejdet omfatter fiber og netværk til AI-arbejdsbelastninger og forventes udført over 24 til 36 måneder."
+  },
+  {
+   "titel": "AI-robot hjælper kirurger med at sætte skruer i",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/nyheder/reels/ai-robot-hjaelper-kirurger-med-saette-skruer-i",
+   "datum": "2026-12-13T10:23:00+00:00",
+   "thema": "Pleje og hjem"
   },
   {
    "titel": "VIDEOTEST: Roborock Saros 20 gør rent under lave møbler og kravler over høje dørtrin",

@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T10:48:02.627243+00:00",
+ "aktualisiert": "2026-12-18T11:06:54.000062+00:00",
  "meldungen": [
   {
    "titel": "AI-datacenter släpper ut lika mycket som hela Danmark",
@@ -37,13 +37,6 @@
    "thema": "Handel"
   },
   {
-   "titel": "USA vill stoppa AI-chips som smugglas in i Kina.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmNGa18tUDVmc0lXU2FLdXFLSXBtSDBUZkdyRVRCVlMxWVNESndmV2l1S2Radm10UFgxOXNYcGthS0pPcl9NT25UVkQzanBEazRoR2V1UEt1MkRaMks3V05fcDhuQ2Q1bkdtZi12bE5IeTUzdXJJRlozSGJ2ZnhiY1BSVzBmUTdxSl8wSA?oc=5",
-   "datum": "2026-12-18T05:58:14+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "USA:s handelsminister grillades i flera timmar i senatsförhör kring Nvidiahärvan",
    "quelle": "Yle",
    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5oemg3UlBwSXY3M1h3SlAtdTNPT0lucnk5M1BWWWFnS1hUeGV3Tm96NUVRVWRvbWtPYTEzb3F6WmY?oc=5",
@@ -58,12 +51,41 @@
    "thema": "Självkörande"
   },
   {
+   "titel": "Danmark köper luftvärn i miljardaffär",
+   "quelle": "Göteborgs-Posten",
+   "link": "https://www.gp.se/nyheter/varlden/danmark-koper-luftvarn-i-miljardaffar.cf3000f1-396f-5d36-8197-d5dd9f2a817e",
+   "datum": "2026-12-18T03:05:00+00:00",
+   "thema": "Robotar"
+  },
+  {
+   "titel": "5 anmärkningsvärda robotdammsugare under 10 miljoner VND",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHh6ME5iRU5NUTRhbkg2NWdhRTJuY3BrNm4xNXNtQTNmS1RveDdHSTJPVklPUGpDUjJhdHlIRWFaQy1ma245Q3o4bzRBUXI1R0RlTV95YkxCTWpsX05uQ0lHVG1rY1JOQlFjVWhNcWs4azFxN0pGdjFEMUlvUUhPMzRjWk9UUQ?oc=5",
+   "datum": "2026-12-18T02:57:57+00:00",
+   "thema": "Omsorg och hem"
+  },
+  {
    "titel": "WeRide visar världens första massproducerade robotaxi med högerstyrning",
    "quelle": "The Manila Times",
    "link": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191",
    "datum": "2026-12-18T01:48:00+00:00",
    "thema": "Självkörande",
    "text": "WeRide meddelar att världens första massproducerade robotaxi med förarplats på höger sida, GXR, har lämnat produktionslinjen. Bilen ska användas i Singapore och Hong Kong. Bolaget räknar med 200 till 300 fordon under 2027 och tiotusentals till 2032. Enligt bolaget är WeRide Ubers största autonoma partner utanför USA. Bindande avtal ger över 3 000 robotaxi utomlands inom två år."
+  },
+  {
+   "titel": "WeRide presenterar världens första masstillverkade högerstyrda robotaxi",
+   "quelle": "The Manila Times",
+   "link": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191",
+   "datum": "2026-12-18T01:48:00+00:00",
+   "thema": "Självkörande",
+   "text": "WeRide meddelade i december 2026 att dess högerstyrda robotaxi GXR har lämnat produktionslinjen. Bolaget påstår att det är världens första masstillverkade robotaxi med fabriksmonterad högerstyrning. Fordonet ska först användas i Singapore och Hong Kong. Företaget räknar med 200 till 300 fordon 2027 och möjligen tiotusentals 2032. Bolaget planerar över 3 000 robotaxibilar utomlands inom två år."
+  },
+  {
+   "titel": "Den amerikanska handelsministern erkänner att AI-chips fortfarande smugglas in i Kina.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazZFdVcxcU1QUHE0YXZHU012MFhYZ1J4SU9MdzlpQi1nOTE0a19Vb1JHVm1IaldJUmtEXzlaUXpUakhaTkZXXzdOYUFKQWJsUU5CR3BxWWlxMkU0X19HMDdyNXpIa1lyU1ctQ2FhTEpYc081YmpEMEo0OFU0a3Zoa0tpc3BkejhJYWhJX3J3VHdsQmtMeGo1NGxNWTBwazht?oc=5",
+   "datum": "2026-12-18T01:34:55+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Colovore säkrar upp till 600 miljoner dollar i preferenskapital till AI-datacenter",
@@ -216,20 +238,6 @@
    "thema": "Robotar"
   },
   {
-   "titel": "Google låter skolor slippa AI",
-   "quelle": "Feber",
-   "link": "https://feber.se/internet/google-later-skolor-slippa-ai/500955/",
-   "datum": "2026-12-17T09:59:00+00:00",
-   "thema": "Omsorg och hem"
-  },
-  {
-   "titel": "Sölvesborg satsar på robot i klassrummet – för elever med hög frånvaro",
-   "quelle": "Sydöstran",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTm9tQS1rdFYyZndLQ0tCMTh6MFZkTFU4S3NEWlprZUE5eFZlUG9nVEdONXpMNHBibHV0a1NUTDVqem5DWmhPakxDdlM1UTcybnZLa3hkZGQ4T3d4RWM4bUpiVWRXT3hRRmhSMEpoT2ZZY012SmNFeG1QSmpRcXNMMjNoY3FtNk96a1ZKSFViUml6ckQzMUtLUWJB?oc=5",
-   "datum": "2026-12-17T09:38:36+00:00",
-   "thema": "Robotar"
-  },
-  {
    "titel": "Tyskland köper robotar av Israel för miljarder",
    "quelle": "Göteborgs-Posten",
    "link": "https://www.gp.se/ekonomi/tyskland-koper-robotar-av-israel-for-miljarder.8ee553f1-5213-50b2-9cd0-a64cf5523570",
@@ -266,6 +274,14 @@
    "datum": "2026-12-17T05:38:00+00:00",
    "thema": "Datacenter",
    "text": "Två projekt vid Galaxy Digitals datacentercampus Helios i västra Texas har fått bekräftad baslastklassificering från Electric Reliability Council of Texas, enligt ett företagsmeddelande den 17 december 2026. Projekten har en sammanlagd bruttoeffekt på 1,63 GW. Bekräftelsen tar bort kravet på ytterligare studier, men betyder inte att byggnationen är klar. Enligt Galaxys tidsplan väntas fas II av Helios I spänningssättas 2027."
+  },
+  {
+   "titel": "Klarar AI svensktestet?",
+   "quelle": "Forskning & Framsteg",
+   "link": "https://fof.se/artikel/klarar-ai-svensktestet/",
+   "datum": "2026-12-17T02:58:00+00:00",
+   "thema": "Robotar",
+   "text": "Sveriges regering vill att myndigheter använder språkmodeller, men få företag dominerar marknaden. Projektet Se.llma ska undersöka om svenska språkmodeller, ägda i Sverige, kan bli bättre på svenska och svensk kultur än de kommersiella. Knut och Alice Wallenbergs stiftelse bidrar med upp till 30 miljoner kronor. Forskarna planerar att ladda ner en öppen grundmodell och bygga vidare på den."
   },
   {
    "titel": "Tim Scotts frågor till Lutnick kommer att fokusera på omdirigeringen av Nvidias AI-chip",
@@ -365,6 +381,13 @@
    "text": "Ett litet test visade att Open AI:s nya modell kunde lista ut pinkoder genom att studera handens rörelser på film. Bakom testet står startupbolaget Intelligence, som driver AI-jämförelsen Design Arena. Bolaget uppger i ett inlägg på X, vilket är ett påstående från företaget, att GPT-6.3 Astra hittade rätt kod i testet."
   },
   {
+   "titel": "Big Tech satsar miljoner på att påverka EU",
+   "quelle": "Realtid",
+   "link": "https://www.realtid.se/tag/bigtech/",
+   "datum": "2026-12-16T16:00:00+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Nvidia-chip för över två miljarder kronor hittade efter biljakt",
    "quelle": "https://morgonbladet.se/",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdjVTWDhzOWNIMGc5bFhBMjlRYmlMYU5kVGVMb0I4OUs1MjV3dGZDMUxrRDhFNVhoYVdSbzJuTV80Z1lOWVczZDFjWHNubmNla1Z2bjJqNmN1a00tV2hQMFhwTVA1OER6NzhMakptX0VqVi1iaDdnb3Z5WWtLdWtINGRFS3lUVmM1cVRfLWFPcC1FZzlMajh2Vktn?oc=5",
@@ -408,13 +431,6 @@
    "datum": "2026-12-16T11:03:00+00:00",
    "thema": "Självkörande",
    "text": "Waymo påstår i sin säkerhetsrapport att robotaxibilarna har 84 procent färre olyckor med skador än mänskliga förare vid samma antal körda miles. Underlaget omfattar 339 miljoner autonoma miles i elva städer, varav 82 miljoner i Los Angeles. Bolaget uppger 64 procent färre skadekrascher i Los Angeles. Kaliforniens trafikmyndighet har beordrat att robotaxibilarna inte längre får köra på delstatens motorvägar."
-  },
-  {
-   "titel": "Oracle tvingas betala 140 miljarder efter nya chipregler",
-   "quelle": "Omni – Alla nyheter. Alla perspektiv.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSVk2OUE1aW1Ga3JrZHZYY21JeXZtbmRLM1JJZC1JNHp6b3M3aVZGTGpRVlUzX0J1a0V1VG83bzBabHE3Z3Qzclc0UGYxN0F2SnpzbndPVWw3U0lfQzBYWC1UTERIemhPVXQtZUozWDI3VmdNb1ZOd2pQSFhROHM2Sk85WjNkcjF5?oc=5",
-   "datum": "2026-12-16T09:42:58+00:00",
-   "thema": "Handel"
   },
   {
    "titel": "Tesla säger att Robotaxi passerat 15 miljoner uppskattade autonoma miles",
@@ -489,7 +505,7 @@
    "quelle": "ETC.se",
    "link": "https://www.etc.se/utrikes/haer-aer-jobben-som-maenskorobotarna-snart-kanske-tar-ifraan-oss",
    "datum": "2026-12-16T04:50:00+00:00",
-   "thema": "Robotar"
+   "thema": "Omsorg och hem"
   },
   {
    "titel": "Tesla: Självkörningssystem får tekniskt klartecken i EU",
@@ -497,6 +513,13 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeEdjaDlyUEhCbmkzT2ZYMUF4SUlzWnZGbnVaVkFIOHpvOVBCY0h3LTZib1RMZ3haOG90NGVrT3R3UDl4MnBFOGZBZGtPVVhWZi11Skg4Y0RteW5MQjdTTWF0NV9Cc0lTbXdhTm1UQzFRVnAzOGZjOVppZ21lR0hxeFQydi1XSk5XaU4zd3VHU2ZSbEp3WUE?oc=5",
    "datum": "2026-12-16T04:37:50+00:00",
    "thema": "Självkörande"
+  },
+  {
+   "titel": "Bråttom att ta fram Europas svar på USA:s Patriot",
+   "quelle": "TV4",
+   "link": "https://www.tv4.se/artikel/tt-261216-frankrikeukraina1-1241722a/brattom-att-ta-fram-europas-svar-pa-usa-s-patriot",
+   "datum": "2026-12-16T03:26:00+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "Trump öppnar för ökad chipexport till Kina - Xinhua",
@@ -624,13 +647,6 @@
    "thema": "Datacenter"
   },
   {
-   "titel": "Kommuner säger ja till Googles datacenter",
-   "quelle": "Dagens Nyheter",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJRlVXRmpaR0tza243OUsyT1d0SUJVVjJSQjNiYlg2YTlZalEzd1ZDRlpLaFNreWJqVzZhdGZKbm5pWEM2NF9TajgyT1ZXS21MaVVzVzZQMU1LQ0tmZl96SGZ2Z3hHTGdKTGpGWXRFblFvTk5lUHBv?oc=5",
-   "datum": "2026-12-15T13:28:04+00:00",
-   "thema": "Datacenter"
-  },
-  {
    "titel": "Tesla får grönt ljus – men beslutet möts av hård kritik",
    "quelle": "Vi Bilägare",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3lTaWF0TGJ3aXM2NVo2Ykh3eVZtQlUyMGdTWWVxdHN3VXVEYmM5dmU1aGZqc0MtSThZX1g5Tm5ueGxfV1MxOGItSV83eldyWVpEeklIS3Y4YkJwZmFKTzZxT0hPdG9TclJVX2p3MDRhclQ3bVktNTMyb05MZGw1Z3dtTHlHaEYtNlJSUFVEWkdVMnJMRmFJZVg5OTU?oc=5",
@@ -688,6 +704,13 @@
    "thema": "Robotar"
   },
   {
+   "titel": "Oracles intäkter rusar – men AI-kostnaderna ökar mer",
+   "quelle": "Omni",
+   "link": "https://www.msn.com/sv-se/ekonomi/allm%C3%A4nt/oracles-int%C3%A4kter-rusar-men-ai-kostnaderna-%C3%B6kar-mer/ar-AA2jB5eT",
+   "datum": "2026-12-15T04:15:11+00:00",
+   "thema": "Datacenter"
+  },
+  {
    "titel": "Sundsvall och Timrå säger ja till Googles datacenter",
    "quelle": "Omni",
    "link": "https://omni.se/sundsvall-och-timra-sager-ja-till-googles-datacenter/a/0v4n0G",
@@ -709,7 +732,7 @@
    "link": "https://www.cafe.se/5-ovantade-saker-ai-kommer-att-gora-at-dig-2027/",
    "datum": "2026-12-15T02:33:00+00:00",
    "thema": "Omsorg och hem",
-   "text": "Simon Beyer, rådgivare och föreläsare inom AI, skriver att AI under 2027 börjar utföra uppgifter i stället för att bara svara på frågor. Han nämner en agent som ringer försäkringsbolag och sammanfattar samtalet, samt realtidsöversättning av samtal. Han varnar för att minnet kan försvagas när man lämnar saker till AI. Den bästa AI:n kan vägra svara och ställa motfrågor."
+   "text": "Simon Beyer, rådgivare och föreläsare inom AI, listar förändringar som han väntar sig 2027. AI-agenter kan ringa och förhandla åt användare, och stilassistenter föreslår klädkombinationer utifrån det man äger. Realtidsöversättning gör språk till mindre hinder. Han menar att minnet kan försvagas när AI bär information åt oss. Den bästa AI:n kan vägra ge färdiga svar och ställa motfrågor."
   },
   {
    "titel": "Fabriksarbetarna lär upp AI – som kan ersätta dem",
@@ -857,19 +880,18 @@
    "thema": "Handel"
   },
   {
-   "titel": "Svenska Kraftnät: Historiskt högt ansökningstryck",
-   "quelle": "Omni",
-   "link": "https://omni.se/svenska-kraftnat-historiskt-hogt-ansokningstryck/a/mM16lE",
-   "datum": "2026-12-14T03:30:00+00:00",
-   "thema": "Datacenter",
-   "text": "Svenska kraftnät får nästan varje månad in nya ansökningar om datacenter som drar lika mycket el som tre till fem Västerås, enligt Daniel Gustafsson, divisionschef, till DN. Besked om anslutning till elnätet är pausade fram till sommaren. Myndigheten ser över regelverket så att datacenter också ska kunna bidra med el. Sundsvalls kommunstyrelse stödjer ett Google-datacenter i Torsboda."
-  },
-  {
    "titel": "2 500 vietnamesiska taxibilar på Sveriges gator: ”Vill de förstöra branschen?”",
    "quelle": "Arbetet",
    "link": "https://arbetet.se/2026/12/14/2-500-vietnamesiska-taxibilar-pa-sveriges-gator-vill-de-forstora-branschen/",
    "datum": "2026-12-14T01:34:00+00:00",
    "thema": "Självkörande"
+  },
+  {
+   "titel": "Flat Capitals ”nyckel” köper in sig i ”Sveriges Palantir”",
+   "quelle": "Dagens industri",
+   "link": "https://www.di.se/live/flat-capitals-nyckel-koper-in-sig-i-sveriges-palantir/",
+   "datum": "2026-12-14T00:38:00+00:00",
+   "thema": "Datacenter"
   },
   {
    "titel": "Daniel ersattes av robotar – har varit arbetslös i snart två år: ”Hopplöst”",
@@ -892,8 +914,7 @@
    "quelle": "Dagens Nyheter",
    "link": "https://www.dn.se/om/norra-sverige/",
    "datum": "2026-12-13T16:00:00+00:00",
-   "thema": "Datacenter",
-   "text": "Svenska kraftnät pausar anslutningen av datacenter till elnätet. Det finns en oro för att sådana anläggningar driver upp elpriserna. AI-bolag från hela världen står enligt artikeln på kö för billig svensk el. I Jokkmokk vill ett norskt företag etablera ett AI-datacenter. Elpriserna är exceptionellt höga i år, enligt experter som tidningen har talat med."
+   "thema": "Datacenter"
   },
   {
    "titel": "IEA: Datacenters elanvändning kan fördubblas till 2030",
@@ -1042,7 +1063,7 @@
    "link": "https://www.svd.se/a/oMAdL7/ai-allt-viktigare-i-krig-vacker-etiska-fragor",
    "datum": "2026-12-12T03:49:00+00:00",
    "thema": "Självkörande",
-   "text": "AI blir allt viktigare i krig, eftersom människor inte längre kan överblicka slagfältet utan datorer. Enligt Sipri-forskaren Vincent Boulanin har militären länge varit intresserad av AI, och beräkningskraft är avgörande. Enligt uppgifter användes AI för att välja ut tusen mål i Iran. Ukrainska utredare menar att en rysk drönare attackerade en bensinstation utan mänsklig inblandning."
+   "text": "Vincent Boulanin på Sipri säger att AI blir allt viktigare i krig. Enligt honom har den militära sfären varit avgörande för AI sedan 1950-talet. Ukrainska utredare uppger att en rysk drönare i juli attackerade en bensinstation utan mänsklig inblandning. Tre personer dog. Debatten liknar den om självkörande bilar, där frågan är hur kontrollen ska säkras."
   },
   {
    "titel": "Över 100 ryska robotar avfyrade: ”Explosioner hörs i flera städer”",

@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T10:48:02.627243+00:00",
+ "aktualisiert": "2026-12-18T11:06:54.000062+00:00",
  "meldungen": [
   {
    "titel": "Asia i kappløpet om å integrere roboter i hverdagen.",
@@ -24,12 +24,20 @@
    "text": "Elizabeth Warren kritiserte handelsminister Howard Lutnick under en høring i Senatets bankkomité om Nvidia-brikker som angivelig nådde Kina. Hun mente han skyver skylden fra seg, mens teknologi for milliarder dollar angivelig kom til Kina. Lutnick pekte på finansminister Scott Bessent og handelsrepresentant Jamieson Greer, og sa at andre tok nøkkelbeslutningene. Warren kalte ham en risiko for nasjonal sikkerhet."
   },
   {
-   "titel": "WeRide ruller ut høyrestyrt robotaxi i masseproduksjon",
+   "titel": "Warren kritiserer Lutnick i Nvidia-saken om brikker til Kina",
+   "quelle": "The Times of India",
+   "link": "https://timesofindia.indiatimes.com/videos/international/and-you-provide-refreshments-warren-rips-lutnick-over-nvidia-china-chip-scandal/videoshow/136840064.cms",
+   "datum": "2026-12-18T02:32:00+00:00",
+   "thema": "Roboter",
+   "text": "I Senatets bankkomité kritiserte Elizabeth Warren handelsminister Howard Lutnick for ansvaret for eksportkontrollen av avanserte AI-brikker. Warren hevdet at teknologi for milliarder av dollar angivelig nådde Kina. Lutnick pekte på finansminister Scott Bessent og handelsrepresentant Jamieson Greer og sa at andre tok beslutninger om Kina. Warren mente han var en risiko for nasjonal sikkerhet og spurte hvorfor han ble værende."
+  },
+  {
+   "titel": "WeRide starter produksjon av robotaksi med førerplass på høyre side",
    "quelle": "The Manila Times",
    "link": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191",
    "datum": "2026-12-18T01:48:00+00:00",
    "thema": "Selvkjørende",
-   "text": "WeRide sier at den første fabrikkmonterte og masseproduserte robotaxien med førerplass til høyre, GXR, nå har rullet av produksjonslinjen. Selskapet hevder at det er først med fabrikkmonterte robotaxier i både venstrestyrte og høyrestyrte utgaver. Første utrulling skjer i Singapore og Hong Kong. Selskapet venter 200 til 300 RHD-robotaxier i 2027, og opptil titusenvis innen 2032."
+   "text": "WeRide sier at den første masseproduserte robotaksien med førerplass på høyre side, GXR, har rullet ut fra produksjonslinjen. Første utrulling skal skje i Singapore og Hong Kong. Selskapet forventer 200 til 300 kjøretøy i denne flåten i 2027. Det har også bindende avtaler om over 3000 robotaksier i utlandet de neste to årene, ifølge selskapet."
   },
   {
    "titel": "Krever strengere regler etter nye KI-tall: – Barn og unge er blitt prøvekaniner",
@@ -52,6 +60,13 @@
    "datum": "2026-12-18T00:51:00+00:00",
    "thema": "Handel",
    "text": "Endúr (ENDUR) kjøper det svenske selskapet Bäckström Anläggning for en selskapsverdi på 620 millioner svenske kroner. Entreprenøren venter en årsomsetning på 1,1 milliarder svenske kroner og et driftsresultat på 110 til 115 millioner. Datasentre står for 50 til 60 prosent av omsetningen. Oppkjøpet ventes gjennomført rundt månedsskiftet januar til februar, forutsatt nødvendige godkjenninger."
+  },
+  {
+   "titel": "Roboter «laget i Hue» bringer STEM-lekeplasser nærmere elevene.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSTFjeWFPVWF2ZHFsM0gwdDcxSUxuV1NFVEF5OUtNQlpPSUpMelJJRGRBZnJlOFo1UE42WGVHNm92NXNoekc2eFo0Y1VvcFlRaThobW9nQWZjRUZhM014MVMzWEZ4N29YbWk4VVcwbHFXTzA2NkNjQy1LekQwVlJjRkxTcDI?oc=5",
+   "datum": "2026-12-18T00:27:06+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Tesla Cybercab uten ratt skal ha kjørt inn på gangsti i Miami Beach",
@@ -82,6 +97,14 @@
    "datum": "2026-12-17T20:42:00+00:00",
    "thema": "Selvkjørende",
    "text": "Rivian lanserer Point to Point, som styrer bilen til en valgt adresse mens en fører overvåker. Systemet er et hjelpesystem på nivå 2, så føreren må følge med. Tidlige brukere i California og Florida får det først. Autonomy+ koster 49,99 dollar i måneden, mens Tesla tar 99 dollar for FSD. Rivian sier dagens biler mangler maskinvare for kjøring uten tilsyn."
+  },
+  {
+   "titel": "Rivian annonserer Point to Point, et rival til Teslas FSD",
+   "quelle": "Martin Cid Magazine",
+   "link": "https://www.martincid.com/analysis/rivian-point-to-point-vs-tesla-fsd-price-hands-free-ceiling/",
+   "datum": "2026-12-17T20:42:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Rivian har annonsert Point to Point, der bilen kjører turen etter at en adresse er oppgitt, mens føreren fører tilsyn. Systemet får en første gruppe kunder i California og Florida. Pakken koster 49,99 dollar i måneden, mot 99 dollar for Teslas FSD (Supervised), ifølge CNBC. Rivian sier at dagens biler ikke vil kunne kjøre uten tilsyn, fordi de mangler maskinvare."
   },
   {
    "titel": "Lutnick foreslår regel for å deaktivere KI-brikker smuglet til Kina",
@@ -164,11 +187,12 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Lutnick gav de andre skylden for Nvidia-kaos",
+   "titel": "Lutnick ga andre skylden for Nvidia-brikker sendt til Kina",
    "quelle": "Politiken",
    "link": "https://politiken.dk/internationalt/art11103284/Lutnick-gav-de-andre-skylden-for-Nvidia-kaos",
    "datum": "2026-12-17T13:44:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "USAs handelsminister Howard Lutnick pekte på andre enn seg selv da han skulle forklare hvordan Nvidias brikker kom utenom eksportforbudet og inn i Kina. Han møtte opp i Senatet, der han hevdet at andre hadde gjort noe galt. Artikkelen beskriver hans opptreden som høylydt, og han ga andre skylden for hvordan saken utviklet seg."
   },
   {
    "titel": "Nepal satser på «grønne» AI-sentre i fjellene.",
@@ -176,6 +200,14 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkY1R2FZMnVCLUFXX0xmc0RkQ0pXNVdqZzhrU0JIMzVjVEtJNVJiNTlZcVBad0oyYjF3eXdMY1FFQVB6ZUJfV3RXbE5rQVhlcGw2dTZzV1B4cjVJeGdLeG9LcnJoc09yVzltZnAyYVJJYTl4bE5Xbk5xbXV5ektSNw?oc=5",
    "datum": "2026-12-17T11:45:39+00:00",
    "thema": "Datasentre"
+  },
+  {
+   "titel": "Tesla oppgir null skadde i Robotaxi-kjøringer, men Waymos telleregler gir to",
+   "quelle": "Electrek",
+   "link": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+   "datum": "2026-12-17T11:27:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla oppgir at den førerløse Robotaxi-flåten ikke har skadet noen over 3,1 millioner kjørte miles. Når ulykkene telles etter Waymos regler, blir tallet to skadeulykker, og en Robotaxi-airbag har gått av siden. Tesla teller bare skader i kollisjoner der Robotaxi var først i kontakt. Waymo har kjørt 339 millioner førerløse miles, og selskapet teller alle skadeulykker der bilene er involvert."
   },
   {
    "titel": "Syklist stoppet Teslas førerløse Cybercab på strandpromenaden i Miami",
@@ -221,6 +253,14 @@
    "datum": "2026-12-17T09:05:00+00:00",
    "thema": "Selvkjørende",
    "text": "Tesla planlegger å stanse produksjonen av Cybertruck etter sommeren 2027. Elon Musk har først varslet en gradvis nedtrapping, men senere utsatt fristen og vist til ventende bestillinger. Fabrikken i Austin skal i stedet produsere Cybercab, en robotaxi uten ratt og pedaler. Musk hevder at fabrikken kan lage fem ganger så mange Cybercab som Cybertruck. Pickupen selges ikke i Frankrike."
+  },
+  {
+   "titel": "Førerløs Tesla Cybercab kjørte på gangvei i Miami Beach før en syklist stoppet den",
+   "quelle": "Electrek",
+   "link": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/",
+   "datum": "2026-12-17T08:46:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "En førerløs Tesla Cybercab kjørte inn på Beachwalk i Miami Beach, en gangvei for fotgjengere og syklister, på onsdag. Den stoppet da en syklist plasserte sykkelen sin mot panseret. Ingen ble skadet. Politiet i Miami Beach jobber med Tesla for å stenge Robotaxi ute fra alle fotgjengerområder. Politiet sier Tesla har vært samarbeidsvillig. Tesla har ikke kommentert saken."
   },
   {
    "titel": "Tesla tar neste steg mot full selvkjøring",
@@ -333,6 +373,13 @@
    "text": "En ubemannet Tesla Cybercab-robotaxi kjørte inn på en strandpromenade for fotgjengere og syklister i Miami Beach. Ifølge et vitne måtte gående og joggere vike unna, og en syklist stilte seg i veien, slik at bilen stoppet. Politiet sier at noen kunne blitt påkjørt. Tesla hadde startet tjenesten i Miami få dager tidligere. En Tesla-ansatt styrte bilen manuelt ut."
   },
   {
+   "titel": "Louisiana Public Service Commission godkjenner strømplan for Metas datasenter",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdmN5bU5PSlJITzNWYXl1bkRuanEwV0FMcXBKNm1tbGJ5S2VHdFZUWGFyRklJMlRvTFFIb2pvVVNSV3pRLTlLeW53WGI0VGZGQk12UnE3OEdLdEgzNXB2TXFCaVhjTWlOaklBWHh5QktFV2ZMRkl3RS1lQ3pWWklQN3pOQUkzS0FVMzJMLUV6X0hrWWRIU3BiYXVnNFdhdw?oc=5",
+   "datum": "2026-12-17T01:11:08+00:00",
+   "thema": "Datasentre"
+  },
+  {
    "titel": "Meta utvider utrullingen av sin personlige KI-agent Muse til Israel",
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/no/meta-extends-its-muse-personal-ai-agent-rollout-to-israel/",
@@ -421,6 +468,14 @@
    "datum": "2026-12-16T13:44:00+00:00",
    "thema": "Handel",
    "text": "Donald Trump og Xi Jinping drøftede sikkerhedsregler for kunstig intelligens under en afslutningsmiddag ved G20-topmødet. Trump sagde til Reuters, at hvis Xi indfører regler, vil han også gøre det. Han afviste samtidig et globalt regime for AI-regulering. Ifølge Xinhua blev landene enige om at samarbejde om chips, især de mindre avancerede."
+  },
+  {
+   "titel": "Trump vurderer å følge Kinas linje i regler for kunstig intelligens",
+   "quelle": "Jyllands-Posten",
+   "link": "https://jyllands-posten.dk/international/ECE19934741/trump-overvejer-at-foelge-kinas-kurs-omkring-airegler/",
+   "datum": "2026-12-16T13:44:00+00:00",
+   "thema": "Handel",
+   "text": "Donald Trump og Xi Jinping diskuterte regler for kunstig intelligens under en middag ved G20-toppmøtet, ifølge Trump selv i et intervju med Reuters. Trump sier at USA vil innføre slike regler hvis Kina gjør det. Ifølge Xinhua ble USA og Kina enige om å samarbeide om chips. Trump sier at samarbeidet gjelder de mindre avanserte chipsene."
   },
   {
    "titel": "Datasentre kan havne bakerst i nettkøen og få egen effektavgift",
@@ -643,6 +698,13 @@
    "thema": "Selvkjørende"
   },
   {
+   "titel": "Gir 110 millioner til forskning på datasenter og overskuddsvarme",
+   "quelle": "Energiteknikk",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMHNZOUU3LUFyUkZUbG94VkRpVXp6NzVuOGNXRTl1ekZCRTU5eWJaMFpfTy1pUGFFWG9YbDZ0QkgtWFBDUHl5YllTWEwwWHBhQzBHTjRsT0IwMzBIdEQ5OUU4QS1XZklCTkZ0TDVSZVlNdm9xR0RrVEpLYVFPV1dKZGI3WHdRaDVnMXl2LVgxbkxsS2g0MDZaQVVqWDJWN3VW?oc=5",
+   "datum": "2026-12-15T11:58:20+00:00",
+   "thema": "Datasentre"
+  },
+  {
    "titel": "SpaceXs AI-datasenter forårsaker så mye forurensning at det kan oppdages av satellitter fra verdensrommet.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeGJaU3VsbmhxNXg3TTlxcUF3QnhoUEl2bU9EQXYwd1k3TXdKeE5wQTNieE5yZVZwa0ZQc19KWWlQQVo5ZFJzUVBrUE9VZVlyZEp1VGFOUmw1S3l2MnptX0p5dUNOWXlfdXRiRUxvRmgxYmRwTVVUeUk4T0pYYWtZZkdoQm9pSHE2Q1UyUDZ3cVVuNjJWamJQRElBcjZTbGoxOEtsd3pUTkU?oc=5",
@@ -693,13 +755,6 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWpKM2pEcFBZWGptQlpxWUlBaURuNTZZMEdJYTVNUE1xaXVvejRhNHkteHlHelVCanZtZzM5cUswT3pSX2JMTFp0eEFnVVZqOHBYRUE1WTZ2d1BfRmR2Y3ZDX1dwUDJrd2R0eHJ0anhJdDNyOEhzZk44OEJlTzFROEN6VFAwRUtHalE?oc=5",
    "datum": "2026-12-15T07:51:25+00:00",
    "thema": "Handel"
-  },
-  {
-   "titel": "Macquarie Technology inngår 15-årig leieavtale med Anthropic om AI-datasenter",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMkM4VjB5d3hPc1d5UUlhWXUtWkFLSUQzNjhaaEtBVnE5VWNvNUJDTU1fZnRrMW9zR21la010al9kNmprQ3ZPVi1jMWEtSzB6MGFTQXlkdllLU1NpUGx2blpvU2NuRnlMbFdlYUc3eGM5LWJYZEpUWE5JZlFpcW1HMUdyNVFzRVhzM1pTTkpJdnQ0b1pE?oc=5",
-   "datum": "2026-12-15T07:40:03+00:00",
-   "thema": "Datasentre"
   },
   {
    "titel": "Nvidia stanser leveransene til Kina av fire KI-brikker som oppfyller eksportreglene",
@@ -797,10 +852,10 @@
    "thema": "Datasentre"
   },
   {
-   "titel": "Black Box sikrer utvidet ordre fra hyperskaler til datasenter i USA",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWDRKLXVnQXJmR2JOcTV1WS01a3E3bm9pRTdBcDlscjdTcG1iZmNjYTMzSHBzMjdvOW9zMzJzWkxjSl8zbVYtWnliamdVdThLZG95c25jOXFyczVvUk1Mb1lJX1VWMm1NVlRMY012V1hsUlFVZXBEWnJucHlQa0hvUFdKUTE4VmJnUGI3MGRBVjNtUQ?oc=5",
-   "datum": "2026-12-14T06:58:02+00:00",
+   "titel": "Stortinget med lang kravliste om norske datasentre",
+   "quelle": "Kode24",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRkd0emRRa09PTnRSek5UbVBpNHkwSG1TRE1rcmU0YTAwOFdqdmNLMjE1bzI4U3NpTld3UWdDRm1RMWIxWDV3bi1OTUpCOUFKUnF4V0FmRU53UzJFNEJFTmJ4eGozWWVxNWJuTzJ3SWtqRWJOTzM5dUQ0ZXg4QnhkS0ZuMnpuZ09hZVc3ZExqQ3FxUQ?oc=5",
+   "datum": "2026-12-14T07:16:15+00:00",
    "thema": "Datasentre"
   },
   {

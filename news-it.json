@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T10:48:02.627243+00:00",
+ "aktualisiert": "2026-12-18T11:06:54.000062+00:00",
  "meldungen": [
   {
    "titel": "Lutnick al Senato sui chip Nvidia, prevede l'incriminazione di Alice Huang",
@@ -44,6 +44,14 @@
    "thema": "Guida autonoma"
   },
   {
+   "titel": "Robotaxi Tesla, la Casa parla di zero incidenti con feriti: ma NHTSA ne conta due",
+   "quelle": "SicurAUTO.it",
+   "link": "https://www.sicurauto.it/news/sistemi-di-sicurezza/robotaxi-tesla-la-casa-parla-di-zero-incidenti-con-feriti-ma-nhtsa-ne-conta-due/",
+   "datum": "2026-12-18T02:55:00+00:00",
+   "thema": "Guida autonoma",
+   "text": "Tesla afferma di non aver registrato feriti sui propri Robotaxi, perché conteggia solo i sinistri in cui il veicolo ha effettuato il primo contatto. Applicando la metodologia di Waymo e i dati NHTSA emergono invece due episodi con feriti, con un tasso stimato di 0,64 per milione di miglia, vicino allo 0,63 di Waymo."
+  },
+  {
    "titel": "Hitachi acquisisce il controllo di DeepX: la Physical AI entra nei cantieri",
    "quelle": "Eventi e News",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQanB0dEFvbTBBQjFLUTBCeE10bWpzWENmU3lTb3lUQnppNkNyT3JDX0RlNzN0Z200MVZ3TWJVVWtMMlIyRkQxdjRLM3djbEgwZzl0cjRZOUlJbG9oRnlwQXY4YUZMQm9aVnJtWEFfb2JFNEFWZHMxNHp1dGNNSVBhdmNIR1RIajdRV3l4Q194MWRoWjg4UWZJczRyNG9CZFE?oc=5",
@@ -63,7 +71,7 @@
    "link": "https://www.elettronicanews.it/semiconduttori-notizie-18-dicembre-2026/",
    "datum": "2026-12-18T01:49:00+00:00",
    "thema": "Commercio",
-   "text": "Micron ha chiuso il primo trimestre fiscale 2027 con ricavi per 63,61 miliardi di dollari, secondo la società. Per il 2027 e il 2028 il management stima una crescita dei bit DRAM poco sopra il 20%. Apple e Micron hanno annunciato accordi per circa 8,5 miliardi di dollari su memorie prodotte in Virginia. TSMC conferma una fab in Texas."
+   "text": "Micron ha comunicato ricavi per 63,61 miliardi di dollari nel primo trimestre fiscale 2027. Secondo la società, la DRAM resterà scarsa nel 2027 e nel 2028. Apple e Micron hanno annunciato accordi per circa 8,5 miliardi di dollari su memorie prodotte in Virginia. TSMC conferma una fab a 2 nm in Texas."
   },
   {
    "titel": "Semiconduttori, Huawei vuole competere con Nvidia. Ma il blocco Usa all’export rischia di rovinarle i piani",
@@ -90,7 +98,7 @@
   {
    "titel": "Micron scivola dopo una guidance sui ricavi che non soddisfa il mercato",
    "quelle": "FinanzaOnline",
-   "link": "https://www.msn.com/it-it/notizie/other/micron-scivola-dopo-una-guidance-sui-ricavi-che-non-soddisfa-il-mercato/ar-AA2jQhAb",
+   "link": "https://www.msn.com/it-it/money/generale/micron-scivola-dopo-una-guidance-sui-ricavi-che-non-soddisfa-il-mercato/ar-AA2jQhAb",
    "datum": "2026-12-17T23:44:41+00:00",
    "thema": "Data center"
   },
@@ -138,6 +146,13 @@
    "thema": "Robot"
   },
   {
+   "titel": "L'industria cinese dei chip per l'intelligenza artificiale subisce pressioni dagli Stati Uniti.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WdWdCRktzQjB4dGJNbHBkUzNRcV9LSWNiM2JJUlZkQ0N2MTItUWFjTXhzTGhTRDIzTHUwZ2tCMTVfTlRIN1pzSVlBZFRleURiMEhLNjJkSlhFc3pZZHRfem1US3FrOXRXRTE2ZzFVWTJUOFJncjBrRw?oc=5",
+   "datum": "2026-12-17T17:31:23+00:00",
+   "thema": "Commercio"
+  },
+  {
    "titel": "Robot umanoidi tra le corsie: accordo tra Generative Bionics, l’Istituto Gaslini e l’Ospedale Policlinico San Martino di Genova",
    "quelle": "Techprincess",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5neEJPYkV6Wk5Pcmltclk1eDN2N21UcmdHci1BaVpieGczb0VlSXdnaXZjakptUk8yMDloYmNKM2E5dDF4SFFYWmdXT3pZRXNvbXlBS0JQN3VvX2hWbTBLSEJrU0JoT2RHYkc3cnRCMWd6V3NNb0HSAXtBVV95cUxPS016ZHBUN0pndE9zbTI2UVdab3pLSldQOXloYWZ4aXBqYU1hYVY1dGk4ZHBvM3VTR1U1Vk5sX2hTVGg2TFNOWGV0VTZacnVNNDNkNHlmZUcyQlpnUUpKbGNjTFpVVmNaaFhCb21wN0xqT1ZwX0FjdndIdUU?oc=5",
@@ -173,6 +188,13 @@
    "thema": "Robot"
   },
   {
+   "titel": "Super offerta sul Roborock Qrevo Edge S5A. Su Amazon ne è rimasto solo uno!",
+   "quelle": "DDay.it",
+   "link": "https://www.dday.it/redazione/59939/super-offerta-sul-roborock-qrevo-edge-s5a-su-amazon-ne-e-rimasto-solo-uno",
+   "datum": "2026-12-17T13:55:00+00:00",
+   "thema": "Cura e casa"
+  },
+  {
    "titel": "La barricata di Lutnick su Nvidia: 'Alice sarà incriminata'",
    "quelle": "ANSA",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/nvidia-lutnick-a-breve-lincriminazione-di-alice-huang_16b46fd3-fd15-4c05-ac2a-90da1fcd2fed.html",
@@ -180,11 +202,18 @@
    "thema": "Commercio"
   },
   {
-   "titel": "Scandalo Nvidia, Lutnick scarica tutte le colpe: “Sono il migliore”. E finisce sotto tiro: “Biden le ha mangiato i compiti?”",
-   "quelle": "Quotidiano Nazionale",
-   "link": "https://www.quotidiano.net/esteri/scandalo-nvidia-lutnick-si-difende-e-scarica-le-colpe-sono-il-migliore-e-finisce-sotto-tiro-biden-le-ha-mangiato-i-compiti-p44yrjqp",
-   "datum": "2026-12-17T12:16:00+00:00",
-   "thema": "Commercio"
+   "titel": "Tesla TAD omologata in tutta l’UE, ma non è guida autonoma: ecco i limiti",
+   "quelle": "SICURAUTO.it",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUF90b0NfeHViUGZoTnpRNnR5QVp5Zm4tMUtvamNLUGNCcXYxSVptcUt5cm5wSWo2NWd6V0pYeGxuMlVKeEdZWWJ1Vlk5UDAxbTBxUHRRRmZtUHdBd2xWY0VJVGJIcTJoMkN2R2x4Y3B4VTZFVmwxTk5EYWI3MEZHMkZzZ3RMaTBVZkdMaDhCQ25JTzZGMk1jMWxlRzl1aUNCUjVsUVFmWGlMWjh5NUU2RGlLSHNWcUNkdlhjcnNPdw?oc=5",
+   "datum": "2026-12-17T13:30:00+00:00",
+   "thema": "Guida autonoma"
+  },
+  {
+   "titel": "Tecnologia: droni, IA e un cane robot per monitorare la rete autostradale",
+   "quelle": "ildenaro.it",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORjdZVGZlY1BVWWRTZFlPcTdTSkQwRWNodFNDby1lU1NxN0ExcFd6OFZScHVYV24ydXJNZHZwaTdkeXI1NHhCdTlzNnhiOTQtdG9sOGZDNmdhdnpSOUk1VUdtM0xjTUdHUjVjY3RhTDEzVkY5WktKcXNCNldhNDhPLW54eXk0amo3OFNhNUJZYnhPNFNIcXl1cmI0eWQ?oc=5",
+   "datum": "2026-12-17T11:38:19+00:00",
+   "thema": "Robot"
   },
   {
    "titel": "Nvidia vola (+10%) dopo l'audizione al Senato: Lutnick scagiona il Ceo Huang",
@@ -247,13 +276,6 @@
    "text": "Lutnick ha difeso davanti alla commissione Bancaria del Senato il lavoro del dipartimento sul rispetto dei controlli all'export di chip per l'IA, attribuendo le criticità alla precedente amministrazione. Alla senatrice Angela Alsobrooks ha detto che il Ceo di Nvidia, Jensen Huang, dovrebbe essere indagato. Ha anticipato norme che obbligheranno i produttori un software per tracciare la posizione dei chip."
   },
   {
-   "titel": "Aggio (Veneto): \"Superare contrapposizione Rsa e assistenza domiciliare\"",
-   "quelle": "La Gazzetta del Mezzogiorno",
-   "link": "https://www.lagazzettadelmezzogiorno.it/news/in-salute/2253867/aggio-veneto-superare-contrapposizione-rsa-e-assistenza-domiciliare.html",
-   "datum": "2026-12-17T06:06:00+00:00",
-   "thema": "Cura e casa"
-  },
-  {
    "titel": "Startup danese lancia il modello dei data center “diffusi”: i server si installano nei container",
    "quelle": "Fanpage.it",
    "link": "https://www.fanpage.it/innovazione/tecnologia/startup-danese-lancia-il-modello-dei-data-center-diffusi-i-server-si-installano-nei-container/",
@@ -281,7 +303,7 @@
    "link": "https://www.ansa.it/canale_motori/notizie/novita_anticipazione/2026/12/17/nuovo-robotaxi-d2-rivian-uber-sedili-anti-smarrimento-e-sensori-esterni-invisibili_c601758d-c724-4f52-a80a-d516d1d9229d.html",
    "datum": "2026-12-17T04:38:00+00:00",
    "thema": "Guida autonoma",
-   "text": "Rivian prevede di debuttare nel 2028 negli Stati Uniti con il robotaxi D2, sviluppato in partnership esclusiva con Uber. I sedili posteriori sono privi di fessure dove telefoni o chiavi potrebbero scivolare. Telecamere interne avvisano se un oggetto resta su un sedile a fine corsa. Secondo i media specializzati, il design potrebbe passare ai taxi tradizionali e alle vetture NCC."
+   "text": "Rivian presenta il robotaxi D2, sviluppato in partnership esclusiva con Uber e previsto negli Stati Uniti nel 2028. Secondo Rivian, i sedili posteriori non hanno fessure dove possano scivolare telefoni o chiavi. Telecamere scansionano l'abitacolo prima della discesa e avvisano se un oggetto è rimasto sul sedile. Secondo i media specializzati, il design potrebbe passare anche ai taxi tradizionali."
   },
   {
    "titel": "Clima, senza regole l’IA rischia di far impennare la CO₂ globale dell’11%: lo studio",
@@ -329,13 +351,6 @@
    "datum": "2026-12-17T00:39:00+00:00",
    "thema": "Commercio",
    "text": "Donald Trump sostiene che, senza il suo intervento, Jensen Huang avrebbe potuto lasciare Nvidia per lavorare in Cina. Secondo Trump, il presidente cinese Xi Jinping avrebbe definito Huang molto avanti nel settore dei semiconduttori. Huang si era dimesso da CEO per 11 giorni, prima di essere reintegrato dal consiglio di amministrazione. Pechino nega le accuse sui legami con l'intelligence."
-  },
-  {
-   "titel": "Tesla sospende i robotaxi a Round Rock dopo un incidente della Cybercab",
-   "quelle": "Motori.it",
-   "link": "https://www.msn.com/it-it/motori/generale/tesla-sospende-i-robotaxi-a-round-rock-dopo-un-incidente-della-cybercab/ar-AA2jL6oA",
-   "datum": "2026-12-17T00:30:34+00:00",
-   "thema": "Guida autonoma"
   },
   {
    "titel": "Borse e intelligenza artificiale, torna il sereno in Asia: rally di Nikkei e Kospi tra i chip di Micron, Apple e SoftBank",
@@ -447,9 +462,9 @@
   },
   {
    "titel": "Fnm, parte a gennaio 2027 la sperimentazione della navetta a guida autonoma a Milano Fiorenza",
-   "quelle": "Quotidiano di Foggia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUm5VVmI1N18zX1hRSWFIak55ZGswU1JuRmZmRmM2aFptMldjNENSVE12U005QkY1ZHFkaThOWHBCWmlwM2RNWVE0Zm81UjdUSHoyT19WWVBmLXVhRnBDMHdRQW5VemFZME5Tc1RianNTVVU0dzlKYU9NNHpXaXNZcWpNTUduMEtCRlhvNENqZjVjUVYxRVZKQWhiVncyUlBCbkNlYVkyR1lQRVVxQWtXY1pVRWFWX0kwenlodXBzUmg?oc=5",
-   "datum": "2026-12-16T15:29:49+00:00",
+   "quelle": "Quotidiano di Bari",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMlE1Z2xrMVFEQm15RXM5ejNOaHo4OUtwUy1HY2k4V0pJTVZ3Wnl6NmVQdGhGRXhGUkV6ekU5NlVUb0lFQW5LRTd5V1ZkMWVHOXpYY0Yzc3RZZGFadkViWkIyZHowTlJqeVppZDN0bFJMMjRTQW9LSmFZa3RkOXRwTXRVb01lUlRoaE9nclhIWGxSVFQtM0FmWDdTY2hWWjJRS3c2T2FtQ0x0WW5lbmN2Z0FwM0h6cjRETVhlT2JR?oc=5",
+   "datum": "2026-12-16T15:29:52+00:00",
    "thema": "Guida autonoma"
   },
   {
@@ -748,18 +763,18 @@
    "thema": "Commercio"
   },
   {
-   "titel": "Data center, l'Università di Bari lancia il primo osservatorio internazionale sui contenziosi",
-   "quelle": "Il Sole 24 ORE",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONXduTksxSzlYZkhJSlNJRjdjSENPa3dDYlcySHY4MEh6YjJmYU5CWFhXNWpCNE5XVnRfVTY1blRzREk5SFhMdWZkREN4bTZBa1JfZlNEazZtdzVrV3FvekIyclNSNUxiLTV1T0RFZThIOGc2YUlLMG0xX3JhY1lvY2czWlk5TzM1dE5kT0dlLVAzRV9pR0lvbkdockdRLXhEOTFpNXZBM2k1emJjOXNFb2c5czJycURQM0hPUFBB?oc=5",
-   "datum": "2026-12-15T14:52:26+00:00",
-   "thema": "Data center"
-  },
-  {
    "titel": "Faraday Future, finisce l'avventura: in vendita la divisione automotive, si punta sulla robotica",
    "quelle": "MotorBox",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTGJSc1hXSkNwN201UVljOFNNekg5eU5XcXBaVjNUVklTU2phRU1zRDl6RjdRZWhOYjRpSUowdG5kZ2xjTzBHU2JheERfWFB0SXF0UVNLc01MUmR1ZVNqR3Vla0c5QmZ0MVdNYzF6SmsyQkhPa2t2U1NNNkJrTkt6RXJjZ1BlSXVXUDVaeFNWVzl3cXpaVUxvRg?oc=5",
    "datum": "2026-12-15T13:36:09+00:00",
    "thema": "Robot"
+  },
+  {
+   "titel": "FNM ADone: navetta a guida autonoma a Milano Fiorenza dal 2027 | Quattroruote.it",
+   "quelle": "Quattroruote",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV2dsSjcwaFZ6eGdyR3RsUlktWlFDUnR5STJlc2tISkN5cHdlTGZQR0ROcHV4ejd5VTczVzVxbFoybU1HRjAtSDRwazdNaWtUUDAtTDFuNXgwaG96OG01VVl6Tm44UjQ0TUx1TVIzbFNxMUNmTXpYam1OdV8tYUthRUpJc1BGdVdCNVk5aFJqMNIBlAFBVV95cUxQcHAxRDBGUl9OZnd6cDUtZFZabWpwWEhnNl9Wc0wxb0drYWplYmtWdW1UaHZ5c0ZBZ1dRWGZSUVR2UkE0blk1UWo5amNhWUctWFBNOUMwYUpXQUZKVzVuNk9TaEhyT0tZNnBKZkZCa3V2TGlSYnJOSFhUQXBGU3lhM0IwUHJ2eWUxcjBYdF85em1XSVZ1?oc=5",
+   "datum": "2026-12-15T13:35:14+00:00",
+   "thema": "Guida autonoma"
   },
   {
    "titel": "LG Display ha realizzato uno schermo per dare un volto ai robot umanoidi",
@@ -820,6 +835,14 @@
    "text": "Brando Benifei, eurodeputato dei Socialisti e Democratici, ritiene che l'Unione europea debba adottare un approccio uniforme alla regolamentazione dei veicoli a guida autonoma. Secondo lui mancano norme comuni e ogni Stato membro concede autorizzazioni proprie, creando un mercato europeo troppo frammentato. Benifei afferma che il Parlamento europeo dovrebbe accelerare l'iter legislativo per permettere più test sulle auto autonome."
   },
   {
+   "titel": "Quanto consuma l’AI? I dati su acqua ed elettricità di OpenAI",
+   "quelle": "ZeroUno",
+   "link": "https://www.zerounoweb.it/data-center/quanto-consuma-lai-i-dati-su-acqua-ed-elettricita-di-openai/",
+   "datum": "2026-12-15T06:47:00+00:00",
+   "thema": "Data center",
+   "text": "Secondo OpenAI, una richiesta a ChatGPT o Codex nel luglio 2026 ha richiesto in media 2,9 wattora di elettricità e 0,97 millilitri d'acqua nel data center. Per i soli siti statunitensi l'azienda stima un consumo idrico indiretto medio di 11 millilitri per richiesta. Tra marzo e luglio 2026 l'elettricità per interazione è scesa del 27%, secondo la stessa società."
+  },
+  {
    "titel": "Tesla ottiene il via libera dei Paesi UE alla guida assistita in tutti i 27 Stati membri",
    "quelle": "Euronews",
    "link": "https://it.euronews.com/2026/12/15/tesla-ottiene-il-via-libera-dei-paesi-ue-alla-guida-assistita-in-tutti-i-27-stati-membri",
@@ -857,13 +880,6 @@
    "datum": "2026-12-15T01:50:00+00:00",
    "thema": "Robot",
    "text": "L'Istituto Italiano di Tecnologia di Genova ha presentato Kyon, un robot quadrupede progettato in Italia per portare farmaci e operare in emergenza. Pesa 95 chili e nei test ha sollevato un bilanciere da 15 chili. Può montare ruote al posto delle estremità delle zampe. Se una zampa si blocca, prosegue sulle altre tre. Al momento è guidato a distanza."
-  },
-  {
-   "titel": "Milano, presentato il progetto di guida autonoma di Fnm – Le foto",
-   "quelle": "LaPresse",
-   "link": "https://www.lapresse.it/cronaca/2026/12/15/milano-presentato-il-progetto-di-guida-autonoma-di-fnm-le-foto/",
-   "datum": "2026-12-15T01:22:00+00:00",
-   "thema": "Guida autonoma"
   },
   {
    "titel": "Le batterie dotate di intelligenza artificiale registrano un'impennata del 141%, dando il via a una nuova corsa nel settore globale delle batterie.",
@@ -1191,6 +1207,13 @@
    "thema": "Robot"
   },
   {
+   "titel": "Data center, ‘nuvole’ pesanti su di noi",
+   "quelle": "La Provincia di Cremona",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONmM1bkIzNzdIV1hHN2xTVzNrU3ZjWmJORXlHOC15dEN4NndNSTFFbXJ6Z0dERjNtQzUzZHN3Vk45cjU4Mjc3SFFYMU1NN2p1RWF2TkhHanJvQnM2U2xpTlhHRGZOWE9VWlFRWTZmbEdQSjV5YXZzWEhtdm9Bb1R5UjFZV1hIRmllSUtWSUdtWXZvVlRQa2c?oc=5",
+   "datum": "2026-12-13T04:05:00+00:00",
+   "thema": "Data center"
+  },
+  {
    "titel": "Il Real Face di LG Display aggiunge ai robot umanoidi espressioni controllate dal software",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRVA2bXdSZmlOT0liLTBkV293ejNpemVxWUlWMVI4TmZROC1Qb2ViTUZWZ1hET25HTFBZY2xKNVZONm5rbVlHY1lZNzVPSTJqTkxrY2hMeHNvUlJWZF9uTk1iOXpIbnJOWEttd1p2VzRXNGg3ZTUwYmJJVndvalVocE5vQ01TMW9LcFlJdTl3cFpQNERiVzdB?oc=5",
@@ -1400,13 +1423,6 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSXR4U0tnX3l5Y05ScmZZV0FTa28ycTZ1R2ZSejU4XzI3ZEUwemVDZ0xXbUJLbzE2TGo0NjMyeVlKaTJ1VkxwTW15bUFfSlZvN09GVUlLM3VxVEZodUZlQ0FQdGZyWmNmd3F3Q0s1dGhFeFhFVURWYkFvdGFvU3E2SWV3UzVZZw?oc=5",
    "datum": "2026-12-11T11:58:17+00:00",
    "thema": "Data center"
-  },
-  {
-   "titel": "Europei divisi su tecnologia di guida autonoma Tesla mentre si avvicina voto UE",
-   "quelle": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UV0lPNVVpWWdBMXg5T2JGLUZpU0RlV0FjdGlKSzVkQm9kblFtNlRjNWtzWmhTd0JLRzVmTm9uX3VnTmgxd0dCSFlmbWJBeWJ1VWZqWHpDeUJwTXUtZEw2UGlwMVI0ODFlVGhZNXJfTXU1c2xFQzg2Wg?oc=5",
-   "datum": "2026-12-11T11:00:32+00:00",
-   "thema": "Guida autonoma"
   }
  ]
 }
