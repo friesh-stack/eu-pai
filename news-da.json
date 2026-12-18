@@ -1,12 +1,95 @@
 {
- "aktualisiert": "2026-12-17T19:25:27.854748+00:00",
+ "aktualisiert": "2026-12-18T10:48:02.627243+00:00",
  "meldungen": [
   {
-   "titel": "Reuters: Senatet vil innkalle Nvidias styreleder til høring",
-   "quelle": "Radio Haugaland",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM3lGT2hwZmloVzA5TWlIZms5MHRScHVZbXd1MGEteGYyeUhNMnRaUm9UNWgzQmRYTFZOU2xBeUZ3XzZUb0NyODBqbXptNkYtTG9Ca0hSWFduYlRrSHNQX2dudlN4WGVjYmZkTk1NcHBtY2NVZG9RVWMyVmZ3emt4SkctNA?oc=5",
-   "datum": "2026-12-17T13:32:11+00:00",
+   "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
+   "quelle": "Finansavisen",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRlRlU3hkRnRmM3pIei1LcTVrSUFFVmJReEEzeTZYaHliX0J4X296VkhRNlI2MEtJTFFhUTQxdHNSSUJWTjR2RVpuSDhTbTQ0UWhCNElOMUpfUmV2MTFodU9BOXBaR1RNSHZZblgwT3ZYRHJzSDBRQjRzYURkYlpVc2xTcFFaMkFqU2hVRnNYOVNPUmpKbTJXcDJhRjNaY2h4eWFUa1Mwd00yT0d4aWN5VjN2M25YcmkwdjZDMQ?oc=5",
+   "datum": "2026-12-18T07:42:33+00:00",
+   "thema": "Robotter"
+  },
+  {
+   "titel": "Warren kritiserer Lutnick for chipskandale om Nvidia og Kina",
+   "quelle": "The Times of India",
+   "link": "https://timesofindia.indiatimes.com/videos/international/and-you-provide-refreshments-warren-rips-lutnick-over-nvidia-china-chip-scandal/videoshow/136840064.cms",
+   "datum": "2026-12-18T02:32:00+00:00",
+   "thema": "Robotter",
+   "text": "Senator Elizabeth Warren kritiserede handelsminister Howard Lutnick under en høring om chips til Kina. Hun mente, at han skubber skylden over på andre, mens teknologi for milliarder dollar angiveligt nåede Kina. Lutnick pegede på finansminister Scott Bessent og handelsrepræsentant Jamieson Greer, som han mente traf beslutningerne. Warren kaldte ham en risiko for landets sikkerhed og spurgte, hvorfor han var handelsminister."
+  },
+  {
+   "titel": "WeRide præsenterer verdens første masseproducerede robotaxi med førerplads til højre",
+   "quelle": "The Manila Times",
+   "link": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191",
+   "datum": "2026-12-18T01:48:00+00:00",
+   "thema": "Selvkørende",
+   "text": "WeRide oplyser, at den første fabriksmonterede og masseproducerede robotaxi med højrestyret førerplads, GXR, er kommet ud af produktionen. Virksomheden mener at være den første selvkørende virksomhed med masseproducerede robotaxier i både venstre- og højrestyrede udgaver. Første udrulning sker i Singapore og Hong Kong. Selskabet forventer en flåde på 200-300 køretøjer i 2027 og op mod titusindvis i 2032."
+  },
+  {
+   "titel": "5 bemerkelsesverdige robotstøvsugere under 10 millioner VND",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzhjc2NBMEk0YThNeWZ5Mnk2OE16aFVMVlJuN0ZuS3hacXNxSEgteTNOWHlKZ1BZUlRsQlByTWJSajhJeXVnei1MY3htTkp1aTJaMGdubGd6NC1iVFhQbDRFS0lyVGhJN2lOUzB1N0ZfQ0VmNVM5ZE02ODlOejJzOV90UEpZdw?oc=5",
+   "datum": "2026-12-18T01:25:19+00:00",
+   "thema": "Pleje og hjem"
+  },
+  {
+   "titel": "Roborock rykker ind på Fisketorvet med robotdemoer og ekstra rabat på to modeller",
+   "quelle": "RalleKJ Content",
+   "link": "https://www.msn.com/da-dk/teknologi/forbrugerelektronik/roborock-rykker-ind-p%C3%A5-fisketorvet-med-robotdemoer-og-ekstra-rabat-p%C3%A5-to-modeller/ar-AA2jPCG2",
+   "datum": "2026-12-17T23:16:10+00:00",
+   "thema": "Pleje og hjem"
+  },
+  {
+   "titel": "Rivian lancerer Point to Point, et konkurrerende system til Teslas FSD",
+   "quelle": "Martin Cid Magazine",
+   "link": "https://www.martincid.com/analysis/rivian-point-to-point-vs-tesla-fsd-price-hands-free-ceiling/",
+   "datum": "2026-12-17T20:42:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Rivian har lanceret Point to Point, som ifølge virksomheden kan køre hele turen til en adresse, mens en fører overvåger. Systemet er et Level 2-system, så føreren har stadig ansvaret. Rivian oplyser, at Autonomy+ koster 49,99 dollar om måneden. Ifølge CNBC koster Teslas FSD (Supervised) 99 dollar om måneden. Den tidlige adgang starter i Californien og Florida."
+  },
+  {
+   "titel": "Lutnick foreslår regel for å deaktivere KI-brikker smuglet til Kina",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLWxlM053clpvY0dnM3k5anZ3cDBOODFMUU95eDlsbmdvdUxMZ2FRNndrYUM5eTJuMGltQlVYZG8zZ3Vnd0pqRTBUZ3BvOVhXUFZ1aW1rUXYtS24zMnVoX0RDdEhKOXFzX1NzdFd4MVU4V1doYzVDWHhsXzZXMWdveHNCS241Rm4ydmVSMGg2bw?oc=5",
+   "datum": "2026-12-17T20:17:09+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Automatisering halverede manuelt arbejde ved nedtagning af 22.000 serverracks",
+   "quelle": "International Business Times Singapore",
+   "link": "https://www.ibtimes.sg/what-twenty-two-thousand-rack-decommissions-one-helper-actually-taught-her-97711",
+   "datum": "2026-12-17T20:04:00+00:00",
+   "thema": "Datacentre",
+   "text": "Drashti Patel fra Deloitte Consulting beskriver, hvordan automatisering af regelbaserede trin ved nedtagning af datacenterracks reducerede det manuelle arbejde med over 50 procent. Ifølge hende blev 22.000 racks udfaset under flere hardwarecyklusser hos en hyperscale-kunde. Tiden pr. rack faldt fra cirka 95 til cirka 45 timer. Undtagelser og overdragelser til driftsteams blev stadig håndteret af mennesker."
+  },
+  {
+   "titel": "Hva en suksessrate på 96 % ikke forteller deg om humanoide roboter",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GT0JIbjJ6RThDZnVaY0xNQkN2UmV4cV9KNTBKTTNvcWJBTC1pbWMzaFRFa1hVNGwtUTRnM3pGLTJYNUxQMVVaZkNfZmVFLURCbEJvQzEtckM1b3VRZ2xHdzZWVGJqaXJOa2k0SEhnN3Zydm82cW13eg?oc=5",
+   "datum": "2026-12-17T19:14:31+00:00",
+   "thema": "Robotter"
+  },
+  {
+   "titel": "Sangrix indgår aftaler for 36,3 mio. dollar til AI-omstilling",
+   "quelle": "DatacenterDynamics",
+   "link": "https://www.datacenterdynamics.com/en/news/sangrix-enters-into-363m-in-securities-purchase-agreements-to-fund-ai-pivot/",
+   "datum": "2026-12-17T16:00:00+00:00",
+   "thema": "Datacentre",
+   "text": "Sangrix, et selskab fra Singapore, tidligere kendt som Bit Origin, har indgået aftaler om værdipapirkøb for 36,3 millioner dollar. Provenuet skal bruges til GPU'er og datacenterkapacitet i overgangen fra kryptominering til AI-infrastruktur. Administrerende direktør Jinghai Jiang siger, at selskabet vurderer datacenter- og GPU-investeringer. I august oplyste selskabet, at det går videre med en handel om seksten Nvidia Blackwell B300-servere."
+  },
+  {
+   "titel": "Robotten passer under sofaen. Hvor skal du gøre af stationen?",
+   "quelle": "Ekstra Bladet",
+   "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotstoevsuger-station-plads-lille-hjem-2027/",
+   "datum": "2026-12-17T16:00:00+00:00",
+   "thema": "Pleje og hjem"
+  },
+  {
+   "titel": "Lutnick gav de andre skylden for Nvidia-kaos",
+   "quelle": "Politiken",
+   "link": "https://politiken.dk/internationalt/art11103284/Lutnick-gav-de-andre-skylden-for-Nvidia-kaos",
+   "datum": "2026-12-17T13:44:00+00:00",
+   "thema": "Handel",
+   "text": "USA's handelsminister Howard Lutnick blev spurgt i Senatet, hvordan Nvidia-chips kunne komme uden om eksportforbuddet og ind i Kina. Ifølge artiklen pegede han på andre end sig selv. Artiklen skriver, at præsidenten Donald Trump måske havde forventet, at Lutnick ville dæmpe sagen. I stedet mente Lutnick, at andre havde gjort noget forkert."
   },
   {
    "titel": "Handelsministeren i Nvidia-grilling",
@@ -93,14 +176,6 @@
    "text": "USA's handelsminister Howard Lutnick skal torsdag forklare sig under ed i Senatets bankkomité om, hvordan avancerede Nvidia-databrikker alligevel nåede Kina. Han siger, at han forventer en snar tiltale i sagen om selskabet Megaspeed i Singapore, som nægter anklagerne. Lutnick afviser at have ignoreret advarsler. Flere kongresmedlemmer mener, at han bør gå af."
   },
   {
-   "titel": "Lutnick udspurgt om Nvidia-brikker, der endte i Kina",
-   "quelle": "Dagbladet",
-   "link": "https://www.dagbladet.no/nyheter/venter-tidenes-grilling-vil-kjore-pa/85565957",
-   "datum": "2026-12-17T06:12:00+00:00",
-   "thema": "Handel",
-   "text": "Handelsminister Howard Lutnick blev i Senatets bankkomité udspurgt om, hvordan avancerede Nvidia-brikker kunne ende i Kina. Han sagde, at han forventer en snarlig tiltale mod en kinesisk forretningskvinde, der var tidligere leder i Singapore-selskabet Megaspeed, og hendes kollega. Lutnick gik hårdt ud mod anklagerne om at have ignoreret tidligere advarsler. Flere senatorer mener, han bør gå af."
-  },
-  {
    "titel": "USA, Taiwan og Sydkorea høstede de største AI-gevinster i 2026",
    "quelle": "International Business Times AU",
    "link": "https://www.ibtimes.com.au/countries-that-benefited-most-ai-boom-2026-1880848",
@@ -115,6 +190,13 @@
    "datum": "2026-12-17T04:23:00+00:00",
    "thema": "Handel",
    "text": "Teknologiindekset STAR 50 er faldet næsten 40 procent fra toppen i juni, men Beijing fortsætter med at investere i kunstig intelligens. I første halvår steg indekset 64 procent. Diana Choyleva, sjeføkonom i Enodo Economics, mener ikke, at faldet betyder enden på satsningen. USA's sperrer mod avancerede KI-chips gør den kraftigste datakraft til en mangelvare i Kina."
+  },
+  {
+   "titel": "Kinas KI-satsing viser tegn til slitasje",
+   "quelle": "geopolitika.no",
+   "link": "https://geopolitika.no/kinas-ki-satsing-viser-tegn-til-slitasje/",
+   "datum": "2026-12-17T04:23:00+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Mailen begrundede, hvorfor min barndomsegn var velvalgt for et datacenter: Ingen betydningsfuld natur eller fortidsminder",
@@ -157,6 +239,14 @@
    "text": "En Tesla-robotaxi kørte få dage efter start i Miami ind på en strandpromenade for fodgængere og cyklister. Politiets talsmand sagde, at det kunne have endt tragisk. Ingen blev såret. En cyklist stillede sig foran bilen, og den stoppede. Politiet bad Tesla spærre promenaden i navigationskortene. Bilen blev eskorteret af politibiler, og en medarbejder kom for at styre den manuelt."
   },
   {
+   "titel": "Det, vi misforstår om Kina + AI-bamser",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/lyd/special-radio/prompt/prompt-2026/det-vi-misforstaar-om-kina-ai-bamser-11802621050",
+   "datum": "2026-12-16T20:00:00+00:00",
+   "thema": "Robotter",
+   "text": "Et podcastafsnit fra DR sætter fokus på, hvordan Kina allerede bygger robotter og kunstig intelligens ind i hverdagen, og hvad Europa kan lære af det. Afsnittet drøfter også en AI-bamse med internetforbindelse, som kan fortælle historier og huske et barns navn. Reporter Buster Hoff har undersøgt, hvordan ældre oplever, at det bliver svært at se, hvad der er ægte."
+  },
+  {
    "titel": "Nvidia-skandalen kan koste Trump-vennen jobben: – Tar ofte feil – aldri i tvil",
    "quelle": "Dagens Næringsliv | DN",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUkJZTS1kRXkwTDJ0RV91dFN4cFd3UWZUSnV5M3R0aVhUT1NlRjhNUnlQdGEyZzhKUXhaREJ3ZFptUU5nZFMtZGNObjlzd2JJdU9lZ3J2UDg5dXpIQmZOQTdOSk9vSW5PcHI0ZEhSRFpOel85SFJMZGg4Q2tQQlBRYnhjckd6TTlKOW13SXh2UFhoUk9veTU0Z1FDR2ZDUmp6ZTNSSVR4b1dLaDdwU21IYlQ4Y3MxMmV6VGx4bzBrNmdIWEhzM2Y0RVBsc2ZiOXJRWXc4UERoVVNIX0hZX04xMw?oc=5",
@@ -168,7 +258,8 @@
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
    "datum": "2026-12-16T17:11:00+00:00",
-   "thema": "Datacentre"
+   "thema": "Datacentre",
+   "text": "Louisianas Public Service Commission har den 16. december 2026 godkendt den strøminfrastruktur, der skal understøtte Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, der forventes at levere cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Metas aftale omfatter minimumsbetalinger i 20 år."
   },
   {
    "titel": "Musk afviser rapport om SpaceX-chip udviklet sammen med Broadcom",
@@ -296,7 +387,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Forældre kan koble Aula sammen med AI-modeller for at få overblik over beskeder. Tjenesten Aula-Assistent koster 39 kroner om måneden og har ifølge virksomheden 80 aktive brugere. Virksomheden oplyser, at et filter frasorterer følsomme oplysninger, men databeskyttelsen er ikke 100 procent sikker. Professor Thomas Ploug siger, at et filter ville være bedre, hvis det virkelig virker."
+   "text": "En kommerciel tjeneste, Aula-Assistent, koster 39 kroner om måneden og kobler forældres valgte AI-modeller til Aula. Ifølge selskabet skal et filter frasortere følsomme oplysninger som diagnoser og billeder, men selskabets tekniske dokumentation siger, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug fra Aalborg Universitet siger, at et filter kun er bedre, hvis det med sikkerhed virker."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til chipdesign og antyder egen AI-chip",
@@ -328,7 +419,7 @@
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving, en delvist selvkørende funktion, som danske Tesla-ejere har brugt siden juni. Godkendelsen gælder i hele EU, og EU-Kommissionen forventes at udstede den formelle afgørelse i januar. Tesla oplyser, at udrulningen starter herefter. I Danmark koster funktionen 750 kroner om måneden. Føreren har fortsat ansvaret."
+   "text": "EU-landene har stemt for at give Tesla Assisted Driving en typegodkendelse i hele EU. Den formelle godkendelse fra EU-Kommissionen forventes i januar. Systemet kan følge en rute og skifte vognbane, men føreren har stadig ansvaret. Tesla har sænket den højeste fartmargen til 10 procent over fartgrænsen. Tesla oplyser, at kørsel med systemet er over tre gange sikrere end manuel kørsel."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
@@ -483,57 +574,6 @@
    "datum": "2026-12-11T12:42:00+00:00",
    "thema": "Robotter",
    "text": "En ny særudstilling med robotarme er åbnet på RAIM-museum i Seoul, hvor H.C. Andersens eventyr bliver fortalt gennem skyggespil og papirklip. Udstillingen er et samarbejde mellem Odense Kommune, Teknologisk Institut og H.C. Andersens Hus. Odenses borgmester, Peter Rahbæk Juel (S), deltog i åbningen og håber, at den kan lokke turister og folk fra robotbranchen til Odense."
-  },
-  {
-   "titel": "iShowSpeed ​​er forbløffet over den kinesiske roboten.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xUUhwOUxDeDZ3WGtIMVhTOTkxWWk3ckE5b2NBRHZmSXFZWEhOSjEtR1RQZ0dZTDZONVRJQkhjdjhPanpkS1FDcERybzU0S0dDVldIV0hlLV9vZ000VzlRWXBuckpGUGFpeEhTM09nbDRnbk5Y?oc=5",
-   "datum": "2026-12-11T08:00:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Spar på dyre AI-tokens med din egen pc",
-   "quelle": "inputmag",
-   "link": "https://www.inputmag.dk/spar-paa-dyre-ai-tokens-med-din-egen-pc/",
-   "datum": "2026-12-11T04:10:00+00:00",
-   "thema": "Pleje og hjem",
-   "text": "Et GIGABYTE Radeon AI PRO R9700 AI TOP 32G-grafikkort har 32 GB grafikhukommelse. Ifølge artiklen gør det muligt at køre større AI-modeller lokalt på en pc, så man slipper for betaling pr. token. Artiklen nævner blandt andet dokumentopsummering og sortering af feriebilleder. Ifølge artiklen kan kortet kombineres med en AMD Ryzen-processor."
-  },
-  {
-   "titel": "Det er godt, Teradyne går rettens vej: Det skal kunne betale sig at udvikle robotter på Fyn",
-   "quelle": "Fyens Stiftstidende",
-   "link": "https://fyens.dk/debat/det-er-godt-teradyne-gaar-rettens-vej-det-skal-kunne-betale-sig-at-udvikle-robotter-paa-fyn",
-   "datum": "2026-12-11T02:59:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "VinFast produserer autonome kjøretøy på nivå 4 for eksport til USA, Midtøsten og Europa.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPREdRUi1fUUp2aE5YYWlkRVNxQm5vaWl3OHZqd3h3LV80eXVQYWtFeVlRcEhKM0Y1UmdyQ0VUSWRZSDVJMmZGTDJrd3hadWptcTlPVVFaTXEyWG9TUHY2d2p2bVBudlRtZk9CME1pcjk1NmJzNDF2aVEwblZVX2xsNFVSRFJmblU0dWNRb1ZNTE8xUXFjM2FwZnBlVnBIMS1UZ1VF?oc=5",
-   "datum": "2026-12-11T00:49:39+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Musik-forbund kritiserer DR: Hvorfor er AI ikke forbudt til Melodi Grand Prix?",
-   "quelle": "DR",
-   "link": "https://www.dr.dk/musik/musik-forbund-kritiserer-dr-hvorfor-er-ai-ikke-forbudt-til-melodi-grand-prix",
-   "datum": "2026-12-10T23:21:00+00:00",
-   "thema": "Robotter",
-   "text": "Dansk Melodi Grand Prix 2027 tillader kunstig intelligens, så længe nummeret fremstår som et originalt, menneskeskabt værk. Organisationerne Autor og Dansk Musikerforbund kritiserer DR og vil have klarere regler. De henviser til næsten 200 retssager verden over mod AI-tjenester. DR's redaktionschef for musik, Gustav Lützhøft, mener, at debatten er overdrevet, og at DR støtter menneskeskabte værker."
-  },
-  {
-   "titel": "Medie: Nvidia-chip stiger i pris på det sorte marked i Kina",
-   "quelle": "B.T.",
-   "link": "https://www.msn.com/da-dk/finans/generelt/medie-nvidia-chip-stiger-i-pris-p%C3%A5-det-sorte-marked-i-kina/ar-AA2jkbl7",
-   "datum": "2026-12-10T22:38:49+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Jensen Huang dumpede også sin tredje eksamen",
-   "quelle": "Politiken",
-   "link": "https://politiken.dk/internationalt/art11094877/Jensen-Huang-dumpede-ogs%C3%A5-sin-tredje-eksamen",
-   "datum": "2026-12-10T22:14:00+00:00",
-   "thema": "Handel"
   }
  ]
 }
