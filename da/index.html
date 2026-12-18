@@ -210,7 +210,7 @@ const ext=(u,t,r='')=>`<a href="${u}" target="_blank" rel="noopener ${r}">${t}</
 const chips=(id,list,fn,on=0)=>{const b=$(id);b.innerHTML=list.map((x,i)=>`<button type="button" aria-pressed="${i==on}">${x}</button>`).join('');b.onclick=ev=>{const t=ev.target.closest('button');if(!t)return;for(const c of b.children)c.setAttribute('aria-pressed',c===t);fn(t.textContent.trim())}};
 const H="Europa",EU=["Europa","Tyskland","Østrig","Danmark","Italien","Norge","Storbritannien","Sverige"],inR=(k,r)=>k.r==r||(r==EU[0]&&EU.includes(k.r)),home=a=>[...a].sort((x,y)=>inR(y,H)-inR(x,H));
 const REG={"Verden":[[-35,-125],[68,150]],"Tyskland":[[47.3,5.8],[55,15.1]],"Østrig":[[46.3,9.5],[49.1,17.2]],"Europa":[[36,-10],[70,30]],"Danmark":[[54.5,8],[57.8,12.8]],"Italien":[[37.5,7],[46.8,18]],"Norge":[[58,4.5],[69.5,18.5]],"Storbritannien":[[50,-7],[58.7,2]],"Sverige":[[55.3,10.5],[68.5,24]],"USA":[[25,-124],[48,-68]],"Kina":[[19,98],[45,126]],"Japan":[[31,129],[45,146]],"Indien":[[7,67],[33,92]],"Golfen":[[15,40],[32,58]]};
-const FARB={"Producenter":'#0a2a8c',"I brug":'#1f5eff',"Butikker":'#7288a8',"Kørsel":'#00a5e0',"Datacentre":'#0b1220',"Forskning":'#d63384'};
+const FARB={"Producenter":'#0a2a8c',"I brug":'#1f5eff',"Butikker":'#7288a8',"Kørsel":'#00a5e0',"Datacentre":'#0b1220',"Research":'#d63384',"Forskning":'#d63384'};
 // Karte
 let map,gr,land,ea="Alle",re=H,ms=[];
 const pop=k=>`${k.b?`<img src="../bilder/${k.b}" alt="">`:''}<div><b>${e(k.n)}</b><br><span class="sm mut">${e(k.o)}</span><p>${k.mw?`<b>${k.mw.toLocaleString('da-DK')} MW</b>, ${k.st}. `:k.st?`<b>${k.st}</b>. `:''}${e(k.t)}</p>${src(k.q)}</div>`;
