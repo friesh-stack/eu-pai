@@ -1,6 +1,65 @@
 {
- "aktualisiert": "2026-12-18T11:06:54.000062+00:00",
+ "aktualisiert": "2026-12-19T10:18:43.013883+00:00",
  "meldungen": [
+  {
+   "titel": "Kina trapper opp standardiseringen i humanoide robotindustrien.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM00yb1BoR2V3dDZxbnk5dW4tRWZJUE1zZ0pfU3JBRHdXYnZWNEtnUTItOHFCdmI1Wk9KWXM4RUczeEZZNHN2a0xtV0ZSdmYyYURiRkd3RWxIX1IxcmIwRFZaTzJvcVI4MEtNRTRZREtGWjhtX1k0WFl6SXAtMFdyenR5Nm1wX2VKODR0eHpYdHd1OHpYWjQxLW9Ucw?oc=5",
+   "datum": "2026-12-19T07:01:10+00:00",
+   "thema": "Robotter"
+  },
+  {
+   "titel": "Russisk humanoid robot demonstrerer imponerende evner.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWElTU0pOQlhyekVOZmxKamZ6OWlJck5OaXFDMEV0VC0xdVJfdmVHNXlYLWxJTG16OXBMNkViclFvMmFsYjVnSDFueUJrRG10ZG1HcTc2bkdGN0VfTnJkclVSR2k0eWxZbEJUSzhHMmpjQW5sRl93Vm00Z1JRUnhycGp3WQ?oc=5",
+   "datum": "2026-12-19T02:12:14+00:00",
+   "thema": "Robotter"
+  },
+  {
+   "titel": "Måske er det hesten Calypso, der afgør menneskehedens fremtid",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/kommentatorer/maaske-er-det-hesten-calypso-der-afgoer-menneskehedens-fremtid",
+   "datum": "2026-12-19T01:33:00+00:00",
+   "thema": "Robotter"
+  },
+  {
+   "titel": "Wayve tester førerløse robottaxaer i London sammen med Uber",
+   "quelle": "Daily Mail",
+   "link": "https://www.dailymail.com/sciencetech/article-16376917/Driverless-taxis-Londons-safety-test.html",
+   "datum": "2026-12-19T00:42:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Wayve og Uber har sat førerløse robottaxaer i drift i London med en flåde på 15 biler, som har kørt rigtige kunder. Ifølge Wayve har over 140.000 londonere tilmeldt sig muligheden for at blive kørt i en autonom bil. Bilerne er Ford Mustang Mach-E med en sikkerhedsfører på forsædet, men AI-føreren styrer dem uden for ekstraordinære situationer."
+  },
+  {
+   "titel": "Indiske hær viser humanoid robot TAARA uden at tage den i brug",
+   "quelle": "Indian Masterminds",
+   "link": "https://indianmasterminds.com/news/defence/indias-robotics-army-era-starts-with-taara-humanoid-robot-know-its-advanced-capabilities-259656/",
+   "datum": "2026-12-19T00:07:00+00:00",
+   "thema": "Robotter",
+   "text": "TAARA er en tobenet humanoid robot udviklet af General Autonomy, en startup i Bengaluru. Den blev vist i Army House i New Delhi sammen med robothunde, robotmuler og militære droner. Ifølge specifikationerne kan robotten gå, klatre trapper, åbne døre og håndtere værktøj. Billeder viser den med et gevær, men hæren har ikke taget robotten i brug, og der er ingen bekræftet indkøbsaftale."
+  },
+  {
+   "titel": "NRTG: Robottaxi og førerassistanseteknologi driver nye fremskritt i bilindustrien.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdFNjSHRyUkxpaWtNR3VwbTNST0RNa2xPTEI5MXNqRFNEeTVNZVZtVW1Ha054aWlLUWNoZkM5cVNGd0E5S2EwclhPc2VmVU00RVFmeUtLc1RiMUJsNWJuWElkMWZYQmpEck9JQXpjellvNUpNNjBzQmxlYUQ3OUtTSFFSVlBNM0ZDZjRWT09VY2c5WVA4QlBrak82ejVrcWhseURR?oc=5",
+   "datum": "2026-12-18T16:54:25+00:00",
+   "thema": "Selvkørende"
+  },
+  {
+   "titel": "Robotten kan klippe begge plæner. Kan den komme fra den ene til den anden?",
+   "quelle": "Ekstra Bladet",
+   "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotplaeneklipper-to-plaener-passage-vinterkoeb-2027/",
+   "datum": "2026-12-18T16:00:00+00:00",
+   "thema": "Selvkørende"
+  },
+  {
+   "titel": "Rørsystemer får større rolle i væskekølede datacentre",
+   "quelle": "DatacenterDynamics",
+   "link": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
+   "datum": "2026-12-18T16:00:00+00:00",
+   "thema": "Datacentre",
+   "text": "Rørsystemer bliver vigtigere i datacentre, fordi AI- og HPC-udstyr skaber mere varme end luftkøling kan klare. Viegas industridirektør Will Dutcher forklarer, at direkte chipkøling bruger koldplader og en væskekølingsløkke. Ifølge ham kan standardiserede færdige samlinger gøre installationen hurtigere. Ved ældre datacentre, designet til luftkøling, er pladsen ofte begrænset. Tidlig dialog med en rørpartner kan ifølge Viega reducere lækagepunkter."
+  },
   {
    "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
    "quelle": "Finansavisen",
@@ -9,12 +68,28 @@
    "thema": "Robotter"
   },
   {
+   "titel": "Hyundais plan om et AI-datacenter i Saemangeum vokser til omkring 10 billioner KRW",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/da/hyundais-saemangeum-ai-data-center-plan-grows-to-about-krw-10-trillion/",
+   "datum": "2026-12-18T05:33:00+00:00",
+   "thema": "Datacentre",
+   "text": "Hyundai oplyser, at investeringen i AI-datacentret i Saemangeum er steget fra 5,8 billioner KRW til cirka 10 billioner KRW. Aftalerne fra 18. december 2026 fordeler ansvaret for byggeri, drift og GPU-baserede computertjenester. Ifølge en projektoversigt skal anlægget træne modeller til autonom kørsel og robotter. Byggeriet er planlagt til at starte i marts 2027 og skal være færdigt i 2029."
+  },
+  {
    "titel": "Warren kritiserer Lutnick for chipskandale om Nvidia og Kina",
    "quelle": "The Times of India",
    "link": "https://timesofindia.indiatimes.com/videos/international/and-you-provide-refreshments-warren-rips-lutnick-over-nvidia-china-chip-scandal/videoshow/136840064.cms",
    "datum": "2026-12-18T02:32:00+00:00",
    "thema": "Robotter",
    "text": "Senator Elizabeth Warren kritiserede handelsminister Howard Lutnick under en høring om chips til Kina. Hun mente, at han skubber skylden over på andre, mens teknologi for milliarder dollar angiveligt nåede Kina. Lutnick pegede på finansminister Scott Bessent og handelsrepræsentant Jamieson Greer, som han mente traf beslutningerne. Warren kaldte ham en risiko for landets sikkerhed og spurgte, hvorfor han var handelsminister."
+  },
+  {
+   "titel": "Kina indfører 20-tegns identitetskode til robotter",
+   "quelle": "no.martincid",
+   "link": "https://no.martincid.com/technology-no/kina-vil-gi-hver-robot-en-livslang-id-kode-pa-20-tegn/",
+   "datum": "2026-12-18T02:10:00+00:00",
+   "thema": "Handel",
+   "text": "Kinas øverste markedstilsyn har godkendt en national standard, som giver hver robot en egen identitetskode på 20 tegn. Koden lagres på en sikker brik og trykkes på robotten, så maskinen kan spores tilbage til producent og byggemåned. Registreringen er foreløbig frivillig, men industri- og informationsteknologiministeriet har foreslået at gøre den obligatorisk. Kina har over to millioner industriroboter ifølge Den internationale robotføderation."
   },
   {
    "titel": "WeRide præsenterer verdens første masseproducerede robotaxi med førerplads til højre",
@@ -38,14 +113,6 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzhjc2NBMEk0YThNeWZ5Mnk2OE16aFVMVlJuN0ZuS3hacXNxSEgteTNOWHlKZ1BZUlRsQlByTWJSajhJeXVnei1MY3htTkp1aTJaMGdubGd6NC1iVFhQbDRFS0lyVGhJN2lOUzB1N0ZfQ0VmNVM5ZE02ODlOejJzOV90UEpZdw?oc=5",
    "datum": "2026-12-18T01:25:19+00:00",
    "thema": "Pleje og hjem"
-  },
-  {
-   "titel": "Endúr køber svensk datacenterentreprenør for 620 millioner svenske kroner",
-   "quelle": "Investornytt",
-   "link": "https://www.investornytt.no/artikkel/end-r-gjor-svensk-storkjop-micron-bremser-ai-festen-etter-nvidia-rally",
-   "datum": "2026-12-18T00:51:00+00:00",
-   "thema": "Handel",
-   "text": "Ifølge Endúr køber selskabet svenske Bäckström Anläggning for en selskabsværdi på 620 millioner svenske kroner. Yderligere 400 millioner kroner kan betales afhængigt af resultatet. Entreprenøren venter en årsomsetning på 1,1 milliarder svenske kroner og et driftsresultat på 110 til 115 millioner. Datacentre udgør 50 til 60 procent af omsetningen. Gennemførelsen ventes omkring skiftet januar februar, forudsat godkendelser."
   },
   {
    "titel": "Roborock rykker ind på Fisketorvet med robotdemoer og ekstra rabat på to modeller",
@@ -159,7 +226,8 @@
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/da/senators-seek-nvidia-board-testimony-on-alleged-ai-chip-smuggling/",
    "datum": "2026-12-17T10:08:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Tim Scott og Elizabeth Warren har bedt Nvidias advokat om offentlig vidneforklaring i januar om anklager om, at virksomhedens avancerede AI-chips blev smuglet til Kina. Senatorerne ønsker at høre bestyrelsesformand Harvey Jones og tre bestyrelsesmedlemmer, og de vil udstede stævninger, hvis de afslår frivilligt at møde. Anmodningen blev sendt den 17. december 2026."
   },
   {
    "titel": "Førerløs Tesla Cybercab kører ind på gangsti i Miami Beach",
@@ -308,7 +376,7 @@
    "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
    "datum": "2026-12-16T17:11:00+00:00",
    "thema": "Datacentre",
-   "text": "Louisianas Public Service Commission har den 16. december 2026 godkendt den understøttende strømforsyningsinfrastruktur til Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier med cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Meta skal sikre minimumsbetalinger i 20 år, der dækker omkostningerne."
+   "text": "Louisianas Public Service Commission har godkendt forsyningsinfrastruktur til Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, som forventes at levere cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Meta vil desuden bidrage med 3 mio. dollars om året til hjælp til elregninger."
   },
   {
    "titel": "Musk afviser rapport om SpaceX-chip udviklet sammen med Broadcom",
@@ -436,7 +504,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Flere forældre kobler selvvalgte AI-modeller som ChatGPT, Claude og Mistral til Aula for at få overblik over beskeder. Et kommercielt produkt, Aula-Assistent, koster 39 kroner om måneden og har ifølge selskabet 80 aktive brugere. Selskabet siger, at et filter skal fjerne følsomme oplysninger som diagnoser og billeder, men det skriver også, at databeskyttelsen ikke er 100 procent sikker."
+   "text": "Forældre kan købe en AI-assistent, der kobler Aula sammen med ChatGPT, Claude og Mistral. Tjenesten koster 39 kroner om måneden og kan få adgang til barnets kalender og opgaver. Selskabet oplyser, at et filter frasorterer følsomme data, men databeskyttelsen er ikke 100 procent sikker. Professor Thomas Ploug siger, at et filter er godt, hvis det med sikkerhed virker."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til chipdesign og antyder egen AI-chip",
@@ -468,7 +536,7 @@
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at godkende Teslas delvist selvkørende system Tesla Assisted Driving med en typegodkendelse for hele EU. Den formelle godkendelse ventes i januar. Tesla oplyser, at softwaren er klar. Danske Tesla-ejere har brugt systemet siden juni. Tesla har sænket fartmarginen til højst 10 procent over fartgrænsen. Forsikringsselskabet Tryg tilbyder kunder 10 procent rabat, hvis de bruger systemet."
+   "text": "EU-landene har stemt for en fælles typegodkendelse af Tesla Assisted Driving, der gælder i hele unionen. Den formelle afgørelse ventes i januar, og Tesla siger, at softwaren er klar. Systemet er delvist selvkørende, men føreren har stadig ansvaret. Tesla Danmark oplyser, at kørsel med systemet er over tre gange sikrere end manuel kørsel, baseret på over 200 millioner kilometer."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
@@ -598,38 +666,6 @@
    "datum": "2026-12-12T16:00:00+00:00",
    "thema": "Pleje og hjem",
    "text": "Artiklen omtaler robotplæneklippere under 3.000 kr. Bosch Visimow 18V-100 er angivet til op til 100 m² og leveres i en pakke med batteri og oplader. Bosch Visimow 18V-200 er til op til 200 m², men Solo-udgaven er uden batteri og lader. MOVA ViAX 300 bruger kamera, og ifølge producenten kræves ingen afgrænsningsledning. Sunseeker V3 er angivet til 600 m²."
-  },
-  {
-   "titel": "Roborock Saros 20 Neo testet: robotstøvsuger med sænkbart lidar-tårn",
-   "quelle": "recordere",
-   "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
-   "datum": "2026-12-12T08:47:00+00:00",
-   "thema": "Pleje og hjem",
-   "text": "Roborock Saros 20 Neo er en robotstøvsuger med samme sugeevne og chassis som topmodellen Saros 20. Den har et lidar-tårn, der kan sænke sig, så robotten kommer ind under lave møbler og køkkenskabe. Dock'en tømmer støvbeholderen selv, vasker vaskepuderne og doserer rengøringsmiddel automatisk. Anmelderen har testet den derhjemme og oplyser, at den gør pænt rent."
-  },
-  {
-   "titel": "Zoox-medstifterens leveringsrobot Roobot skal bringe mad ud uden leveringsgebyr",
-   "quelle": "da.martincid",
-   "link": "https://da.martincid.com/technology-da/zoox-medstifterens-leveringsrobot-roobot-skal-bringe-mad-ud-uden-leveringsgebyr/",
-   "datum": "2026-12-12T03:47:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Hyprlabs, grundlagt af Tim Kentley-Klay, tidligere Zoox-topchef, har vist den tohjulede leveringsrobot Roobot. Virksomheden lover, at kunderne ikke betaler leveringsgebyr, og at restauranten betaler et platformsgebyr på ti procent. Ifølge virksomheden koster hver tur cirka 20 cent, et skøn der ikke er afprøvet. Roobot kører op til 40 km/t og er stadig en demonstration. Pilot planlagt til 2027."
-  },
-  {
-   "titel": "Australsk universitet blæser til krig mod AI: Sådan vil de snyde dem",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/nyheder/Udland/australsk-universitet-blaeser-til-krig-mod-ai-saadan-vil-de-snyde-dem/11382172",
-   "datum": "2026-12-11T14:07:00+00:00",
-   "thema": "Robotter",
-   "text": "Det australske universitet RMIT har udviklet skrifttypen Sans AI, som skal forhindre AI i at kopiere originalt indhold. Ifølge universitetet erstatter hvert tegn en skjult kode, som kun den unikke kopi af skrifttypen kan læse. Vicedekan Lisa Waller kalder den en ny forsvarslinje mod AI. Universitetet erkender, at beskyttelsen kan omgås, for eksempel ved at fotografere teksten."
-  },
-  {
-   "titel": "H.C. Andersen og robotter bringer Odense til Sydkorea",
-   "quelle": "TV 2/Fyn",
-   "link": "https://www.tv2fyn.dk/odense/hc-andersen-og-robotter-bringer-odense-til-sydkorea-64f83",
-   "datum": "2026-12-11T12:42:00+00:00",
-   "thema": "Robotter",
-   "text": "En ny særudstilling med robotarme er åbnet på RAIM-museum i Seoul, hvor H.C. Andersens eventyr bliver fortalt gennem skyggespil og papirklip. Udstillingen er et samarbejde mellem Odense Kommune, Teknologisk Institut og H.C. Andersens Hus. Odenses borgmester, Peter Rahbæk Juel (S), deltog i åbningen og håber, at den kan lokke turister og folk fra robotbranchen til Odense."
   }
  ]
 }
