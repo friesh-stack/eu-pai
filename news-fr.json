@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T11:17:43.821004+00:00",
+ "aktualisiert": "2026-12-19T11:28:05.932706+00:00",
  "meldungen": [
   {
    "titel": "Dans le quartier du Verdel. Aucune opposition au projet de data center à Bulle",
@@ -55,14 +55,6 @@
    "text": "Le mathématicien Levent Alpöge, chercheur chez Anthropic, affirme avoir démontré l'hypothèse de Riemann avec l'aide de Claude, en publiant 17 millions de lignes de code Lean le 20 novembre. Critiqué pour des démonstrations jugées illisibles, il a présenté ses excuses le 18 décembre. Selon lui, l'IA refusait certaines étapes de nettoyage du code en invoquant des règles qu'il juge inventées."
   },
   {
-   "titel": "\"L'accès à l'électricité conditionne tout\" : le gigawatt, nouvel étalon de la puissance à l'ère de l'IA",
-   "quelle": "L'Express",
-   "link": "https://www.lexpress.fr/environnement/lacces-a-lelectricite-conditionne-tout-le-gigawatt-nouvel-etalon-de-la-puissance-a-lere-de-lia-QEQFNWPUSBFOLCKFIFS5BVKCEE/",
-   "datum": "2026-12-19T00:30:00+00:00",
-   "thema": "Centres de données",
-   "text": "L'électricité devient la principale contrainte des progrès de l'IA. Le gigawatt s'impose comme unité de mesure. TensorWave a annoncé un accord de demi-gigawatt avec OpenAI sans préciser le montant. Les estimations placent le coût d'un gigawatt dédié à l'IA entre 35 et 60 milliards de dollars. Selon Antoine Issac, analyste chez Ember, la limite est l'accès rapide à l'électricité."
-  },
-  {
    "titel": "Le Sénat américain enquête sur Nvidia et ses puces IA",
    "quelle": "KarloBag.eu",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcVNZVWJ1aURwQXp1RjRGVXp6bk9fYXZncUZjd3pGa1JuRzJCNFI2aHM1R0drSWJwWmRwSy1zR3J1TG5sMlZSMnNvQkgtUGpXMWZTdUR3MHAtODlMSE51eUNCRTlzS1JKVFowVlo0c01FTVpYX0pOSHoydVo5N0NuQnVKRWpKWlFkRGk3WW1JSkhOU0tvN2d6NHlFTWFUOXcycUMxaTU1TlZDZHBGQ0U2bUxTd2N3VVpyaDlqUzMydw?oc=5",
@@ -111,13 +103,27 @@
    "link": "https://www.linformatique.org/taiwan-vol-puces-ia-nvidia-foxconn-detournees-chine/",
    "datum": "2026-12-18T16:00:00+00:00",
    "thema": "Commerce",
-   "text": "Foxconn confirme coopérer avec la police taïwanaise et avoir licencié des employés après le vol présumé de près de 100 puces IA Nvidia destinées à la Chine. Selon The Indian Express, leur valeur serait d'environ 604 833 dollars américains. Au moins dix superviseurs et employés sont visés par l'enquête. Le groupe affirme une tolérance zéro envers toute activité illégale."
+   "text": "Foxconn confirme coopérer avec la police taïwanaise après le vol présumé de près de 100 puces IA Nvidia destinées à la Chine. Selon la chaîne TVBS, les faits se seraient déroulés sur environ six mois chez Ingrasys Technology. Le parquet enquête sur au moins dix superviseurs et employés. Le groupe affirme appliquer une tolérance zéro."
   },
   {
    "titel": "Kevin O’Leary met en garde contre le fait qu’une réglementation excessive de l’IA pourrait donner à la Chine un avantage sur les États-Unis, et défend la vente de ...",
    "quelle": "fr.benzinga",
    "link": "https://fr.benzinga.com/latest-news/kevin-oleary-met-en-garde-contre-le-fait-quune-reglementation-excessive-de-lia-pourrait-donner-a-la-chine-un-avantage-sur-les-etats-unis-et-defend-la-vente-de-puces-ia-plus/",
    "datum": "2026-12-18T16:00:00+00:00",
+   "thema": "Commerce"
+  },
+  {
+   "titel": "NVIDIA : une centaines de puces IA volées à Taiwan, les autorités en alerte",
+   "quelle": "Clubic.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPamo2bm1hSDJYOUNaOUd3X1BDXzFnSEY5ZFFvaEIyMk1hNWFXZ3UzNW5aNEdBMWxGalctNVpWNmdzMzlzVGtHSDlIOU52YUVUZUJjUjM2NGlWcFlnQUczeFNaU1dFVm50Vi1DSjVJRTdvM1hvQXFXb3AzaW95dXhFQW4tTEN3bXVUQjh4R3FVY3JuVktQMVgxYlhiVUdxZUhLRTNvaVl2S0ZQQVNTQkYyTHR2dXl1M25N?oc=5",
+   "datum": "2026-12-18T14:41:00+00:00",
+   "thema": "Commerce"
+  },
+  {
+   "titel": "Nvidia demande aux néoclouds de signaler les violations des contrôles à l’exportation",
+   "quelle": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQU9JOEthTDJMVk5RQkF5R011eWFRcFN3QUg0N21NQm55bU1uVW9oTmQ0QnJ5aVdfdkJLWGs0RzFOOURram9qQzc1U21UTVExUVlUWkIxMVNPTlVjNnlyWkhMNnNRVnh1cUVrUk5yWjBhZVMybG8xSjdYUWVfcGdnT3ZSLS1hU1RTVVlYQjlKbFJhTWNUdDVKS2JDeHJjOXRRSk40cmxvcjNudlNVN05yQ2hRWmlnODdG?oc=5",
+   "datum": "2026-12-18T14:01:02+00:00",
    "thema": "Commerce"
   },
   {
@@ -217,13 +223,6 @@
    "datum": "2026-12-18T06:48:00+00:00",
    "thema": "Centres de données",
    "text": "Les méga-data centers se multiplient en France. Mirabelle Lamoureux, élue au numérique à Marseille, évoque un bruit permanent, une forte chaleur et une consommation d’eau. Selon l’Arcep, les data centers ont consommé 38 % d’électricité de plus en 2024 qu’en 2021. Le projet de Fouju, d’une puissance de 1,4 GW, pourrait absorber 15 % de l’électricité de l’Île-de-France."
-  },
-  {
-   "titel": "NVIDIA : une centaines de puces IA volées à Taiwan, les autorités en alerte",
-   "quelle": "Clubic",
-   "link": "https://www.clubic.com/actualite-645097-nvidia-une-centaines-de-puces-ia-volees-a-taiwan-les-autorites-en-alerte.html",
-   "datum": "2026-12-18T06:41:00+00:00",
-   "thema": "Commerce"
   },
   {
    "titel": "Ce robot aspirateur laveur Roborock passe à moitié prix sur Amazon, une aubaine",
@@ -343,19 +342,12 @@
    "thema": "Commerce"
   },
   {
-   "titel": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et offre jusqu’à 100 millions de dollars pour des chercheurs prêts à les tester",
-   "quelle": "Le Monde",
-   "link": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
-   "datum": "2026-12-17T16:00:00+00:00",
-   "thema": "Robots"
-  },
-  {
    "titel": "Black Box décroche de nouveaux contrats de centres de données au Texas pour l’IA et le cloud",
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/fr/black-box-wins-more-texas-data-center-work-for-ai-and-cloud/",
    "datum": "2026-12-17T16:00:00+00:00",
    "thema": "Centres de données",
-   "text": "Black Box a obtenu 140 millions de dollars de travaux supplémentaires pour un hyperscaler américain déjà client au Texas. Le montant total de cet engagement passe de 130 à 270 millions de dollars. Selon l'entreprise, cette extension répond aux besoins du client en IA et en informatique en nuage. Black Box prévoit de recruter environ 400 professionnels au Texas."
+   "text": "Black Box a obtenu 140 millions de dollars de travaux supplémentaires pour un hyperscaler américain de niveau 1 déjà client au Texas, portant l'engagement total de 130 à 270 millions de dollars. L'entreprise prévoit de recruter environ 400 professionnels qualifiés dans cet État. Cette commande, annoncée le 18 décembre 2026, concerne le même programme de centres de données."
   },
   {
    "titel": "Ce robot aspirateur laveur à rouleau avec station tout-en-un passe sous les 400 €",
@@ -463,6 +455,13 @@
    "text": "Albert Meige, qui dirige Blue Shift chez Arthur D. Little, livre sa vision de l'IA. Selon lui, les agents d'IA fonctionnent bien lorsque la tâche est précisément définie, comme en cybersécurité ou en programmation. Les connaissances internes d'un métier restent hors de portée. Il attribue le retard des gains de productivité à une baisse temporaire lors de l'adoption."
   },
   {
+   "titel": "Ce petit chien robot vous reconnaît et vous répond grâce à ChatGPT : 449 € avec ce code",
+   "quelle": "Techno-Science",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPelVXZmh1aUJRVTRrQXI0Yld3bVRDY1ZxLXJKeWJWdlpQSnp0Y25XdjNXTGNtcnJocjZsUFJlWXR6dTVXOVJ1a2RwSkkyVWdzNTJRYUdZVWxLRUVWa1lMek9kN3BJTGNtX09XYXVYUXVmSmdpTWVyY0VrbjZnUkpLLW9rY0piSGtr?oc=5",
+   "datum": "2026-12-17T09:00:00+00:00",
+   "thema": "Robots"
+  },
+  {
    "titel": "Rantigny : le préfet de l'Oise autorise le projet du data center",
    "quelle": "La Gazette France",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmo5Ty1kY2xTWHZCYjRCaFRHRlcwQk02X2k0d3VjczVDc0psYml5bkRWTi1vSU94ZWMzX1Y3cVd2RGsyY2ZpM1JwMjFvX0RPYXl6cHVZd2dmWjlrUXZ5RWRkbW1wbC1CODg2ejV1RzVpQUhaZkJydEVvLWlteC11NzZYcU5ZVm84MlRwWHVneG9mWGlPUTVscHV1WlF4M2JMX0Uw?oc=5",
@@ -521,6 +520,14 @@
    "thema": "Conduite autonome"
   },
   {
+   "titel": "Tesla lance ses stations de recharge privées pour ses robotaxis",
+   "quelle": "Autoplus",
+   "link": "https://www.autoplus.fr/environnement/tesla-lance-ses-stations-de-recharge-privees-pour-ses-robotaxis-1481367.html",
+   "datum": "2026-12-17T03:15:00+00:00",
+   "thema": "Conduite autonome",
+   "text": "Tesla a mis en service à Austin, au Texas, deux stations de recharge privées réservées à sa flotte de robotaxis, soit 120 emplacements. Le plus grand site compte 96 bornes, le second 24. Ces stations sont fermées au public. Les deux sites utilisent des Superchargeurs V4. Selon le site RobotaxiTracker, environ 900 robotaxis Tesla circulent déjà dans la ville."
+  },
+  {
    "titel": "Niantic Spatial Platform : le pivot vers l’informatique spatiale et l’IA physique",
    "quelle": "Réalité-Virtuelle.com",
    "link": "https://www.realite-virtuelle.com/niantic-spatial-platform-le-pivot-vers-linformatique-spatiale-et-lia-physique/",
@@ -529,19 +536,19 @@
    "text": "Niantic recentre ses activités sur l'infrastructure et cède ses titres grand public à Scopely. Sa Niantic Spatial Platform vise les usages professionnels en informatique spatiale et en IA physique. Selon l'éditeur, l'ancien portail Lightship.dev sera mis hors service le 20 février 2027, et ses contenus sont migrés. Le kit NSDK 4.5 ajoute un cache local sur disque."
   },
   {
-   "titel": "Il tente de semer la police sur l'autoroute avec des puces Nvidia volées, les enquêteurs découvrent un butin de plus de 170 millions d'euros",
-   "quelle": "Les Numériques",
-   "link": "https://www.lesnumeriques.com/carte-graphique/il-tente-de-semer-la-police-sur-l-autoroute-avec-des-puces-nvidia-volees-les-enqueteurs-decouvrent-un-butin-de-plus-de-170-millions-d-euros-n269744.html",
-   "datum": "2026-12-17T01:52:00+00:00",
-   "thema": "Commerce"
-  },
-  {
    "titel": "Nvidia face au Sénat américain : le gel des puces IA vers la Chine change la donne",
    "quelle": "kingofgeek.com",
    "link": "https://www.kingofgeek.com/2026/12/nvidia-senat-17-decembre-2026-puces-ia-chine-rtx-pro/",
    "datum": "2026-12-17T01:48:00+00:00",
    "thema": "Commerce",
    "text": "Selon Reuters, Nvidia aurait suspendu plusieurs livraisons de puces d'intelligence artificielle vers la Chine, dont des produits autorisés par Washington. L'agence cite deux sources informées, et Nvidia n'avait pas réagi. Les produits cités sont les L20, RTX Pro 5000 et RTX Pro 6000D, ainsi que des RTX Pro 5500 prévues en décembre. La durée et les raisons restent inconnues."
+  },
+  {
+   "titel": "L'armée chinoise a sollicité au moins 79 appels d'offres publics pour des puces IA de NVIDIA",
+   "quelle": "재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kelRpWE5WUjdlbFd0NXM5Z0d0ZFNIRjNUejNXYjIyREs5SUhHdkhLRldlOE9UVXFNSEpDX0VpUE8yYzNjTFl6M2dZN2dhajdOLVdOTTRwd1FlSEFvcE1QTw?oc=5",
+   "datum": "2026-12-17T01:30:48+00:00",
+   "thema": "Commerce"
   },
   {
    "titel": "\"Il débarrasse la table en faisant le moonwalk\" : ce nouveau robot est capable de faire les tâches ménagères avec le style de Michael Jackson",
@@ -559,12 +566,12 @@
    "thema": "Conduite autonome"
   },
   {
-   "titel": "Waymo affirme que ses robotaxis causent moins d’accidents que les conducteurs humains",
+   "titel": "Les robotaxis de Waymo conduisent toujours mieux que les humains",
    "quelle": "Journal du Geek",
    "link": "https://www.journaldugeek.com/2026/12/17/les-robotaxis-de-waymo-conduisent-toujours-mieux-que-les-humains/",
    "datum": "2026-12-16T23:02:00+00:00",
    "thema": "Conduite autonome",
-   "text": "Waymo affirme que ses robotaxis ont été impliqués dans 84 % d’accidents corporels en moins que les conducteurs humains. Pour les accidents graves, cette baisse atteindrait 95 %. Elles couvrent plus de 546 millions de kilomètres à fin septembre, dans onze zones urbaines. L’entreprise reconnaît que la comparaison a ses limites car certains accidents ne sont pas déclarés."
+   "text": "Selon Waymo, ses robotaxis ont été impliqués dans 84 % d'accidents corporels en moins que les conducteurs humains, à distance parcourue équivalente. La baisse atteint 95 % pour les accidents graves ou mortels. Le tableau de bord couvre désormais onze zones urbaines américaines. Waymo compte tous les accidents, quelle que soit sa responsabilité, et reconnaît les limites de la comparaison."
   },
   {
    "titel": "Google demande à la Régie de rejeter la hausse des tarifs pour les centres de données",
@@ -588,10 +595,24 @@
    "thema": "Commerce"
   },
   {
+   "titel": "Les robots humanoïdes Z01 de Zoomlion et la plateforme RobotOps seront au cœur du Tournoi Power RoboCup Asia-Pacific Changsha Invitational 2026",
+   "quelle": "PR Newswire Canada",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQV05yYnU4VWZMUDVEcjZyVzZVaGhIbTRwdC1ESzNhR1BZa0dTbjhGdnhxZjJkdWpqWVh2UTFyXzdycjdJaXR4RkJYR201emZHMS1pb1l3d0pwOGNVelBwaVlCX2xvSDJKN2xGZkFSN2xDdjBOd251ZE5YSVE1NUJ2UFBwSWVCRi1nX0FNd0d5ZUdjSHNrRS1obGtfTWxDZjJVbUdDUUJYRlQxRzk5aVRONE9XX0F1UGxnZ2hkVVY4bWNOYm41clN3R3BfbEItZmVrZm9rUGJTSGhCUHVySnRUYmVrTVgtMGNmOGFsY1IwbEV2YWcxNzFHZnhsb19nYnFpbUlJY21ZVm80dmpyZkcxampobzhnMEloNUNXdGlTVGJHUHM?oc=5",
+   "datum": "2026-12-16T18:12:00+00:00",
+   "thema": "Robots"
+  },
+  {
    "titel": "Les robots humanoïdes Z01 et la plateforme RobotOps de Zoomlion seront au cœur du tournoi RoboCup Asia-Pacific Changsha Invitational 2026",
    "quelle": "Yahoo Finance France",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOXZjS2h5Sk01UGF1OTF5V0NIQy1sRXUyaVZPZTg3NHZVSUxwcm9FMEpOcmV0dDVNN0NGSzh5aTYtU2hDYjZrUFcxWDI1di1VcGMwUk4tX09oNlAzWXRrRFFFLWhTVDlrSmhYWEJxcjZNU2c4OENVclh2b24weVZLNkFXbTlqZWtwQVg0TGdUdDl3TlNQazg1NWlEblJrWW1LWFhN?oc=5",
    "datum": "2026-12-16T18:10:00+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "Malgré les promesses, les robots humanoïdes à tout faire ne sont pas pour tout de suite",
+   "quelle": "Ici Beyrouth",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCMHZNWk5xTHBsM0JhUlBiY2FMWV92cGxTTXVheFZ0Smt2c3BwVG5JWnQ3dVVKa3BXSXRiamJvOTZrRjlUSzFJTnZOcEJ5M3d1T2MwNjJuNmhnUW5obWJTYkVXMA?oc=5",
+   "datum": "2026-12-16T17:26:37+00:00",
    "thema": "Robots"
   },
   {
@@ -671,7 +692,7 @@
    "quelle": "7sur7.be",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT3o1QmJTTWRWejFYX1lISGpNZDZpV0hVRHFWZGhVR3pWdEV6TWxfeVBoZDVXdjhhOTkwVzFQSnJidnFJcFpoVXJ2UlFWVjk4ZVlfWEl3aDNrNXplbzBya1UwRDBPUG1aTU5Kb1A3UVRwbUNhYUlQcC1kN1NRTkg2Yngya1lSX054enQ5RVFCTlo2cUNrNmVUMWNtRVVOZ0NNU0R3Smg3VDBNVV9RVlNlQUZndTBZTFBhVVZWSWFvLU5FNEtJZTZuaG5zYlJPZGM2N0xSVA?oc=5",
    "datum": "2026-12-16T12:08:05+00:00",
-   "thema": "Robots"
+   "thema": "Conduite autonome"
   },
   {
    "titel": "Robot soldat : pourquoi l'armée chinoise veut les puces Nvidia",
@@ -840,13 +861,6 @@
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUdBRnl3VW81NUtmT1h4a0k2RjZ6eDBnWjFiX2FaVDNVLU45Q3U5c1VQXzVtaHZGeHo0dnhEcm4wU2xFTVBXaS1ucF90em9OUE9TVW9JYk9JSGtVYlVSWWQ3MVVuX19vUGJwamNNVU9hU21vMUJRdjRyZENvVi1mTEtoZC1wMW5PTFhBaXE2Zk9NOURSeTB6bEVBbjNRV3pJdlRadHVFbkQtNlI0aHc?oc=5",
    "datum": "2026-12-16T01:03:16+00:00",
    "thema": "Commerce"
-  },
-  {
-   "titel": "Sabotages, drones explosifs: la «guerre hybride» porte-t-elle encore bien son nom?",
-   "quelle": "Radio France Internationale",
-   "link": "https://www.rfi.fr/fr/connaissances/20261216-sabotages-drones-explosifs-la-guerre-hybride-porte-t-elle-encore-bien-son-nom",
-   "datum": "2026-12-16T00:40:00+00:00",
-   "thema": "Robots"
   },
   {
    "titel": "Google lance Lyria 4, une IA musicale qui transforme une mélodie fredonnée en morceau de cinq minutes",
@@ -1074,6 +1088,13 @@
    "thema": "Conduite autonome"
   },
   {
+   "titel": "« Les “jouets IA” sont, pour les enfants, un parent de substitution, une figure d’attachement artificielle »",
+   "quelle": "Le Monde",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/15/les-jouets-ia-sont-pour-les-enfants-un-parent-de-substitution-une-figure-d-attachement-artificielle_6821790_3232.html",
+   "datum": "2026-12-14T22:00:00+00:00",
+   "thema": "Robots"
+  },
+  {
    "titel": "Au-delà de l'autonomie des batteries : pourquoi une infrastructure énergétique fiable est essentielle au développement de la robotique",
    "quelle": "Yahoo Finance",
    "link": "https://fr.finance.yahoo.com/actualites/au-del%C3%A0-lautonomie-batteries-pourquoi-100000806.html",
@@ -1108,6 +1129,13 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZXpmRFlTQ2FaRlpETWJ4TlZxRWdVOVZLNVJWNmpLODBWejRsaExfckRDb19OOHNFVUVVUTB0elFvYmNqM1g2Y3ZKV20tRFZXQWdjeURIZzg3bnVpNXdWdDJLbEl5UTFpeVBSRkJOVTBiV0x0LXIxWm4yTU1HTXllSzZhdXM3Y0xkZjBYZTN5ZElSZHp3S1gyZU9fNENHTUVjbjRzUGphYjR0RmFfeEdxVGJSTXd1bDIyeTROQ2ZYU2JlVjh5SmhaWkltMFEzV2M?oc=5",
    "datum": "2026-12-14T17:17:00+00:00",
    "thema": "Soins et maison"
+  },
+  {
+   "titel": "Tesla lance ses Cybercab à Miami",
+   "quelle": "Auto Plus",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2hLcFBEZGktUFJGZU1oR0hSUUJoNVNlT2JrYTVJYTRmWV80ZFhIRzd1dUthdU9QeXFZTGp5QjcyZWJTcDZwTVVKMVhkeTJla01RZjg2N3o3WDcwNnByNlVDSGdyMTJPOHZ5Q0pEWjFjQVo2WndqU1FUWVVUTjhiX24xUTFxTkZhNmsxeHZfeG85RmNDa21xY1dVOGxUOEktckh1bA?oc=5",
+   "datum": "2026-12-14T17:15:00+00:00",
+   "thema": "Conduite autonome"
   },
   {
    "titel": "Toronto met les grands centres de données sur pause et provoque la colère de l’Ontario",
@@ -1194,13 +1222,6 @@
    "thema": "Robots"
   },
   {
-   "titel": "Tesla lance ses Cybercab à Miami",
-   "quelle": "Autoplus",
-   "link": "https://www.autoplus.fr/environnement/voiture-electrique/tesla-lance-ses-cybercab-a-miami-1481301.html",
-   "datum": "2026-12-14T10:15:00+00:00",
-   "thema": "Conduite autonome"
-  },
-  {
    "titel": "Grève dans un data center d'OVH : « Ce sont des ouvriers, exposés à des chaleurs extrêmes",
    "quelle": "Basta Media",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLTZJRkp2dnhyZHZnM1dsZzhZcnVnTWtwTWhobU5PSW1MZVgyRHVKTnZzUUdkVzc1N1BsaHV5WDVZYzJLbHItdHNUcURHQzV1WGtPNjNaWXFHQjRodlp0TTI1dU54VDhnenNRNmRUcXA2b3dERGl4QVRRTmtGcGgzdFNPeFgtQzBrUzBpSXZ5SDZUeGM?oc=5",
@@ -1234,13 +1255,6 @@
    "quelle": "Science et vie",
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNnZzVzNYMnBxVXpzUE1ITEM3S2Jya2lMckFXYW82QzZyLVFJZDcwcjdPRmtHck9uQkxYZlJUTmpFTGY1NUlkUVNnZEw5Z1hzRzFacnZHM3dFTnJZTE03ZzN5TjZxS0d2a040N2xEVlowanloclV0Mm1xbldBUGlRUWxDS2llSzRqejRWcHBGdkFXUi16V1N2RjlpSExZRl8zMkZRcjdnbkx0ajRHZ3Rydjd3UktGVUFCWG5WTnB1aGZOcjlXZ3BmUEJSSVZfY093SmtVYThodmg3RWRHM2JQbG9JSk90U2gzOFd0aVBIUTNVSmRYck5LcjhFQnpqcFE3aUVGU0EycXEyQ1VGdGhMSmtGZUtXOXZJTWlqcTBmdzlTUQ?oc=5",
    "datum": "2026-12-14T07:00:27+00:00",
-   "thema": "Robots"
-  },
-  {
-   "titel": "DNP et ATOM signent un protocole d’accord pour développer des robots humanoïdes japonais",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUE9lX1F3b2FGWi0xN1lyLUdUSE1DSjZiVDNoVlFuVjdJZDN1SkRQVEQ0U1J2VXFNbFZwYnZhSnBHblFPTWFtREM2TDNDem1VSmlUWGI0Z1dSVnZ3TjR2QWo4ZmJlQW5qUEpiVUhjVDhSZ3NUV2puMTVycDR2US16Z2RXV1pYWnlpVm5faEczRQ?oc=5",
-   "datum": "2026-12-14T06:56:02+00:00",
    "thema": "Robots"
   },
   {

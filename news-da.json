@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T11:17:43.821004+00:00",
+ "aktualisiert": "2026-12-19T11:28:05.932706+00:00",
  "meldungen": [
   {
    "titel": "Kina trapper opp standardiseringen i humanoide robotindustrien.",
@@ -13,13 +13,6 @@
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWElTU0pOQlhyekVOZmxKamZ6OWlJck5OaXFDMEV0VC0xdVJfdmVHNXlYLWxJTG16OXBMNkViclFvMmFsYjVnSDFueUJrRG10ZG1HcTc2bkdGN0VfTnJkclVSR2k0eWxZbEJUSzhHMmpjQW5sRl93Vm00Z1JRUnhycGp3WQ?oc=5",
    "datum": "2026-12-19T02:12:14+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Måske er det hesten Calypso, der afgør menneskehedens fremtid",
-   "quelle": "Berlingske",
-   "link": "https://www.berlingske.dk/kommentatorer/maaske-er-det-hesten-calypso-der-afgoer-menneskehedens-fremtid",
-   "datum": "2026-12-19T01:33:00+00:00",
    "thema": "Robotter"
   },
   {
@@ -39,12 +32,20 @@
    "text": "Wayve har sammen med Uber startet selvkørende taxaer i London, og en journalist fra Daily Mail har prøvet en af dem. Flåden tæller 15 biler, som er Ford Mustang Mach-E. Ifølge Wayve har mere end 140.000 londonere tilmeldt sig muligheden for at køre med. En sikkerhedsfører sidder stadig forrest, mens AI-føreren styrer bilen."
   },
   {
-   "titel": "Indisk hær viser humanoid robot TAARA, men ingen bekræftet operativ brug",
+   "titel": "Humanoid robot TAARA vist frem på Army House i New Delhi",
    "quelle": "Indian Masterminds",
    "link": "https://indianmasterminds.com/news/defence/indias-robotics-army-era-starts-with-taara-humanoid-robot-know-its-advanced-capabilities-259656/",
    "datum": "2026-12-19T00:07:00+00:00",
    "thema": "Robotter",
-   "text": "Den indiske hær har vist den tohovede humanoide robot TAARA i Army House i New Delhi. Begivenheden blev arrangeret af hærchef general Dhiraj Seth. Ifølge specifikationer kan robotten gå, bestige trapper, åbne døre og håndtere værktøj. Virksomheden General Autonomy fra Bengaluru står bag den. Hæren har dog ikke bekræftet at robotten er i aktiv tjeneste."
+   "text": "Den humanoide robot TAARA blev vist på Army House i New Delhi. Robotten er udviklet af startup-virksomheden General Autonomy og er ifølge virksomheden lavet til at færdes i menneskeskabte omgivelser. Ifølge offentliggjorte specifikationer kan den gå, klatre op ad trapper og åbne døre. Visningen betyder ikke, at hæren har taget robotten i brug, og der er ingen bekræftet indkøbsaftale."
+  },
+  {
+   "titel": "Kina vil fastsætte mindst 100 standarder for humanoide robotter inden 2028",
+   "quelle": "China Daily",
+   "link": "https://www.chinadaily.com.cn/a/202612/19/WS6b25c1a2e4b03ebf851a342c.html",
+   "datum": "2026-12-18T23:28:00+00:00",
+   "thema": "Robotter",
+   "text": "Kina planlægger at udarbejde mindst 100 centrale standarder for humanoide robotter inden 2028. Planen skal støtte landets konkurrence med USA. Ifølge IDC stod kinesiske producenter for over 95 procent af de globale forsendelser i første halvår af 2026. Dog gik 69 procent stadig til forskning, uddannelse og udstillinger. En ny national standard giver hver robot en unik 20-tegns identifikationskode."
   },
   {
    "titel": "NRTG: Robottaxi og førerassistanseteknologi driver nye fremskritt i bilindustrien.",
@@ -70,12 +71,20 @@
    "text": "Artiklen forklarer, at datacentre har brug for mere avancerede rørsystemer, fordi AI- og HPC-anlæg afgiver meget mere varme. Direkte væskekøling af processorer og grafikkort er blevet vigtigere, og traditionel luftkøling rækker ikke længere. Will Dutcher fra Viega peger på præfabrikerede komponenter og standardisering. Ombygning af ældre anlæg giver også udfordringer med plads og gennemføringer."
   },
   {
-   "titel": "Micron-aktien falder efter advarsel om datacenterregler og svagere forbrug",
+   "titel": "Rørsystemer bliver vigtige for væskekøling i datacentre",
+   "quelle": "DatacenterDynamics",
+   "link": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
+   "datum": "2026-12-18T16:00:00+00:00",
+   "thema": "Datacentre",
+   "text": "Artiklen beskriver, at datacentre har brug for mere avancerede rørsystemer, når AI- og HPC-anlæg kræver væskekøling. Direkte væskekøling af processorer og grafikkort bliver vigtigere, fordi luftkøling ikke er tilstrækkelig. Will Dutcher fra Viega nævner, at standardiserede samlinger kan gentages mange gange. Ved ombygning af ældre anlæg giver plads og gennemføringer udfordringer. Viega mener, at tidlig planlægning kan reducere lækagepunkter."
+  },
+  {
+   "titel": "Micron-aktien falder efter advarsel om svag forbrugerefterspørgsel og datacenterregler",
    "quelle": "The Star",
    "link": "https://www.thestar.com.my/tech/tech-news/2026/12/18/micron-slides-as-consumer-market-weakness-looming-data-center-regulations-cloud-outlook",
    "datum": "2026-12-18T14:46:00+00:00",
    "thema": "Datacentre",
-   "text": "Micron's aktie faldt 7,5 procent fredag, efter at den amerikanske hukommelseschipproducent advarede om mulig svag efterspørgsel. Virksomheden nævnte strengere datacenterregler og svag forbrugerefterspørgsel. Selskabet planlægger investeringer på cirka 24 milliarder dollar i første halvår af regnskabsåret 2027. Desuden annoncerede det en investering på 25 milliarder dollar i en pakkefacilitet i New York. Morgan Stanley sænkede kursmålet til 1.000 dollar."
+   "text": "Microns aktie faldt 7,5 procent fredag, efter at den amerikanske chipproducent advarede om mulig efterspørgselspres fra strammere datacenterregler og svagere forbrugermarkeder. Virksomheden oplyste, at finansieringsbegrænsninger og krav om eksportlicenser påvirker den kortsigtede udsigt. Analytikere venter lavere priser og marginer på NAND-chips, mens efterspørgslen efter AI-hukommelse ventes at støtte væksten. Virksomheden forventer en omsætning på 68 milliarder dollar i andet kvartal."
   },
   {
    "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
@@ -83,6 +92,13 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRlRlU3hkRnRmM3pIei1LcTVrSUFFVmJReEEzeTZYaHliX0J4X296VkhRNlI2MEtJTFFhUTQxdHNSSUJWTjR2RVpuSDhTbTQ0UWhCNElOMUpfUmV2MTFodU9BOXBaR1RNSHZZblgwT3ZYRHJzSDBRQjRzYURkYlpVc2xTcFFaMkFqU2hVRnNYOVNPUmpKbTJXcDJhRjNaY2h4eWFUa1Mwd00yT0d4aWN5VjN2M25YcmkwdjZDMQ?oc=5",
    "datum": "2026-12-18T07:42:33+00:00",
    "thema": "Robotter"
+  },
+  {
+   "titel": "Tilmeld dig vores nyhedsbrev",
+   "quelle": "TechRadar",
+   "link": "https://global.techradar.com/da-dk/home/robot-vacuums/roborock-holder-juleudsalg-spar-op-til-4-800-kroner-pa-to-robotstovsugere",
+   "datum": "2026-12-18T05:37:00+00:00",
+   "thema": "Pleje og hjem"
   },
   {
    "titel": "Hyundais plan om et AI-datacenter i Saemangeum vokser til omkring 10 billioner KRW",
@@ -115,6 +131,14 @@
    "datum": "2026-12-18T02:10:00+00:00",
    "thema": "Handel",
    "text": "Kinas øverste markedstilsynsmyndighed har godkendt en national standard, som giver hver robot sin egen identitetskode på 20 tegn. Koden gemmes i en sikker chip inde i maskinen og trykkes på kabinettet. Den kan spore en robot tilbage til producent, model og byggemåned. Registreringen er foreløbig frivillig, men et ministerium har foreslået at gøre den obligatorisk."
+  },
+  {
+   "titel": "Kina vil give hver robot en livstidskode på 20 tegn",
+   "quelle": "no.martincid",
+   "link": "https://no.martincid.com/technology-no/kina-vil-gi-hver-robot-en-livslang-id-kode-pa-20-tegn/",
+   "datum": "2026-12-18T02:10:00+00:00",
+   "thema": "Handel",
+   "text": "Kinas øverste markedstilsynsmyndighed har godkendt en national standard, der giver hver robot sin egen identitetskode. Koden gemmes på en sikker chip i maskinen og trykkes på kabinettet. Den har 20 tegn, der angiver producent, produkt, serienummer med produktionsår og måned samt et kontrolciffer. Registreringen er foreløbig frivillig. Et ministerium har foreslået at gøre den obligatorisk."
   },
   {
    "titel": "WeRide præsenterer verdens første masseproducerede robotaxi med førerplads til højre",
@@ -232,6 +256,14 @@
    "thema": "Handel"
   },
   {
+   "titel": "Kommunal intelligens",
+   "quelle": "Weekendavisen",
+   "link": "https://www.weekendavisen.dk/samfund/kommunal-intelligens",
+   "datum": "2026-12-17T11:48:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Kalundborg Kommune har tre servere i en kælder, som styrer kommunens automatiske sagsbehandling og kunstig intelligens. Kommunen har 27 sådanne systemer under udvikling. I begyndelsen af det nye år planlægger Folketinget at vedtage en lov om brug af AI, som kan ændre arbejdet for landets godt 900.000 offentligt ansatte. Artiklen nævner bekymring over hackerangreb og AI-udviklingen."
+  },
+  {
    "titel": "Syklist stoppet Teslas førerløse Cybercab på strandpromenaden i Miami",
    "quelle": "Martin Cid Magazine",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmZicGJ5UU5IRmVTZnljTGhvTDBhN2pONjRSMVZueXJkOS05Uk5LaEF3MDVEUlJVQ3dfM3AxRWdXSkt4UExHOHlhS2pFT2FEcGE3ZHBKLXlFZ0xzdXNKa2RzZHpFNTFua2YyZmdVV3ZaZ2JLYUR6V0Q1SVMtLWdVRFNkQ2h1VjdWd1ZIWXplblVVbXBkWTVKb3pPMWhZRHpodTF3Y3VfOVRGUkFhSUE?oc=5",
@@ -308,6 +340,14 @@
    "datum": "2026-12-17T06:17:00+00:00",
    "thema": "Handel",
    "text": "Ifølge Reuters vil en senatskomité i USA kalde Nvidias formand Harvey Jones og tre direktører til høring, men det er ikke bekræftet. Bankkomiteens leder Tim Scott og Elizabeth Warren vil torsdag bede dem om at møde op. Komiteen vil også spørge Nvidias juridiske direktør Tim Teter og Jeffrey Kessler. Politikerne er bekymrede for, at Nvidias avancerede chips er havnet i Kina."
+  },
+  {
+   "titel": "Senatet vil kalde Nvidias styreleder til høring",
+   "quelle": "ABC Nyheter",
+   "link": "https://www.abcnyheter.no/nyheter/reuters-senatet-vil-innkalle-nvidias-styreleder-til-horing/1766739",
+   "datum": "2026-12-17T06:17:00+00:00",
+   "thema": "Handel",
+   "text": "Senatskomiteen som har udspurgt Nvidia-chefen Jensen Huang ønsker ifølge Reuters at kalde Nvidias styreleder Harvey Jones og tre direktører til høring. Oplysningen er ikke bekræftet. Formanden Tim Scott og næstformand Elizabeth Warren vil torsdag bede om et møde. Komiteen vil spørge Nvidias juridiske direktør Tim Teter og Jeffrey Kessler. Politikerne frygter, at avancerede databrikker er havnet i Kina."
   },
   {
    "titel": "Lutnick skal forklare sig i Senatet om smugling af Nvidia-brikker til Kina",
@@ -402,7 +442,7 @@
    "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
    "datum": "2026-12-16T17:11:00+00:00",
    "thema": "Datacentre",
-   "text": "Louisianas Public Service Commission godkendte den 16. december 2026 den strømforsyningsinfrastruktur, der skal støtte Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier. Enhederne forventes at levere cirka 5.300 megawatt. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars, når centret er i fuld drift."
+   "text": "Louisianas Public Service Commission godkendte den 16. december 2026 strømforsyningsinfrastrukturen, der skal understøtte Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, som forventes at give cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Selskabet forventer også fordele for andre kunder på over 4 mia. dollars."
   },
   {
    "titel": "Musk afviser rapport om SpaceX-chip udviklet sammen med Broadcom",
@@ -530,7 +570,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Forældre kan købe en AI-assistent, der kobler sig til Aula for 39 kroner om måneden. Ingen har givet tilladelse til at hente data om andres børn. En far til to spørger, hvem der er ansvarlig for data. Selskabet bag tjenesten siger, at et filter fjerner følsomme oplysninger. Dokumentationen oplyser dog, at databeskyttelsen ikke er 100 procent sikker."
+   "text": "Nogle forældre kobler Aula sammen med AI-modeller som ChatGPT og Claude for at få overblik over beskeder. En tjeneste kaldet Aula-Assistent koster 39 kroner om måneden og giver adgang til barnets kalender, opgaver og ugeplaner. Selskabet siger, at et filter frasorterer følsomme oplysninger som diagnoser og billeder. Selskabets tekniske dokumentation oplyser dog, at databeskyttelsen ikke er 100 procent sikker."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til chipdesign og antyder egen AI-chip",
@@ -562,7 +602,7 @@
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at give Tesla Assisted Driving en typegodkendelse, der gælder i hele EU. EU-Kommissionen forventes at udstede den formelle godkendelse i januar. Tesla siger, at softwaren er klar, og at udrulningen starter, når afgørelsen er offentliggjort. Systemet kan følge en rute og skifte vognbane, men føreren har stadig ansvaret."
+   "text": "EU-landene har godkendt Tesla Assisted Driving, den delvist selvkørende funktion, som danske Tesla-ejere har kunnet bruge siden juni. Godkendelsen gælder i hele EU, og EU-Kommissionen forventes at udstede den formelle godkendelse i januar. Tesla siger, at softwaren er klar. Føreren har stadig ansvaret. Tesla Danmark oplyser, at TAD er over tre gange sikrere end manuel kørsel."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",

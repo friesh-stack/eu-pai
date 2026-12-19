@@ -1,13 +1,6 @@
 {
- "aktualisiert": "2026-12-19T11:17:43.821004+00:00",
+ "aktualisiert": "2026-12-19T11:28:05.932706+00:00",
  "meldungen": [
-  {
-   "titel": "Un robotaxi de Tesla termina en la zona de peatones de una playa",
-   "quelle": "Telemundo",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUXh3OHpDSHduRDVtTmVacDR3WlV3RnZsNWw1R0VMMXQxUk5fUjlYSlVsV3ozMnZEVk9hdjVlc0VPbUNDWnRaQ0ZqOHZZZGpZUllPdFNjak11TEY2MngyT0Z5WTN6cERPM1FsdHVUYWsydzB3Z1o2V2t2UGY2MXRXbWVkRi0xX2xHQXhYQ0l6MVZSbVFNX0h5Mm5LYjFaQUhpN3IyOFQyVF92Tm9jd0pQVU50TkZKT3pNd3RWenAzTWFWMmxlRzl3cjQ3bUpLMjZTVjM5dw?oc=5",
-   "datum": "2026-12-19T10:37:32+00:00",
-   "thema": "Conducción autónoma"
-  },
   {
    "titel": "Google activa su centro de datos de US$ 850 millones en Uruguay",
    "quelle": "uy press",
@@ -21,6 +14,13 @@
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaTlBZEFka0MxcGctajZMZjJqZDczWVM0VFZDd09UNnJZaFFXNEtqWUV0dzN0SzdNblpENjI2R09GTzV2WU1ISG93ZmIyQmVmbTUzNlM1MzBBdGdkMmVad2NKbVQyMVJlcU42WEZHc3pEOThpTVAxZ09ENUNYZHgwYU94ekZYY0RtZHlNR0U2UnotdnhZZFd2TjdkYXFpMER5YmJvN1RVWXRNZ0dudUFPU0h5cXgzMDRVYndmYXlvN212N2ZPYVhVbHNiSm5lWkwwODZ3OW9ybHVmZFF4TUJ2VzFSaG9oZw?oc=5",
    "datum": "2026-12-19T09:00:30+00:00",
    "thema": "Conducción autónoma"
+  },
+  {
+   "titel": "Instalarán un centro de datos flotantes",
+   "quelle": "Pulso Diario San Luis",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdGk1b1J0STJJNldabEVSNExJNEJIaHBDYmR3Y1lDUEVwODJKNnhlN2RWaVI2MFQ4eDZTVHMxbzMxdVp4UjQxT0lKZnBOVU1PSU82cF83Y0Y1cWN6RHZpOERhTUdob0prbmR3RDRFZ09BSi1iQ2dfV19XQ2k2NHkxQlFic9IBiAFBVV95cUxPOE52QXdVSnQ5c0hEcjVuTjdoUkZfSUNIdjRCTGhoU2xWQkE4Nk1rcGU1WUttTnREZF9KS3l1aEY1V1prMTZyaHpfSV9EUlV4akczLVN6ek5zNmpHR21HSzlqR0ZqT3FBTlZTbGVCOFMwQ2FwalJteGxSSkt4NUZnSWxWdER4d3NJ?oc=5",
+   "datum": "2026-12-19T08:00:00+00:00",
+   "thema": "Centros de datos"
   },
   {
    "titel": "China está intensificando la estandarización en la industria de los robots humanoides.",
@@ -79,10 +79,25 @@
    "thema": "Comercio"
   },
   {
+   "titel": "J. Safra Sarasin descarta que el vínculo entre la IA y el cobre sea estructural y ve oportunidades en las mineras",
+   "quelle": "Merca2",
+   "link": "https://www.merca2.es/2026/12/19/vinculo-ia-cobre-mineras-2582075/",
+   "datum": "2026-12-18T22:25:00+00:00",
+   "thema": "Centros de datos",
+   "text": "Asad Farid, gestor de J. Safra Sarasin Sustainable AM, sostiene que la correlación entre las acciones de IA y las mineras de cobre es temporal. Según la gestora, los centros de datos suponen cerca del 2% de la demanda mundial de cobre. Añade que la electrificación, las renovables y los vehículos eléctricos seguirán impulsando el consumo del metal."
+  },
+  {
    "titel": "Desde manos robóticas hasta drones con IA: 2026 fue el año del futuro",
    "quelle": "DW.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeHpVM25qQ1RsMmJ4RzhSLUFNSl9KSHN6dDZjRS1yUGl2X19rNTZoODRZd2RHVnhCMXBYOWxaYUZvcDhXMjlfdDZzRTRhVExYdDU1NEdVNGRzellTVm9xT1YxVnhOWVJXUDA0TUxlZTZ2N25BSjJxNVFLRWxMa3FsS0tYQXZIeC00cXE4Q0RodEF1MmdNb2ZRMTdBSlNIYXhqSHVPS21vSHJWLVEyOFpITA?oc=5",
    "datum": "2026-12-18T22:21:46+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "Ejército de Estados Unidos estudia el uso de robots humanoides",
+   "quelle": "TV Yumurí",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xWTlaMjJWYkFEOXJpX0UycE5kX3ZSSG81dlNDX2JjdjVZRDl2TFRmR205Q1pNbEt4OFNvZE5qNW10bHRLNU1Kd1NXMFJ1amFs?oc=5",
+   "datum": "2026-12-18T22:16:23+00:00",
    "thema": "Robots"
   },
   {
@@ -128,18 +143,18 @@
    "thema": "Centros de datos"
   },
   {
-   "titel": "Noruega probará un centro de datos flotante",
-   "quelle": "La Expresión - Periódico Digital",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdzBWcWxMTHdhamNlUkF4NDExRC0tQnFPOWRLcmIxY3JNVTE2NHNhWnJzdndtbTZPR0J1TUpXS2w2d3NsSzl6RE1RRkVrcF9ZYXlRcFpIZGQzVFd5Yl9kS05WQk1JdldpQm1EMkhvcHZjTkJPYmRDVW9EeGpaNEZHWTktLW11Vkt3QWkw?oc=5",
-   "datum": "2026-12-18T17:47:02+00:00",
-   "thema": "Centros de datos"
-  },
-  {
    "titel": "¿Un perro robot que ayuda a cobrar y hasta refresca a los clientes? Banco Provincia lanza «Cobrots», su nuevo ecosistema de pagos",
    "quelle": "Roastbrief",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcG91RWFXU08ySFNlbENkVkk3U3JkMVJacmJrVlFSVnd1WlRSX3NQalpJOENhczVqNEVYZDFEMmRrQ2p4bkJBTVBrZ3BzZjB2djZVWC1GNERvNFFDa0NQT1BJLTBTMWMybmNmakh5VzdCSzlhSDNZYVZJcU93NjNDTlE1VEVvV1JHTmtqT2NNdXRMZnFnT014a1VVZUpydXI2YjdiUEdyXy1vYmRYb2JlVTlfOXBwcy1rYXplcTVRcVIycnFabWlXYUlIbzhqWHI5ck1nVTdZMDQtMXFLVGM2dXRHSU1XWks1NUcxOHhJYkQ?oc=5",
    "datum": "2026-12-18T17:05:16+00:00",
    "thema": "Robots"
+  },
+  {
+   "titel": "Un Tesla Cybercab invade un paseo peatonal y un ciclista tiene que detenerlo para evitar una tragedia (vídeo)",
+   "quelle": "Somos Eléctricos",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQVVSSGROanY1NDdETjBDUFIzZHFxZTE4NHU4X2FNZTd2MVJNVlpsa2Z6RmtZc0RwYTN1UkQ4bEpIYUhpTUEzWDBDN1ZzWENhVnN3Vy1OYVM2Z1J4VHQ1WmNsWTh3Y3hSaDY3ZmJpWF9NOHh2Q2Mwa3hWQ3cxOXEtdTgzeDZTdExNZVE1bXJ1RnRsU2RPVUxpYm5GdzNyLVB5NDI3djhfOGozV0ZBVFlJa3dmRmFDVDZCRjV0TWxhVUI0ZjAxeTJLQ2x2Z1NVYWdTdVRHWFgwTWFXZm9IZDNHNzZQdnE3V1RjQ3ZyVnVILXM1OE1TalhlTmtxSVUwbFJxX0ZwcVhR?oc=5",
+   "datum": "2026-12-18T16:45:26+00:00",
+   "thema": "Conducción autónoma"
   },
   {
    "titel": "Huawei amenaza el dominio de Nvidia en China con un ambicioso plan para duplicar sus envíos de chips de IA",
@@ -180,6 +195,13 @@
    "text": "Fauna Robotics, empresa que Amazon compró este año, ha enviado cientos de robots personales a investigadores y desarrolladores en Estados Unidos. Su humanoide Sprout se cayó varias veces durante una demostración presenciada por Bloomberg News. Mide unos 1,07 metros, pesa unos 23 kilos y se vende por US$ 50,000. Según su director ejecutivo, la empresa busca bajar el precio."
   },
   {
+   "titel": "Expertos tecnológicos lo tienen claro: \"El sistema de conducción autónoma de Tesla toma decisiones por sí mismo, pero no podemos desentendernos, tenemos que seguir estando pendientes\"",
+   "quelle": "COPE",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOV3BsR2FiTmo2TG9CWUE2RE9TRS1BSnJZUDIxZ1R0ZmI4YzB5bUVFamJpYlNaR2dNaVFkZjVOMHMyU21sSGhjSlFGbFBWOGRnc3kwY3ZRMkRqMEQ2a2dZczhHTVNya1hyNncyMHFjWFhsV05JNVFDYkw2TzF6dWJTR3FSbk04YmF2MlhfVHo3SUZmTFRkR29zcm1tcHd0RUJkc0pWbGNpWWVOYlEyUld1akhEY0FVUHN1ZDZYVVMwRW1uZ2kxaVpSMkk2MGVWX0JVYTRJNVBKZ19XbGRLQ3h3MFFsRGt1TWlFU2xVRHJVekZPU0xSV3FheVZRMFoxUmp2RV9YUE8taUU2M1FjaUFfaVA2TGFLNVlRSlZpWXFmOGlFdk9vck5j0gGsAkFVX3lxTFBNRDRnWFB2YVBsZk5lQlNSejRtdUVMR1ZwTkR3RnRVOVJyOHlDWUdQSmVNWGJoQ215aXJIV1RSajBwdmljTnpXV0ZzSjlob0RVTVBtVGRJQW1oa292akFwcjF4MEJ6Vi1BMHoxWUpjaGJpWmlqbENKVjByU2t5eEtzb3VxZURNSEptQTJVWUJpV1NweTRUS3JUdGQ0Si1PRUMtOWx3N1lodklkOXllOXJzaVN6TldkTC16RmVYYXNuOUNVOTR0bVA5YU5QbTNRVS1YV21pTjNLRGFCOFV6clA4cmYxdVIxeVFMR0l2anAzRUd3YkNZWXZPSDczanFyZ2Z0bXprT2h4RWdhRXF4QkhYaGpsMzJ0M3BKS09YaFQ1SU5VMTRoVDV1UjhnMQ?oc=5",
+   "datum": "2026-12-18T15:16:31+00:00",
+   "thema": "Conducción autónoma"
+  },
+  {
    "titel": "Huawei pide a sus clientes que aporten su propia memoria HBM mientras Nvidia suspende los envíos a China",
    "quelle": "news.lavx.hu",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT3lyTHJUQS1lOTA0bm9TeWRtTlh6Rnl6eWV3Y0lBZ3l2MkxqMDRELU5seFpYdDVkQ2xWT181LWlPanQ3MnRvOGM4bmt5cTdjOHVNYm1XczFOZmR1b1owcjhoX1ZnNjdjaVVKR05fSEh5WEhpSTlsOU5lem05Y1ZWSE5NVjJkSzNIT3piNFI1TkcxZG5ZTkFpd2NCSXZOOGtJMUFzb05zWnA3MGR4M052dUhWMERNRWJycm1FcHdTOTFMUkhyRGNod2VQUWdHVGFrTVE?oc=5",
@@ -195,12 +217,26 @@
    "text": "Donald Trump afirmó que los chips se fabrican en China, al sostener que Taiwán pertenece a ese país. Lo dijo en Mar-a-Lago, Florida, durante una reunión con el presidente surcoreano Lee Jae-myung. CBS News había revelado una red de contrabando de chips avanzados de Nvidia a China, con tecnología desviada por valor de al menos 1.200 millones de dólares."
   },
   {
+   "titel": "Nvidia pide a las neoclouds que informen sobre infracciones de los controles de exportación",
+   "quelle": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUU85VDdBc1lGZDVJZ2hQWnRJNGhaVWRSU19ucXNBV05BQ2pOZGhycV9vekJQT3NJN0Z5TmxQdUtVS01uclhkc19kcE1XV1ROOEQ1MEF1X3MydjUyQjhOVUdMb2FfRXgwc2Y1SWU0X0RzUFhYZ09TT29OUXc2ZXRCT1U5V0l0MXV2SXQtTW1CcDNKT1BlaUdQcThOX0w2TlFHVXY1bHgyQXNNeTRrR3E2M3p4clI0Z29ESGhOWEQtZ2I?oc=5",
+   "datum": "2026-12-18T14:01:02+00:00",
+   "thema": "Comercio"
+  },
+  {
    "titel": "Tesla suspende su servicio de robotaxi en Round Rock (Texas) después de que un Cybercab chocara contra un guardarraíl, dos semanas después de ampliar allí sus operaciones",
    "quelle": "La Razón",
    "link": "https://www.larazon.es/tecnologia-consumo/movilidad/tesla-suspende-robotaxi-round-rock-cybercab-guardarrail_202612186b25649bca3ee244ee076661.html",
    "datum": "2026-12-18T12:35:00+00:00",
    "thema": "Conducción autónoma",
    "text": "La aplicación de Robotaxi de Tesla mostraba el mensaje \"service blocked\" en Round Rock, Texas, ciudad que se había sumado al servicio hace dos semanas. Según se informa, la suspensión llegó un día después de que un Cybercab chocara contra un guardarraíl el martes 15 de diciembre. No había informes de heridos. Tesla no había hecho declaraciones oficiales."
+  },
+  {
+   "titel": "Un robotaxi Cybercab de Tesla chocó y pausó el servicio a dos semanas de su estreno",
+   "quelle": "OhMyGeek!",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwakZKcnh1TGxaZXJFQ1hkTm9qczNFZjVRUXdWTDgtX25YV3lHOURRX0pJcTgyZHpmX21fT2MzZzFtdllCUG0xWHVYOGNybzBSVEdKeU1JX1cxVUwwenRhbDJWZTkwaVh4SDl1Mg?oc=5",
+   "datum": "2026-12-18T11:03:00+00:00",
+   "thema": "Conducción autónoma"
   },
   {
    "titel": "Tesla pide permiso para probar robotaxis sin conductor en California, el primer paso de tres",
@@ -451,6 +487,13 @@
    "text": "Según Reuters, Huawei pretende duplicar en 2027 su volumen de chips de inteligencia artificial, superando los 2 millones. La compañía china busca ganar cuota frente a Nvidia. Sin embargo, la escasez de memoria de alto ancho en China podría complicar esos objetivos. Los planes forman parte de una guía de planificación y no son plazos reales de entrega."
   },
   {
+   "titel": "Un robotaxi de Tesla termina en la zona de peatones de una playa",
+   "quelle": "Telemundo",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUXh3OHpDSHduRDVtTmVacDR3WlV3RnZsNWw1R0VMMXQxUk5fUjlYSlVsV3ozMnZEVk9hdjVlc0VPbUNDWnRaQ0ZqOHZZZGpZUllPdFNjak11TEY2MngyT0Z5WTN6cERPM1FsdHVUYWsydzB3Z1o2V2t2UGY2MXRXbWVkRi0xX2xHQXhYQ0l6MVZSbVFNX0h5Mm5LYjFaQUhpN3IyOFQyVF92Tm9jd0pQVU50TkZKT3pNd3RWenAzTWFWMmxlRzl3cjQ3bUpLMjZTVjM5dw?oc=5",
+   "datum": "2026-12-17T15:56:57+00:00",
+   "thema": "Conducción autónoma"
+  },
+  {
    "titel": "Hyundai convierte al Ioniq 5 en el nuevo robotaxi de Uber en Las Vegas",
    "quelle": "Autocosmos",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaWxNWHJ6SURnaVc5ajN3ZEFhRmdwd2hoVGp0aF80WFBlaGR0LWFGVUNHSnlIS2NFaFpzWnhBQl8tMmRKRjg5QXFHU2ZVOWRPUFVxY2V6eGJFMUZNUFNzUWN0cmdtMDZpUXdreFlOby1ad08ybFk0Wm1hQmZ6WmVnM2hwTW1VWmFJcU9HZ1hlLUphczgzNlJvNnhQX2FrMVd2NG1Tbjl6ZE5MVTRSUGQ0Q3d3?oc=5",
@@ -532,13 +575,6 @@
    "datum": "2026-12-17T08:02:00+00:00",
    "thema": "Conducción autónoma",
    "text": "Un Tesla Cybercab sin conductor entró en el paseo peatonal Beachwalk de Miami Beach. Según la policía, el suceso pudo tener consecuencias trágicas. Un ciclista se interpuso en su camino y el vehículo se detuvo. Un representante de Tesla lo retiró del paseo. La policía trabaja con Tesla para excluir esa zona de la geovalla del software."
-  },
-  {
-   "titel": "Europa aprueba en derogación la conducción autónoma de Tesla pese a las dudas de los expertos",
-   "quelle": "Motor16",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ba2xEWmJJQkZtUXdZMVFSZWxLaHh0Y1piRlNCeF9HUk9zVHpHLWhmS0VRY04zZzFudkNURnFYV01sX0JvQUFHeWJxUnY2VFo5aGs5NkZSRFBPbWFzSlhGajJHQVp3LUladlhxekRUZjVrSWg0WlVsTkd2VDc1d2c?oc=5",
-   "datum": "2026-12-17T07:50:00+00:00",
-   "thema": "Conducción autónoma"
   },
   {
    "titel": "MeteoGalicia constata una tendencia al alza de las temperaturas y una mayor torrencialidad de las precipitaciones",
@@ -752,7 +788,7 @@
    "link": "https://www.larazon.es/tecnologia/china-realiza-simulacro-robots-humanoides-rescatando-mineros-atrapados_202612166b22e2e8182d56027db2f930.html",
    "datum": "2026-12-16T12:50:00+00:00",
    "thema": "Robots",
-   "text": "La empresa china UBTECH Robotics publicó un vídeo de un rescate simulado en una cueva con cinco robots humanoides Walker S3. Localizaron a personas atrapadas y les llevaron suministros de emergencia. Según la compañía, la prueba midió su capacidad para moverse en espacios estrechos con polvo y cambios de luz. Se trata de una prueba, no de un despliegue real."
+   "text": "La empresa china UBTECH Robotics publicó un vídeo de un ejercicio simulado de rescate en una cueva. En él, cinco robots humanoides Walker S3 localizan a personas atrapadas, les hacen llegar suministros y colaboran con el equipo de emergencias. Según la compañía, la prueba evaluó su movilidad en espacios estrechos y con polvo. El Walker S3 mide 1,74 metros."
   },
   {
    "titel": "Los centros de datos de IA disparan 130 plantas de gas en EE.UU.: sus emisiones equivalen a las de Alemania",
@@ -921,6 +957,13 @@
    "thema": "Robots"
   },
   {
+   "titel": "Estados Unidos y el desafío de los chips de Nvidia hacia China",
+   "quelle": "www.examedia.com.ar",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5b3MzSDV1Z0s0NVV0RkVCdUk4aS0yaDJmaUE0czMtTUo5cGZtaW5nOHVwNnlFYUpma3ljMDlkNjY5dTMyQ1RFOFg2M09WLXhYRDNXQWRqenJNWTlkTWc?oc=5",
+   "datum": "2026-12-15T20:41:04+00:00",
+   "thema": "Comercio"
+  },
+  {
    "titel": "Hyundai Ioniq 5: el robotaxi autónomo de Uber ya opera en Las Vegas",
    "quelle": "Noticias",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN0pLMEs5end3R0tldXNSMnM4REtGb1hfQWFOVUxnT25KcmJjdjkxMFFudThWbkZsNU9hY1dzb0JFQjEyUV82dThHY0hJZ3U3dFlDUUc1d0s1OXVxeENleVB0OHZtOXpkTVZad3AyRU5aX1dwLTlCbVNaVzZlWWxuSDhSa3dLZEJWajRKNm5hZjAtMkRmSVBaVEttYXVxVjlRdVFLOHQ5QklyUTdTbnk0ZnBB?oc=5",
@@ -1058,13 +1101,6 @@
    "datum": "2026-12-15T16:00:00+00:00",
    "thema": "Centros de datos",
    "text": "La IA y los servicios cloud elevan el interés por centros de datos donde la potencia eléctrica y la refrigeración pesan tanto como el espacio. ABB anunció inversiones de aproximadamente 200 millones de dólares en electrificación, aunque no todo va a centros de datos. Fibratel asegura tener 80 MW instalados y más de 20.000 metros cuadrados de salas IT."
-  },
-  {
-   "titel": "Nvidia frena chips de IA a China que EEUU sí permite",
-   "quelle": "El Ecosistema Startup",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ2NYeVlncHl1dkhZMTNNNmRYbWVGLTVXT1V0Mjd2aUd0SnBjeDZSSzdtOFVIZ3JVNnlTTlJ5TlRsZEM0WjBwd0U0RXlPaDNiYmFsS29ybUlYM0lvc2pQVTh1ajFTcjc5RDNrQ1o2dWs2WnpQOVp3Q2hrTDBXektxX0VsODVZT1BfOWUw?oc=5",
-   "datum": "2026-12-15T15:51:42+00:00",
-   "thema": "Comercio"
   },
   {
    "titel": "Un perro robot entrega paquetes a domicilio y recorre calles como cualquier humano de Rappi",
@@ -1288,13 +1324,6 @@
    "thema": "Conducción autónoma"
   },
   {
-   "titel": "Camina, corre y hasta vuela: China sorprende con un innovador robot humanoide transformable",
-   "quelle": "Yahoo en Español Vida y Estilo",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcDNyOXpCSS05M19oT1RMcDU2allZWHZzZk5oQjZFcE9xMUtHaVZHTDBCOVV6cjB4SnlvSHJ5Ylh6SURmMUVyTW9HX2ZQMThNNHhPeHhpUzAzMUFCWmpIZjRFOXQ4QzJCdlBiT2lqNUpKRmFwMVUtd05GOVR4SjJrWE9vZklQcjJDZHNFZU1n?oc=5",
-   "datum": "2026-12-14T22:51:47+00:00",
-   "thema": "Robots"
-  },
-  {
    "titel": "Botero, el robot humanoide que causa sensación en las calles de Barcelona",
    "quelle": "Yahoo en Español Vida y Estilo",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlBJRWpaUUpPaUNWUDNJZ1dCOXNVRnhwWTB6QkhBZzhJQXZFdWZEcnNpX0FqWjJ5UlZOSVRsOEE1MjZRc2FPeERVVmFIUkVrQWp6N1V1NjU0dW9OZ1JxUUo1U2tDeHlPTElIZzA1U05fN1NrTndXNmw1aUhhR2NlZ2ZPTWc3UnpONkZMdldPSXJsU0h6VzB1enVn?oc=5",
@@ -1417,6 +1446,13 @@
    "datum": "2026-12-14T13:42:00+00:00",
    "thema": "Centros de datos",
    "text": "Argentina y Estados Unidos firmaron en Miami, durante el G20, un memorando de entendimiento. Según fuentes consultadas por LA NACION, abriría un financiamiento de US$3500 millones del Eximbank para un centro de datos de inteligencia artificial en la Patagonia. Serían adicionales a los US$7000 millones anunciados en septiembre. El texto no fija montos ni compromisos de desembolso."
+  },
+  {
+   "titel": "DNP y ATOM acuerdan desarrollar robots humanoides para fábricas y comercios de Japón",
+   "quelle": "DiarioBitcoin",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWTZoaFFQeGlwbWk5bWxKMzl0YUdpQ2NUeFBsczdsVkNueE8wdUJSOVRCdzdoVHE5bDBCNHVTUWVKVHU3WUIyWmlUQ2VJYXp3VWUtMWtRdHp3LTVuUzZTTDFWOUJKUl9VUmpkVU5fV1lZUlgtSnhEbEZ0R1hpUmJzU1R3YVlLTHRzUU11bDh2QjExX3Nkc2E3NldBeEdsbU1FZVNSQmE4NlFyOHl3TEpNQWQ2UVJ0Zm52M2FVc0JB?oc=5",
+   "datum": "2026-12-14T13:30:04+00:00",
+   "thema": "Robots"
   },
   {
    "titel": "Rivian mostró su nuevo sistema de conducción autónoma, pero Tesla FSD sigue a la delantera",
@@ -1652,6 +1688,13 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZVB4LTRoM3B4dDlXbHp5UHR4SjlSWnk4YXd5ZFBRRjNFay1ZbVFOSWltT2FIZDF6cWlqbkltbFpwSzZvMHl3MDdScDBVVnd1eTQtekc5OUpLVnNyS0o1VnZ2ZFpWZ2Q3RE9Sdk5zc3E0Sjg0OFFlSWdFQ1NXU3NDTGZxSXVoM3hhTDNpRy1hTW5GVWNzb2w3VHFiSTNqQmFBdXQ4?oc=5",
    "datum": "2026-12-12T17:44:19+00:00",
    "thema": "Comercio"
+  },
+  {
+   "titel": "Video: Tesla lanza sus robotaxis Cybercab en Miami sin conductor y por solo cinco dólares",
+   "quelle": "Agencia de Periodismo Investigativo",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOTg2Tk05RklIRDdnWVdJVElsTXdhQk8tYmhHd2RzYnNyR1VyTDZQams3UUd3eGgyNjhXNFVNNGk3RE1HU1BGdFV6a2xZTHNKcjRXY1V4NDZZWkhBc1A0ZF93RWZOMzUzNmx0ZzdoUUhpU2wxYTVoWXo5X2w3d0xlZ251T2NZeTRfN2tCOTFFNFZkQ090cnIySXhNWWZyd0NIUUlacDZVSWJlQ0JQcWN2RnQ5eTVZam95dG82LWR1aVhudlZkQUhudzR1ZjRncmI4UmZiaE53?oc=5",
+   "datum": "2026-12-12T17:43:43+00:00",
+   "thema": "Conducción autónoma"
   },
   {
    "titel": "Los centros de datos que Europa planea para la inteligencia artificial contaminarían cada año lo mismo que toda Bélgica, según una investigación sobre 2.900 instalaciones",

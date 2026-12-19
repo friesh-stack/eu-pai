@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T11:17:43.821004+00:00",
+ "aktualisiert": "2026-12-19T11:28:05.932706+00:00",
  "meldungen": [
   {
    "titel": "Exportbeschränkungen nach China: Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben",
@@ -80,6 +80,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "US-Senat untersucht Nvidia wegen KI-Chip-Exporten",
+   "quelle": "KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaExCbjFyaW5hYU5FVEwwZGxMY1pjbi1DZlFIc09Hcm5BRmJSbTJiOE9MeFk4enFsNENyYkRXTjB2cFZPYWNjYmY0a1N3bUZfNThaaGt1MnFJbFdycEFsMXFXM1lfcWRYVS0zbTNmQ2ZIdlFBVEY1TUhNdWhqM0ZISkNLbVlnb0N5bFd3LWNDUXNlLXRIRFhPejNoWEpURXR4NW93WldUUGZuc1NUd0JGc1BvRm1IT3dKYnc?oc=5",
+   "datum": "2026-12-18T20:55:58+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Roboterhund bewältigt Wanderung in den Schweizer Alpen erfolgreich",
    "quelle": "The Portugal News",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRFdqR2dRVVdRMF9fSFdObllpOGNkdExGcE5WZHlEUzZ0ODZZZnZyQ1lTeWQxdEo4ZFJuazVpRFkxQy1jd1A3ejBYSkJhdVE2QlYtdXlMQWFfaThlbzJsUGt3MnEyQld3angySVBfcnEtMVpLSnJQMGxIZF8xT2JDMkNoM2FqZnZqMGc5d1VGbkNjd2JEelpKM0VGMFNrTlJZMnpMTE9TMEpqQUFpSmNNNUNOdFJlTUJzZVZWTw?oc=5",
@@ -124,13 +131,6 @@
    "text": "Die USA haben im Spionageskandal um Nvidia 47 Firmen auf eine schwarze Liste gesetzt, darunter die indonesische Tochter von Megaspeed. Laut Handelsministerium besteht bei diesen Unternehmen ein erhebliches Risiko der Weitergabe fortschrittlicher Rechentechnik. Megaspeed soll US-Exportbeschränkungen umgangen und Nvidia-Chips für künstliche Intelligenz nach China geliefert haben. Handelsminister Lutnick wies eine Mitverantwortung zurück; mehrere Senatoren forderten seinen Rücktritt."
   },
   {
-   "titel": "Nvidia fordert Neoclouds auf, Verstöße gegen Exportkontrollen zu melden",
-   "quelle": "news.lavx.hu",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWNrbUtTT0FGUTlkdGZ0blRUa1NLa1BRWmVHaFNHZUNNWlZaWERia1M1aGVHcEl3bDktRks5WjNteHhJYTUyTnBXYjVqVElUVURiazNTamlwVWg1OG9vWk1ZVkJpMXBDQ0kwMi1COWE0NUFPSXpyeVBFQTdlWmVVdmpBRVI4QWdnUjBycGRxVVJ3WmkwU0VKRUpFTTRvMWJJSlN3Zw?oc=5",
-   "datum": "2026-12-18T14:01:02+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "Pony.ai und Verne erweitern Robotaxi-Abdeckung in Zagreb",
    "quelle": "MarketScreener Deutschland",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNFFVY1dubW13Sm5QeURiWlYyQ3ZIaFZBT3M3VW5hV3J6SjFRS21RX3hBRENuYlVFUTF0d0hhTi1vMkVCaWdTZlQ3Q3RqeS1yNnVhb2Rwa213SHBLeDRKSGZvbGowd05VRG1xclNSWllOU080UUZ1Q19Gem9idnQ3REF2c0NnOWNZc0swU2lwcktTT0d0ZkFlbXc2N18wNTctS2ZXUFpDb2JELVRPQW5PaHJxRVVRRjBnLWxuZnY2WQ?oc=5",
@@ -145,25 +145,33 @@
    "thema": "Selbstfahrend"
   },
   {
+   "titel": "Selbstfahrende Autos haben sich bewährt – jetzt kommen Minibusse",
+   "quelle": "Frankfurter Rundschau",
+   "link": "https://www.fr.de/rhein-main/darmstadt/selbstfahrende-autos-haben-sich-bewaehrt-jetzt-kommen-minibusse-94646653.html",
+   "datum": "2026-12-18T09:22:00+00:00",
+   "thema": "Selbstfahrend",
+   "text": "Das Pilotprojekt mit autonomen Kira-Shuttles im ÖPNV in Darmstadt und im Kreis Offenbach ist beendet. Der Rhein-Main-Verkehrsverbund und die Deutsche Bahn ziehen eine positive Bilanz. Seit Juni 2024 legten die Fahrzeuge über 130.000 Kilometer zurück. Fahrgäste bewerteten ihr Sicherheitsgefühl mit 4,8 von 5 Punkten. Im kommenden Jahr soll eine Erprobung mit selbstfahrenden Minibussen für bis zu 15 Fahrgäste starten."
+  },
+  {
+   "titel": "Loona KI-Roboter im Angebot: Innovativer Begleiter als besondere Geschenkidee zu Weihnachten",
+   "quelle": "Notebookcheck",
+   "link": "https://www.notebookcheck.com/Loona-KI-Roboter-im-Angebot-Innovativer-Begleiter-als-besondere-Geschenkidee-zu-Weihnachten.1481923.0.html",
+   "datum": "2026-12-18T09:00:00+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "iRobot Roomba Mini ausprobiert",
    "quelle": "Deskmodder.de",
    "link": "https://www.deskmodder.de/blog/2026/12/18/irobot-roomba-mini-ausprobiert/",
    "datum": "2026-12-18T07:29:00+00:00",
    "thema": "Pflege und Alltag",
-   "text": "Der Roomba Mini von iRobot misst 24,5 Zentimeter im Durchmesser und wiegt rund zwei Kilo. Die Station ist mit 21,2 x 17,8 x 28,5 Zentimetern kompakt, der Sauger ist wegen des Laserturms 9,2 Zentimeter hoch. Beim Test verband sich das Gerät zunächst nicht mit dem WLAN, weil Netzname und Passwort zu komplex waren. Danach lief die Verbindung stabil."
+   "text": "Der Roomba Mini von iRobot ist mit 24,5 Zentimetern Durchmesser und rund zwei Kilo kleiner als übliche Saugroboter. Der Tester beschreibt, dass das Gerät zwischen Stuhlbeinen und in Nischen fährt, wo große Modelle umdrehen. Die Saugleistung sei in Ordnung. Die Einrichtung scheiterte zunächst an Sonderzeichen im WLAN-Namen und einem komplexen Passwort. Die Station ist ebenfalls kompakt."
   },
   {
    "titel": "Mercedes-Benz, Momenta und Lumo testen ihr Robotaxi in Abu Dhabi",
    "quelle": "Foro3D",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWGJVSnhSOGk1VHdFZ0pZX245YjE2d3o2YktfZ1EwWmEtTGFvbGFfeFQzdkZpa1FidzhkQ2xmSHI2QkJtMk5FQ1dmMDRVajRmSHp0WEhSOEt1Mkd5b2ZWSGNXQkU2c05tYmFSelhoWGtENjBEaUcwWHJQLUNFWGV6YjJxOWdEZ0ljcmoxM3U1dlptTEItV1p2YTFXSzdDU0trQVMzdkJn?oc=5",
    "datum": "2026-12-18T07:24:32+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
-   "titel": "Autonomes Fahren im Rhein-Main-Gebiet: Mehr als 130.000 Kilometer im Testbetrieb",
-   "quelle": "Vorsprung Wetterau",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWTlTa0NWb0NnMUFnRTZRaEF0aXc3anhVY00yZURhQkVDYVEtbHIwcEFJRkZQMWVvZHBwX2hBMHZabVBhcmJVMnRPcGEzVEhBWFBBYUt3VTJBQ0lFZjhZUE5Xd3U3WkliUkNWMmJ6N3B4QzFXeWVaOVk1SW9jczQ0b1R1Q3ptVHZvbjlIdUJhbXEzR3dnRmxWVTI0S19kb1dlSk1TRVdzdFcxTGZOaGNLbE90ejQ3TzdvekZNYlRGd3pFOG9zTkNxa0NucG9VbzdKd3Utc25R?oc=5",
-   "datum": "2026-12-18T07:23:15+00:00",
    "thema": "Selbstfahrend"
   },
   {
@@ -326,14 +334,6 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Freitag: Google beschränkt Suchergebnisse, US-Senat lädt Nvidia-Vorstände vor",
-   "quelle": "heise online",
-   "link": "https://www.heise.de/news/Freitag-Google-beschraenkt-Suchergebnisse-US-Senat-laedt-Nvidia-Vorstaende-vor-11565396.html",
-   "datum": "2026-12-17T21:15:00+00:00",
-   "thema": "Handel",
-   "text": "Der US-Senat hat Vorstandsmitglieder und den Chefjustiziar von Nvidia eingeladen, im Januar freiwillig unter Eid öffentlich auszusagen. Bei einer Anhörung dürfte es vorrangig um den möglichen Chipschmuggel nach China gehen. Sollten die Eingeladenen absagen, drohen offizielle Vorladungen. Auch der für Exportkontrollen zuständige Staatssekretär für Industrie und Sicherheit wurde eingeladen. Zuvor befragte der Senat bereits Nvidia-Chef Jensen Huang zu dessen Affären und dem möglichen Chipschmuggel."
-  },
-  {
    "titel": "Chip-Schmuggel nach China: Nvidia-Skandal sorgt für offenen Streit in Trumps Regierung",
    "quelle": "Tagesspiegel",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZVJ3dDJDVmZDOEFtc3pTR2JCQnFVRUFBbHZONXlvYVN4TS0wenV4cUV3SFRWbE1wOF9haVlwbEtuSWZ2TENQU1h3MlpaWW9XYm1kRVVGd3VjeXJCX1FySXF6djl1NkN6ZDZsbUJ4cEVkZkxJTGR4OFdfTEwzRXZROTFpQWhQbDFJNk9XV25Ocmh3VVp2R0pKUzFqMjNPam4tTW1BTXBTRC1ROWpYZ05uZV9BY2VYYjc5RXd3NUdYVU0tdzJUTXdLaEpTeGFUR0Y2dmdtWHVBaGVpc2s?oc=5",
@@ -411,6 +411,13 @@
    "datum": "2026-12-17T10:42:00+00:00",
    "thema": "Handel",
    "text": "US-Handelsminister Howard Lutnick hat im US-Senat angekündigt, dass eine Managerin des in Singapur ansässigen Nvidia-Kunden Megaspeed und ihr Geschäftspartner sehr bald angeklagt werden. Laut Lutnick hängen die Anklagen mit dem Schmuggel von Nvidia-Chips nach China zusammen. Megaspeed stand länger im Visier der US-Behörden. Nvidia stoppte den Verkauf an die Firma. Berichten zufolge hielt sie sich zuletzt in China auf."
+  },
+  {
+   "titel": "Nvidia: US-Wirtschaftsminister Lutnick bestreitet Mitschuld im Spionageskandal",
+   "quelle": "ZEIT ONLINE",
+   "link": "https://www.zeit.de/politik/ausland/2026-12/howard-lutnick-nvidia-cantor-fitzgerald-china",
+   "datum": "2026-12-17T10:41:00+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Arm und Anthropic erweitern Model Hardware Standard auf Robotik und Industrieautomation",
@@ -511,7 +518,8 @@
    "quelle": "DataCenter-Insider",
    "link": "https://www.datacenter-insider.de/sind-ki-rechenzentren-wassersaeufer-a-11983f1219063864291270c35b1f3636/",
    "datum": "2026-12-17T02:00:00+00:00",
-   "thema": "Rechenzentren"
+   "thema": "Rechenzentren",
+   "text": "Eine Studie des Öko-Instituts im Auftrag von Greenpeace beziffert den Wasserverbrauch deutscher Rechenzentren für 2025 auf rund 13 Milliarden Liter. Bis 2030 könnten es bis zu 27 Milliarden Liter sein. Gegenrechnungen kommen auf 2 bis 6 Milliarden Liter. Fachleute urteilen unterschiedlich, die Datenbasis gilt als dünn. Die Registerwerte erfassen das gesamte zufließende Wasser, nicht nur die verdunstete Menge."
   },
   {
    "titel": "Interne US-Berichte zeigen industriellen GPU-Schmuggel mit Nvidia-Hardware nach China",
@@ -561,13 +569,6 @@
    "thema": "Selbstfahrend"
   },
   {
-   "titel": "Teslas Robotaxi Cybercab verirrt sich auf Strandpromenade",
-   "quelle": "Dosya Haber",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHJqTkNGdmNjSDFTTDh2U1R6NzBWQURKT2R2UWJvSkwyVHhmd1d3OGxkRVNuWGJEQTl6SmdfWjh0TExrbklRbFZhT1pISnMwX3ZnbEQwSkh6V1U0Zld6dGZmVDFGTFdPMy0tTHdJZnl3X2lGVTlzUFZjUmNhSHlqeDZWLWVpTUFKOUk5dkNvTERWVE1ORUhQeWEzcW9jZVQyREE?oc=5",
-   "datum": "2026-12-16T22:52:00+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
    "titel": "Teslas Cybercab verirrt sich in Miami Beach auf Fußgängerpromenade",
    "quelle": "heise online",
    "link": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html",
@@ -581,7 +582,7 @@
    "link": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html",
    "datum": "2026-12-16T22:33:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach auf eine Strandpromenade für Fußgänger und Radfahrer geraten. Laut einem Augenzeugen mussten Spaziergänger und Jogger ausweichen. Erst als der Zeuge sich mit seinem Fahrrad in den Weg stellte, hielt das Auto an. Ein Polizeisprecher warnte, jemand hätte erfasst werden können. Tesla äußerte sich zunächst nicht."
+   "text": "Ein fahrerloses Tesla-Robotaxi ist in Miami Beach auf eine Strandpromenade für Fußgänger und Radfahrer geraten. Spaziergänger und Jogger mussten ausweichen. Ein Augenzeuge stellte sich mit seinem Fahrrad in den Weg, woraufhin der Wagen anhielt. Ein Polizeisprecher sagte, der Vorfall hätte tragisch enden können. Tesla äußerte sich zunächst nicht. Die Polizei forderte Tesla auf, die Promenade per Geofencing zu sperren."
   },
   {
    "titel": "So unhygienisch sind Saug-Wischroboter wirklich",
@@ -602,7 +603,8 @@
    "quelle": "DER SPIEGEL",
    "link": "https://www.spiegel.de/ausland/schmuggel-von-nvidia-chips-howard-lutnick-hat-jensen-huang-hofiert-kostet-ihn-das-seinen-job-a-e36ec950-ad5d-459e-9345-b044e639bfa6",
    "datum": "2026-12-16T21:40:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Howard Lutnick hat Nvidia-Chef Jensen Huang öffentlich gelobt und ihn einen nationalen Schatz genannt. Seine Kritiker sagen, er habe den Schmuggel von Nvidia-Chips nach China begünstigt. Diese Vorwürfe sind Behauptungen der Kritiker. Nun muss sich Lutnick vor dem Kongress verantworten. Dabei soll es wohl auch um die Geschäfte seiner Söhne gehen."
   },
   {
    "titel": "Trump und Xi beraten über US-Chipexporte nach China",
@@ -696,6 +698,13 @@
    "datum": "2026-12-16T08:49:00+00:00",
    "thema": "Rechenzentren",
    "text": "Der Widerstand gegen Rechenzentren wächst. Umweltverbände fordern einen Baustopp, linke Gruppen planen Proteste. In Berlin-Mariendorf entdeckte ein Sicherheitsmitarbeiter am 5. November 2025 eine verdächtige Vorrichtung an einer Trafostation auf einem Gelände, auf dem der US-Betreiber Virtus einen Campus bauen soll. Der Staatsschutz stuft ein danach veröffentlichtes Bekennerschreiben nach Polizeiangaben als authentisch ein. Nodes of Resistance nennt die Anti-Atomkraft-Bewegung als Vorbild."
+  },
+  {
+   "titel": "Tesla AI4: Jedes Auto soll zum Robotaxi werden",
+   "quelle": "elektroquatsch",
+   "link": "https://www.elektroquatsch.de/artikel/tesla-ai4-jedes-auto-soll-zum-robotaxi-werden",
+   "datum": "2026-12-16T08:28:00+00:00",
+   "thema": "Selbstfahrend"
   },
   {
    "titel": "Neura Robotics baut Fitnessstudio für Roboter bei Stuttgart",
@@ -954,13 +963,6 @@
    "datum": "2026-12-15T06:34:00+00:00",
    "thema": "Handel",
    "text": "Nvidia steht wegen mutmaßlicher Umleitung von KI-Chips nach China unter Prüfung. Laut Vorwürfen sollen Hochleistungschips im Wert von mehreren Milliarden Dollar unter Missachtung eines US-Verbots dorthin gelangt sein. US-Staatsanwälte werfen dem Unternehmen Megaspeed aus Singapur vor, geholfen zu haben, was dieses zurückweist. Nvidias Abhängigkeit von Fabriken und Rechenzentren in Asien bleibt im Fokus der US-Gesetzgeber."
-  },
-  {
-   "titel": "Der Winbot W2S Omni braucht dank Akkustation keine Steckdose direkt am Fenster. Bei Amazon ist das Set für 278,55 Euro inklusive Versand gelistet",
-   "quelle": "COMPUTER BILD",
-   "link": "https://www.computerbild.de/artikel/deals-haus-garten-fensterputzroboter-ecovacs-winbot-w2s-omni-amazon.-42516257.html",
-   "datum": "2026-12-15T05:20:00+00:00",
-   "thema": "Pflege und Alltag"
   },
   {
    "titel": "Autonomes Fahren: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
