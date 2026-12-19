@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T10:18:43.013883+00:00",
+ "aktualisiert": "2026-12-19T11:17:43.821004+00:00",
  "meldungen": [
   {
    "titel": "Aikido Technologies skal teste havvinddrevet datasenter utenfor Stavanger",
@@ -37,6 +37,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Flytende datasenter installeres i Norge",
+   "quelle": "Finansavisen",
+   "link": "https://www.finansavisen.no/teknologi/2026/12/19/8404963/flytende-datasenter-installeres-i-norge",
+   "datum": "2026-12-19T01:23:00+00:00",
+   "thema": "Datasentre"
+  },
+  {
    "titel": "Wayve starter selvkjørende taxier i London sammen med Uber",
    "quelle": "Daily Mail",
    "link": "https://www.dailymail.com/sciencetech/article-16376917/Driverless-taxis-Londons-safety-test.html",
@@ -45,12 +52,12 @@
    "text": "Wayve samarbeider med Uber og har siden september kjørt selvkjørende taxier i London. Selskapet har en flåte på 15 biler, som er Ford Mustang Mach-E. Ifølge Wayve har mer enn 140 000 londonere meldt seg for å kjøre med en av bilene. En sikkerhetsfører sitter foran, men ifølge artikkelen styrer AI-føreren bilen under normale forhold."
   },
   {
-   "titel": "Indisk humanoid robot TAARA vist på Army House i New Delhi",
-   "quelle": "Indian Masterminds",
-   "link": "https://indianmasterminds.com/news/defence/indias-robotics-army-era-starts-with-taara-humanoid-robot-know-its-advanced-capabilities-259656/",
-   "datum": "2026-12-19T00:07:00+00:00",
-   "thema": "Roboter",
-   "text": "Det indiske selskapet General Autonomy viste den humanoide roboten TAARA på Army House i New Delhi sammen med robothunder, robotmuldyr og militære droner. Roboten ble vist under Shaurya Sandhya arrangert av hærsjef general Dhiraj Seth 14. desember 2026. Bilder viser roboten med gevær, men hæren har ikke tatt den i bruk. Selskapet hevder den kan gå i trapper."
+   "titel": "Førerløse drosjer kjører i London, og Wayve viser hvordan bilene tar valg",
+   "quelle": "Daily Mail",
+   "link": "https://www.dailymail.com/sciencetech/article-16376917/Driverless-taxis-Londons-safety-test.html",
+   "datum": "2026-12-19T00:42:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Wayve har siden september samarbeidet med Uber om førerløse drosjer i London. Flåten på 15 biler kjører med ekte kunder, og selskapet oppgir at over 140 000 londonere har meldt seg. Daily Mail fikk se teknologi som skal forutse farlige situasjoner og en simulator for AI-føreren. Wayve hevder at dette gjør bilene tryggere enn mennesker. En sikkerhetsfører sitter i bilen."
   },
   {
    "titel": "Putin vender seg mot robotene",
@@ -102,13 +109,6 @@
    "thema": "Datasentre"
   },
   {
-   "titel": "Flytende datasenter installeres i Norge",
-   "quelle": "Stavanger Aftenblad",
-   "link": "https://www.aftenbladet.no/innenriks/i/aGWay5/flytende-datasenter-installeres-i-norge",
-   "datum": "2026-12-18T13:09:00+00:00",
-   "thema": "Datasentre"
-  },
-  {
    "titel": "Asia i kappløpet om å integrere roboter i hverdagen.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanlseE54c0ZDV1J3VTNJZXZ4dXQtMi1QT1FQbUQ4SmJfeWFKTkQ2RG1FM2JKakJvaEtmYjNnQ3p6bUpYYU1yRkw0dktMUk5QM3R5bzAxNjNnN01WWFZrNktRLVZzWXpOUnZZTlhTM001TFNHS3Q4QnJqbkd2RExlV3E2NzRrcWNhVmJR?oc=5",
@@ -122,6 +122,14 @@
    "datum": "2026-12-18T09:35:00+00:00",
    "thema": "Selvkjørende",
    "text": "Tesla har sendt inn en varemerkesøknad i Sveits for navnet «TESLA ROBOT TAXI». Søknaden ble levert 14. desember og venter fortsatt på behandling hos sveitsiske myndigheter. Den dekker blant annet autonome elbiler, bestillingsprogramvare og utleie av biler mellom privatpersoner. Tesla har også tatt Cybercab med til Zürich og søkt om godkjenning av sitt assisterte kjøresystem i Sveits."
+  },
+  {
+   "titel": "Tesla søker om Robotaxi-varemerke i Sveits",
+   "quelle": "TESLARATI",
+   "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
+   "datum": "2026-12-18T09:35:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla har sendt inn en varemerkesøknad i Sveits for navnet TESLA ROBOT TAXI. Søknaden dekker blant annet selvkjørende elbiler, programvare for bestilling av turer og utleie av biler. Den ble levert 14. desember og venter på behandling hos sveitsiske myndigheter. Tesla har bedt om godkjenning av sitt assisterte kjøresystem i Sveits, med avgjørelse ventet innen årets slutt."
   },
   {
    "titel": "Forslag kan stoppe datasen­terplaner: - Vi gir oss ikke",
@@ -182,6 +190,13 @@
    "datum": "2026-12-18T00:51:00+00:00",
    "thema": "Handel",
    "text": "Endúr (ENDUR) kjøper det svenske selskapet Bäckström Anläggning for en selskapsverdi på 620 millioner svenske kroner. Entreprenøren venter en årsomsetning på 1,1 milliarder svenske kroner og et driftsresultat på 110 til 115 millioner. Datasentre står for 50 til 60 prosent av omsetningen. Oppkjøpet ventes gjennomført rundt månedsskiftet januar til februar, forutsatt nødvendige godkjenninger."
+  },
+  {
+   "titel": "Colovore sikrer opptil 600 millioner dollar til utvidelse av KI-datasentre",
+   "quelle": "Securities.io",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZjVWR1pLc0prWlNaeGZLdl9HMXZIVEdMTmhJSHF6TWJuSFRGV0l2LThmY3pIZzhPMERieHVoWS05NUUxaVkwNFlrRTZnTnFCWXg2aTFwcXdoTHJvQl8tUVkxNkpYdnlUb21VQ2FQcEx1aVUwcDFQamJXWGh4cEtUTl9EbGs5M0dyR2FMNXZPS19TR2F1WjJubg?oc=5",
+   "datum": "2026-12-18T00:29:02+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Tesla Cybercab uten ratt skal ha kjørt inn på gangsti i Miami Beach",
@@ -318,11 +333,12 @@
    "text": "USAs handelsminister Howard Lutnick pekte på andre enn seg selv da han skulle forklare hvordan Nvidias brikker kom utenom eksportforbudet og inn i Kina. Han møtte opp i Senatet, der han hevdet at andre hadde gjort noe galt. Artikkelen beskriver hans opptreden som høylydt, og han ga andre skylden for hvordan saken utviklet seg."
   },
   {
-   "titel": "Lutnick gav de andre skylden for Nvidia-kaos",
+   "titel": "Lutnick ga andre skylden for Nvidia-kaos",
    "quelle": "Politiken",
    "link": "https://politiken.dk/internationalt/art11103284/Lutnick-gav-de-andre-skylden-for-Nvidia-kaos",
    "datum": "2026-12-17T13:44:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "USAs handelsminister Howard Lutnick ga i Senatet andre skylden da han skulle forklare hvordan Nvidia-brikker ble sendt utenom eksportforbudet og inn i Kina. Artikkelen skriver at president Donald Trump hadde ventet at Lutnick skulle legge lokk på Nvidia-skandalen. I stedet pekte Lutnick på alle andre enn seg selv, og han beskyldte andre for å ha gjort noe feil."
   },
   {
    "titel": "AI-agenter og roboter får sin egen «svarte boks»",
@@ -590,14 +606,6 @@
    "datum": "2026-12-16T13:44:00+00:00",
    "thema": "Handel",
    "text": "Donald Trump og Xi Jinping drøftede sikkerhedsregler for kunstig intelligens under en afslutningsmiddag ved G20-topmødet. Trump sagde til Reuters, at hvis Xi indfører regler, vil han også gøre det. Han afviste samtidig et globalt regime for AI-regulering. Ifølge Xinhua blev landene enige om at samarbejde om chips, især de mindre avancerede."
-  },
-  {
-   "titel": "Trump vurderer å følge Kinas linje i AI-regler",
-   "quelle": "Jyllands-Posten",
-   "link": "https://jyllands-posten.dk/international/ECE19934741/trump-overvejer-at-foelge-kinas-kurs-omkring-airegler/",
-   "datum": "2026-12-16T13:44:00+00:00",
-   "thema": "Handel",
-   "text": "Donald Trump og Xi Jinping diskuterte sikkerhetsregler for kunstig intelligens ved G20-toppmøtet i USA. Trump sier til Reuters at han vil innføre slike regler dersom Xi gjør det. Ifølge Xinhua ble USA og Kina enige om å samarbeide om mindre avanserte chips. Amerikanske myndigheter anklager Nvidia-sjef Jensen Huang for forbindelser til en mulig kinesisk agent, noe Kina avviser."
   },
   {
    "titel": "Datasentre kan havne bakerst i nettkøen og få egen effektavgift",
@@ -981,18 +989,18 @@
    "thema": "Roboter"
   },
   {
+   "titel": "SERES lanserer AIROB for å overføre kjøretøyteknikk til fysisk KI",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2hLU1pLNnh6RmNiV1MzSmg0RmhNZUVNZUdIaEdKR2F2Wi1jQVpWQXd3WERjbkhqSk5JYkNjdFJEVkxnN2lfNXVCYXNTMm9UbTZwd3lSRHJhZTVuTnlFdjdyWkwwVkcxRmNxck9PcTZ1eE03eFFBYnEzbGlFWW5IaEhiczV1RHhLVnRkY21kZTBvSmxWb0hV?oc=5",
+   "datum": "2026-12-14T07:45:02+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "Stortinget med lang kravliste om norske datasentre",
    "quelle": "Kode24",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRkd0emRRa09PTnRSek5UbVBpNHkwSG1TRE1rcmU0YTAwOFdqdmNLMjE1bzI4U3NpTld3UWdDRm1RMWIxWDV3bi1OTUpCOUFKUnF4V0FmRU53UzJFNEJFTmJ4eGozWWVxNWJuTzJ3SWtqRWJOTzM5dUQ0ZXg4QnhkS0ZuMnpuZ09hZVc3ZExqQ3FxUQ?oc=5",
    "datum": "2026-12-14T07:16:15+00:00",
    "thema": "Datasentre"
-  },
-  {
-   "titel": "DNP og ATOM inngår intensjonsavtale om utvikling av japanske humanoide roboter",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamNYREZydGZoOXpuaUU0dVBtZDBScFZVbUFvb1Z1ZE9VbE5pdjFFclR5c1ZUSFAybnFtMUQ2ZC1QVXBZdlFxYURhRGRSZW1lZ3loMGJPZy1sbkNDRHlwMS1LNmhfMHNxSGJuNmRHaGtLcWRSd19ibTFiS3BwUjZqUW94UVNVRm00MDhxNDJFVQ?oc=5",
-   "datum": "2026-12-14T06:56:02+00:00",
-   "thema": "Roboter"
   },
   {
    "titel": "Rivian D2: Uber skal kjøpe 10 000 robotaxier uten sjåfør",
@@ -1129,6 +1137,14 @@
    "datum": "2026-12-13T05:00:00+00:00",
    "thema": "Omsorg og hjem",
    "text": "Roborock Saros 20 Neo har samme sugeevne og chassis som Saros 20, men har et lidar-tårn som kan senkes ned i robotten. Den kommer under kjøkkenskap med lave sokler og under sofaer. Når tårnet er nede, er robotten 7,98 centimeter høj. Ifølge Roborock kan støvposen holde i op til 65 dage. Modellen selges i USA som Qrevo Edge 3 Pro."
+  },
+  {
+   "titel": "Test: Roborock Saros 20 Neo rengjør under lave møbler og over høye dørterskler",
+   "quelle": "recordere",
+   "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
+   "datum": "2026-12-13T05:00:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "Roborock Saros 20 Neo har samme sugeevne og samme klatrechassis som topmodellen Saros 20, men et lidar-tårn som kan senkes ned i roboten. Anmelderen skriver at roboten kommer inn under kjøkkenskap med lave sokler og under lave møbler. Med tårnet nede er roboten 7,98 centimeter høy. Dockingstasjonen tømmer støvbeholderen og vasker moppeputene med vann på opptil 100 grader, ifølge Roborock."
   },
   {
    "titel": "LG Displays Real Face gir humanoide roboter programvarestyrte ansiktsuttrykk",

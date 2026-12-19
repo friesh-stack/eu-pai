@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T10:18:43.013883+00:00",
+ "aktualisiert": "2026-12-19T11:17:43.821004+00:00",
  "meldungen": [
   {
    "titel": "Exportbeschränkungen nach China: Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben",
@@ -80,11 +80,33 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Roboterhund bewältigt Wanderung in den Schweizer Alpen erfolgreich",
+   "quelle": "The Portugal News",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRFdqR2dRVVdRMF9fSFdObllpOGNkdExGcE5WZHlEUzZ0ODZZZnZyQ1lTeWQxdEo4ZFJuazVpRFkxQy1jd1A3ejBYSkJhdVE2QlYtdXlMQWFfaThlbzJsUGt3MnEyQld3angySVBfcnEtMVpLSnJQMGxIZF8xT2JDMkNoM2FqZnZqMGc5d1VGbkNjd2JEelpKM0VGMFNrTlJZMnpMTE9TMEpqQUFpSmNNNUNOdFJlTUJzZVZWTw?oc=5",
+   "datum": "2026-12-18T20:24:28+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "Nvidia-Skandal: USA setzen 47 Firmen auf schwarze Liste",
    "quelle": "Yahoo! Finanzen Deutschland",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSUQ2ZXZqckphTTdBaUdaRzU0OWxlVnF5bTdvWlNlTE0zRjllb3FwdWdpdmdadlJFZmhnU1piQXU5U0xYd3hlN1pRT3dFbkg2UGM5b3lZRE1OY2w2Uk5kb3Y5UGd5RGxvRFV4NmI1ZEtJWnE4dnlwMHoxeDZRUUpqVEJWS0xicGdVaUZtVA?oc=5",
    "datum": "2026-12-18T19:21:08+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Nvidia H200: Bessent zur Exportgrenze nach China",
+   "quelle": "NeoTeo",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeHlnYlFfU3hSYzFxM1JodVJqVnFqT2lYWTNmYmNIWDRvVVI3UzhTM0w3VWRqcndqakhtamZ0MWlmZkVFNWFSVDVvQXhWN0I0ZUtDMkJRQkh5Z1VqVDFRT3NBZFFIeDN4czZRb2dMQ1VtQTFUUmNZNTJnRklUengxQUZoWlB2Q0ZxWTRRQ21n?oc=5",
+   "datum": "2026-12-18T18:39:31+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "250 Millionen AUD für Wasserrecycling: NEXTDC setzt beim KI-Boom auf neue Infrastruktur – De.mem bietet dezentrale Wassertechnik",
+   "quelle": "wallstreet-online",
+   "link": "https://www.wallstreet-online.de/nachricht/21862770-250-millionen-aud-wasserrecycling-nextdc-ki-boom-infrastruktur-de-mem-dezentrale-wassertechnik",
+   "datum": "2026-12-18T16:00:00+00:00",
+   "thema": "Rechenzentren",
+   "text": "NEXTDC, ein australischer Rechenzentrumsbetreiber, setzt am Standort S4 Sydney auf aufbereitetes Abwasser. Der Infrastrukturbetreiber coNEXA will dafür 250 Millionen australische Dollar in sein Recyclingwassernetz investieren. Geplant sind täglich bis zu 16 Millionen Liter aus der Anlage Fairfield, erste Lieferungen sind für Ende 2027 vorgesehen. Nach Angaben des Unternehmens könnten jährlich bis zu 5,8 Milliarden Liter Wasser genutzt werden."
   },
   {
    "titel": "Land fordert bessere Regeln für Rechenzentren",
@@ -100,6 +122,13 @@
    "datum": "2026-12-18T14:15:00+00:00",
    "thema": "Handel",
    "text": "Die USA haben im Spionageskandal um Nvidia 47 Firmen auf eine schwarze Liste gesetzt, darunter die indonesische Tochter von Megaspeed. Laut Handelsministerium besteht bei diesen Unternehmen ein erhebliches Risiko der Weitergabe fortschrittlicher Rechentechnik. Megaspeed soll US-Exportbeschränkungen umgangen und Nvidia-Chips für künstliche Intelligenz nach China geliefert haben. Handelsminister Lutnick wies eine Mitverantwortung zurück; mehrere Senatoren forderten seinen Rücktritt."
+  },
+  {
+   "titel": "Nvidia fordert Neoclouds auf, Verstöße gegen Exportkontrollen zu melden",
+   "quelle": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWNrbUtTT0FGUTlkdGZ0blRUa1NLa1BRWmVHaFNHZUNNWlZaWERia1M1aGVHcEl3bDktRks5WjNteHhJYTUyTnBXYjVqVElUVURiazNTamlwVWg1OG9vWk1ZVkJpMXBDQ0kwMi1COWE0NUFPSXpyeVBFQTdlWmVVdmpBRVI4QWdnUjBycGRxVVJ3WmkwU0VKRUpFTTRvMWJJSlN3Zw?oc=5",
+   "datum": "2026-12-18T14:01:02+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Pony.ai und Verne erweitern Robotaxi-Abdeckung in Zagreb",
@@ -121,7 +150,21 @@
    "link": "https://www.deskmodder.de/blog/2026/12/18/irobot-roomba-mini-ausprobiert/",
    "datum": "2026-12-18T07:29:00+00:00",
    "thema": "Pflege und Alltag",
-   "text": "Der Roomba Mini von iRobot misst 24,5 Zentimeter im Durchmesser und wiegt rund zwei Kilogramm. Seine Station ist 21,2 x 17,8 x 28,5 Zentimeter groß. Der Tester berichtet, dass die WLAN-Verbindung erst mit einem schlichten Netzwerknamen und einfacherem Passwort funktionierte. Dank seiner Größe fährt der Sauger zwischen Stuhlbeinen hindurch und erreicht Nischen, die große Geräte auslassen."
+   "text": "Der Roomba Mini von iRobot misst 24,5 Zentimeter im Durchmesser und wiegt rund zwei Kilo. Die Station ist mit 21,2 x 17,8 x 28,5 Zentimetern kompakt, der Sauger ist wegen des Laserturms 9,2 Zentimeter hoch. Beim Test verband sich das Gerät zunächst nicht mit dem WLAN, weil Netzname und Passwort zu komplex waren. Danach lief die Verbindung stabil."
+  },
+  {
+   "titel": "Mercedes-Benz, Momenta und Lumo testen ihr Robotaxi in Abu Dhabi",
+   "quelle": "Foro3D",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWGJVSnhSOGk1VHdFZ0pZX245YjE2d3o2YktfZ1EwWmEtTGFvbGFfeFQzdkZpa1FidzhkQ2xmSHI2QkJtMk5FQ1dmMDRVajRmSHp0WEhSOEt1Mkd5b2ZWSGNXQkU2c05tYmFSelhoWGtENjBEaUcwWHJQLUNFWGV6YjJxOWdEZ0ljcmoxM3U1dlptTEItV1p2YTFXSzdDU0trQVMzdkJn?oc=5",
+   "datum": "2026-12-18T07:24:32+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "Autonomes Fahren im Rhein-Main-Gebiet: Mehr als 130.000 Kilometer im Testbetrieb",
+   "quelle": "Vorsprung Wetterau",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWTlTa0NWb0NnMUFnRTZRaEF0aXc3anhVY00yZURhQkVDYVEtbHIwcEFJRkZQMWVvZHBwX2hBMHZabVBhcmJVMnRPcGEzVEhBWFBBYUt3VTJBQ0lFZjhZUE5Xd3U3WkliUkNWMmJ6N3B4QzFXeWVaOVk1SW9jczQ0b1R1Q3ptVHZvbjlIdUJhbXEzR3dnRmxWVTI0S19kb1dlSk1TRVdzdFcxTGZOaGNLbE90ejQ3TzdvekZNYlRGd3pFOG9zTkNxa0NucG9VbzdKd3Utc25R?oc=5",
+   "datum": "2026-12-18T07:23:15+00:00",
+   "thema": "Selbstfahrend"
   },
   {
    "titel": "Mercedes vor Tesla: Jetzt beginnt die nächste Revolution auf Deutschlands Straßen",
@@ -146,19 +189,20 @@
    "text": "Das Reutlinger Unternehmen Neura Robotics plant in Leinfelden-Echterdingen ein Trainingslabor für Roboter, das sogenannte Robo Gym, im Frühjahr 2027. Es soll in einer ehemaligen Werkshalle von Bosch Power Tools entstehen. Laut dem Unternehmen kann KI-gestützte Robotik Produktionskosten um bis zu 30 Prozent senken. Ein Trainingsgelände gibt es bereits in München, weitere sind in Zürich und Aachen geplant."
   },
   {
-   "titel": "Nvidia hat ein Milliardenproblem: Verbotene KI-Chips tauchen in China auf",
-   "quelle": "Business Insider Deutschland",
-   "link": "https://www.businessinsider.de/wirtschaft/nvidia-hat-ein-milliardenproblem-verbotene-ki-chips-tauchen-in-china-auf/m8qf39v/",
-   "datum": "2026-12-18T05:52:00+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "Hyundai erhöht Plan für KI-Rechenzentrum in Saemangeum auf rund 10 Billionen KRW",
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/de/hyundais-saemangeum-ai-data-center-plan-grows-to-about-krw-10-trillion/",
    "datum": "2026-12-18T05:33:00+00:00",
    "thema": "Rechenzentren",
    "text": "Hyundai Motor Group hat die geplanten Investitionen in sein KI-Rechenzentrum in Saemangeum von 5,8 Billionen KRW auf rund 10 Billionen KRW erhöht. Der Baubeginn ist für März 2027 vorgesehen, der Abschluss ist für 2029 geplant. Die Anlage soll Forschung zu autonomem Fahren und Robotik unterstützen. Für die erste Solarphase mit 200 Megawatt sind rund 344,2 Milliarden KRW geplant."
+  },
+  {
+   "titel": "Hyundais Plan für ein KI-Rechenzentrum in Saemangeum wächst auf rund 10 Billionen KRW",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/de/hyundais-saemangeum-ai-data-center-plan-grows-to-about-krw-10-trillion/",
+   "datum": "2026-12-18T05:33:00+00:00",
+   "thema": "Rechenzentren",
+   "text": "Hyundai Motor Group erhöhte die geplanten Investitionen in ihr KI-Rechenzentrum in Saemangeum nach eigenen Angaben von 5,8 auf rund 10 Billionen KRW, dank zusätzlicher Mittel globaler Anleger. Am 18. Dezember 2026 wurden Vereinbarungen unterzeichnet, die Bau, Betrieb und GPU-basierte Rechendienste regeln. Baubeginn ist für März 2027 vorgesehen, die Fertigstellung für 2029. Die Anlage soll Forschung zu autonomem Fahren und Robotik unterstützen."
   },
   {
    "titel": "Physical Intelligence: 1,5 Mrd. Dollar für ein Roboter-Gehirn",
@@ -236,7 +280,8 @@
    "quelle": "Yahoo Finanzen",
    "link": "https://de.finance.yahoo.com/nachrichten/braver-hund-anthropic-chef-ki-130217718.html",
    "datum": "2026-12-18T00:02:00+00:00",
-   "thema": "Roboter"
+   "thema": "Roboter",
+   "text": "Dario Amodei, Chef des KI-Unternehmens Anthropic, beschreibt sein KI-Modell Claude in einem Interview als Golden Retriever. Er begründet das mit Freundlichkeit, Loyalität und dem Wunsch, Aufgaben zu erledigen. Gefragt, ob künstliche Intelligenz empfindungsfähig sei, sagte er, man kenne die Antwort nicht und solle nach dem Vorsorgeprinzip handeln. Die Richtlinien des Unternehmens spiegeln diesen Gedanken laut Artikel wider."
   },
   {
    "titel": "Wirtschaftsminister Lutnick sieht sich 9 Vorwürfen im Zusammenhang mit Nvidia-Chips gegenüber.",
@@ -281,17 +326,18 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Freitag: Google beschränkt Suchergebnisse, US-Senat lädt Nvidia-Vorstände vor",
+   "quelle": "heise online",
+   "link": "https://www.heise.de/news/Freitag-Google-beschraenkt-Suchergebnisse-US-Senat-laedt-Nvidia-Vorstaende-vor-11565396.html",
+   "datum": "2026-12-17T21:15:00+00:00",
+   "thema": "Handel",
+   "text": "Der US-Senat hat Vorstandsmitglieder und den Chefjustiziar von Nvidia eingeladen, im Januar freiwillig unter Eid öffentlich auszusagen. Bei einer Anhörung dürfte es vorrangig um den möglichen Chipschmuggel nach China gehen. Sollten die Eingeladenen absagen, drohen offizielle Vorladungen. Auch der für Exportkontrollen zuständige Staatssekretär für Industrie und Sicherheit wurde eingeladen. Zuvor befragte der Senat bereits Nvidia-Chef Jensen Huang zu dessen Affären und dem möglichen Chipschmuggel."
+  },
+  {
    "titel": "Chip-Schmuggel nach China: Nvidia-Skandal sorgt für offenen Streit in Trumps Regierung",
    "quelle": "Tagesspiegel",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZVJ3dDJDVmZDOEFtc3pTR2JCQnFVRUFBbHZONXlvYVN4TS0wenV4cUV3SFRWbE1wOF9haVlwbEtuSWZ2TENQU1h3MlpaWW9XYm1kRVVGd3VjeXJCX1FySXF6djl1NkN6ZDZsbUJ4cEVkZkxJTGR4OFdfTEwzRXZROTFpQWhQbDFJNk9XV25Ocmh3VVp2R0pKUzFqMjNPam4tTW1BTXBTRC1ROWpYZ05uZV9BY2VYYjc5RXd3NUdYVU0tdzJUTXdLaEpTeGFUR0Y2dmdtWHVBaGVpc2s?oc=5",
    "datum": "2026-12-17T20:29:04+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Lutnick schlägt Regelung vor, um nach China geschmuggelte KI-Chips zu deaktivieren",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDUwSkRFbjFzZjZiM1dOeEl0ZDhKYzkwZmU3M0RGbXZ2X2xyd0duOC1yQnM0X2dVcWNIMjFFc3EwNzJDSHp3cjhyY0FlM0FXNmZiWksta1JfQnh6MFpEUWswSHJ6X0x3STJfZXQ2ZmhacHdiTHJkUGNaWWJNX2c4U29QSG5pRUY5TnRkWUxMcw?oc=5",
-   "datum": "2026-12-17T20:17:09+00:00",
    "thema": "Handel"
   },
   {
@@ -534,7 +580,8 @@
    "quelle": "heise online",
    "link": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html",
    "datum": "2026-12-16T22:33:00+00:00",
-   "thema": "Selbstfahrend"
+   "thema": "Selbstfahrend",
+   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach auf eine Strandpromenade für Fußgänger und Radfahrer geraten. Laut einem Augenzeugen mussten Spaziergänger und Jogger ausweichen. Erst als der Zeuge sich mit seinem Fahrrad in den Weg stellte, hielt das Auto an. Ein Polizeisprecher warnte, jemand hätte erfasst werden können. Tesla äußerte sich zunächst nicht."
   },
   {
    "titel": "So unhygienisch sind Saug-Wischroboter wirklich",
@@ -1294,13 +1341,6 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDJ2cDA0eUdocG9mcmt6M2pNVkVyczZyR3RIUmtaNE9IRkN4dFBxbHFGcFlKQ1lfbVdEd3BDTnRDWUJCS3FDOG1ZejRRRWVLY0hfbG8tU29NNnpEd2lZYmZ6QXZuQTRHZUpQeXg1b0Q3aUVvMW9kbWd2ZmU5R1lWdVhwZnJlZ0lnd3JuYUxWSjI3STNpYVVCLW9xdHpmNlFXSnFXYktFcXROVnNWM2N0bTdPeVVwMGQtVUE?oc=5",
    "datum": "2026-12-12T12:22:09+00:00",
    "thema": "Rechenzentren"
-  },
-  {
-   "titel": "Drohnen-Terminator und Roboter-Tiger: China rüstet seine Maschinen-Armee auf",
-   "quelle": "Der Standard",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM3BpZUJMSmhJaHg1Q1RlOHNTUmx1Qm9UbDQ4aTBrSWhDNk9LcjRMZ1RBUm5YTzh5LW5xRU1CTjFpeG15MmpMUlJrSG8yQ2NpWUpFSG9UZWhpZjQyZWZlTXE1S0I5UHY0MkhFSEFoNXNpNkhsMFpsdlRVWVR0VXRRbDI1WU5Ha0RjdWFkMXBrSUZ6UGtEUDdZTEpZSWkxeGhEbXFFZnplNVhIQUxDOXRUVGxrMzNSMVVsQVUxSVctRTQ?oc=5",
-   "datum": "2026-12-12T11:01:00+00:00",
-   "thema": "Roboter"
   }
  ]
 }

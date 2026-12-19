@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T10:18:43.013883+00:00",
+ "aktualisiert": "2026-12-19T11:17:43.821004+00:00",
  "meldungen": [
   {
    "titel": "Kina trapper opp standardiseringen i humanoide robotindustrien.",
@@ -31,12 +31,20 @@
    "text": "Wayve og Uber har sat førerløse robottaxaer i drift i London med en flåde på 15 biler, som har kørt rigtige kunder. Ifølge Wayve har over 140.000 londonere tilmeldt sig muligheden for at blive kørt i en autonom bil. Bilerne er Ford Mustang Mach-E med en sikkerhedsfører på forsædet, men AI-føreren styrer dem uden for ekstraordinære situationer."
   },
   {
-   "titel": "Indiske hær viser humanoid robot TAARA uden at tage den i brug",
+   "titel": "Selvkørende taxaer fra Wayve kører i London sammen med Uber",
+   "quelle": "Daily Mail",
+   "link": "https://www.dailymail.com/sciencetech/article-16376917/Driverless-taxis-Londons-safety-test.html",
+   "datum": "2026-12-19T00:42:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Wayve har sammen med Uber startet selvkørende taxaer i London, og en journalist fra Daily Mail har prøvet en af dem. Flåden tæller 15 biler, som er Ford Mustang Mach-E. Ifølge Wayve har mere end 140.000 londonere tilmeldt sig muligheden for at køre med. En sikkerhedsfører sidder stadig forrest, mens AI-føreren styrer bilen."
+  },
+  {
+   "titel": "Indisk hær viser humanoid robot TAARA, men ingen bekræftet operativ brug",
    "quelle": "Indian Masterminds",
    "link": "https://indianmasterminds.com/news/defence/indias-robotics-army-era-starts-with-taara-humanoid-robot-know-its-advanced-capabilities-259656/",
    "datum": "2026-12-19T00:07:00+00:00",
    "thema": "Robotter",
-   "text": "TAARA er en tobenet humanoid robot udviklet af General Autonomy, en startup i Bengaluru. Den blev vist i Army House i New Delhi sammen med robothunde, robotmuler og militære droner. Ifølge specifikationerne kan robotten gå, klatre trapper, åbne døre og håndtere værktøj. Billeder viser den med et gevær, men hæren har ikke taget robotten i brug, og der er ingen bekræftet indkøbsaftale."
+   "text": "Den indiske hær har vist den tohovede humanoide robot TAARA i Army House i New Delhi. Begivenheden blev arrangeret af hærchef general Dhiraj Seth. Ifølge specifikationer kan robotten gå, bestige trapper, åbne døre og håndtere værktøj. Virksomheden General Autonomy fra Bengaluru står bag den. Hæren har dog ikke bekræftet at robotten er i aktiv tjeneste."
   },
   {
    "titel": "NRTG: Robottaxi og førerassistanseteknologi driver nye fremskritt i bilindustrien.",
@@ -50,15 +58,24 @@
    "quelle": "Ekstra Bladet",
    "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotplaeneklipper-to-plaener-passage-vinterkoeb-2027/",
    "datum": "2026-12-18T16:00:00+00:00",
-   "thema": "Selvkørende"
+   "thema": "Selvkørende",
+   "text": "Artiklen gennemgår robotplæneklippere, der kan klippe flere græsarealer og køre mellem dem. MOVA ViAX 300 bruger kamera og understøtter kort og flere zoner, og den er beregnet til et samlet areal på højst 300 kvadratmeter. Segway Navimow i105E bruger virtuel afgrænsning. ANTHBOT Genie 800 kombinerer satellitpositionering og kamera. Worx Landroid Vision Cloud WR303E arbejder uden traditionel afgrænsningsledning."
   },
   {
-   "titel": "Rørsystemer får større rolle i væskekølede datacentre",
+   "titel": "Rørsystemer skal følge med de nye krav til datacentre",
    "quelle": "DatacenterDynamics",
    "link": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
    "datum": "2026-12-18T16:00:00+00:00",
    "thema": "Datacentre",
-   "text": "Rørsystemer bliver vigtigere i datacentre, fordi AI- og HPC-udstyr skaber mere varme end luftkøling kan klare. Viegas industridirektør Will Dutcher forklarer, at direkte chipkøling bruger koldplader og en væskekølingsløkke. Ifølge ham kan standardiserede færdige samlinger gøre installationen hurtigere. Ved ældre datacentre, designet til luftkøling, er pladsen ofte begrænset. Tidlig dialog med en rørpartner kan ifølge Viega reducere lækagepunkter."
+   "text": "Artiklen forklarer, at datacentre har brug for mere avancerede rørsystemer, fordi AI- og HPC-anlæg afgiver meget mere varme. Direkte væskekøling af processorer og grafikkort er blevet vigtigere, og traditionel luftkøling rækker ikke længere. Will Dutcher fra Viega peger på præfabrikerede komponenter og standardisering. Ombygning af ældre anlæg giver også udfordringer med plads og gennemføringer."
+  },
+  {
+   "titel": "Micron-aktien falder efter advarsel om datacenterregler og svagere forbrug",
+   "quelle": "The Star",
+   "link": "https://www.thestar.com.my/tech/tech-news/2026/12/18/micron-slides-as-consumer-market-weakness-looming-data-center-regulations-cloud-outlook",
+   "datum": "2026-12-18T14:46:00+00:00",
+   "thema": "Datacentre",
+   "text": "Micron's aktie faldt 7,5 procent fredag, efter at den amerikanske hukommelseschipproducent advarede om mulig svag efterspørgsel. Virksomheden nævnte strengere datacenterregler og svag forbrugerefterspørgsel. Selskabet planlægger investeringer på cirka 24 milliarder dollar i første halvår af regnskabsåret 2027. Desuden annoncerede det en investering på 25 milliarder dollar i en pakkefacilitet i New York. Morgan Stanley sænkede kursmålet til 1.000 dollar."
   },
   {
    "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
@@ -90,6 +107,14 @@
    "datum": "2026-12-18T02:10:00+00:00",
    "thema": "Handel",
    "text": "Kinas øverste markedstilsyn har godkendt en national standard, som giver hver robot en egen identitetskode på 20 tegn. Koden lagres på en sikker brik og trykkes på robotten, så maskinen kan spores tilbage til producent og byggemåned. Registreringen er foreløbig frivillig, men industri- og informationsteknologiministeriet har foreslået at gøre den obligatorisk. Kina har over to millioner industriroboter ifølge Den internationale robotføderation."
+  },
+  {
+   "titel": "Kina godkender identitetskode på 20 tegn til hver robot",
+   "quelle": "no.martincid",
+   "link": "https://no.martincid.com/technology-no/kina-vil-gi-hver-robot-en-livslang-id-kode-pa-20-tegn/",
+   "datum": "2026-12-18T02:10:00+00:00",
+   "thema": "Handel",
+   "text": "Kinas øverste markedstilsynsmyndighed har godkendt en national standard, som giver hver robot sin egen identitetskode på 20 tegn. Koden gemmes i en sikker chip inde i maskinen og trykkes på kabinettet. Den kan spore en robot tilbage til producent, model og byggemåned. Registreringen er foreløbig frivillig, men et ministerium har foreslået at gøre den obligatorisk."
   },
   {
    "titel": "WeRide præsenterer verdens første masseproducerede robotaxi med førerplads til højre",
@@ -309,11 +334,12 @@
    "text": "Teknologiindekset STAR 50 er faldet næsten 40 procent fra toppen i juni, men Beijing fortsætter med at investere i kunstig intelligens. I første halvår steg indekset 64 procent. Diana Choyleva, sjeføkonom i Enodo Economics, mener ikke, at faldet betyder enden på satsningen. USA's sperrer mod avancerede KI-chips gør den kraftigste datakraft til en mangelvare i Kina."
   },
   {
-   "titel": "Kinas KI-satsing viser tegn til slitasje",
+   "titel": "Kinas KI-satsning viser tegn på slitage",
    "quelle": "geopolitika.no",
    "link": "https://geopolitika.no/kinas-ki-satsing-viser-tegn-til-slitasje/",
    "datum": "2026-12-17T04:23:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Det kinesiske teknologiindeks STAR 50 er faldet næsten 40 procent fra sit højdepunkt i juni, men Beijing fortsætter med at investere i kunstig intelligens. Indekset steg 64 procent i første halvår. Økonom Diana Choyleva mener ikke, at faldet betyder enden på satsningen. Målet er at mere end firedoble AI-datakraften inden 2030. USA's chipsperrer gør de kraftigste chips til mangelvare."
   },
   {
    "titel": "Mailen begrundede, hvorfor min barndomsegn var velvalgt for et datacenter: Ingen betydningsfuld natur eller fortidsminder",
@@ -376,7 +402,7 @@
    "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
    "datum": "2026-12-16T17:11:00+00:00",
    "thema": "Datacentre",
-   "text": "Louisianas Public Service Commission har godkendt forsyningsinfrastruktur til Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, som forventes at levere cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars. Meta vil desuden bidrage med 3 mio. dollars om året til hjælp til elregninger."
+   "text": "Louisianas Public Service Commission godkendte den 16. december 2026 den strømforsyningsinfrastruktur, der skal støtte Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier. Enhederne forventes at levere cirka 5.300 megawatt. Entergy Louisiana forventer, at privatkunderne får en årlig gevinst på omkring 100 dollars, når centret er i fuld drift."
   },
   {
    "titel": "Musk afviser rapport om SpaceX-chip udviklet sammen med Broadcom",
@@ -504,7 +530,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Forældre kan købe en AI-assistent, der kobler Aula sammen med ChatGPT, Claude og Mistral. Tjenesten koster 39 kroner om måneden og kan få adgang til barnets kalender og opgaver. Selskabet oplyser, at et filter frasorterer følsomme data, men databeskyttelsen er ikke 100 procent sikker. Professor Thomas Ploug siger, at et filter er godt, hvis det med sikkerhed virker."
+   "text": "Forældre kan købe en AI-assistent, der kobler sig til Aula for 39 kroner om måneden. Ingen har givet tilladelse til at hente data om andres børn. En far til to spørger, hvem der er ansvarlig for data. Selskabet bag tjenesten siger, at et filter fjerner følsomme oplysninger. Dokumentationen oplyser dog, at databeskyttelsen ikke er 100 procent sikker."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til chipdesign og antyder egen AI-chip",
@@ -536,7 +562,7 @@
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for en fælles typegodkendelse af Tesla Assisted Driving, der gælder i hele unionen. Den formelle afgørelse ventes i januar, og Tesla siger, at softwaren er klar. Systemet er delvist selvkørende, men føreren har stadig ansvaret. Tesla Danmark oplyser, at kørsel med systemet er over tre gange sikrere end manuel kørsel, baseret på over 200 millioner kilometer."
+   "text": "EU-landene har stemt for at give Tesla Assisted Driving en typegodkendelse, der gælder i hele EU. EU-Kommissionen forventes at udstede den formelle godkendelse i januar. Tesla siger, at softwaren er klar, og at udrulningen starter, når afgørelsen er offentliggjort. Systemet kan følge en rute og skifte vognbane, men føreren har stadig ansvaret."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
