@@ -77,6 +77,21 @@ def forschung(s, f, sp):
     w = FORSCH.get(sp, "Research")
     return re.sub(r"const FARB=\{(.*?)\}", lambda m: m[0] if w in m[1] else "const FARB={" + m[1] + ',"' + w + '":\'#d63384\'}', s, count=1)
 
+ANIM = ('<style id="an">@media (prefers-reduced-motion:no-preference){'
+  '[data-an] .an-lage{opacity:0;transform:translateY(10px)}[data-an].an-an .an-lage{animation:anL .4s ease forwards;animation-delay:calc(var(--i)*90ms)}'
+  '[data-an] .an-bar{transform:scaleX(0);transform-origin:left}[data-an].an-an .an-bar{transition:transform 1.2s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i)*200ms);transform:scaleX(1)}'
+  '[data-an] .an-zelle{opacity:0;transform:scale(.6)}[data-an].an-an .an-zelle{animation:anZ .35s ease forwards;animation-delay:calc(var(--i)*55ms)}'
+  '.an-puls{animation:anPu 2.2s ease-in-out infinite}.an-puls2{animation:anBl 1.6s steps(2) infinite}'
+  '.an-fluss i,.an-hoch i{animation-duration:1.8s;animation-timing-function:linear;animation-iteration-count:infinite;animation-delay:calc(var(--i)*-.6s)}'
+  '.an-fluss.hin i{animation-name:anR}.an-fluss.zur i{animation-name:anLi}.an-hoch i{animation-name:anH}'
+  '@keyframes anL{to{opacity:1;transform:none}}@keyframes anZ{to{opacity:1;transform:none}}'
+  '@keyframes anR{from{left:0;opacity:0}15%{opacity:1}85%{opacity:1}to{left:38px;opacity:0}}@keyframes anLi{from{left:38px;opacity:0}15%{opacity:1}85%{opacity:1}to{left:0;opacity:0}}'
+  '@keyframes anH{from{bottom:0;opacity:0}15%{opacity:1}85%{opacity:1}to{bottom:150px;opacity:0}}'
+  '@keyframes anPu{0%,100%{box-shadow:0 0 0 0 rgba(31,94,255,.45)}50%{box-shadow:0 0 0 9px rgba(31,94,255,0)}}@keyframes anBl{50%{opacity:.35}}}'
+  '.an-fluss{position:relative;width:44px;height:10px}.an-hoch{position:relative;width:10px;height:170px}.an-fluss i,.an-hoch i{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--acc)}.an-fluss i{top:1px;left:18px}.an-hoch i{left:1px;bottom:80px}'
+  '</style><script>addEventListener("DOMContentLoaded",function(){var f=document.querySelectorAll("[data-an]");if(!("IntersectionObserver"in window)){f.forEach(function(e){e.classList.add("an-an")});return}'
+  'var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("an-an");o.unobserve(e.target)}})},{threshold:.25});f.forEach(function(e){o.observe(e)})})</script>')
+
 
 def main():
     n = 0
@@ -90,8 +105,8 @@ def main():
         s = re.sub(r"<footer.*?</footer>", lambda m: fuss(m, T.get(k and k[1], T["en"])), s, flags=re.S)
         s = kopf(s, f, k[1] if k else "en")
         s = forschung(s, f, k[1] if k else "en")
-        s = re.sub(r'<style id="(?:fu|ko)">.*?</style>', "", s, flags=re.S).replace('<script defer src="/zaehler.js"></script>', "")
-        z = (KCSS if 'class="hm"' in s else "") + (CSS if "<footer" in s else "") + ("" if os.path.basename(f) == "zahlen.html" else '<script defer src="/zaehler.js"></script>')
+        s = re.sub(r'<style id="(?:fu|ko|an)">.*?</style>(<script>addEventListener\("DOMContentLoaded",function\(\)\{var f=document.querySelectorAll\("\[data-an\]"\).*?</script>)?', "", s, flags=re.S).replace('<script defer src="/zaehler.js"></script>', "")
+        z = (ANIM if "data-an" in s else "") + (KCSS if 'class="hm"' in s else "") + (CSS if "<footer" in s else "") + ("" if os.path.basename(f) == "zahlen.html" else '<script defer src="/zaehler.js"></script>')
         s = s.replace("</head>", z + "</head>", 1)
         if s != a:
             open(f, "w", encoding="utf-8").write(s)
