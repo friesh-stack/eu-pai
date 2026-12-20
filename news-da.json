@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T10:24:19.227586+00:00",
+ "aktualisiert": "2026-12-20T10:57:53.162113+00:00",
  "meldungen": [
   {
    "titel": "Kina tildeler digitale identifikatorer til roboter.",
@@ -16,12 +16,12 @@
    "thema": "Robotter"
   },
   {
-   "titel": "Californien kræver mere gennemsigtighed for selvkørende taxaer",
+   "titel": "Tesla Robotaxi taber i Californien i spørgsmål om offentliggørelse af driftsdata",
    "quelle": "TecnoAndroid",
    "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
    "datum": "2026-12-20T02:21:00+00:00",
    "thema": "Selvkørende",
-   "text": "Den californiske CPUC har godkendt nye regler, der kræver, at selvkørende køretøjers driftsområde offentliggøres, herunder zoner og tidsrum. Tesla havde argumenteret, at det ville afsløre fortrolige oplysninger. Kommissionen offentliggør kun generelle data og beskytter de tekniske detaljer. Tesla er ikke med i de californiske programmer for passagertransport, mens Waymo har tilladelse til betalte ture uden chauffør i 18 amter."
+   "text": "Den californiske forsyningskommission (CPUC) har godkendt nye regler, der kræver, at selskaber med selvkørende køretøjer offentliggør deres driftsområder, herunder zoner, tidsrum, vejtyper og hastighedsinterval. Tesla havde argumenteret imod og mente, at det ville give konkurrenterne forretningshemmeligheder. Ifølge den seneste DMV-liste må Tesla Robotaxi LLC teste med en sikkerhedsfører, men ikke være på listen over selskaber, der må køre uden opsyn."
   },
   {
    "titel": "Tesla vil udvide fabrik i Grünheide til robotaxi-produktion",
@@ -48,6 +48,14 @@
    "text": "Tesla vil ifølge The Wall Street Journal sælge den selvkørende Cybercab til udvalgte private købere for 29.990 dollar. Ejerne skal betale 299 dollar om måneden for de selvkørende funktioner. Bilen må kun køre i områder, Tesla har godkendt, og må ikke bruges kommercielt. Myndigheden NHTSA undersøger bilens sikkerhed, mens en ulykke i Texas har rejst nye spørgsmål."
   },
   {
+   "titel": "Hvor er alle de andre kloge rumvæsner? Skræmmende teori mistænker kunstig intelligens",
+   "quelle": "videnskab",
+   "link": "https://videnskab.dk/rummet/hvor-er-alle-de-andre-kloge-rumvaesner-skraemmende-teori-mistaenker-kunstig-intelligens/",
+   "datum": "2026-12-19T16:00:00+00:00",
+   "thema": "Robotter",
+   "text": "Michael Garrett, der leder Jodrell Bank Centre for Astrophysics, foreslår i en artikel fra 2024, at kunstig intelligens kan være en løsning på Fermis paradoks, altså hvorfor universet virker så tomt. Han mener, at også andre arter kan have stået over for en sådan trussel. Forskeren Geoffrey Hinton har advaret om, at AI kan blive menneskehedens sidste opfindelse."
+  },
+  {
    "titel": "Astribot viser kabeldrevne humanoide robotter på CES 2027",
    "quelle": "Robotics & Automation News",
    "link": "https://roboticsandautomationnews.com/2026/12/19/astribot-to-demonstrate-cable-driven-humanoid-robots-at-ces-2027/109070/",
@@ -62,14 +70,6 @@
    "datum": "2026-12-19T14:48:00+00:00",
    "thema": "Robotter",
    "text": "Den kinesiske robotvirksomhed Astribot vil vise to autonome demonstrationer på CES 2027. Den humanoide robot T1 skal spille bordishockey mod besøgende, mens S1 skal tilberede drikke. Astribot oplyser, at T1 reagerer på cirka 0,3 sekunder. Robotterne bruger wirer i stedet for motorer i hvert led, hvilket ifølge virksomheden giver blødere bevægelser. Demonstrationerne vises første gang i Nordamerika."
-  },
-  {
-   "titel": "Kinas marked for humanoide robotter ventes at vokse 60 procent i 2027",
-   "quelle": "The Nation",
-   "link": "https://www.nation.com.pk/19-Dec-2026/china-s-humanoid-robot-market-set-60-percent-growth-2027",
-   "datum": "2026-12-19T14:11:00+00:00",
-   "thema": "Robotter",
-   "text": "TrendForce anslår at Kinas marked for humanoide robotter når 15 milliarder yuan i 2026 og at væksten i 2027 vil være mindst 60 procent. Kinas industriministerium oplyste i oktober at over 400 modeller var udviklet og produktionen over 40.000 enheder ved udgangen af juni 2026. En robotkonkurrence i Ma'anshan testede robotterne i praksis, blandt andet med pakkesortering."
   },
   {
    "titel": "DeepSeek kombinerer Nvidia- og Huawei-brikker, samtidig som de holder samme pris.",
@@ -178,6 +178,14 @@
    "text": "Kongresmand Nick Langworthy og senator Ruben Gallego har fremsat et lovforslag, HR 11554, om gennemsigtighed i AI-datacentres forbrug af elektricitet og vand. Forslaget vil kræve, at ejere og driftsansvarlige årligt indberetter deres elforbrug og vandforbrug til Energy Information Administration. Forslaget er tværpolitisk. Begrundelsen er, at manglende standardiseret rapportering gør det svært for myndigheder, forsyningsselskaber og lokalsamfund at forstå konsekvenserne."
   },
   {
+   "titel": "Tværpolitisk lovforslag vil kræve gennemsigtighed om AI-datacentres el- og vandforbrug",
+   "quelle": "langworthy.house.gov",
+   "link": "https://langworthy.house.gov/media/press-releases/congressman-langworthy-senator-gallego-introduce-bipartisan-legislation-bring",
+   "datum": "2026-12-18T11:40:00+00:00",
+   "thema": "Datacentre",
+   "text": "Kongresmand Nick Langworthy og senator Ruben Gallego har den 18. december 2026 fremsat et tværpolitisk lovforslag, HR 11554. Loven vil kræve, at ejere og operatører af AI-datacentre årligt rapporterer deres elforbrug og vandforbrug til Energy Information Administration. Ifølge lovgiverne mangler der standardiseret rapportering, hvilket gør det svært for lokalsamfund at vurdere effekten på elpriser, netstabilitet og vandforsyning."
+  },
+  {
    "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
    "quelle": "Finansavisen",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRlRlU3hkRnRmM3pIei1LcTVrSUFFVmJReEEzeTZYaHliX0J4X296VkhRNlI2MEtJTFFhUTQxdHNSSUJWTjR2RVpuSDhTbTQ0UWhCNElOMUpfUmV2MTFodU9BOXBaR1RNSHZZblgwT3ZYRHJzSDBRQjRzYURkYlpVc2xTcFFaMkFqU2hVRnNYOVNPUmpKbTJXcDJhRjNaY2h4eWFUa1Mwd00yT0d4aWN5VjN2M25YcmkwdjZDMQ?oc=5",
@@ -246,6 +254,14 @@
    "datum": "2026-12-18T02:10:00+00:00",
    "thema": "Handel",
    "text": "Kinas markedstilsynsmyndighed har godkendt en national standard, der giver hver robot en fast identitetskode på 20 tegn. Koden gemmes på en sikker chip i maskinen og skal stå på kabinettet. Registreringen er endnu frivillig, men ministeriet for industri og informationsteknologi har foreslået at gøre den obligatorisk. Ifølge Counterpoint Research ligger kinesiske selskaber øverst i global levering af humanoide robotter."
+  },
+  {
+   "titel": "Kina vil give hver robot en livslang ID-kode på 20 tegn",
+   "quelle": "no.martincid",
+   "link": "https://no.martincid.com/technology-no/kina-vil-gi-hver-robot-en-livslang-id-kode-pa-20-tegn/",
+   "datum": "2026-12-18T02:10:00+00:00",
+   "thema": "Handel",
+   "text": "Kinas øverste markedstilsynsmyndighed har godkendt en national standard, der giver hver robot sin egen identitetskode. Koden består af 20 tegn, gemmes på en sikker chip i maskinen og trykkes på kroppen. Ifølge myndigheden gør den det lettere at spore fejl og finde den ansvarlige, når en maskine svigter. Registreringen er foreløbig frivillig, men industriministeriet har foreslået at gøre den obligatorisk."
   },
   {
    "titel": "WeRide præsenterer verdens første masseproducerede robotaxi med førerplads til højre",
@@ -692,7 +708,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Forældre kan købe en AI-assistent, der kobler Aula sammen med ChatGPT, Claude og Mistral, for 39 kroner om måneden. Ifølge selskabet har den 80 aktive brugere. Et filter skal fjerne følsomme oplysninger, men databeskyttelsen er ifølge selskabets dokumentation ikke 100 procent sikker. Professor Thomas Ploug siger, at et filter kun ville være bedre, hvis det var sikkert, at det virkede."
+   "text": "Forældre kobler Aula til AI-modeller som ChatGPT og Claude for at få overblik. Produktet Aula-Assistent koster 39 kroner om måneden og har ifølge selskabet 80 aktive brugere. Selskabet siger, at et filter fjerner følsomme oplysninger, men ifølge dokumentationen er databeskyttelsen ikke 100 procent sikker. Professor Thomas Ploug siger, at filteret ville være bedre, hvis det var sikkert, at det virkede."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til chipdesign og antyder egen AI-chip",
@@ -724,7 +740,7 @@
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt ja til Tesla Assisted Driving, et delvist selvkørende system, som danske Tesla-ejere har kunnet bruge siden juni. Godkendelsen gælder i hele EU, og EU-Kommissionen forventes at udstede den formelle afgørelse i januar. Tesla siger, at softwaren er klar. I Danmark koster systemet 750 kr. om måneden. Tesla oplyser, at kørsel med systemet er over tre gange sikrere end manuel kørsel."
+   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving, et delvist selvkørende system, som danske Tesla-ejere har kunnet bruge siden juni. Godkendelsen gælder i hele EU, og EU-Kommissionen forventes at udstede den formelle godkendelse i januar. Ifølge Tesla er softwaren klar. Systemet kræver stadig, at føreren har ansvaret. Tesla har samtidig sænket fartmargenen til højst 10 procent over fartgrænsen."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",

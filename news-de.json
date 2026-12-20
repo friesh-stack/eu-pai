@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T10:24:19.227586+00:00",
+ "aktualisiert": "2026-12-20T10:57:53.162113+00:00",
  "meldungen": [
   {
    "titel": "„Autopilot gleich autonomes Fahren?“ Kalifornien bremst Tesla-Werbung aus",
@@ -52,13 +52,6 @@
    "text": "Tesla plant rund drei Milliarden Euro für eine neue Produktionshalle am Standort Grünheide bei Berlin. Perspektivisch könnten dort bis zu eine Million Robotaxis vom Typ Cybercab entstehen. Werksleiter André Thierig erwartet eine vierstellige Zahl zusätzlicher Beschäftigter. Als Ziel nennt das Unternehmen einen Produktionsstart im Jahr 2029. Ein Teil des Geländes liegt in einem Wasserschutzgebiet, wo Sorgen geäußert werden."
   },
   {
-   "titel": "EngineAI T800: Schafft dieser Roboter wirklich 3 Saltos aus dem Stand?",
-   "quelle": "YouTube via MSN",
-   "link": "https://www.msn.com/de-de/nachrichten/other/engineai-t800-schafft-dieser-roboter-wirklich-3-saltos-aus-dem-stand/vi-AA2jYcmd",
-   "datum": "2026-12-19T22:30:00+00:00",
-   "thema": "Roboter"
-  },
-  {
    "titel": "Pflegeroboter (Staffel 1, Folge 17) - Maloney",
    "quelle": "SRF",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3RCSm91NG9kVmpvcVJwMFgtSHNoREEtVkZlLVFSNk1OY1lCT0hiNHRtbnJtR3hNRWtYTUx3cjROVWx5Nk9FNEVGYzhZMVpuWDNJbjRUVkp2ZEd5elN2bG5pS2MzeGNGeFFGdjdXWWlFLTF6dEFOT1prTjRJODRXMEQwRG5qQ084NnhtcFRZYXFjX2xhOFp0UDQxR2RHcGt3VFRMelYwLXNTaHpRTkE?oc=5",
@@ -79,6 +72,13 @@
    "datum": "2026-12-19T16:00:00+00:00",
    "thema": "Roboter",
    "text": "Spot ist ein vierbeiniger Roboter von Boston Dynamics. Nach Herstellerangaben wiegt er knapp 34 Kilogramm, läuft mit bis zu 1,6 Metern pro Sekunde und trägt rund 20 Kilogramm Ausrüstung. Mit Kameras und Sensoren weicht er Hindernissen aus. Unternehmen nutzen ihn vor allem für Inspektionen in Industrieanlagen. Feuerwehren und Polizei setzen ihn dort ein, wo es für Menschen zu gefährlich ist."
+  },
+  {
+   "titel": "China: Experten befürchten US-Führung bei der Produktion integrierter humanoider Roboter",
+   "quelle": "Agenzia Nova",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVVp2Q3VGamRjdk51V3JIVmRpSTVDNWpGMkJuVzBZODRPSWkxb1B3RWdZN0pVbXp1RERvWVAtU09WMm1hMEhHUThsQlhOLUpHQW93RV85XzE2YUJjSGdFN3U1cGE3WHVzMGF6TWZqZEp4WEtzRG5hYk1rZHVlaFhNdDdWMzZBVEMzcmtMOTJra1ZRX1ZfUWtuUlhOQkRnM1pnZXdCaEdNUVNzaFl1SDZpSHdXTjJzbDBpWXR5N1k2aWZLQlBKa2trOTBWWVZqcDE1WnVWVDgzYTA?oc=5",
+   "datum": "2026-12-19T13:27:35+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Die USA setzen nach dem Skandal um den Schmuggel von Nvidia-Chips nach China Unternehmen auf die schwarze Liste",
@@ -106,13 +106,6 @@
    "titel": "Saugroboter-Angebote: Aktuelle Deals von Roborock, Dreame, Ecovacs und Co.",
    "quelle": "Netzwelt",
    "link": "https://www.netzwelt.de/schnaeppchen/195074-saugroboter-angebote.html",
-   "datum": "2026-12-19T09:22:00+00:00",
-   "thema": "Pflege und Alltag"
-  },
-  {
-   "titel": "Ecovacs-Angebote: Die besten Deals für Deebot, Winbot und GOAT im Überblick",
-   "quelle": "Netzwelt",
-   "link": "https://www.netzwelt.de/schnaeppchen/248791-ecovacs-angebote.html",
    "datum": "2026-12-19T09:22:00+00:00",
    "thema": "Pflege und Alltag"
   },
@@ -172,6 +165,13 @@
    "datum": "2026-12-19T01:20:00+00:00",
    "thema": "Selbstfahrend",
    "text": "Das THW und das DFKI haben in Bremen den teilautomatisierten Assistenzroboter ROMATRIS entwickelt, den das DFKI KRIS nennt. Der Vierrad-Roboter erkennt Gesten über ein neuronales Netz, folgt Einsatzkräften und trägt bis zu 150 Kilogramm durch unwegsames Gelände. Im Shuttle-Modus fährt er gelernte Routen selbstständig ab. Das Projekt endete am 31. August 2025. Die Bundesanstalt THW förderte das Projekt."
+  },
+  {
+   "titel": "Der Winbot W2S Omni braucht dank Akkustation keine Steckdose direkt am Fenster. Bei Amazon ist das Set für 278,55 Euro inklusive Versand gelistet",
+   "quelle": "COMPUTER BILD",
+   "link": "https://www.computerbild.de/artikel/deals-haus-garten-fensterputzroboter-ecovacs-winbot-w2s-omni-amazon.-42516257.html",
+   "datum": "2026-12-19T01:02:00+00:00",
+   "thema": "Pflege und Alltag"
   },
   {
    "titel": "Vor Norwegen wird ein KI-Rechenzentrum in einem schwimmenden Windrad erprobt",
@@ -246,11 +246,11 @@
    "text": "Die USA haben im Spionageskandal um Nvidia 47 Firmen auf eine schwarze Liste gesetzt, darunter die indonesische Tochter von Megaspeed. Laut Handelsministerium besteht bei diesen Unternehmen ein erhebliches Risiko der Weitergabe fortschrittlicher Rechentechnik. Megaspeed soll US-Exportbeschränkungen umgangen und Nvidia-Chips für künstliche Intelligenz nach China geliefert haben. Handelsminister Lutnick wies eine Mitverantwortung zurück; mehrere Senatoren forderten seinen Rücktritt."
   },
   {
-   "titel": "Nvidia fordert Neoclouds auf, Verstöße gegen Exportkontrollen zu melden",
-   "quelle": "news.lavx.hu",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWNrbUtTT0FGUTlkdGZ0blRUa1NLa1BRWmVHaFNHZUNNWlZaWERia1M1aGVHcEl3bDktRks5WjNteHhJYTUyTnBXYjVqVElUVURiazNTamlwVWg1OG9vWk1ZVkJpMXBDQ0kwMi1COWE0NUFPSXpyeVBFQTdlWmVVdmpBRVI4QWdnUjBycGRxVVJ3WmkwU0VKRUpFTTRvMWJJSlN3Zw?oc=5",
-   "datum": "2026-12-18T14:01:02+00:00",
-   "thema": "Handel"
+   "titel": "IBM erforscht Physical AI für die industrielle Instandhaltung",
+   "quelle": "remio",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaHR5SnAtU2wyb0dNTnYtYWVCX01odlo0SGV3N0VqNDdkaVNDMEp5TGZmM3J5TGh1cktnaktwUUVPWXNLOFNrVGN3ZnAzLUpTMTFKWHlUVFI3blc0YXJIbjdJa2dZOHNqMTNmd2E5dnZ2WHpNWE1iS1ZhSExTZGQ4VGFkWUtwQQ?oc=5",
+   "datum": "2026-12-18T13:57:33+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Pony.ai und Verne erweitern Robotaxi-Abdeckung in Zagreb",
@@ -280,7 +280,7 @@
    "link": "https://www.deskmodder.de/blog/2026/12/18/irobot-roomba-mini-ausprobiert/",
    "datum": "2026-12-18T07:29:00+00:00",
    "thema": "Pflege und Alltag",
-   "text": "Der Roomba Mini ist ein kleiner Saugroboter mit 24,5 Zentimetern Durchmesser und rund zwei Kilo Gewicht. Die Station ist ebenfalls kompakt. Vier Farben stehen zur Wahl. Die Einrichtung klappte erst mit einfachem WLAN-Namen und Passwort. Der Roboter fährt zwischen Stuhlbeinen hindurch, wo grössere Geräte umdrehen. Bei grösseren Flächen nennt der Autor einen Nachteil wegen der Grösse."
+   "text": "Der Tester hat den Saugroboter Roomba Mini von iRobot über mehrere Monate ausprobiert. Das Gerät misst 24,5 Zentimeter im Durchmesser und wiegt rund zwei Kilogramm. Bei der Einrichtung scheiterte die WLAN-Verbindung zunächst an Sonderzeichen und einem komplexen Passwort. Der Mini fährt zwischen Stuhlbeinen hindurch und erreicht so Bereiche, die größere Geräte auslassen. Die Saugleistung sei in Ordnung gewesen."
   },
   {
    "titel": "Mercedes-Benz, Momenta und Lumo testen ihr Robotaxi in Abu Dhabi",
@@ -294,6 +294,13 @@
    "quelle": "Vorsprung Wetterau",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWTlTa0NWb0NnMUFnRTZRaEF0aXc3anhVY00yZURhQkVDYVEtbHIwcEFJRkZQMWVvZHBwX2hBMHZabVBhcmJVMnRPcGEzVEhBWFBBYUt3VTJBQ0lFZjhZUE5Xd3U3WkliUkNWMmJ6N3B4QzFXeWVaOVk1SW9jczQ0b1R1Q3ptVHZvbjlIdUJhbXEzR3dnRmxWVTI0S19kb1dlSk1TRVdzdFcxTGZOaGNLbE90ejQ3TzdvekZNYlRGd3pFOG9zTkNxa0NucG9VbzdKd3Utc25R?oc=5",
    "datum": "2026-12-18T07:23:15+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "TIER IV präsentiert auf der CES 2027 skalierbare Lösungen für autonomes Fahren",
+   "quelle": "MarketScreener Deutschland",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ05VSkpYamJQVS0tbmhybThxSERYUUNuYUI5anR6dmVTMUlxb3ZXYk5FQ19kZTdicEE2SFljLWF5RlVmU1JxN2ZjdUNUSEczaFdVNmNTR3R5SVBlVE5Ra2paVDlpX2RNWkpOWi1SOHJLNEtUX3JRWnRqRUFOMjdmZE82ck84Z25hTnhlXzdnSnYtaVp4T05XWXFWdExBbk9iQjBybldoNXFaNUFMUlpkbC10a2VkVW10endES2lQQ1Q1MGN4Y2FuNk05cGlfa2EzbnFITFRPNWdSRVhWQWg0Vg?oc=5",
+   "datum": "2026-12-18T07:22:42+00:00",
    "thema": "Selbstfahrend"
   },
   {
@@ -320,11 +327,12 @@
    "text": "Das Reutlinger Unternehmen Neura Robotics plant in Leinfelden-Echterdingen ein Trainingslabor für Roboter, das sogenannte Robo Gym, im Frühjahr 2027. Es soll in einer ehemaligen Werkshalle von Bosch Power Tools entstehen. Laut dem Unternehmen kann KI-gestützte Robotik Produktionskosten um bis zu 30 Prozent senken. Ein Trainingsgelände gibt es bereits in München, weitere sind in Zürich und Aachen geplant."
   },
   {
-   "titel": "Anthropic verbietet KI-Grausamkeit – Amodei vergleicht Claude mit Hunden",
+   "titel": "Nvidia hat ein Milliardenproblem: Verbotene KI-Chips tauchen in China auf",
    "quelle": "Business Insider Deutschland",
-   "link": "https://www.businessinsider.de/wirtschaft/anthropic-verbietet-ki-grausamkeit-amodei-vergleicht-claude-mit-hunden/9hb64zp/",
-   "datum": "2026-12-18T06:02:00+00:00",
-   "thema": "Roboter"
+   "link": "https://www.businessinsider.de/wirtschaft/nvidia-hat-ein-milliardenproblem-verbotene-ki-chips-tauchen-in-china-auf/m8qf39v/",
+   "datum": "2026-12-18T05:52:00+00:00",
+   "thema": "Handel",
+   "text": "Laut neuen Analysen des US-Labors Promontory Labs laufen Nvidia-B300-Chips trotz Exportverbot in chinesischen Rechenzentren. Die Hinweise stammen aus Protokollen von Alibaba, die auf ein Rechenzentrum in Ulanqab führen. Der US-Kongress plant drei Gesetze gegen Chip-Schmuggel im Verteidigungshaushalt 2027, die Standortkontrollen vorsehen. Das Paket steckt jedoch im Haushaltsstreit fest. Handelsminister Howard Lutnick wies Kritik der Senatorin Elizabeth Warren zurück."
   },
   {
    "titel": "Hyundai erhöht Plan für KI-Rechenzentrum in Saemangeum auf rund 10 Billionen KRW",
@@ -472,6 +480,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Chip-Schmuggel nach China: Nvidia-Skandal sorgt für offenen Streit in Trumps Regierung",
+   "quelle": "Tagesspiegel",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZVJ3dDJDVmZDOEFtc3pTR2JCQnFVRUFBbHZONXlvYVN4TS0wenV4cUV3SFRWbE1wOF9haVlwbEtuSWZ2TENQU1h3MlpaWW9XYm1kRVVGd3VjeXJCX1FySXF6djl1NkN6ZDZsbUJ4cEVkZkxJTGR4OFdfTEwzRXZROTFpQWhQbDFJNk9XV25Ocmh3VVp2R0pKUzFqMjNPam4tTW1BTXBTRC1ROWpYZ05uZV9BY2VYYjc5RXd3NUdYVU0tdzJUTXdLaEpTeGFUR0Y2dmdtWHVBaGVpc2s?oc=5",
+   "datum": "2026-12-17T20:29:04+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Autonomes Fahren: Deutsch-französischer Erprobungsraum soll entstehen",
    "quelle": "Landeshauptstadt Saarbrücken",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3Nwa1l4MHQxNHpEQU5fbjFneDBGVnZ5b1ptQTl1emRoeWtzUGFzdlJHZDBGZmJ5SnVVbFRKX2sycUk3Nm9SN245Ri0xSmN0YUZmMVExdDhsU0t6RDRJaWJBNDFDS1NCZEJBejZvQlR4X21hWEhtSTRKUm9NeHp6bEJlVDRXcXU2UlExZWhNTjBMLUk?oc=5",
@@ -535,13 +550,6 @@
    "datum": "2026-12-17T10:42:00+00:00",
    "thema": "Handel",
    "text": "US-Handelsminister Howard Lutnick hat im US-Senat angekündigt, dass eine Managerin des in Singapur ansässigen Nvidia-Kunden Megaspeed und ihr Geschäftspartner sehr bald angeklagt werden. Laut Lutnick hängen die Anklagen mit dem Schmuggel von Nvidia-Chips nach China zusammen. Megaspeed stand länger im Visier der US-Behörden. Nvidia stoppte den Verkauf an die Firma. Berichten zufolge hielt sie sich zuletzt in China auf."
-  },
-  {
-   "titel": "Nvidia: US-Wirtschaftsminister Lutnick bestreitet Mitschuld im Spionageskandal",
-   "quelle": "ZEIT ONLINE",
-   "link": "https://www.zeit.de/politik/ausland/2026-12/howard-lutnick-nvidia-cantor-fitzgerald-china",
-   "datum": "2026-12-17T10:41:00+00:00",
-   "thema": "Handel"
   },
   {
    "titel": "17. Dezember 2026: Das Wichtigste des Tages",
@@ -672,7 +680,7 @@
    "link": "https://www.watson.ch/international/auto/152934306-cybercab-robotaxi-von-tesla-verirrt-sich-in-fussgaenger-zone-in-florida",
    "datum": "2026-12-17T01:24:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach in Florida auf eine Fussgänger-Promenade gefahren. Spaziergänger und Jogger mussten ausweichen. Ein Radfahrer stellte sich dem Wagen in den Weg, woraufhin er anhielt. Laut einem Polizeisprecher hätte jemand erfasst werden können. Tesla hatte seinen Robotaxi-Dienst in Miami erst kurz zuvor gestartet. Ein Tesla-Mitarbeiter kam, um den Wagen manuell zu steuern. Tesla äusserte sich zunächst nicht."
+   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla hat sich in Miami Beach im US-Bundesstaat Florida auf eine Strandpromenade verirrt, die Fussgängern und Radfahrern dient. Ein Augenzeuge berichtete, Spaziergänger und Jogger hätten ausweichen müssen. Ein Radfahrer stellte sich dem Wagen in den Weg, woraufhin er anhielt. Ein Polizeisprecher sagte, der Vorfall hätte tragisch enden können. Tesla äusserte sich zunächst nicht."
   },
   {
    "titel": "Tesla-Robotaxi verirrte sich auf Strandpromenade",
@@ -727,7 +735,7 @@
    "link": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html",
    "datum": "2026-12-16T22:33:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach in Florida auf eine Strandpromenade für Fußgänger und Radfahrer geraten. Laut einem Augenzeugen mussten Spaziergänger ausweichen, bis ein Radfahrer sich dem Wagen in den Weg stellte und dieser anhielt. Ein Polizeisprecher sagte, der Vorfall hätte tragisch enden können. Tesla hatte die Cybercabs erst kurz zuvor in Miami eingeführt."
+   "text": "Ein fahrerloses Cybercab von Tesla ist in Miami Beach auf eine Strandpromenade für Fußgänger und Radfahrer geraten. Spaziergänger und Jogger mussten ausweichen, bis ein Augenzeuge sich mit dem Fahrrad in den Weg stellte und der Wagen anhielt. Ein Polizeisprecher sagte, es hätte tragisch enden können. Tesla äußerte sich nicht. Die Polizei bat Tesla, die Promenade per Geofencing zu sperren."
   },
   {
    "titel": "So unhygienisch sind Saug-Wischroboter wirklich",
@@ -1103,13 +1111,6 @@
    "text": "Nvidia steht wegen mutmaßlicher Umleitung von KI-Chips nach China unter Prüfung. Laut Vorwürfen sollen Hochleistungschips im Wert von mehreren Milliarden Dollar unter Missachtung eines US-Verbots dorthin gelangt sein. US-Staatsanwälte werfen dem Unternehmen Megaspeed aus Singapur vor, geholfen zu haben, was dieses zurückweist. Nvidias Abhängigkeit von Fabriken und Rechenzentren in Asien bleibt im Fokus der US-Gesetzgeber."
   },
   {
-   "titel": "Tesla Assisted Driving: EU-Zulassung für Fahrassistenzsystem – bald auch in Deutschland",
-   "quelle": "Süddeutsche Zeitung",
-   "link": "https://www.sueddeutsche.de/wirtschaft/tesla-fahrassistenzsystem-eu-zulassung-autonomes-fahren-deutschland-li.3596667",
-   "datum": "2026-12-15T05:33:00+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
    "titel": "Autonomes Fahren: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
    "quelle": "WirtschaftsWoche",
    "link": "https://www.wiwo.de/unternehmen/auto/assistiertes-fahren-eu-gibt-gruenes-licht-fuer-teslas-neues-fahrassistenzsystem/100277946.html",
@@ -1122,6 +1123,13 @@
    "quelle": "Elektroauto-News",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUFRTMUNMX0NYUTE2N2I0aDlRY0FxN1NlMFZoeXB1cFdWOG80M2J2TC1ROVE3Mk5aVjNmclNHRTE4Z1FiellxNHBTRU81UVFTTW03ajV0a0MyMnBxZkd2S3dBcUNSOW9sVnZRU2R4eHZNUVlINk5fdVZuMkpEME1SR0xYckhqNmppSFhobm1tSUZZYlZMb3RmZ0RLZmFXVk4yWmc?oc=5",
    "datum": "2026-12-15T04:22:35+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "Assistiertes Fahren: Auto ohne Fahrer: Tesla sieht autonomes Fahren als Zukunft",
+   "quelle": "Tagesspiegel",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVWVKRXQ3ekRhMS1MaUgycW1aTkduOXY2WDVUdWViMU1mZklFLWx4WDVtV09IZTk0dkVJcFNWZG03NzNGMjF6QW1reEdwVU5sSVVhVUVzSFJHVVpFVUdkcGpvSS1rTWRBMEZ1c0tPU2NqU1R5VFc3MGZQWGNScVZtMmJlVXA3bUxabktoenY3S3hQSng3UHZyZXg0QXhENkZmLUh2OGZGRl82cGo1c3hKNkJHbkNkWFdNZzhuSGtMdHVnRXk0M3pRdi1sWkV6OWs?oc=5",
+   "datum": "2026-12-15T04:02:24+00:00",
    "thema": "Selbstfahrend"
   },
   {
@@ -1145,13 +1153,6 @@
    "datum": "2026-12-14T21:00:00+00:00",
    "thema": "Selbstfahrend",
    "text": "Der Werksleiter in Grünheide, André Thierig, sieht die Zukunft im autonomen Fahren. Robotaxis sind in mehreren US-Städten unterwegs. Ein Fachausschuss der EU-Kommission stimmt zunächst über die Zulassung des assistierten Fahrens ab, bei dem weiterhin der Mensch am Steuer die Verantwortung trägt. Laut Ankündigung will Tesla in Grünheide drei Milliarden Euro investieren, um bis zu eine Million Cybercabs bauen zu können."
-  },
-  {
-   "titel": "Assistiertes Fahren: Auto ohne Fahrer: Tesla sieht autonomes Fahren als Zukunft",
-   "quelle": "ZEIT ONLINE",
-   "link": "https://www.zeit.de/news/2026-12/15/auto-ohne-fahrer-tesla-sieht-autonomes-fahren-als-zukunft",
-   "datum": "2026-12-14T21:00:00+00:00",
-   "thema": "Selbstfahrend"
   },
   {
    "titel": "Warum versteckt die beste KI sich immer noch hinter Chatbots?",

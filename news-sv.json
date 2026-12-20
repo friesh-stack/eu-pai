@@ -1,19 +1,26 @@
 {
- "aktualisiert": "2026-12-20T10:24:19.227586+00:00",
+ "aktualisiert": "2026-12-20T10:57:53.162113+00:00",
  "meldungen": [
+  {
+   "titel": "AI-datacenter släpper ut lika mycket som hela Danmark",
+   "quelle": "TV4 Nyheterna",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmxJWHNnbUFNbFdDUnFKcGJDSmh3N3dvUHl1MFRhVU1OdHlGZWtlQ0dOdHBFSURPNnpFekRsSl9vXzUtSW1NZlBZdXd5T1NhS3FnX1VsU1ozYXBLbm44dFVBb1FYb01DeVozMm1kU3Q0Smd0YTNqRGhvN2NYZW9fMlYzZS1RUUpFZ1pkSjVMcnJnNUZlbUkyZlF6NG5kREhqVk1JMWNVVQ?oc=5",
+   "datum": "2026-12-20T10:05:41+00:00",
+   "thema": "Datacenter"
+  },
+  {
+   "titel": "USA intensifierar granskningen av AI-chip med kopplingar till Kina.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXJsRzVCb3N6LU5oVGU3cTI3NlU5aVRpQVRBZnZLNnp0ZGk4SkpDbWhGUU42WWtST0Z1c2djdDhWYkhsX190TF9hMWduSTlfR09VSVdtWFJ3SzJMOEt1YnhkbEFxRk5Ed0xsdWNSM1p3cDdDUXhiTFYxTWRNRWpRdWtqSno5YXBTdFE?oc=5",
+   "datum": "2026-12-20T09:55:34+00:00",
+   "thema": "Handel"
+  },
   {
    "titel": "Ryobi lanserar robotgräsklippare. AI-driven sådan.",
    "quelle": "Feber",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ma3dlS2ZyTVFyV3hXSHRZR3JxWGpVeks1clJpRGxISE9JSUU4THoxcmg1WTNUZHFuYUMyUFViVThoSVFSZ2dKa3FoVTNGXzhoMU5CTnFKdDgzVjhJWTJZa1QzbmgwSmM5YXByTXBOZw?oc=5",
    "datum": "2026-12-20T09:04:41+00:00",
    "thema": "Omsorg och hem"
-  },
-  {
-   "titel": "AI-datacenter släpper ut lika mycket som hela Danmark",
-   "quelle": "TV4 Nyheterna",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmxJWHNnbUFNbFdDUnFKcGJDSmh3N3dvUHl1MFRhVU1OdHlGZWtlQ0dOdHBFSURPNnpFekRsSl9vXzUtSW1NZlBZdXd5T1NhS3FnX1VsU1ozYXBLbm44dFVBb1FYb01DeVozMm1kU3Q0Smd0YTNqRGhvN2NYZW9fMlYzZS1RUUpFZ1pkSjVMcnJnNUZlbUkyZlF6NG5kREhqVk1JMWNVVQ?oc=5",
-   "datum": "2026-12-20T08:06:29+00:00",
-   "thema": "Datacenter"
   },
   {
    "titel": "INSÄNDARE: Nej, Jämtkraft – vi måste inte ta hit datacenter",
@@ -59,18 +66,19 @@
    "text": "Kaliforniens myndighet CPUC har godkänt nya regler som kräver att företag med självkörande fordon publicerar uppgifter om var deras fordon får köra. Tesla hade hävdat att detta skulle avslöja konfidentiella uppgifter, men kommissionen valde en mellanväg där tekniska detaljer skyddas. Enligt DMV:s listor från november 2026 får Tesla Robotaxi testa med säkerhetsförare men inte utan övervakning."
   },
   {
+   "titel": "Kalifornien kräver mer insyn i självkörande robottaxi-tjänster",
+   "quelle": "TecnoAndroid",
+   "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
+   "datum": "2026-12-20T02:21:00+00:00",
+   "thema": "Självkörande",
+   "text": "Kaliforniens myndighet CPUC har godkänt regler som kräver att företag med självkörande fordon offentliggör var fordonen får köra, exempelvis zoner, tider och hastigheter. Tesla hade hävdat att detta skulle röja affärshemligheter, vilket bolaget framförde som ett påstående. Enligt DMV-listor från november 2026 saknar Tesla Robotaxi tillstånd för förarlösa fordon, medan testning med säkerhetsförare är tillåten."
+  },
+  {
    "titel": "Hela vägen: Hur robotar omdefinierar rörelse",
    "quelle": "Mastercard",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYUFTdUVQU0RBelhfWmhIbFQ0RmVOSWVQTVJ4RlF5S1V6Wi1GbXp4ZEpPWVRlbTRubWVhTnk5MFlwODlKRlEyWXVTbGxzeVg1eWdKQV9SMEJYT20xUUp3Q29BRS1laFFJaEdvS2lKcU1SdmRqak5aa1VQODVaYnNaUUluRHVUWHhpcFlzQWNFM0Ntdlp0b3hQQWZQRVo5QUZrdmhVcm53?oc=5",
    "datum": "2026-12-20T01:28:40+00:00",
    "thema": "Robotar"
-  },
-  {
-   "titel": "0Ryobi lanserar robotgräsklippare",
-   "quelle": "Feber",
-   "link": "https://feber.se/pryl/ryobi-lanserar-robotgrasklippare/501005/",
-   "datum": "2026-12-20T01:00:00+00:00",
-   "thema": "Omsorg och hem"
   },
   {
    "titel": "Tesla planerar stor utbyggnad i Grünheide för robotaxin",
@@ -86,6 +94,14 @@
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN3Z5SHJ3ZHhtT3RUbGd0MU9YLVI5eGNmbWZVQjgxSGRpckI5TEo3a2lCVVhRZzhqZ0Q3MlJnWDZBZTZ0Q0FLdjhZclhBQlczdnpfUlJZLTBKLVRROHluellnbVVxckc0S1dMdkJSYm1MWmFnSXlDVXpESmw4cTFmUkcyV1NqQTBzXy16TVhBUDhnR3VXb3F1bHA1VDdnMjhjM0hpYWdHcEpIZGtrdDQ3N3dlVFQ3SlpqV3dYTW1jbDJzbFEydDBaTkdmaENRZkxrSEF2b053U21zOVRrS1E?oc=5",
    "datum": "2026-12-20T00:27:47+00:00",
    "thema": "Datacenter"
+  },
+  {
+   "titel": "Teslas robotaxibilar: säkerhetssiffrorna granskas efter krasch i Texas",
+   "quelle": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/roaring-kitty-posts-long-tsla-075501186.html",
+   "datum": "2026-12-19T23:55:00+00:00",
+   "thema": "Självkörande",
+   "text": "En privat investerare visade den 15 december stöd för Teslas aktie. Ett citerat inlägg påstod att Teslas robotaxibilar kört nära 15 miljoner miles utan skadade personer. Siffran är enligt Tesla en uppskattning från en räknare. Nollskadestatistiken på bolagets sida gäller 3,1 miljoner uppmätta miles. Samma dag kraschade en förarlös Cybercab i Texas utan att någon skadades."
   },
   {
    "titel": "Nej, Jämtkraft – vi måste inte ta hit datacenter",
@@ -131,6 +147,13 @@
    "link": "https://yle.fi/a/7-10110336",
    "datum": "2026-12-19T16:00:00+00:00",
    "thema": "Robotar"
+  },
+  {
+   "titel": "Nästan 100 Nvidia AI-chip stals från en Foxconn-fabrik.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSDlhMHpJdjU4ZzBWSkRHRTA3WC1RcW5EQ0lwWWI3QURqSHFEYmRZYm9BUWhvZlNBZHBLRG1wM3ZXTmh2alJaOW9ya2Izelc5UkI1ZGRFbEFIX0VqUEZReEZrV2hLWE1JVDVqRkdEZUhaUlYwbUtTWEVqeTRCaVU0aXd0MGdQU0k?oc=5",
+   "datum": "2026-12-19T13:55:46+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Tesla planerar utbyggnad i Grünheide med produktion av Cybercab",
@@ -379,9 +402,10 @@
   {
    "titel": "BlackRock byter AI-spår – Atlas Copco och ABB säljer till bygget",
    "quelle": "Dagens PS",
-   "link": "https://www.msn.com/sv-se/nyheter/other/blackrock-byter-ai-sp%C3%A5r-atlas-copco-och-abb-s%C3%A4ljer-till-bygget/ar-AA2jS6ww",
-   "datum": "2026-12-18T05:12:52+00:00",
-   "thema": "Datacenter"
+   "link": "https://www.dagensps.se/bors-finans/blackrock-byter-ai-spar-atlas-copco-och-abb-saljer-till-bygget/",
+   "datum": "2026-12-18T05:12:00+00:00",
+   "thema": "Datacenter",
+   "text": "BlackRock anser att marknaden redan har prisat in höga förväntningar på bolagen bakom AI-utbyggnaden och letar nu efter bolag som använder tekniken. Atlas Copco och ABB, två stora innehav i Avanza Zero, levererar utrustning till chipfabriker och datacenter. Enligt Atlas Copco ökade orderingången för vakuumutrustning med 87 procent under tredje kvartalet. Enligt ABB ökade orderingången med 40 procent."
   },
   {
    "titel": "Husqvarna ger sina robotgräsklippare ögon",
@@ -546,6 +570,13 @@
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVUo4dHQ1ZlpuNlRrV0lZbzVPRlYzWGljWkdmLVZOQXRkenBKbTE1eGY0dW5nOGstWFBjWU9qenJ6OUVpdjJ6VnVBSFB5UGl0OFpzQ0dxcmVVOV9mSjJTR21yYm05UDFyVmRydlpNMkd6Y1pUZmZFX1k4eTkwbTJBenNpMENuWjdUSFhqVjFwTm1VNUlBSWstTTVEbDNMcXFBZjRF?oc=5",
    "datum": "2026-12-17T10:07:17+00:00",
+   "thema": "Robotar"
+  },
+  {
+   "titel": "Sölvesborg satsar på robot i klassrummet – för elever med hög frånvaro",
+   "quelle": "Sydöstran",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTm9tQS1rdFYyZndLQ0tCMTh6MFZkTFU4S3NEWlprZUE5eFZlUG9nVEdONXpMNHBibHV0a1NUTDVqem5DWmhPakxDdlM1UTcybnZLa3hkZGQ4T3d4RWM4bUpiVWRXT3hRRmhSMEpoT2ZZY012SmNFeG1QSmpRcXNMMjNoY3FtNk96a1ZKSFViUml6ckQzMUtLUWJB?oc=5",
+   "datum": "2026-12-17T09:38:36+00:00",
    "thema": "Robotar"
   },
   {
@@ -1149,13 +1180,6 @@
    "thema": "Omsorg och hem"
   },
   {
-   "titel": "Robotar gjorda av kex kan röra sig själva utan batterier.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbjRuRjBDOTVROEJaTFUzdEphSTF4RTMzV3ptMm1FSXA3T1VaVXlPelliVEM3NWFld1JyeWF2MVgzOTlXQlhNaGdSU19KYWd3ZXZ1MkxTTW5mckNDSlZCdjEydGRCSDFjOUFqc0o2NFpSNHJ2TjNLRVpMZDVTWVNJUVV3ZWdsbHFlOEJMaVM2V3BBRU9U?oc=5",
-   "datum": "2026-12-14T10:17:17+00:00",
-   "thema": "Robotar"
-  },
-  {
    "titel": "Svenska kraftnät drar i handbromsen – risk för höga elpriser vid AI-etableringar",
    "quelle": "Dagens Nyheter",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRlNMMXl1eHhqU29lWXZKYWczeGFwUG9qa3BtRjRWUFlfYzVHMVU5eDVLbmpvbVRrTUU2SDNjZldZZVhOa0ppVUQyODFCWG9hNEZzMzFFbk00dTc1c3lwemJzRWNFWkJERjFham1HS2RYMkNwbnVwMTZHNXFRdnRUc09YZ19JdGFmN2hsMVcwdmluckVhUFFrZS13bWhBaDhoWXZUTllfUDI?oc=5",
@@ -1175,6 +1199,13 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUVHLWRlQ1pyOXRpU1VoWTg2cFo1RTR3czZuLWlmVnNQN2tyamEyMk00Q0pBWHdNUm9TblNxRTVYMjJrRVZxUExiZE5vZzQwaDZyRlU2RVVCRVBaYkNlaURDU29PM2lUX0VLLWVOQ3dNT3ZyNUg3SHNYTVVTbHg4YmpTNGZwQTdOWjhfclIyY3lETDlVQk11cmxFMDhJaEdDbUY0?oc=5",
    "datum": "2026-12-14T06:54:43+00:00",
    "thema": "Omsorg och hem"
+  },
+  {
+   "titel": "AI-robotar orsakade furore på gågatan Ho Guom på TECHFEST 2026.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLWlnR2FCNVc1RHYxTy1YSFViNGJjeDd0Q1ZkeDhmV3pVTzRtQ3dtQVJGV2xRaWNUYXA1UER2SFVOYjMyMGNBbFkwbFJMTjJqWXhxbVRXNnJFN2ZXd2FJUTlrWnFfYlZlQmhoTzZqWGVSLW1POWNHOVhqTUh4RFg2cFdXVUc?oc=5",
+   "datum": "2026-12-14T06:27:36+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "Prototyp till transformator för AI-datacenter tar form hos Shanghai Electric",
