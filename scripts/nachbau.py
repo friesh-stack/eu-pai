@@ -94,6 +94,46 @@ ANIM = ('<style id="an">@media (prefers-reduced-motion:no-preference){'
   'var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>=.5){e.target.classList.add("an-an")}else if(e.intersectionRatio==0){e.target.classList.remove("an-an")}})},{threshold:[0,.5]});f.forEach(function(e){o.observe(e)})})</script>')
 
 
+HT={'de':('Bericht','Neu','Bild anhalten','Bild weiterlaufen lassen','Bild',{'rechenzentrum.jpg':'Rechenzentren für KI','robotaxi.jpg':'Robotaxis','autowerk.jpg':'Humanoide im Autowerk','hund.jpg':'Roboterhunde'}),
+'en':('Report','New','Pause pictures','Play pictures','Picture',{'rechenzentrum.jpg':'Data centers for AI','robotaxi.jpg':'Robotaxis','autowerk.jpg':'Humanoids in car plants','hund.jpg':'Robot dogs'}),
+'da':('Artikel','Nyt','Stop billeder','Afspil billeder','Billede',{'rechenzentrum.jpg':'Datacentre til AI','robotaxi.jpg':'Robottaxier','autowerk.jpg':'Humanoider på bilfabrikker','hund.jpg':'Robothunde'}),
+'it':('Articolo','Novità','Ferma le immagini','Riprendi le immagini','Immagine',{'rechenzentrum.jpg':'Data center per l’IA','robotaxi.jpg':'Robotaxi','autowerk.jpg':'Umanoidi nelle fabbriche auto','hund.jpg':'Cani robot'}),
+'no':('Artikkel','Nytt','Stopp bilder','Spill av bilder','Bilde',{'rechenzentrum.jpg':'Datasentre for KI','robotaxi.jpg':'Robottaxier','autowerk.jpg':'Humanoider i bilfabrikker','hund.jpg':'Robothunder'}),
+'sv':('Artikel','Nytt','Pausa bilder','Spela bilder','Bild',{'rechenzentrum.jpg':'Datacenter för AI','robotaxi.jpg':'Robottaxi','autowerk.jpg':'Humanoider i bilfabriker','hund.jpg':'Robothundar'}),
+'fr':('Article','Nouveau','Arrêter les images','Relancer les images','Image',{'rechenzentrum.jpg':'Centres de données pour l’IA','robotaxi.jpg':'Robotaxis','autowerk.jpg':'Humanoïdes en usine automobile','hund.jpg':'Chiens robots'}),
+'es':('Artículo','Nuevo','Pausar imágenes','Reanudar imágenes','Imagen',{'rechenzentrum.jpg':'Centros de datos para IA','robotaxi.jpg':'Robotaxis','autowerk.jpg':'Humanoides en fábricas de coches','hund.jpg':'Perros robot'})}
+HCSS='<style>.hero{position:relative}.hs{position:absolute;left:0;top:0;width:100%;overflow:hidden;pointer-events:none}.hs figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.8s ease}.hs figure.an{opacity:1}.hs img{width:100%;height:100%;object-fit:cover;display:block}.hs figure.an img{animation:hz 9s ease-out forwards}@keyframes hz{from{transform:scale(1)}to{transform:scale(1.07)}}.hs .hk{position:absolute;left:0;right:0;bottom:0;padding:44px max(16px,calc(50vw - 620px)) 16px;background:linear-gradient(transparent,rgba(0,0,0,.62));color:#fff;font-weight:600;font-size:16px;text-decoration:none;pointer-events:auto;text-shadow:0 1px 3px #000}.hs .hk b{display:inline-block;background:var(--acc,#1d4ed8);padding:2px 8px;border-radius:6px;margin-right:8px;font-size:13px;text-shadow:none}.hs a.hk:hover span{text-decoration:underline}@media (max-width:700px){.hs .hk{padding-bottom:48px;font-size:15px}}.hd{position:absolute;right:max(12px,calc(50vw - 620px));bottom:12px;display:flex;gap:2px;pointer-events:auto;z-index:2}.hd button{width:28px;height:28px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center;color:#fff}.hd button i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.55);box-shadow:0 0 3px #000}.hd button[aria-current=true] i{background:#fff;transform:scale(1.3)}.hd .hp{font-size:14px;text-shadow:0 0 3px #000}@media (prefers-reduced-motion:reduce){.hs figure{transition:none}.hs figure.an img{animation:none}}</style>'
+HJS='<script>(function(){var h=document.querySelector(".hero"),w=h&&h.querySelector(".hs");if(!w)return;var b=h.querySelector(".hero>img"),f=w.querySelectorAll("figure"),d=w.querySelectorAll(".hd [data-i]"),p=w.querySelector(".hp"),n=f.length,i=0,t,lauf=!matchMedia("(prefers-reduced-motion:reduce)").matches;function hh(){w.style.height=b.offsetHeight+"px"}hh();addEventListener("resize",hh);b.addEventListener("load",hh);function zeig(k){f[i].classList.remove("an");d[i].setAttribute("aria-current","false");i=(k+n)%n;f[i].classList.add("an");d[i].setAttribute("aria-current","true");var g=f[i].querySelector("img[data-src]");if(g){g.src=g.dataset.src;g.removeAttribute("data-src")}var m=f[(i+1)%n].querySelector("img[data-src]");if(m){m.src=m.dataset.src;m.removeAttribute("data-src")}}function los(){clearInterval(t);if(lauf)t=setInterval(function(){zeig(i+1)},7000)}d.forEach(function(x){x.onclick=function(){zeig(+x.dataset.i);los()}});p.onclick=function(){lauf=!lauf;p.textContent=lauf?"❚❚":"▶";p.setAttribute("aria-label",lauf?p.dataset.a:p.dataset.b);los()};f[0].style.transition="none";zeig(Math.floor(Math.random()*n));setTimeout(function(){f.forEach(function(x){x.style.transition=""})},50);if(!lauf){p.textContent="▶";p.setAttribute("aria-label",p.dataset.b)}los()})()</script>'
+def held(s, f, sp):
+    s = re.sub(r"<!--hs-->.*?<!--/hs-->", "", s, flags=re.S)
+    m = re.search(r'<div class="hero"><img src="([^"]*?)bilder/([^"]+)"[^>]*>', s)
+    if not m:
+        return s
+    pre, erst = m[1], m[2]
+    L = HT.get(sp, HT["en"])
+    ordner = os.path.dirname(f)
+    da = lambda b: os.path.exists(os.path.normpath(os.path.join(ordner, pre + "bilder/" + b)))
+    sl, ges = [], {erst}
+    for h, b, t in re.findall(r'<a data-feld="[^"]*" href="([^"]+)"><img src="[^"]*bilder/([^"]+)"[^>]*><div><h3>(.*?)</h3>', s):
+        if b in ges or b.startswith(("p_", "real_", "igus")) or not da(b):
+            continue
+        ges.add(b); sl.append((b, h, t))
+        if len(sl) == 4:
+            break
+    for b, t in L[5].items():
+        if b not in ges and da(b) and len(sl) < 6:
+            ges.add(b); sl.append((b, "", t))
+    if not sl:
+        return s
+    fig = '<figure class="an"></figure>'
+    for b, h, t in sl:
+        k = f'<a class="hk" href="{h}"><b>{L[1] if len(sl)>0 and (b,h,t) in sl[:2] else L[0]}</b><span>{t}</span></a>' if h else f'<span class="hk"><span>{t}</span></span>'
+        fig += f'<figure aria-hidden="true"><img data-src="{pre}bilder/{b}" alt="">{k}</figure>'
+    dots = "".join(f'<button type="button" data-i="{j}" aria-label="{L[4]} {j+1}" aria-current="{str(j==0).lower()}"><i></i></button>' for j in range(len(sl) + 1))
+    blk = f'<!--hs--><div class="hs">{fig}<div class="hd">{dots}<button type="button" class="hp" data-a="{L[2]}" data-b="{L[3]}" aria-label="{L[2]}">❚❚</button></div></div>{HCSS}{HJS}<!--/hs-->'
+    return s[: m.end()] + blk + s[m.end():]
+
+
 def main():
     n = 0
     for f in glob.glob(os.path.join(B, "**", "*.html"), recursive=True):
@@ -106,6 +146,7 @@ def main():
         s = re.sub(r"<footer.*?</footer>", lambda m: fuss(m, T.get(k and k[1], T["en"])), s, flags=re.S)
         s = kopf(s, f, k[1] if k else "en")
         s = forschung(s, f, k[1] if k else "en")
+        s = held(s, f, k[1] if k else "en")
         s = re.sub(r'<style id="(?:fu|ko|an)">.*?</style>(<script>addEventListener\("DOMContentLoaded",function\(\)\{var f=document.querySelectorAll\("\[data-an\]"\).*?</script>)?', "", s, flags=re.S).replace('<script defer src="/zaehler.js"></script>', "")
         z = (ANIM if "data-an" in s else "") + (KCSS if 'class="hm"' in s else "") + (CSS if "<footer" in s else "") + ("" if os.path.basename(f) == "zahlen.html" else '<script defer src="/zaehler.js"></script>')
         s = s.replace("</head>", z + "</head>", 1)
