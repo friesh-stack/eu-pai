@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T10:57:53.162113+00:00",
+ "aktualisiert": "2026-12-20T11:21:13.594066+00:00",
  "meldungen": [
   {
    "titel": "„Autopilot gleich autonomes Fahren?“ Kalifornien bremst Tesla-Werbung aus",
@@ -44,6 +44,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "USA-News | Weißes Haus schickt Visa-Spezialeinheiten nach Europa",
+   "quelle": "t-online.de",
+   "link": "https://www.t-online.de/nachrichten/ausland/usa/id_101582004/usa-news-us-fluglotsen-sollen-offenbar-teils-durch-ki-ersetzt-werden.html",
+   "datum": "2026-12-20T01:38:00+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Eine Million Robotaxis aus Brandenburg: Was über die Milliarden-Pläne von Tesla bisher bekannt ist",
    "quelle": "Berliner Kurier",
    "link": "https://www.berliner-kurier.de/article/1-tesla-gruenheide-ausbau-robotaxis-millionen-jobs-10720285",
@@ -72,6 +79,13 @@
    "datum": "2026-12-19T16:00:00+00:00",
    "thema": "Roboter",
    "text": "Spot ist ein vierbeiniger Roboter von Boston Dynamics. Nach Herstellerangaben wiegt er knapp 34 Kilogramm, läuft mit bis zu 1,6 Metern pro Sekunde und trägt rund 20 Kilogramm Ausrüstung. Mit Kameras und Sensoren weicht er Hindernissen aus. Unternehmen nutzen ihn vor allem für Inspektionen in Industrieanlagen. Feuerwehren und Polizei setzen ihn dort ein, wo es für Menschen zu gefährlich ist."
+  },
+  {
+   "titel": "Die Regierung kündigt ein 200-Megawatt-Rechenzentrum an – wer wird investieren und woher soll der Strom kommen?",
+   "quelle": "Sloboden Pechat",
+   "link": "https://www.slobodenpecat.mk/de/levica-bara-ostavka-od-direktorkata-na-uchilishteto-vo-gjorche-petrov-inaku-kje-bara-nejzino-razreshuvanje/",
+   "datum": "2026-12-19T13:50:00+00:00",
+   "thema": "Rechenzentren"
   },
   {
    "titel": "China: Experten befürchten US-Führung bei der Produktion integrierter humanoider Roboter",
@@ -202,6 +216,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "US-Senat untersucht Nvidia wegen KI-Chip-Exporten",
+   "quelle": "KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaExCbjFyaW5hYU5FVEwwZGxMY1pjbi1DZlFIc09Hcm5BRmJSbTJiOE9MeFk4enFsNENyYkRXTjB2cFZPYWNjYmY0a1N3bUZfNThaaGt1MnFJbFdycEFsMXFXM1lfcWRYVS0zbTNmQ2ZIdlFBVEY1TUhNdWhqM0ZISkNLbVlnb0N5bFd3LWNDUXNlLXRIRFhPejNoWEpURXR4NW93WldUUGZuc1NUd0JGc1BvRm1IT3dKYnc?oc=5",
+   "datum": "2026-12-18T20:55:58+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Roboterhund bewältigt Wanderung in den Schweizer Alpen erfolgreich",
    "quelle": "The Portugal News",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRFdqR2dRVVdRMF9fSFdObllpOGNkdExGcE5WZHlEUzZ0ODZZZnZyQ1lTeWQxdEo4ZFJuazVpRFkxQy1jd1A3ejBYSkJhdVE2QlYtdXlMQWFfaThlbzJsUGt3MnEyQld3angySVBfcnEtMVpLSnJQMGxIZF8xT2JDMkNoM2FqZnZqMGc5d1VGbkNjd2JEelpKM0VGMFNrTlJZMnpMTE9TMEpqQUFpSmNNNUNOdFJlTUJzZVZWTw?oc=5",
@@ -280,7 +301,7 @@
    "link": "https://www.deskmodder.de/blog/2026/12/18/irobot-roomba-mini-ausprobiert/",
    "datum": "2026-12-18T07:29:00+00:00",
    "thema": "Pflege und Alltag",
-   "text": "Der Tester hat den Saugroboter Roomba Mini von iRobot über mehrere Monate ausprobiert. Das Gerät misst 24,5 Zentimeter im Durchmesser und wiegt rund zwei Kilogramm. Bei der Einrichtung scheiterte die WLAN-Verbindung zunächst an Sonderzeichen und einem komplexen Passwort. Der Mini fährt zwischen Stuhlbeinen hindurch und erreicht so Bereiche, die größere Geräte auslassen. Die Saugleistung sei in Ordnung gewesen."
+   "text": "Der Test des Roomba Mini von iRobot beschreibt einen Saugroboter mit 24,5 Zentimetern Durchmesser und etwa zwei Kilo Gewicht. Die Station ist ebenfalls kompakt, der Laserturm erhöht das Gerät jedoch auf 9,2 Zentimeter. Die WLAN-Verbindung scheiterte zunächst an Sonderzeichen im Netzwerknamen und einem komplexen Passwort. Der Autor rät deshalb zu einem eigenen Netz mit einfachen Zugangsdaten."
   },
   {
    "titel": "Mercedes-Benz, Momenta und Lumo testen ihr Robotaxi in Abu Dhabi",
@@ -621,13 +642,6 @@
    "text": "Laut einer Untersuchung des Energieinfrastrukturunternehmens AVK schätzen Befragte die Wartezeit für einen großen Netzanschluss auf durchschnittlich 6,1 Jahre. Rund vier von zehn Rechenzentrumsprojekten wurden verzögert, verkleinert, verlagert oder gestrichen. Die Befragten erwarten, dass der Leistungsbedarf großer Projekte von 413 auf 588 Megawatt steigt. Ein Rechtswissenschaftler sieht das Problem weniger im Strommangel als in fehlenden Kapazitäten im Übertragungsnetz."
   },
   {
-   "titel": "Samsung investiert 14,5 Milliarden in Kühlung von KI-Rechenzentren",
-   "quelle": "invidis",
-   "link": "https://invidis.de/2026/12/ma-samsung-investiert-145-milliarden-in-kuehlung-von-ki-rechenzentren/",
-   "datum": "2026-12-17T03:50:00+00:00",
-   "thema": "Rechenzentren"
-  },
-  {
    "titel": "Elon Musks autonomes Tesla-Taxi verirrt sich in die Fußgängerzone",
    "quelle": "Hamburger Morgenpost",
    "link": "https://www.mopo.de/news/panorama/elon-musks-autonomes-tesla-taxi-verirrt-sich-in-die-fussgaengerzone/5141202",
@@ -679,8 +693,7 @@
    "quelle": "watson",
    "link": "https://www.watson.ch/international/auto/152934306-cybercab-robotaxi-von-tesla-verirrt-sich-in-fussgaenger-zone-in-florida",
    "datum": "2026-12-17T01:24:00+00:00",
-   "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla hat sich in Miami Beach im US-Bundesstaat Florida auf eine Strandpromenade verirrt, die Fussgängern und Radfahrern dient. Ein Augenzeuge berichtete, Spaziergänger und Jogger hätten ausweichen müssen. Ein Radfahrer stellte sich dem Wagen in den Weg, woraufhin er anhielt. Ein Polizeisprecher sagte, der Vorfall hätte tragisch enden können. Tesla äusserte sich zunächst nicht."
+   "thema": "Selbstfahrend"
   },
   {
    "titel": "Tesla-Robotaxi verirrte sich auf Strandpromenade",
@@ -735,7 +748,7 @@
    "link": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html",
    "datum": "2026-12-16T22:33:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Cybercab von Tesla ist in Miami Beach auf eine Strandpromenade für Fußgänger und Radfahrer geraten. Spaziergänger und Jogger mussten ausweichen, bis ein Augenzeuge sich mit dem Fahrrad in den Weg stellte und der Wagen anhielt. Ein Polizeisprecher sagte, es hätte tragisch enden können. Tesla äußerte sich nicht. Die Polizei bat Tesla, die Promenade per Geofencing zu sperren."
+   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach in Florida auf eine Strandpromenade für Fußgänger und Radfahrer geraten. Spaziergänger und Jogger mussten ausweichen. Ein Augenzeuge stellte sich mit dem Fahrrad in den Weg, daraufhin hielt der Wagen. Ein Polizeisprecher sagte, der Vorfall hätte tragisch enden können. Tesla äußerte sich zunächst nicht."
   },
   {
    "titel": "So unhygienisch sind Saug-Wischroboter wirklich",
@@ -774,13 +787,6 @@
    "thema": "Selbstfahrend"
   },
   {
-   "titel": "Künstliche Intelligenz: Trump zeigt sich nach Gespräch mit Xi offen für KI-Richtlinien",
-   "quelle": "ZEIT ONLINE",
-   "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-xi-jinping-china-ki-leitplanken-g20",
-   "datum": "2026-12-16T17:37:00+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "Neue Absatzchancen für NVIDIA: USA und China signalisieren Entspannung im Chipkrieg",
    "quelle": "Hardwareluxx",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaFV0TXRoSElSYlViWGI5Rzl6WDdzWTdSaTlNVERnQlJiV0hfc3BjOEl4bkFON3REN1pnSERnbGpXakYwNXNlLWlCOVN4QnpacnktRlg4ODRSOGpaMXNFNkRHYTdlREFhV0g3ZTJyNmtGc296QmIxUTJsZGZtZDJ3c0ZUQTlyU0xVRzgzLWxzelJuVTBwcks4OG9DWHktdERxZ29jY2VCUzVlb05jYk1GbU94SnBNeXYwRTd0T3lxT19iTUZrbE4yWWN3bWdwVTFtTm5RQmJxMzBwcVhHQmRsU3JRTnVkRWVpenpTTi1yWQ?oc=5",
@@ -806,6 +812,13 @@
    "titel": "Nvidia: Wie viel Wachstum ist ohne China überhaupt möglich?",
    "quelle": "wallstreetONLINE",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUhXTGhCcEgxZi1RR2dtU3VTaUIwem9wOGpQbUlRQkZNTWVYUENzc3ZhQzk5Y0hTa3laTG51a2FxSlppMWtteExoR0cta19rWlFEcVQyc3NEUjZLaVdnUzQ0cWgyTDY4YmEyNFJZN1BNV1RTTW8wX0NDcktQUElmZXMwVVFEd0FveHJ3dUdiUzVuZkdVUWxibjRTVTlFVEtSTVhtelBxQUZRT1BvVUdMc2Z1MFlqa2NiQ1E?oc=5",
+   "datum": "2026-12-16T16:59:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Das Drama um Nvidia nimmt kein Ende",
+   "quelle": "wallstreetONLINE",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zX3lvQTNNSDFRY1p2a0VMTTVyYXpqakJ3bG9qOXdVWGU5VWRRUTVDM3dvZVJrWmNPRzVJYi1tNklsWHNWQ3VEOG9ucW12ZXd5M0VjcWlGSUkyck9vS2t5elJWM0VuREh0S1piTTZESkl4ZU5uejBwT2FsV245SkE?oc=5",
    "datum": "2026-12-16T16:59:00+00:00",
    "thema": "Handel"
   },

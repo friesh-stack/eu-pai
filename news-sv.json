@@ -1,6 +1,13 @@
 {
- "aktualisiert": "2026-12-20T10:57:53.162113+00:00",
+ "aktualisiert": "2026-12-20T11:21:13.594066+00:00",
  "meldungen": [
+  {
+   "titel": "Internationella medier har lovordat investeringsattraktionen hos AI-datacenter i Dong Nai.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVEtWVNxWWt3YnVGckhlOVhUdW9yY1RwWGJsQzNFakNLZ3NHVVlibkF1cGVWcnF2T0puYzc4cGYxaU4wajlDWktkNXB6UkdoLTFwV0R4REF3UzdQWnpGN3RJeEtqVmJaX0tJVXNXcmNCeGMwel81VFg4cjRWaFcxbnlYaHlGZHk0MFNZUmdSdGdiZ3VSSjVYbllrY3Q3M0N5dVdhUFgtWG84VEJhNi1Fb0NXRQ?oc=5",
+   "datum": "2026-12-20T11:01:26+00:00",
+   "thema": "Datacenter"
+  },
   {
    "titel": "AI-datacenter släpper ut lika mycket som hela Danmark",
    "quelle": "TV4 Nyheterna",
@@ -58,6 +65,13 @@
    "thema": "Robotar"
   },
   {
+   "titel": "Meta släpper Hologram till Meta Ray-Ban Display",
+   "quelle": "Feber",
+   "link": "https://feber.se/mobil/meta-slapper-hologram-till-meta-ray-ban-display/501025/",
+   "datum": "2026-12-20T03:00:00+00:00",
+   "thema": "Omsorg och hem"
+  },
+  {
    "titel": "Tesla Robotaxi förlorar strid om insyn i Kalifornien",
    "quelle": "TecnoAndroid",
    "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
@@ -66,12 +80,12 @@
    "text": "Kaliforniens myndighet CPUC har godkänt nya regler som kräver att företag med självkörande fordon publicerar uppgifter om var deras fordon får köra. Tesla hade hävdat att detta skulle avslöja konfidentiella uppgifter, men kommissionen valde en mellanväg där tekniska detaljer skyddas. Enligt DMV:s listor från november 2026 får Tesla Robotaxi testa med säkerhetsförare men inte utan övervakning."
   },
   {
-   "titel": "Kalifornien kräver mer insyn i självkörande robottaxi-tjänster",
+   "titel": "Kalifornien skärper krav på insyn för självkörande taxibilar",
    "quelle": "TecnoAndroid",
    "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
    "datum": "2026-12-20T02:21:00+00:00",
    "thema": "Självkörande",
-   "text": "Kaliforniens myndighet CPUC har godkänt regler som kräver att företag med självkörande fordon offentliggör var fordonen får köra, exempelvis zoner, tider och hastigheter. Tesla hade hävdat att detta skulle röja affärshemligheter, vilket bolaget framförde som ett påstående. Enligt DMV-listor från november 2026 saknar Tesla Robotaxi tillstånd för förarlösa fordon, medan testning med säkerhetsförare är tillåten."
+   "text": "Den kaliforniska myndigheten CPUC har godkänt regler som kräver att företag för självkörande fordon offentliggör området där fordonen får köra. Tesla hade hävdat att uppgifterna kunde avslöja affärshemligheter, men myndigheten valde en mellanväg. Enligt DMV:s lista från november 2026 får Tesla Robotaxi testa med säkerhetsförare men saknar tillstånd för helt förarlösa fordon. Tesla uppger att tjänsten använder FSD Supervised."
   },
   {
    "titel": "Hela vägen: Hur robotar omdefinierar rörelse",
@@ -102,6 +116,14 @@
    "datum": "2026-12-19T23:55:00+00:00",
    "thema": "Självkörande",
    "text": "En privat investerare visade den 15 december stöd för Teslas aktie. Ett citerat inlägg påstod att Teslas robotaxibilar kört nära 15 miljoner miles utan skadade personer. Siffran är enligt Tesla en uppskattning från en räknare. Nollskadestatistiken på bolagets sida gäller 3,1 miljoner uppmätta miles. Samma dag kraschade en förarlös Cybercab i Texas utan att någon skadades."
+  },
+  {
+   "titel": "Teslas robotaxisäkerhet ifrågasätts efter påstått nollskaderekord",
+   "quelle": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/roaring-kitty-posts-long-tsla-075501186.html",
+   "datum": "2026-12-19T23:55:00+00:00",
+   "thema": "Självkörande",
+   "text": "Ett inlägg från en småinvesterare under namnet Roaring Kitty hävdade att Teslas robotaxibilar nått cirka 15 miljoner miles utan skador. Tesla säger att siffran är en uppskattning från en löpande räknare. Bolagets nollrapport omfattar 3,1 miljoner uppmätta miles. Samma dag krockade en förarlös Cybercab i Round Rock i Texas, men polisen uppgav att ingen skadades."
   },
   {
    "titel": "Nej, Jämtkraft – vi måste inte ta hit datacenter",
@@ -428,6 +450,13 @@
    "datum": "2026-12-18T01:48:00+00:00",
    "thema": "Självkörande",
    "text": "WeRide meddelar att världens första massproducerade robotaxi med förarplats på höger sida, GXR, har lämnat produktionslinjen. Bilen ska användas i Singapore och Hong Kong. Bolaget räknar med 200 till 300 fordon under 2027 och tiotusentals till 2032. Enligt bolaget är WeRide Ubers största autonoma partner utanför USA. Bindande avtal ger över 3 000 robotaxi utomlands inom två år."
+  },
+  {
+   "titel": "Colovore säkrar upp till 600 miljoner dollar i preferenskapital till AI-datacenter",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONFdaODlLdGFKTVFpdkF5eXhvU0hvaFJadndpMnVaSExmTGplU0VtckRnYld2Z2NiUmh5Uk1jQnl4OWNEQUFrbFBNT0FFUXVKTTRXdVpPMTBhWFpWdTdVX3JRdF9NclF5UF9TNzBvQW9IRGcxMDV1X01UdDNBNzgzTnpCTDROZG5wd3hqc0V4NXkzRWs?oc=5",
+   "datum": "2026-12-18T00:36:01+00:00",
+   "thema": "Datacenter"
   },
   {
    "titel": "Lutnick öppen för utredning av Nvidias vd – pressades om chipexport till Kina",
@@ -1302,13 +1331,6 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeW0wZTQ2NlloOUk4azV1bm41d196Qk5zMS1nZDVfZk84X3p4alVwR0MwRlBYeUJSWHBRVUZvVTNSUTdLLVVZOVdZNDgxaHFyZ05hY2ZjOFREeTI5c1Z3cGc1al9Sd1dhTXJybDhDNHN6N2pjQUdWLUdnYXZ4ZF9nQk9KMFVWTXFnbGtTNmJZOTN2NC13bFE?oc=5",
    "datum": "2026-12-13T11:25:16+00:00",
    "thema": "Datacenter"
-  },
-  {
-   "titel": "Därför vill Kina förbjuda sexrobotar",
-   "quelle": "DI",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzc0ZwbTQzTDQ4Qm9MU2JxS1JYWXVOZnBUWG1YMWQ1VnBUVGJaekJvenpGTFBkV093eXFzV2ZEdkYwTVZMdmZZU0I5dWJkZ1NROTl6RW9EcllwbWdGaGk2T0lHSTBvN19jQnctREk2VkQ?oc=5",
-   "datum": "2026-12-13T11:00:00+00:00",
-   "thema": "Robotar"
   }
  ]
 }

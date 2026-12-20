@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T10:57:53.162113+00:00",
+ "aktualisiert": "2026-12-20T11:21:13.594066+00:00",
  "meldungen": [
   {
    "titel": "I media internazionali hanno elogiato l'attrattiva degli investimenti nei centri dati per l'intelligenza artificiale nella città di Dong Nai.",
@@ -51,12 +51,19 @@
    "thema": "Data center"
   },
   {
+   "titel": "Il robot Mova aspira e lava i pavimenti: è scontato di oltre 500€",
+   "quelle": "Tom's Hardware",
+   "link": "https://www.tomshw.it/offerte/il-robot-mova-aspira-e-lava-i-pavimenti-e-scontato-di-oltre-500eur",
+   "datum": "2026-12-20T03:00:00+00:00",
+   "thema": "Cura e casa"
+  },
+  {
    "titel": "Tesla Robotaxi, sconfitta in California sulla riservatezza",
    "quelle": "TecnoAndroid",
    "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
    "datum": "2026-12-20T02:21:00+00:00",
    "thema": "Guida autonoma",
-   "text": "La CPUC californiana ha approvato nuove regole che obbligano gli operatori di guida autonoma a pubblicare il perimetro operativo dei veicoli. Tesla sosteneva che rendere pubblici questi dati avrebbe rivelato segreti commerciali, ma la Commissione ha scelto una via di mezzo, proteggendo gli aspetti tecnici. Secondo il DMV, Tesla non risultava abilitata a testare veicoli senza supervisione."
+   "text": "La California Public Utilities Commission ha approvato nuove regole che obbligano gli operatori di guida autonoma a pubblicare le condizioni operative dei veicoli, come zone, orari e limiti di velocità. Tesla sosteneva che rendere noti questi dati avrebbe favorito i concorrenti. La Commissione ha scelto una via intermedia: saranno diffusi dati generali, mentre gli aspetti tecnici restano protetti."
   },
   {
    "titel": "Robot umanoidi negli ospedali di Genova, la tecnologia può aiutare ma non deve sostituire la relazione di cura (R. Bobbio)",
@@ -115,6 +122,14 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHdrNlR6ZmtXbl9vT2dNSmRfN2dUeXF5b0dENTJqRXR5WkZVSFIyTnREUUV6Q1dxNldrak9HWXRsYncxTzU2RFVoaTRaWm9KTDJxSFlYLXdUVGxZc3d3VTRNZVpZeFNDUjB1TGNsMTdrX3AxUEw0M0oxSVpVTkJzbG9TbEV1MFMwazZfdlJXeFRKUVdXY25aZ3pOTGF4dGNrak9rTzRJckFYcE5k?oc=5",
    "datum": "2026-12-19T18:29:19+00:00",
    "thema": "Data center"
+  },
+  {
+   "titel": "Robotaxi Tesla, due incidenti in 24 ore: motociclisti vittime della guida assistita",
+   "quelle": "autoruote4x4.com",
+   "link": "https://www.autoruote4x4.com/2026/12/20/robotaxi-tesla-due-incidenti-24-ore-motociclisti-vittime-guida-assistita/",
+   "datum": "2026-12-19T18:24:00+00:00",
+   "thema": "Guida autonoma",
+   "text": "Due robotaxi Tesla hanno avuto incidenti in due Stati americani in ventiquattro ore, coinvolgendo entrambi motociclisti, senza feriti. Un veicolo ha urtato un guardrail a Round Rock, in Texas. A Miami Beach un altro ha imboccato una zona pedonale, fermato da un ciclista. Tesla non ha commentato. I sistemi di livello 2 richiedono la vigilanza del conducente."
   },
   {
    "titel": "ChiVotor: trattore cinese da 340 CV a metanolo e guida autonoma",
@@ -186,7 +201,7 @@
    "link": "https://www.insella.it/news/robotaxi-tesla-2-incidenti-24-ore-tutti-motociclisti-vittime-della-guida-assistita-81611",
    "datum": "2026-12-19T12:00:00+00:00",
    "thema": "Guida autonoma",
-   "text": "Nel giro di ventiquattr'ore due Cybercab, i taxi senza conducente di Tesla, sono state coinvolte in due episodi in Stati diversi. A Round Rock, in Texas, una vettura ha colpito il terminale di un guardrail, dopo una manovra evasiva. A Miami Beach un'altra è entrata sul Beachwalk, area per pedoni, e un ciclista l'ha fermata. Tesla non ha commentato."
+   "text": "Due robotaxi Tesla hanno avuto incidenti in due Stati americani nel giro di ventiquattro ore, senza feriti. Un veicolo ha urtato un guardrail a Round Rock, in Texas. A Miami Beach un altro ha imboccato il Beachwalk, zona riservata a pedoni e biciclette, fermato da un ciclista. La polizia di Miami lavora con Tesla per escludere le aree pedonali."
   },
   {
    "titel": "\"Dalle trebbiatrici ai super robot per le industrie del mondo\". I primi 130 anni di Campetella",
@@ -197,11 +212,11 @@
    "text": "L'azienda Campetella, nata nel 1897, è alla quinta generazione familiare. Il CEO Elia Campetella afferma che la produzione resta in Italia, a Montecassiano, con oltre 160 addetti. Il mercato italiano vale il 35% dei volumi, mentre il Nord America è il secondo mercato. Tra i temi figurano robotica e physical AI, la sostenibilità e l'adesione alla Fondazione Human AI."
   },
   {
-   "titel": "Il Tesla Assisted Driving debutta in Italia, ecco quanto costa",
-   "quelle": "InsideEVs Italia",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wMXVsS1dmY2JiNkkzY1RITVowdFZZc3pQMlViNFJZQ3pMYmx1WnBSYTFWU0lsaVJVVU92ZUdtcWpOcnlFMWlOVVhORlpiTjFTTTltekNTYjk2UnoxT19oNV9CcUh0MHZHUXZ6Qm5pWkpjcy1hN0xnRVB3?oc=5",
-   "datum": "2026-12-19T11:21:10+00:00",
-   "thema": "Guida autonoma"
+   "titel": "Affolter fabbricava ingranaggi per l’orologeria quando un esercito di robot umanoidi ha bussato alla sua porta",
+   "quelle": "Le Temps",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZ2JvNmtMeEt2VmdIZ2k2dXFwdTNxOGRQd1J0c1JIZHVnb1JYZE81MTRUcTVzeXh2ZUJaZzA0WWctT0VHM1locTZDYjM2WjlNc0xnSnkzVFQ3VElIOW9tYXo0RFZFdkhrelBFUGJQSTcwS2dLcmlseVVGNUVGQ2hqdlFzaUh1VmJxdzllem9IajJOOVp0eElHeVRhS3dxOGZ4aHQ5cGYyMTJGUHB1WDBobHpWQ0o3SjFuQ2VBY3FHYWwyNDNucTdPSm0wV05UZzg1WjBQNkZGMG9RMTg4MVBZZGFRUnZXYjBnbi1ZN2VDVVI5a1E4X2QxNkQwRQ?oc=5",
+   "datum": "2026-12-19T11:01:28+00:00",
+   "thema": "Robot"
   },
   {
    "titel": "L’audizione di Lutnick, il caso-Nvidia e la nuova sicurezza economica degli Usa",
@@ -253,13 +268,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkIyU3B1Si1RQi0yLVNvNUdpTDhaa3hiMTBxUDFMMHR4eTFHWnZXNzNGTndLQzNzQnRJN3c4aUd4S3JiSWp3RFVsMVhiVVYxOHJOQ0pGMEJ4dzJ6cEpnS3ZJdDlTZ1QxbU9MMHpSdXctcllxOTlhaDVPenBld00yTGJnZTZneDY5UElSYTA4Y3BQNUZmUGJNRGRaVllyQmFCNnpDcVN2dkI?oc=5",
    "datum": "2026-12-19T06:53:23+00:00",
    "thema": "Data center"
-  },
-  {
-   "titel": "Robot umanoidi negli ospedali di Genova: come cambierà il lavoro dei sanitari",
-   "quelle": "Webnews",
-   "link": "https://www.msn.com/it-it/tecnologia/intelligenza-artificiale/robot-umanoidi-negli-ospedali-di-genova-come-cambier%C3%A0-il-lavoro-dei-sanitari/ar-AA2jW4ak",
-   "datum": "2026-12-19T06:52:31+00:00",
-   "thema": "Robot"
   },
   {
    "titel": "XPeng valuterebbe lo scorporo dei chip AI Turing per cercare capitali",
@@ -371,11 +379,11 @@
    "thema": "Guida autonoma"
   },
   {
-   "titel": "Sono stato in Cina e ho visto come usano i robot umanoidi",
+   "titel": "La guida autonoma di Tesla arriva in Europa (ma non ovunque, per ora)",
    "quelle": "InsideEVs Italia",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxVkJNWm9keEpCeWZscFhTcWkwZFFDaFlOY1dZbW9iZ2hSZkJxSXpSUkh3ZnlCdHV0WnFNOGpVVW13NGNpb0VGNzFLcjFMbnB6WWpKbkc1MlMyZ0VlVUYtcG1Kc1UzR1V4S0RQUWk4dmJyMlRhN0VpT0Vn?oc=5",
-   "datum": "2026-12-18T14:22:35+00:00",
-   "thema": "Robot"
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WbXpNX1BVb094RGRVNGd6YjZsYkU2azd2cHVLOW0tc0VacV9wM01IU3FWbXl5MXlTTHVrSnZSUDY5VVVkM0hzNFN4TUpQczlSRkJKRXZnZlByX09tYzBMdEE3SjNNdTR4V21BaExEMA?oc=5",
+   "datum": "2026-12-18T14:53:27+00:00",
+   "thema": "Guida autonoma"
   },
   {
    "titel": "Automotive, il dg di Geely: “Stellantis? Una crisi prevedibile. Le regole Ue sono aggirabili”",
@@ -390,13 +398,6 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZkpoUy1RNTVCYk9LQm94OFhGLVV6YkM5dGFTSFphd2FBUmxtNlRsNjJUY05pRFgxNnBCcGpJQWE5bVFKalBWVzhMbXJ1NU9IamZlU1poLS1iOXhveFR6UXNjeFF3NlZ0R210dUdZT3ZRYjFsa0JENkc4MmZTTE93TXowc1BCRmtLTktNdXJjTEo?oc=5",
    "datum": "2026-12-18T10:09:24+00:00",
    "thema": "Commercio"
-  },
-  {
-   "titel": "Perché Tesla sta salendo a Wall Street oggi? Spingono il target di Seaport e i progressi sulla guida autonoma",
-   "quelle": "Money.it",
-   "link": "https://www.money.it/perche-tesla-sta-salendo-in-borsa-oggi-18-12-2026",
-   "datum": "2026-12-18T09:33:00+00:00",
-   "thema": "Guida autonoma"
   },
   {
    "titel": "Miami Beach, un robotaxi Tesla imbocca il beachwalk: lo ferma un ciclista",
@@ -428,6 +429,13 @@
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZE5LUDYtUjlIbnZ6UWJLQ2NuaVZlU1NxaUxXMVVTSUlzOXZJM2VIRW4xVUVqMmlRaXNtRXNaOWd5SHI4Q0pJMWxtN2poYUxnVWZYZGlsWTBGbzBWekhCNGN5MEtXdHU5SzBuSzFIZ2lXZWNYMEx0UXFMekluLUVmWEwyZTFITGw5ejJIY3k3R3RzUTl3YU81VWg3QUZKVmZ2U1dvTFIxbi0yWXVRampaLTA0d0JfbU9WdGFIOFZ3elhkbmVmS0ZIY3p6YkdMYWwwaFhrTWlMaHN6emFOeHJDR25LYWZmQm8?oc=5",
    "datum": "2026-12-18T08:30:00+00:00",
    "thema": "Commercio"
+  },
+  {
+   "titel": "Faraday Future avvia la cessione del ramo auto elettriche",
+   "quelle": "Tom's Hardware",
+   "link": "https://www.msn.com/it-it/motori/generale/faraday-future-avvia-la-cessione-del-ramo-auto-elettriche/ar-AA2jSuz5",
+   "datum": "2026-12-18T07:10:00+00:00",
+   "thema": "Robot"
   },
   {
    "titel": "Un data center galleggiante alimentato dall’eolico offshore in Norvegia – Le foto",
@@ -577,13 +585,6 @@
    "thema": "Robot"
   },
   {
-   "titel": "L'industria cinese dei chip per l'intelligenza artificiale subisce pressioni dagli Stati Uniti.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WdWdCRktzQjB4dGJNbHBkUzNRcV9LSWNiM2JJUlZkQ0N2MTItUWFjTXhzTGhTRDIzTHUwZ2tCMTVfTlRIN1pzSVlBZFRleURiMEhLNjJkSlhFc3pZZHRfem1US3FrOXRXRTE2ZzFVWTJUOFJncjBrRw?oc=5",
-   "datum": "2026-12-17T17:31:23+00:00",
-   "thema": "Commercio"
-  },
-  {
    "titel": "Robot umanoidi tra le corsie: accordo tra Generative Bionics, l’Istituto Gaslini e l’Ospedale Policlinico San Martino di Genova",
    "quelle": "Techprincess",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5neEJPYkV6Wk5Pcmltclk1eDN2N21UcmdHci1BaVpieGczb0VlSXdnaXZjakptUk8yMDloYmNKM2E5dDF4SFFYWmdXT3pZRXNvbXlBS0JQN3VvX2hWbTBLSEJrU0JoT2RHYkc3cnRCMWd6V3NNb0HSAXtBVV95cUxPS016ZHBUN0pndE9zbTI2UVdab3pLSldQOXloYWZ4aXBqYU1hYVY1dGk4ZHBvM3VTR1U1Vk5sX2hTVGg2TFNOWGV0VTZacnVNNDNkNHlmZUcyQlpnUUpKbGNjTFpVVmNaaFhCb21wN0xqT1ZwX0FjdndIdUU?oc=5",
@@ -624,7 +625,7 @@
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/nvidia-lutnick-a-breve-lincriminazione-di-alice-huang_16b46fd3-fd15-4c05-ac2a-90da1fcd2fed.html",
    "datum": "2026-12-17T13:36:00+00:00",
    "thema": "Commercio",
-   "text": "Il segretario al Commercio Howard Lutnick è stato ascoltato per tre ore dal Senato sullo scandalo dei chip Nvidia contrabbandati in Cina. Senatori di entrambi i partiti lo hanno definito un pericolo per la sicurezza nazionale. Lutnick ha detto che una presunta spia cinese sarà incriminata, ma il ministro Todd Blanche non ne era al corrente. Il Ceo di Nvidia Jensen Huang, secondo Lutnick, non ha consapevolmente consentito la deviazione dei chip."
+   "text": "Il segretario al Commercio Howard Lutnick si è difeso davanti al Senato sullo scandalo dei chip Nvidia contrabbandati in Cina. Senatori democratici e repubblicani lo hanno definito un pericolo per la sicurezza nazionale. Secondo Lutnick, una presunta spia cinese sarà incriminata a breve, ma il ministro della Giustizia Todd Blanche ha smentito di esserne a conoscenza."
   },
   {
    "titel": "Tesla TAD omologata in tutta l’UE, ma non è guida autonoma: ecco i limiti",
@@ -646,6 +647,13 @@
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUjZ3WU1sZ0tPd0ozZUx5dWdTc2FlUnRIaDhtRThCYTYzc3JzaWxPNE03UE5namMxZElBV0RCamhmVnNhWU9MYXNKRFNJT2pWM0xEN0FzOHdXcnB4T1BYTmlSVkktbDQ4WHpWcnNvNE9xZzdQR2VlUDFBcGd5eWczd3J3MzE1bEdEcUNlSzRVR2w1TG9SOElMdGgxYS02R09TSGlTVzVzTmJvM3R6VkNILWRkNUgyc2hxdGJKeW1lUG1NUDRnamNUeDBCQmRNNU0zYUJZa2MwaUNBZVV1WFA1dFdEbW1nVWl1anRJcDh3bkhMQklLd0dYME1ObDPSAfwBQVVfeXFMTlI2d1lNbGdLT3dKM2VMeXVnU3NhZVJ0SGg4bUU4QmE2M3Nyc2lsTzRNN1BOZ2pjMWRJQVdEQmpoZlZzYVlPTGFzSkRTSU9qVjNMRDdBczh3V3JweE9QWE5pUlZJLWw0OFh6VnJzbzRPcWc3UEdlZVAxQXBneXlnM3dydzMxNWxHRHFDZUs0VUdsNUxvUjhJTHRoMWEtNkdPU0hpU1c1c05ibzN0elZDSC1kZDVIMnNocXRiSnltZVBtTVA0Z2pjVHgwQkJkTTVNM2FCWWtjMGlDQWVVdVhQNXRXRG1tZ1VpdWp0SXA4d25ITEJJS3dHWDBNTmwz?oc=5",
    "datum": "2026-12-17T11:53:52+00:00",
    "thema": "Guida autonoma"
+  },
+  {
+   "titel": "Nvidia vola (+10%) dopo l'audizione al Senato: Lutnick scagiona il Ceo Huang",
+   "quelle": "Quotidiano Nazionale",
+   "link": "https://www.quotidiano.net/economia/nvidia-vola-10-dopo-laudizione-al-senato-lutnick-scagiona-il-ceo-huang-t4147nud",
+   "datum": "2026-12-17T11:13:00+00:00",
+   "thema": "Commercio"
   },
   {
    "titel": "USA, il segretario al Commercio Lutnick dice che Alice Huang sarà incriminata per il caso dei chip NVIDIA",
@@ -836,6 +844,13 @@
    "thema": "Commercio"
   },
   {
+   "titel": "Colossus 2, l’inquinamento del data center AI visto dallo spazio",
+   "quelle": "TecnoAndroid",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmNKeVp1bENSSDRmc2RZc3FsXzk5R0RyLXN4Ni1HRFU4VWkyQ2F6UkVXSE1wamg5c2YyV0IwS0Rya3pKOU5KX1g1NzA5UVFHLVVlR1BsdEdQVkd4MGVZbC00TTB3enQ4RjZqWDVfUFYwWE15YjhFbTV4TWFmR1VVOW5qdGJWWVJVemF1VjUtVmlRMXh5Z1NXcmFPbXJ6bkprS3JKRTlyYw?oc=5",
+   "datum": "2026-12-16T17:50:00+00:00",
+   "thema": "Data center"
+  },
+  {
    "titel": "Navetta elettrica a guida autonoma, tra pochissimo la sperimentazione nell'impianto Trenord di Milano",
    "quelle": "Everyeye Auto",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHBMR3pUYk0wWjRoeFJTd3ItZWxMLUlDRjVoQTUyMUI4cXFOS013aTZRd0VSeUtnNW5mMUVuZC0xRGFpejFHY1RfdTRpNDdVc1VJeHlLQmZyaWQ4Q3JOX2JCdm1yV0JHVWpveTZvQldaeU11czVLbXVTX1VTbHlpZWxJODRFQ2JoakFldlFSSDY0RG9XOXJfVXY4TEI5NHVDaTJsT0ZFM3d2VnlGendxZEtmdzhXc2ZS?oc=5",
@@ -861,13 +876,6 @@
    "quelle": "TuttoIntermediari",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTERTVVN3NkF2dnZ4djRxcEdHUWhvVTVKSTdqZU41dTlmYlhISDRYa1M0SHRZRU5hbWNSaHItRFZWMFd3eGdWUTZodUl5ZGJnX2xtWURQS0xLcjhSb0RaVmhVLXJuT2pmcWZmUmZxZk5jS3pJRXhJc3gxUHFSZ2NtRTFhV2JhZ3BJVDhVYVZuR01LM0p2U2o4QVhseXVoalVjLTFSWmttRU1XeFFaNUVZQXJqYVZCMm9pWVoySVdsLTZNVjlxZC1qUVg5SHh5X2ZzU0VUS2J3bUU1dUNzVmZ5OGVJSzQ?oc=5",
    "datum": "2026-12-16T15:54:27+00:00",
-   "thema": "Data center"
-  },
-  {
-   "titel": "Vaultica e Windtre quintuplicano la capacità nei data center milanesi",
-   "quelle": "Requadro",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmtkSGdZSlVrSnNQYUFzeUt3b0tteER5dG9Wa2I5RzNReklxWVJXc3l4aVdKQVlKZjRpbkdiQUF6TEV0RHJsYmdPdDBQSHFkZWJvMFFjTjJ2N1VMYmg0cWlfX1FVZlNrclVsSThqV2F0TXVhc1FjVGJabVBfOTVzNVhMdmNkM282blZEZEFoWlRiWDZRNnc?oc=5",
-   "datum": "2026-12-16T15:45:25+00:00",
    "thema": "Data center"
   },
   {

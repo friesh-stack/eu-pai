@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T10:57:53.162113+00:00",
+ "aktualisiert": "2026-12-20T11:21:13.594066+00:00",
  "meldungen": [
   {
    "titel": "Xiaomi Robot Vacuum 6 Pro : robot laveur, LiDAR rétractable",
@@ -165,13 +165,6 @@
    "thema": "Robots"
   },
   {
-   "titel": "-49% sur le Roborock Saros 10R chez Amazon : 499,99 € avant Noël",
-   "quelle": "Clubic",
-   "link": "https://www.clubic.com/bons-plans-645121-sur-le-roborock-saros-10r-chez-amazon-499-99-avant-noel.html",
-   "datum": "2026-12-19T02:12:00+00:00",
-   "thema": "Soins et maison"
-  },
-  {
    "titel": "« Il est temps que j’écrive quelque chose de compréhensible » : visé par un appel au boycott, le mathématicien d’Anthropic qui a démontré l’hypothèse de Riemann ...",
    "quelle": "Numerama",
    "link": "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html",
@@ -185,7 +178,7 @@
    "link": "https://www.lexpress.fr/environnement/lacces-a-lelectricite-conditionne-tout-le-gigawatt-nouvel-etalon-de-la-puissance-a-lere-de-lia-QEQFNWPUSBFOLCKFIFS5BVKCEE/",
    "datum": "2026-12-19T00:30:00+00:00",
    "thema": "Centres de données",
-   "text": "L'électricité devient le principal frein aux progrès de l'intelligence artificielle. Selon TensorWave, son accord avec OpenAI du 16 novembre porte sur un demi-gigawatt, sans montant précisé. Selon diverses estimations, chaque gigawatt dédié à l'IA coûterait entre 35 et 60 milliards de dollars, surtout à cause du prix des puces. Pour Antoine Issac, d'Ember, la limite est la capacité à construire."
+   "text": "L'électricité devient la principale contrainte des progrès de l'IA. Selon TensorWave, son accord avec OpenAI porte sur une puissance d'un demi-gigawatt, sans montant précisé. Selon diverses estimations, un gigawatt dédié à l'IA coûterait entre 35 et 60 milliards de dollars. Antoine Issac, analyste chez Ember, estime que la limite tient à la construction et à l'accès à l'électricité."
   },
   {
    "titel": "Taïwan enquête sur des sociétés blacklistées pour contrebande de puces IA",
@@ -237,6 +230,14 @@
    "datum": "2026-12-18T16:00:00+00:00",
    "thema": "Robots",
    "text": "Arm, Anthropic et HHMI Janelia étendent le standard MHS aux usines et aux robots collaboratifs. Arm y ajoute Device Connect, qui aide les agents autorisés à repérer les appareils d'un réseau. Selon Anthropic, le standard peut fonctionner sur un microcontrôleur de capteur de température. Universal Robots, filiale de Teradyne Robotics, l'utilise pour que des agents génèrent des programmes pour ses robots."
+  },
+  {
+   "titel": "Taïwan : vol d’une centaine de puces IA Nvidia chez Foxconn détournées vers la Chine",
+   "quelle": "Linformatique.org",
+   "link": "https://www.linformatique.org/taiwan-vol-puces-ia-nvidia-foxconn-detournees-chine/",
+   "datum": "2026-12-18T16:00:00+00:00",
+   "thema": "Commerce",
+   "text": "Foxconn confirme coopérer avec la police taïwanaise et avoir renvoyé du personnel. Près de 100 puces IA Nvidia auraient été détournées vers la Chine depuis Ingrasys Technology, filiale de Foxconn, sur environ six mois. La valeur est estimée à plus de 20 millions de dollars taïwanais. Le parquet enquête sur au moins dix superviseurs et employés."
   },
   {
    "titel": "Ce robot aspirateur laveur Roborock passe à moitié prix sur Amazon, une aubaine",
@@ -380,13 +381,6 @@
    "text": "Une centaine de puces IA de NVIDIA, d'une valeur de 20 millions de dollars taïwanais, auraient été volées dans une usine d'une filiale de Foxconn à Hsinchu, selon des médias taïwanais. Elles auraient été vendues à Hong Kong et en Chine. Une dizaine de personnes, dont des managers de Foxconn, seraient suspectées. Foxconn affirme avoir licencié des employés."
   },
   {
-   "titel": "Nvidia sous enquête aux États-Unis pour ses liens avec Megaspeed",
-   "quelle": "KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMVdjanZKcThGNkZlMUdKelFVSWxyck90VnRkZk9pdC1zdXNFb0hVZER0cDFJRWNhV2VDNmdiSXlKVXJHeS1OT08zME1FODY2QUlrYkdWZm00RzM1NDlvQmxMUWh0NkFENXh2LU1hTVhtYk9CUzlScVUtaXFqN2FoaGpCTFdIRnlSc0dlMWtCMmcxa0FGaXF3Um1vV2JjUU5HTnB6N0IzQkxpRTZkS2tmcTAzQmhuV25rQ3RJeElWRQ?oc=5",
-   "datum": "2026-12-18T05:23:52+00:00",
-   "thema": "Commerce"
-  },
-  {
    "titel": "Tesla : un Cybercab sans passagers percute une barrière près d’Austin au Texas",
    "quelle": "Fredzone",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEJUVXBDZzhxc3BBRG9DRzlpZDFrMENsZ3JKN0dHd1ZwbXVtbnZBUDdmYU9BTFpBcUFOdWJBMWJlTmtqdXh5TUlwblB5VVAtNHVnVW1CZGVOTW1iakRQZG03LTlkSjU0dGVwRmtCOUFrQ0dNMWRuWldpZkh3Z09fTnl4M194S25DSFZBb0ljdmY2cTcxV1dzNF9tM2N3bml4T1l3?oc=5",
@@ -430,7 +424,7 @@
    "link": "https://www.zdnet.fr/actualites/zd-tech-chez-burger-king-il-parle-comme-un-robot-pour-survivre-a-lia-509919.htm",
    "datum": "2026-12-17T23:30:00+00:00",
    "thema": "Commerce",
-   "text": "Déployé dans environ 500 restaurants Burger King aux États-Unis, l'assistant vocal Patty, propulsé par OpenAI, notait en temps réel la politesse des équipiers au drive. Pour éviter les sanctions, un employé récitait des formules mécaniques, au point que des clients lui demandaient s'il était humain. Selon l'entreprise, l'outil servait à aider les managers, et les scores ont depuis été désactivés."
+   "text": "Burger King a déployé en février 2026 l'assistant vocal Patty dans environ 500 restaurants aux États-Unis. Il notait la politesse des équipiers au drive. Dans un restaurant de l'État de New York, la direction exigeait un score d'au moins 66 %. Un employé aurait alors adopté un ton mécanique. Burger King affirme avoir désactivé ces scores."
   },
   {
    "titel": "J’ai testé l’aspirateur robot laveur « abordable » de Dyson : brillant pour aspirer, beaucoup moins pour laver",
@@ -541,6 +535,13 @@
    "text": "Deux étudiants de 19 ans de l'EDHEC Business School ont présenté leur robot humanoïde sur la promenade des Anglais à Nice, le 16 décembre 2026. Ils ont écrit le logiciel de commande, le matériel venant de Chine. Piloté à la manette, le robot de 45 kg est accompagné par ses deux propriétaires. Leur société propose de le louer."
   },
   {
+   "titel": "Guide : Quelles sont les meilleures tondeuses-robots pour les pelouses de 600 à 1500 m² ? Noël 2026",
+   "quelle": "Les Numériques",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWXVXS2NEajBOZnN6WkZ5QXE5MlVCeXh3TW85SFJESnRuR092Y0I0a3dpcFRKUnl5YVU5cTRoMV9laTcxTEttd2hKY0JEa01YM0FfeUtzM2RGTzF5REt2N2tvR3Z3Vjd5Mml6U2pXOGVJcHZRMFotNGt5VEZxWlBxcHJDUjQyeHJPaDBKSi12ODJwczBhLWVtU1dFcUJNVElRSkYtZ2RPNHpQRHVCLXpEMXowYm5RMXNSWVFBamliR0NpQ3Y4NXdBUEthOXF2SG5YM0Q1RWpOeUVsTElIRi1DYU1JenNaZw?oc=5",
+   "datum": "2026-12-17T13:00:17+00:00",
+   "thema": "Soins et maison"
+  },
+  {
    "titel": "Boulanger divise par deux le prix du Dreame Matrix 10 Ultra : le robot aspirateur laveur tombe sous les 600 € pour Noël",
    "quelle": "La Voix du Nord",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNm94THZRLXU4ZDhZVWtDSl9lSWcxbS10aG1kYk80Y3o2anQ3ZEs1R1JUc3A0SUVvbjluWWtuRjVrTW53YlU3RGRwVnVDZlF5QnViMWpVQjE1bzM2MVpkOXN3bEljODZvX2p3M1o0WmhYZXRUTGNrMzBSX0c3dUlUVTZ6RU1wamtuQUZCcXY4WWN3Z0xxYWlZNU9rbXd3SUcxanF2NHhqcUI4cUVFNXU1X05aTUlZN0dLUGNJUnFJaGMzaXlsamE2a1Z1TVVyNmQzWmNfcmJhSXh0Y0E?oc=5",
@@ -645,13 +646,6 @@
    "thema": "Soins et maison"
   },
   {
-   "titel": "Le robot aspirateur-laveur Lefant M280 passe sous les 300 € sur Amazon !",
-   "quelle": "Tom’s Hardware",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLXZjbjhzdVNKcjV3ZG5NRndLVkR4X19JM1lUaGJ0bldtaEc1T2p6MDdFc3VIWV9GNTRkMXFKTndzWkdBSGE5TFVULUxrU0s3ZGJmUTBHSFotN3RGek9DRnlXNUhLcHlOTjFkMTh1SkJhdVlJOFNmdTFWS1M2VVljczF4ZGRlenVtUklMb1NjSG1GanJHUUJNM3BqamRleHVp?oc=5",
-   "datum": "2026-12-17T07:32:00+00:00",
-   "thema": "Soins et maison"
-  },
-  {
    "titel": "Bessent : le H200 est la puce la plus avancée que les États-Unis vendront à la Chine",
    "quelle": "Cryptopolitan",
    "link": "https://www.cryptopolitan.com/fr/bessent-h200-most-advanced-chip-us-china/",
@@ -718,7 +712,8 @@
    "quelle": "Journal du Geek",
    "link": "https://www.journaldugeek.com/2026/12/17/les-robotaxis-de-waymo-conduisent-toujours-mieux-que-les-humains/",
    "datum": "2026-12-16T23:02:00+00:00",
-   "thema": "Conduite autonome"
+   "thema": "Conduite autonome",
+   "text": "Selon les statistiques de Waymo, filiale d'Alphabet, ses robotaxis seraient impliqués dans 84 % d'accidents corporels en moins que les conducteurs humains, à distance égale. Pour les accidents graves ou mortels, la baisse atteindrait 95 %, selon l'entreprise. Le bilan couvre onze zones urbaines, mais Phoenix, la baie de San Francisco et Los Angeles concentrent environ 84 % du kilométrage."
   },
   {
    "titel": "Google demande à la Régie de rejeter la hausse des tarifs pour les centres de données",
@@ -1299,6 +1294,13 @@
    "thema": "Commerce"
   },
   {
+   "titel": "Actuellement noté 4,5/5 par notre labo, ce robot tondeuse Mova passe sous les 600 €",
+   "quelle": "Les Numériques",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWElQVWNsVEFvN1FUVF9SeFJCUE5waWhSS1dIamVUNnZwTTdBU1ZOZGFfY1ZnVk1RR0J1MjlmNTJ4ekY4dUhEUUFZR2I5dVYzcnRtNS1JYW53bm5KTVhOM1B6UmJJd0tHVEdYNFVyOHcyellaSXllMlpuU2ZMZ2hXSWpLa040VkZfMEU0V1V1NEg2R0Y4UTNnODJlTEJHVzdzd0lDaS1jeUpCNVJn?oc=5",
+   "datum": "2026-12-14T14:37:00+00:00",
+   "thema": "Soins et maison"
+  },
+  {
    "titel": "Amazon affiche le mini robot laveur Lefant M210 Pro Omni à 209,99 €, avec un rouleau qui lave en continu",
    "quelle": "Clubic.com",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeXNHZUhKMVE1NEFYMFc4dWhhbDVQVHlwNjFUbG40dmZsank5ZkF1SDBnQmFWN1NNak9vbDFobXRFQzZjUnF5R1prQ2ZadDM2RXA4T3N6SWVvZEhDYWluMkN0WllmNXJadWtsYm5Ud0FjSk1nRHUwWWxpZTZWSWYyRzhZNWMwb29abzFPVFI2a3Exc0d4OGtfRm9xVjdiNDhRZl9kbHdvRUw0VGJzbmdCclZWdzZLLW5sM2dGdUwzVTVsNk14NXV4VDRGLWRSMm1MazhEdkFiQnJpZWpaZjE5Rw?oc=5",
@@ -1339,13 +1341,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUWkzT3dTNXliZ1FaMUo3VDZDS3J3NXVvLVE3UXk1dXlYTGFhRzd1Qjc4RktZMGNnTWhlY3FINWxjZ3F3dGQzV205dERNdDA4N21SQ2cwZUFkOEViZjBRbzFRb05XNDdiUUZSbFBlTHlRemU3WHZjNXdjdG9fRG1fMTBTVGp0c2gxTFp0UGlGUk9QdzFTMkxBRzZYeTFJVE1ITmNIVWdxM1hMM2RKY2doMzJublFWSXNr?oc=5",
    "datum": "2026-12-14T11:31:12+00:00",
    "thema": "Centres de données"
-  },
-  {
-   "titel": "MOVA S70 Ultra Roller à 483 €, le robot plat au plus bas",
-   "quelle": "Winkco",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR00xTDY5MjRlMWFsLXhMR0hXZlBFY0tYZEgtRjR5aDZPM3VZWndzOFEtbUpMaFZCQTZSb2NlVmJfRnNIdDZwWWZ1RFJUS3lMMDBkMXNqLUxlRVdoZkhFeUhYbmExZlRqN2NmOXhsU1psZFpmMVptVzVFYkdGUG80UHRCRm9hWFd3YjhZ?oc=5",
-   "datum": "2026-12-14T11:14:32+00:00",
-   "thema": "Soins et maison"
   },
   {
    "titel": "OpenAI repousse l'annonce de son premier appareil IA physique à 2027",
@@ -1446,13 +1441,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUJERkhsRnFqTXV1cE9tektJcy1QbkxZMWl3RHhDLWZoTnJpRFk1czNEYnM4LUpxejJpazNlcURCd3VKWlNmSi1STnpJWDh4aFZrdUhtWE5rX3RvNFhBMkJ2OU0zUlVxczI0bVVCa1lHVmhVbHVKemlRTWpiNVpEYXFOWEd5S2UwSHhCMnhJS016ZmJnUnZGOXgwSXVpQV9LaXRaWWhaWjEydGs?oc=5",
    "datum": "2026-12-13T11:30:38+00:00",
    "thema": "Robots"
-  },
-  {
-   "titel": "MOVA P70 Pro Ultra à 279 € : bon plan robot laveur",
-   "quelle": "Winkco",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00SlVLNzJmckg1cHFTSVdUYnpzNFlwTTJSdTlXVl9qMU9rNGp4RTJMNC1zVjdkVTFKd1NfczlqU2g0elppdXBzUlJBVl9ZZGIxS1dDM0ZXWjcxVEQxQklreGxweENIX3d4bGl0aHhOU1k1bnVqMHlOZ0M5bXZ3QQ?oc=5",
-   "datum": "2026-12-13T11:14:16+00:00",
-   "thema": "Soins et maison"
   }
  ]
 }

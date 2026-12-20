@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T10:57:53.162113+00:00",
+ "aktualisiert": "2026-12-20T11:21:13.594066+00:00",
  "meldungen": [
   {
    "titel": "Volvo y Geely se refuerzan en Europa con un nuevo modelo y una fábrica con robots humanoides",
@@ -51,6 +51,13 @@
    "thema": "Centros de datos"
   },
   {
+   "titel": "HERE y NVIDIA unen mapas en tiempo real con conducción autónoma para fabricantes",
+   "quelle": "OneDigital",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV2pRR1Q4eEtKc2pZSElaa0k0R3p0ckJjVFByR3I1VHlGSWtjb1psZ2Q5WUdjVDlLUm12NXFKTTNTRkZNR1RZdFBSYjZaeVNSZ2VITmhJbFpFN3E5SUVJMkpPc1VIOEE3OXNSS0dGaGVMUWlKbXByOE5rRkdhWTQ0MGlJMUhHb3h0V0FNbUtoYTl3bXhlVXhQMXR0Q2Y1b2h1ODJtaVZVYXBmaERNeDlaRnRjRjM?oc=5",
+   "datum": "2026-12-20T03:55:18+00:00",
+   "thema": "Conducción autónoma"
+  },
+  {
    "titel": "análisis: La factura de la inteligencia artificial llega al mercado de bonos",
    "quelle": "La Región",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPalBFZUtzNktaM0lod2U4bUQwOTBRMmpIclI1WnJjNjh2bEd6UnRjTXVBYVlvNU1WTGhyLUNheDliTTVzbjFtbjVyQXk5OVY4ZEc2UmVNNnNhYWxwVzhyaTVyajQwZWZxb2VfMTVnTlI5QVdGbW1pT2Z1ZjJZX1VUdElwUUV5dVNPZGtrYzlfTDZYc2lYQ1lZVERuQTNoNWthYTA3U0hWMjZrX0NKVmc?oc=5",
@@ -64,13 +71,6 @@
    "datum": "2026-12-20T01:34:00+00:00",
    "thema": "Robots",
    "text": "Un reportaje visita Invelon, empresa española que fabrica robots humanoides y les crea la inteligencia necesaria. Alana Navarro, director de estrategia de la compañía, explica que el robot se usa en espectáculos de bodas y comuniones. Según el texto, muchos datos de entrenamiento proceden de personas que graban sus tareas en casa, y el objetivo es lograr robots autónomos."
-  },
-  {
-   "titel": "¿Puedes subirte a un Cybercab? Lo que Tesla ha confirmado y lo que no",
-   "quelle": "FayerWayer",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdE1WbkZWUzdHdnlWbXl0RUdXaWpMNzQ1My1Ucm52ZkNLMzFRYWtrbXVobzJ5V0ZQdFVwSjdIVzRRT2ZtUjVjYTdud1V2bGZ5V28zWTc1LXpkUnJycEdFRDRlYjhTbUNWSUtIdFNwVVlNQ1lUWG5qa2VPYk91Q3BISkloY3NUZlhpVnhZOVFpZVdKbmdiOVJ3Q3J4VVNjZURxU3dmOU5Bc2lCZndGSlVkazlBSnBSdw?oc=5",
-   "datum": "2026-12-20T00:05:23+00:00",
-   "thema": "Conducción autónoma"
   },
   {
    "titel": "Madrid se convierte en el campo de batalla del robotaxi europeo con Waymo, Uber, Bolt y la incógnita de Cabify",
@@ -121,6 +121,13 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaE5vTjBOSW1GTjBuTDZFd0dHZzBFQW5rOHBlVjVmcVlZS2UzZTNvTF9panRCTkVtM1A0eWZCNmtRWVZXS09LelRybmo3VTl6VDgwOGNtRld0TnR6TmRoMVduRndEOE5MXzRKZ1FCalRnMGdxRmM0TUh3dUVnSWFZc05wQndFVWVSelhzNVoydnVIbnFRV294VExkOTk5azd0X3FpNUpHWlhXSW1iRnMxUHJwX1VwZw?oc=5",
    "datum": "2026-12-19T16:37:27+00:00",
    "thema": "Robots"
+  },
+  {
+   "titel": "¿Puedes subirte a un Cybercab? Lo que Tesla ha confirmado y lo que no",
+   "quelle": "FayerWayer",
+   "link": "https://www.msn.com/es-xl/noticias/otras/puedes-subirte-a-un-cybercab-lo-que-tesla-ha-confirmado-y-lo-que-no/ar-AA2jWHZs",
+   "datum": "2026-12-19T16:05:23+00:00",
+   "thema": "Conducción autónoma"
   },
   {
    "titel": "Robots humanoides en 2027: el negocio más inmediato está en la automatización industrial",
@@ -856,6 +863,13 @@
    "thema": "Comercio"
   },
   {
+   "titel": "Tesla suspende Robotaxi en Texas tras un choque de Cybercab y amplía las restricciones de conducción autónoma",
+   "quelle": "KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM0F6Wl9yV3ZzbFdTYlhDV1J1LVl0ZFZpeGxsbEVCRzhJRFZlb1ZiQXZUamRwZlQwLWZldnFYWVprY0h1QXhDclBCV2hQamprUmdCRHVNNW5kdjNwdjFWdTV5Ri1kY25UZ2ZzQkphalNtaXFXOTF5NUkxRGp1US1WVDJsRjJyczJ6bUxkSXpZNWJYNmh5VlhEbHBYRXRYOW9oT1c1MnhqVnVXSnNnVFlLdzRNMUVoTDhJQ3p2UG5R?oc=5",
+   "datum": "2026-12-16T23:26:45+00:00",
+   "thema": "Conducción autónoma"
+  },
+  {
    "titel": "El ejército chino pidió chips de Nvidia prohibidos para una base aérea secreta de pruebas de drones",
    "quelle": "Infobae",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeTZId2VJTXd0ZV83T0h6djNBN0x4a3lTTjNKcmdDUEoxd2piN0szM0pmdmxGS2ltWExKdmo2dkxoR1lDb3dfTDhtSjd4VkNnMXZyZkgzOE80RDAtcVA5cW5zNDB6eWVCVF9YbEp2ei1GTjVYX3pkOE5VcXFEU3lvTHpNTnpxZWdoc1NVSkZmSGFBZ2xadnFIYkZ1djBoTmVONkFmWjJDbXBlZzlibTR4NnVhNnRKcDdBcHhmN3hhdEtIMUxZMmFiOU9IZUhoOU9pQmJTM1NLdm_SAfMBQVVfeXFMTUxGTnoxSXFUNEpLdHJyVDBnYy1uQnAzQ0FmYXhsWWdzOTRvODRiT3ZHY09ISEZKZzd2WjlBVXZYS0tQclJsWnR6dmo5SDZTV3NqSHMweXA5T0hJZGRVenppcXJEZ2hPanFKYnpUQm1salpJcDJoRDF2eXM0SnlkaC1rYmVMUEJyWTdkTUpfbGJVWlA2QWk1YmJHU21BRUtRXzJxLUhzVUZZVmRTM3FfNXBaQUo1cjZ1RXVvaDZUcldDcDFOZ3lobVhZN2pIMU93eTBqWHhsMFJoU1hxU3ZpaEpQbmE4czYwUlZlOC1aWk41NTEw?oc=5",
@@ -933,13 +947,6 @@
    "quelle": "El Economista",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRF8xQ1BVbFBsNzM4anM3aUx4Zk41SldoY190TVJNQlpackhKT0xrU1N4cDk1WUZWeVM5V0F2cXZpWTV3OV9XNng3SGpvUHJ4SzhXZ3o4VW1wbmlNLTE1RXZlTUF0bkhOLVp4M25vaTJ3QjNmSmtSbGYwdFV4U0pHYlhDcWlaRUJiQnZpU0w4U3B6SXpVczBzT2ZxT2xScDRVUmE5REsxS0FpNXJuNnotRGxaOXhnZ3JLb2hpaXR1X25Jdnp3cVAySjNMNEZISkNXMjFDa01iU1RWU0ViU1ZQRnhlYktnTFNDNVF1OWRkLTM3MHNnZDJPaUpuM1k2NDlUMFZIenlVaFVjWTTSAfYBQVVfeXFMT1hQTno0SHZsUmRxQk9TblZQNmdKeGM3WkpjSWN4SnlVMlFQMjFKVGRtYnBPdWdibnY4RlZfSFJKMzlLS3NhYWdnMl9zNWJxSUJoVGZ2UEZsaGpka19lNVVyZTk3SmljQ2szb0ptd09QM0hQaEhramNBaW8xN3R1ck5Fa3Rya2pLcDRlOFc2UVNHX1dlOUVSLXdTczV0RUxXb3VqSlZ4ZVN4QklWQVhyUzkxQ3lvZHRNUi1HZm1GSDUyT3lPdFRxclNfSWVYczFiWElSdnNwMWRWTTdsdDQyOHZPc1Z6LUFqSzY5dUxjYVpxSkR4SkNR?oc=5",
    "datum": "2026-12-16T16:24:48+00:00",
-   "thema": "Conducción autónoma"
-  },
-  {
-   "titel": "Tesla solicita permiso para pruebas de conducción autónoma en California",
-   "quelle": "Investing.com España",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNXg1R2JQODFNWXJsdjYtWnMzNlBrWDBVVUMweXF3MWd1SVZDR3FVR3ZBdHBwYk9wdHpVZS1xcG5yU0xVZVg5S2piS1k0Q1JhdGhiaFM3NTlZQnRDdi1wZEZlR05PN244NmNUVUgyN0thMWJVeHMyVlVDOERYV2xPNl9nVldISU9iSDR5SDBBbW9JR3Z3U2FHN0NEbzAyYUR5Z1pKaVZERmVtUXhTZ2RVcERDRm1KdEoxUTlGS1ByTlhhSjVnd2pUYjRhTm4?oc=5",
-   "datum": "2026-12-16T15:47:00+00:00",
    "thema": "Conducción autónoma"
   },
   {
@@ -1062,19 +1069,19 @@
    "text": "Según Reuters, Jensen Huang, director ejecutivo de Nvidia, admitió varias relaciones extramatrimoniales con extranjeras durante una audiencia clasificada del Congreso. La fiscalía de Nueva York investiga qué sabían el directorio y los ejecutivos sobre esas relaciones y los tratos con un cliente sospechoso de contrabando de chips de IA a China. Un portavoz afirma que su testimonio es veraz."
   },
   {
-   "titel": "Del software a la materia: la IA física revoluciona la robótica y la conducción asistida",
-   "quelle": "Diario La R",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSzk1WHJKQXg4T3VGX3Z3Nm9XMFhLTDFJWU5JTTNsNlUwWHZ2V1Q3Mlpla2Uxd2k4MklYNWhLcVlacEhwNEQ2Nkw4S2lYQmJVTG9SVXpLTWZwMU9BWGN4cU1RbG9FRnp3Z2o0dGstMkk2X0xmY09WS0o3MzFxWjdyRWR0bjRaUnFkNWlSeENnZDlfY2dDQlFNQ3h1blVJb0lZaGliZWZla1lZclF6dDdadV85MFY3NjdDYnI5NXRYLWVvTXpq?oc=5",
-   "datum": "2026-12-16T04:00:53+00:00",
-   "thema": "Robots"
-  },
-  {
    "titel": "China y EEUU acercan posiciones sobre los chips de IA y buscan ampliar la cooperación tecnológica",
    "quelle": "Ámbito Financiero",
    "link": "https://www.ambito.com/tecnologia/china-y-eeuu-acercan-posiciones-los-chips-ia-y-buscan-ampliar-la-cooperacion-tecnologica-n6356367",
    "datum": "2026-12-16T04:00:00+00:00",
    "thema": "Comercio",
    "text": "Los presidentes de Estados Unidos y China, Donald Trump y Xi Jinping, acordaron en Miami avanzar en la cooperación sobre semiconductores. Según la Cancillería china, Trump expresó su disposición a ampliar las exportaciones de chips, aunque no se precisaron medidas concretas. Nvidia comunicó que suspenderá envíos de varios productos de IA."
+  },
+  {
+   "titel": "LG está desarrollando una pantalla capaz de crear expresiones faciales para robots humanoides.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObVFRSDA1UGViMHZqWnduSDg2cUNncm9hYzVrWktQSVE1UE5sbW94dWY1Z2FSZ1l2YUl3N2ZCQVpqSUVNMTFyTlYtNEtONEIwOUZvcDkyS0QxRHBRZWxab2Z1Z2daMVEwRVhNamVmQ3pBcVZzQkFNYkZ1Xy1HUDEyS2dJdDNqRHpBNnNBY3dEVmtTMWc?oc=5",
+   "datum": "2026-12-16T03:57:40+00:00",
+   "thema": "Robots"
   },
   {
    "titel": "La IA y la familia",

@@ -1,6 +1,13 @@
 {
- "aktualisiert": "2026-12-20T10:57:53.162113+00:00",
+ "aktualisiert": "2026-12-20T11:21:13.594066+00:00",
  "meldungen": [
+  {
+   "titel": "Robotgressklipper uten kantledning: 6 merker, 80 % stigning",
+   "quelle": "shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlJkRGtqWHg0WVgwN1ZBMi15NEFtRDVIWUxBYk5hVDdVZ2dsMjh2QmoxTzRKdjhtcVp1TWZUTUQxbzhRYWZ1SE93ekJkVU5naGZXdmlyNWNIc3RNaUpGMGVYZ3puZTVjdmxOS3NILXY2bVItWUVMNFBuS1FpRGtULWpnSGxEZE1MMUJNNDc5bzlBcDlJLUlEMXR1V3dHQzloZ1BlY2RsNG50djdYT0lNdVJVdzlCUkp1SnJpSW9JTQ?oc=5",
+   "datum": "2026-12-20T06:15:08+00:00",
+   "thema": "Pleje og hjem"
+  },
   {
    "titel": "Kina tildeler digitale identifikatorer til roboter.",
    "quelle": "Vietnam.vn",
@@ -22,6 +29,14 @@
    "datum": "2026-12-20T02:21:00+00:00",
    "thema": "Selvkørende",
    "text": "Den californiske forsyningskommission (CPUC) har godkendt nye regler, der kræver, at selskaber med selvkørende køretøjer offentliggør deres driftsområder, herunder zoner, tidsrum, vejtyper og hastighedsinterval. Tesla havde argumenteret imod og mente, at det ville give konkurrenterne forretningshemmeligheder. Ifølge den seneste DMV-liste må Tesla Robotaxi LLC teste med en sikkerhedsfører, men ikke være på listen over selskaber, der må køre uden opsyn."
+  },
+  {
+   "titel": "Californien kræver offentliggørelse af driftsområder for selvkørende køretøjer",
+   "quelle": "TecnoAndroid",
+   "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
+   "datum": "2026-12-20T02:21:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Den californiske regulator CPUC har godkendt nye regler, der kræver, at operatører af selvkørende køretøjer offentliggør deres driftsområder. Tesla hævder, at offentliggørelsen ville give konkurrenter fortrolige oplysninger. Ifølge DMV-lister fra november 2026 må Tesla Robotaxi LLC teste med en sikkerhedsfører om bord, men står ikke på listen over selskaber, der må køre helt uden menneskelig opsyn."
   },
   {
    "titel": "Tesla vil udvide fabrik i Grünheide til robotaxi-produktion",
@@ -70,6 +85,14 @@
    "datum": "2026-12-19T14:48:00+00:00",
    "thema": "Robotter",
    "text": "Den kinesiske robotvirksomhed Astribot vil vise to autonome demonstrationer på CES 2027. Den humanoide robot T1 skal spille bordishockey mod besøgende, mens S1 skal tilberede drikke. Astribot oplyser, at T1 reagerer på cirka 0,3 sekunder. Robotterne bruger wirer i stedet for motorer i hvert led, hvilket ifølge virksomheden giver blødere bevægelser. Demonstrationerne vises første gang i Nordamerika."
+  },
+  {
+   "titel": "Astribot viser kabelstyrede humanoide robotter på CES 2027",
+   "quelle": "Robotics & Automation News",
+   "link": "https://roboticsandautomationnews.com/2026/12/19/astribot-to-demonstrate-cable-driven-humanoid-robots-at-ces-2027/109070/",
+   "datum": "2026-12-19T14:48:00+00:00",
+   "thema": "Robotter",
+   "text": "Den kinesiske virksomhed Astribot vil på CES 2027 vise to selvstyrende demonstrationer med humanoide robotter. T1 skal spille bordhockey mod besøgende, mens S1 skal tilberede drikkevarer. Virksomheden oplyser, at robotternes kabelbaserede design giver eftergivende bevægelser, og påstår en reaktionstid på cirka 0,3 sekunder. Ordrer i tusindeklassen er rapporteret, men antallet af robotter i drift er ikke oplyst."
   },
   {
    "titel": "DeepSeek kombinerer Nvidia- og Huawei-brikker, samtidig som de holder samme pris.",
@@ -184,6 +207,14 @@
    "datum": "2026-12-18T11:40:00+00:00",
    "thema": "Datacentre",
    "text": "Kongresmand Nick Langworthy og senator Ruben Gallego har den 18. december 2026 fremsat et tværpolitisk lovforslag, HR 11554. Loven vil kræve, at ejere og operatører af AI-datacentre årligt rapporterer deres elforbrug og vandforbrug til Energy Information Administration. Ifølge lovgiverne mangler der standardiseret rapportering, hvilket gør det svært for lokalsamfund at vurdere effekten på elpriser, netstabilitet og vandforsyning."
+  },
+  {
+   "titel": "Lovforslag om åbenhed om AI-datacentres elforbrug og vandforbrug",
+   "quelle": "langworthy.house.gov",
+   "link": "https://langworthy.house.gov/media/press-releases/congressman-langworthy-senator-gallego-introduce-bipartisan-legislation-bring",
+   "datum": "2026-12-18T11:40:00+00:00",
+   "thema": "Datacentre",
+   "text": "Den amerikanske repræsentant Nick Langworthy og senator Ruben Gallego har fremsat lovforslaget HR 11554, en tværpolitisk lov om gennemsigtighed i AI-datacentres elforbrug og vandforbrug. Ifølge forslaget skal ejere og driftsansvarlige årligt indberette deres forbrug til Energy Information Administration. Målet er at give beslutningstagere, forsyningsselskaber og lokalsamfund et klarere billede af, hvad datacentrene betyder for elregninger, elnettet og vandforsyningen."
   },
   {
    "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
@@ -481,6 +512,14 @@
    "text": "Ifølge Reuters vil en senatskomité kalde Nvidias formand Harvey Jones og tre direktører til høring. Komiteen ledes af republikaneren Tim Scott, og næstformanden er demokraten Elizabeth Warren. Juridisk direktør Tim Teter og Jeffrey Kessler skal også spørges. Politikerne frygter, at avancerede chips fra Nvidia er havnet i Kina. Oplysningerne er ikke bekræftet."
   },
   {
+   "titel": "Senatet vil indkalde Nvidias styreleder til høring",
+   "quelle": "ABC Nyheter",
+   "link": "https://www.abcnyheter.no/nyheter/reuters-senatet-vil-innkalle-nvidias-styreleder-til-horing/1766739",
+   "datum": "2026-12-17T06:17:00+00:00",
+   "thema": "Handel",
+   "text": "Ifølge Reuters vil en senatskomité indkalde Nvidias styreleder Harvey Jones og tre ledere med ansvar for eksport, men oplysningen er ikke bekræftet. Komitéens leder Tim Scott og næstformand Elizabeth Warren vil torsdag bede dem om at møde op. Komitéen vil spørge Nvidias juridiske direktør Tim Teter og Jeffrey Kessler. Politikerne frygter, at chips fra Nvidia er havnet i Kina."
+  },
+  {
    "titel": "Lutnick skal forklare sig i Senatet om smugling af Nvidia-brikker til Kina",
    "quelle": "Dagbladet",
    "link": "https://www.dagbladet.no/nyheter/venter-tidenes-grilling-vil-kjore-pa/85565957",
@@ -708,7 +747,7 @@
    "link": "https://nyheder.tv2.dk/samfund/2026-12-11-foraeldre-stoevsuger-aula-for-information-dybt-bekymrende",
    "datum": "2026-12-16T03:54:00+00:00",
    "thema": "Pleje og hjem",
-   "text": "Forældre kobler Aula til AI-modeller som ChatGPT og Claude for at få overblik. Produktet Aula-Assistent koster 39 kroner om måneden og har ifølge selskabet 80 aktive brugere. Selskabet siger, at et filter fjerner følsomme oplysninger, men ifølge dokumentationen er databeskyttelsen ikke 100 procent sikker. Professor Thomas Ploug siger, at filteret ville være bedre, hvis det var sikkert, at det virkede."
+   "text": "Forældre kan koble private AI-tjenester til Aula. Aula-Assistent koster 39 kroner om måneden og havde ifølge virksomheden 80 aktive brugere. Selskabet siger, at et filter frasorterer følsomme oplysninger, men dets tekniske dokumentation oplyser, at databeskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug siger, at et filter er fint, men at det helst skulle kunne garanteres at virke."
   },
   {
    "titel": "Anthropic søger verifikationsingeniør til chipdesign og antyder egen AI-chip",
@@ -740,7 +779,7 @@
    "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
    "datum": "2026-12-15T08:06:00+00:00",
    "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving, et delvist selvkørende system, som danske Tesla-ejere har kunnet bruge siden juni. Godkendelsen gælder i hele EU, og EU-Kommissionen forventes at udstede den formelle godkendelse i januar. Ifølge Tesla er softwaren klar. Systemet kræver stadig, at føreren har ansvaret. Tesla har samtidig sænket fartmargenen til højst 10 procent over fartgrænsen."
+   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving. Den formelle EU-godkendelse ventes i januar, og Tesla siger, at udrulningen starter bagefter. Systemet kan følge en rute, dreje og skifte vognbane, men føreren har fortsat ansvaret. Tesla påstår, at systemet er over tre gange sikrere end manuel kørsel. Den tyske bilistorganisation ADAC fandt problemer under en test."
   },
   {
    "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
