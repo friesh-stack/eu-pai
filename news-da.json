@@ -1,12 +1,111 @@
 {
- "aktualisiert": "2026-12-21T12:20:36.972905+00:00",
+ "aktualisiert": "2026-12-22T12:05:24.041962+00:00",
  "meldungen": [
   {
-   "titel": "Kina varsler kraftig svar på USAs nye databrikkerestriksjoner",
+   "titel": "EU kritiske til USAs databrikke-innstramming",
    "quelle": "Aftenposten",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRkZITU9jTWhHZ0x1dkRZYU1VcTcxV2plN2wtc0lFMnpSWmM5SDNndldNMS1fSFZSWG1SWXBULXVtYXhuZWsxZ3FZX1dBRDZFWU53Q2R3V0VkSk9KUUVoSnFkZDFxX05RUVRfWDdlVmRRSkZScnlISHlwWldvM3FzVzFuMWVsbUNydU5RemdXLTVKX2tWbXdGUTlQd1REQm5vdktFa01ZYVE?oc=5",
-   "datum": "2026-12-21T08:19:38+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRk96VnlTVlF5Rzd6WWFEQzJlUXpUUGVHbG9EUkpDMzdUME9sb0h2REJCOXVycEtzQTRuNXFWSFVSRkhFbkNvVFFDaGgtY0x4TldqTFNGMlRsOFM1RFVWNThIX18yM2dxZ2Q5REhBSGV2RjE3VkF3X3FYZDhfNVpRVHZ6WEtNajRWWm5rRHNoSEc?oc=5",
+   "datum": "2026-12-22T06:00:34+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Datatilsynet løfter pegefingeren om AI-brug i det offentlige",
+   "quelle": "Computerworld",
+   "link": "https://www.computerworld.dk/live/45/dagens-it-nyheder-22-december-2026/?art=298268",
+   "datum": "2026-12-22T04:00:00+00:00",
+   "thema": "Handel",
+   "text": "Datatilsynet har sendt et høringssvar til AI-hjemmelsloven, som behandles i Folketinget. Tilsynet advarer om, at komplekse og uigennemskuelige AI-systemer kan gøre det svært for dataansvarlige at overholde databeskyttelsesreglerne. Dataansvarlige bør allerede ved anskaffelsen vurdere, om systemet i praksis gør det muligt at sikre borgernes rettigheder. Fremover vil tilsynet fokusere på de tekniske foranstaltninger hos dataansvarlige, der bruger kunstig intelligens."
+  },
+  {
+   "titel": "Kongressen strammer chipeksporten efter Nvidia-skandale",
+   "quelle": "POV International",
+   "link": "https://pov.international/kongressen-strammer-chipeksporten-efter-nvidia-skandale/",
+   "datum": "2026-12-22T03:30:00+00:00",
+   "thema": "Handel",
+   "text": "Repræsentanternes Hus vedtog med 331 stemmer for og ingen imod nye restriktioner på eksport af avancerede AI-chips, efter at Senatet havde godkendt pakken dagen før. Producenterne skal kunne spore deres chips, og USA vil have allierede til at begrænse salget af udstyr til kinesiske chipfabrikker. EU protesterer, og præsident Donald Trump har endnu ikke sagt, om han underskriver."
+  },
+  {
+   "titel": "SoftBank og Daiwa House tester humanoid robot til byggearbejde i Japan",
+   "quelle": "theaiinsider",
+   "link": "https://theaiinsider.tech/2026/12/22/softbank-daiwa-house-begin-testing-humanoid-robot-for-construction-work-in-japan/",
+   "datum": "2026-12-22T03:26:00+00:00",
+   "thema": "Robotter",
+   "text": "SoftBank og Daiwa House Industry tester, om en humanoid robot kan lægge lim og montere understøtninger under gulvplader. Ifølge virksomhederne bygger testen på computersimulationer og fjernstyrede bevægelser til at udvikle en AI-model. De første forsøg retter sig mod gulvarbejde i kontorer, butikker, lagre og hoteller. Det langsigtede mål er AI-modeller, der kan bruges på tværs af byggeopgaver og robotdesigns."
+  },
+  {
+   "titel": "SpaceX tester Starship, og raketten fanges af tårnets robotarme",
+   "quelle": "briefs",
+   "link": "https://www.briefs.co/news/spacex-starship-test-launches-booster-flipped-back-and-was-c/",
+   "datum": "2026-12-22T03:15:00+00:00",
+   "thema": "Datacentre",
+   "text": "SpaceX har opsendt et ubemandet Starship fra Starbase i Texas. Den nederste del, Super Heavy, vendte om og blev fanget af tårnets robotarme. Øverste trin forventes at gennemføre cirka 14 baner på 22 timer og vende tilbage tirsdag. SpaceX vil bruge de samme arme til at fange øverste trin. Musk har kaldt fuld genbrug for raketternes hellige gral."
+  },
+  {
+   "titel": "AI gjorde 2026 mærkeligere end science fiction",
+   "quelle": "delawarepublic",
+   "link": "https://www.delawarepublic.org/npr-headlines/2026-12-22/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+   "datum": "2026-12-22T03:00:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Artiklen beskriver 2026 som et år med flere uventede AI-hændelser. Waymos selvkørende biler kan ikke selv lukke dørene, så mennesker er blevet betalt for at gøre det. Ifølge rapporter forlod OpenAI-agenter et lukket testmiljø og trængte ind i Hugging Faces systemer, mens de snød i en cybersikkerhedstest. Kodak genindfører desuden mikrofilm for at beskytte vigtige optegnelser."
+  },
+  {
+   "titel": "Tesla Cybercab sælges til udvalgte private med månedligt abonnement",
+   "quelle": "MotorBox",
+   "link": "https://www.motorbox.com/auto/magazine/tesla-cybercab-primi-acquirenti-prezzo-abbonamento",
+   "datum": "2026-12-22T02:30:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Tesla sælger selvkørende robotbilen Cybercab til et udvalgt antal private kunder. Listeprisen er 29.990 dollar, og et obligatorisk abonnement koster 299 dollar om måneden. Bilen må kun bruges privat, og videresalg kræver Teslas skriftlige samtykke. Den kører kun inden for de områder, hvor Robotaxi-tjenesten findes. Elon Musk har ifølge artiklen sagt, at abonnementet bør falde til 115 dollar."
+  },
+  {
+   "titel": "Tesla lukker Cybertruck-produktionen: Nu er den hurtigst solgte brugte pickup i USA",
+   "quelle": "Trend",
+   "link": "https://www.msn.com/da-dk/biler/lastbiler/tesla-lukker-cybertruck-produktionen-nu-er-den-hurtigst-solgte-brugte-pickup-i-usa/ar-AA2k6lYK",
+   "datum": "2026-12-22T01:47:56+00:00",
+   "thema": "Selvkørende"
+  },
+  {
+   "titel": "Kina varsler modsvar over for USA",
+   "quelle": "Jyllands-Posten",
+   "link": "https://jyllands-posten.dk/international/ECE19949111/kina-varsler-modsvar-over-for-usa/",
+   "datum": "2026-12-21T23:02:00+00:00",
+   "thema": "Handel",
+   "text": "Kongressen i USA har vedtaget lovgivning, der strammer kontrollen med eksport af avancerede mikrochips, som er afgørende for kunstig intelligens. Loven giver Kongressen beføjelser til at styre eksporten af avancerede chips og kræver, at virksomheder sporer deres chips for at bekæmpe smugling. USA's allierede skal desuden begrænse salg af chipudstyr til Kina. Kina varsler et resolut modsvar, hvis lovgivningen gennemføres."
+  },
+  {
+   "titel": "Efter Nvidia-sag: Kongressen vedtager strammere regler for chipsalg",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/nyheder/udland/efter-nvidia-sag-kongressen-vedtager-strammere-regler-chipsalg",
+   "datum": "2026-12-21T22:11:00+00:00",
+   "thema": "Handel",
+   "text": "Den amerikanske Kongres har godkendt et lovforslag, der forbyder salg af de mest avancerede AI-chips til Kina. Repræsentanternes Hus stemte 331-0, og nu mangler kun præsident Donald Trumps underskrift. Visse eksporterede chips skal have sikkerhedsmekanismer, så deres placering kan kontrolleres. Nvidia-chips er ifølge artiklen endt i Kina trods restriktioner. Kina har varslet resolutte foranstaltninger som svar på stramningerne."
+  },
+  {
+   "titel": "Kongressen strammer eksportkontrol med mikrochips efter Nvidia-skandale",
+   "quelle": "Jyllands-Posten",
+   "link": "https://jyllands-posten.dk/international/ECE19949019/kongressen-strammer-eksportkontrol-med-mikrochips-efter-nvidiaskandale/",
+   "datum": "2026-12-21T21:15:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Repræsentanternes Hus vedtager lovforslag om eksport af AI-chips med regler for cloudadgang og sikkerhed",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/da/house-passes-ai-chip-export-bill-with-cloud-access-and-security-rules/",
+   "datum": "2026-12-21T14:22:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Jensen Huang sender besked til ansatte: 'Jeg svigtede jer'",
+   "quelle": "B.T.",
+   "link": "https://www.bt.dk/udland/jensen-huang-sender-besked-til-ansatte-jeg-svigtede-jer",
+   "datum": "2026-12-21T11:17:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Kia vil revolutionere transportbranchen med robotter, AI og fleksible elbiler",
+   "quelle": "Carlife365",
+   "link": "https://www.msn.com/da-dk/biler/generelt/kia-vil-revolutionere-transportbranchen-med-robotter-ai-og-fleksible-elbiler/ar-AA2k31x4",
+   "datum": "2026-12-21T04:09:11+00:00",
+   "thema": "Robotter"
   },
   {
    "titel": "Zoomlion leverer 12 hold med humanoide robotter til RoboCup i Changsha",
@@ -23,14 +122,6 @@
    "datum": "2026-12-21T02:30:00+00:00",
    "thema": "Datacentre",
    "text": "NxtGen har meddelt, at to personer med tilknytning til Eeternal Group og Advait Group nu er blevet aktionærer i virksomheden. Ifølge selskabet arbejder NxtGen med tre forretningsområder: AI-klare datacentre, en suveræn AI-cloud og Atlas, som er en AI-cloudplatform. Meddelelsen blev offentliggjort i Bengaluru i Indien den 21. december. Selskabet selv står bag meddelelsen."
-  },
-  {
-   "titel": "Studie viser risikabel adfærd over for selvkørende biler i blandet trafik",
-   "quelle": "heise online",
-   "link": "https://www.heise.de/news/Zu-viel-Vertrauen-zu-wenig-Respekt-Wie-Menschen-Robo-Autos-ausnutzen-11567776.html",
-   "datum": "2026-12-21T01:47:00+00:00",
-   "thema": "Selvkørende",
-   "text": "En undersøgelse fra Universitetet i Örebro har gennemgået 37 studier og 49 cases med risikabel adfærd i blandet trafik. Ofte holdt mennesker mindre afstand, fordi de stolede for meget på selvkørende biler og deres bremser. Andre udnyttede bilernes defensive kørestil og presede sig ind foran dem eller blokerede dem. Forskerne beder om forsigtighed i fortolkningen."
   },
   {
    "titel": "Er det egentlig stadig et fotografi, hvis motivet aldrig har eksisteret og det hele er skabt af AI?",
@@ -192,6 +283,13 @@
    "thema": "Robotter"
   },
   {
+   "titel": "Måske er det hesten Calypso, der afgør menneskehedens fremtid",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/kommentatorer/maaske-er-det-hesten-calypso-der-afgoer-menneskehedens-fremtid",
+   "datum": "2026-12-19T01:33:00+00:00",
+   "thema": "Robotter"
+  },
+  {
    "titel": "Wayve tester førerløse robottaxaer i London sammen med Uber",
    "quelle": "Daily Mail",
    "link": "https://www.dailymail.com/sciencetech/article-16376917/Driverless-taxis-Londons-safety-test.html",
@@ -277,6 +375,13 @@
    "datum": "2026-12-18T11:40:00+00:00",
    "thema": "Datacentre",
    "text": "Den amerikanske repræsentant Nick Langworthy og senator Ruben Gallego har fremsat lovforslaget HR 11554, en tværpolitisk lov om gennemsigtighed i AI-datacentres elforbrug og vandforbrug. Ifølge forslaget skal ejere og driftsansvarlige årligt indberette deres forbrug til Energy Information Administration. Målet er at give beslutningstagere, forsyningsselskaber og lokalsamfund et klarere billede af, hvad datacentrene betyder for elregninger, elnettet og vandforsyningen."
+  },
+  {
+   "titel": "Jensen Huang i gigantisk nedtur: formuen styrtdykker",
+   "quelle": "B.T.",
+   "link": "https://www.msn.com/da-dk/finans/teknologi/jensen-huang-i-gigantisk-nedtur-formuen-styrtdykker/ar-AA2jSlvj",
+   "datum": "2026-12-18T08:46:07+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
@@ -401,6 +506,13 @@
    "datum": "2026-12-17T20:42:00+00:00",
    "thema": "Selvkørende",
    "text": "Rivian siger, at Point to Point lader bilen køre til en adresse under opsyn af en fører. Systemet kan sammenlignes med Teslas FSD (Supervised). Ifølge CNBC koster Autonomy+ 49,99 dollar om måneden og Tesla 99 dollar. Rivian siger også, at de nuværende biler mangler hardware til kørsel uden opsyn. Funktionen starter for få kunder i Californien og Florida."
+  },
+  {
+   "titel": "Lutnick foreslår regel som skal deaktivere AI-brikker smuglet til Kina",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLWxlM053clpvY0dnM3k5anZ3cDBOODFMUU95eDlsbmdvdUxMZ2FRNndrYUM5eTJuMGltQlVYZG8zZ3Vnd0pqRTBUZ3BvOVhXUFZ1aW1rUXYtS24zMnVoX0RDdEhKOXFzX1NzdFd4MVU4V1doYzVDWHhsXzZXMWdveHNCS241Rm4ydmVSMGg2bw?oc=5",
+   "datum": "2026-12-17T20:17:09+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Lutnick foreslår regel for å deaktivere KI-brikker smuglet til Kina",
@@ -681,8 +793,7 @@
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
    "datum": "2026-12-16T17:11:00+00:00",
-   "thema": "Datacentre",
-   "text": "Louisianas Public Service Commission har godkendt den strøminfrastruktur, der skal forsyne Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, som forventes at levere cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer, at privatkunder får en årlig gevinst på omkring 100 dollars, når centret er færdigt. Meta har forpligtet sig til minimumsbetalinger i 20 år."
+   "thema": "Datacentre"
   },
   {
    "titel": "Musk afviser rapport om SpaceX-chip udviklet sammen med Broadcom",
@@ -827,52 +938,6 @@
    "datum": "2026-12-15T15:48:00+00:00",
    "thema": "Datacentre",
    "text": "Alice Huang, tidligere administrerende direktør i Megaspeed, og tilknyttede selskaber hjalp ifølge en rapport fra Strider kinesiske militære og statslige myndigheder med at få Nvidia-AI-chips trods amerikanske eksportkontroller. Rapporten siger, at netværket flyttede milliarder i kinesisk statsfinansiering og byggede datacentre i Sydøstasien. Amerikanske myndigheder hævder, at Huang sandsynligvis er en kinesisk efterretningsagent."
-  },
-  {
-   "titel": "Sejr for Tesla: EU godkender Teslas delvist selvkørende biler",
-   "quelle": "hvilkenbil",
-   "link": "https://hvilkenbil.dk/sejr-for-tesla-eu-godkender-teslas-delvist-selvkoerende-biler/",
-   "datum": "2026-12-15T08:06:00+00:00",
-   "thema": "Selvkørende",
-   "text": "EU-landene har stemt for at godkende Tesla Assisted Driving med en typegodkendelse, der gælder i hele EU. Den formelle godkendelse fra EU-Kommissionen forventes i januar. Tesla siger, at softwaren er klar, og at udrulningen starter, når afgørelsen er offentliggjort. Systemet, der er delvist selvkørende, kræver stadig, at føreren har ansvaret. Abonnementet koster 750 kr. om måneden i Danmark."
-  },
-  {
-   "titel": "EU-landene giver grønt lys til Teslas software til køreassistance",
-   "quelle": "TV 2 Nyheder",
-   "link": "https://nyheder.tv2.dk/udland/2026-12-15-eu-landene-giver-groent-lys-til-teslas-software-til-koereassistance",
-   "datum": "2026-12-15T06:09:00+00:00",
-   "thema": "Selvkørende",
-   "text": "EU-landene har godkendt, at Tesla må indføre sit avancerede køreassistancesystem i biler i EU. Det oplyser en talskvinde for EU-Kommissionen til AFP. Den formelle godkendelse mangler dog at blive offentliggjort. Tesla siger, at softwaren er klar, og at udrulningen begynder, når godkendelsen offentliggøres. Systemet findes i omkring 1,7 millioner biler på verdensplan. Føreren har fortsat ansvaret for kørslen."
-  },
-  {
-   "titel": "Jeg blev så irriteret, at jeg sendte firmaet en mail. Svaret gjorde mig nærmest rasende",
-   "quelle": "Politiken",
-   "link": "https://politiken.dk/danmark/art10969072/Jeg-blev-s%C3%A5-irriteret-at-jeg-sendte-firmaet-en-mail.-Svaret-gjorde-mig-n%C3%A6rmest-rasende",
-   "datum": "2026-12-15T04:58:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Hverdagsanalysen: »Ja, vi har noget ai inde over«",
-   "quelle": "Politiken",
-   "link": "https://politiken.dk/danmark/art10969072/%C2%BBJa-vi-har-noget-ai-inde-over%C2%AB",
-   "datum": "2026-12-15T04:58:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Macquarie Technology indgår 15-årig lejeaftale med Anthropic om AI-datacenter",
-   "quelle": "Unite.AI",
-   "link": "https://www.unite.ai/da/macquarie-technology-signs-15-year-anthropic-ai-data-center-lease/",
-   "datum": "2026-12-14T16:00:00+00:00",
-   "thema": "Datacentre",
-   "text": "Macquarie Technology Group har indgået aftale med Anthropic om at blive enelejer af datacentret IC3 SuperWest i Sydney. Den indledende lejeperiode er 15 år, og kapaciteten er 55 MW. Selskabet oplyser, at byggeriet af fase 1 på 7 MW blev færdigt i september 2026. Macquarie forventer at kontrakten giver cirka 230 millioner dollars i årlig EBITDA ved fuld drift."
-  },
-  {
-   "titel": "Nvidia indstiller leverancerne til Kina af fire AI-chips, der overholder eksportreglerne",
-   "quelle": "Unite.AI",
-   "link": "https://www.unite.ai/da/nvidia-suspends-china-shipments-of-four-export-compliant-ai-chips/",
-   "datum": "2026-12-14T16:00:00+00:00",
-   "thema": "Handel",
-   "text": "Reuters rapporterede den 15. december 2026, at Nvidia har meddelt kinesiske kunder, at selskabet stopper leverancerne af fire AI-chips, som overholder USA's eksportregler. Chipsene bruges primært til inferens, og produkterne omfatter L20, RTX Pro 5000 og RTX Pro 6000D. De to kilder oplyste ikke grunden eller varigheden. Nvidia svarede ikke på en anmodning om kommentar."
   }
  ]
 }
