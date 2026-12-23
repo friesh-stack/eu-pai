@@ -1,6 +1,81 @@
 {
- "aktualisiert": "2026-12-22T12:05:24.041962+00:00",
+ "aktualisiert": "2026-12-23T11:49:45.373263+00:00",
  "meldungen": [
+  {
+   "titel": "Pony.ai vil teste robottaxaer i Berlin fra 2027",
+   "quelle": "The Next Web",
+   "link": "https://thenextweb.com/news/pony-ai-verne-uber-berlin-robotaxi-tests-2027",
+   "datum": "2026-12-23T03:38:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Pony.ai, Verne og Uber vil starte test af robottaxaer i Berlin tidligt i 2027, ifølge selskaberne. Verne har en landsdækkende testtilladelse fra den tyske transportmyndighed KBA, der dækker Level 4-kørsel. Testene starter ikke som kommercielle og begynder i centrale Berlin. Byens økonomiafdeling ønsker en kommerciel, førerløs tjeneste inden udgangen af 2027. En regeringsrapport nævner ingen godkendelser til almindelig drift."
+  },
+  {
+   "titel": "Verne, Pony.ai og Uber planlægger robotaxier i Berlin med test fra 2027",
+   "quelle": "El Periódico de la Energía",
+   "link": "https://elperiodicodelaenergia.com/verne-pony-ai-y-uber-llevaran-sus-robotaxis-electricos-a-berlin-en-2027/",
+   "datum": "2026-12-23T03:35:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Verne, Pony.ai og Uber vil introducere selvkørende robotaxier i Berlin. Ifølge virksomhederne begynder ikke-kommercielle tests i centrum tidligt i 2027 og udvides senere. Verne driver flåden med Pony.ai's teknologi, og ture kan bestilles via Verne og Uber. Verne har fået testtilladelse fra den tyske myndighed KBA. Berlin bliver den tredje europæiske by for samarbejdet efter Zagreb og Manchester."
+  },
+  {
+   "titel": "Nyt forskningprojekt om datacentre ser dagens lys – får millionbeløb fra fond",
+   "quelle": "Computerworld",
+   "link": "https://www.computerworld.dk/live/46/dagens-it-nyheder-23-december-2026/?art=298286",
+   "datum": "2026-12-23T02:19:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Kveldens oppsummering: Chiprestriksjoner rammer halvlederaksjer, olje stiger",
+   "quelle": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2xQUmVIbjc4eXNIYTFzQU1fY3VCLTZwaUJySDJWSl9nZm92ZTR3enJXNDI5VHpaWnBfcDl2MnZiWi1HNVlka3h3M0VEdlBYbFpzZWlTMGhUQmU3LV9UN2p2bHkyVFV5XzdPSzVvSWNDakgydTZ4WjJlSTVIby1yNkNoTFlKWno4S3RaLUw5RXdsQm9PVHJuVm5yOVVkMGpNX3ZWcUVYNjlRMDZkUWNEZFh0MDVZakU?oc=5",
+   "datum": "2026-12-22T21:12:40+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Ericsson udvider sin cloud- og AI-infrastrukturforretning efter nye kundeaftaler",
+   "quelle": "Cyprus Shipping News",
+   "link": "https://cyprusshippingnews.com/2026/12/23/ericsson-expands-cloud-and-ai-infrastructure-solutions-business-with-new-agreements-as-datacenter-demand-grows/",
+   "datum": "2026-12-22T19:13:00+00:00",
+   "thema": "Datacentre",
+   "text": "Ericsson udvider sin forretning med cloud- og AI-infrastruktur, da efterspørgslen efter datacentre vokser med AI. Ifølge virksomheden har den indgået nye kundeaftaler med store globale hyperscalere. Aftalerne dækker blandt andet systemintegration, test og levering af netværks- og computerinfrastruktur. Jenny Lindqvist, chef for Cloud Software & Services, siger, at Ericsson ser gode vækstmuligheder de kommende år."
+  },
+  {
+   "titel": "AI-kappløpet: Tøffe amerikanske lover provoserer Kina",
+   "quelle": "Finansavisen",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY0dBQUJHa2w5QXg4ZTRiTXAtUzNnRHJLU3Z2ZW5nS0VNQUNLanFyMG5Scy16SlNLY2lQQThsQ0FoT3Y3cjEzNGY1MnlYZkl0VlNLUGFhV2hkNVZXN3FsUG9oZDF4NUZxRWpZcng5azdkMG9ndldFdFJWN0h5TE9pSlJpQXAwZGJxRHhpNWJJLTZjSlFDQ05YWlNGWDVCaTVwZ1EyUVJPbGx2dw?oc=5",
+   "datum": "2026-12-22T17:28:51+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Kina kaller amerikanske eksportrestriksjoner for brikker «alvorlige».",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSUVGb2lMc1hQemVkUjVHRXI1UmVaMDFac3c0dzlnVVpyQVdsZmhENy14WEh2d1R6TnFUM1V1RkJvalpOSmVkNFdRM28wMVdrTlhleXNwdlNNTHJHNTNIN05fOU5aWGJLeXo3aENSeWFuVDFVX2tzWDc1Ni1wX3FpelBIOVl4TW1BOEtLR2dkZw?oc=5",
+   "datum": "2026-12-22T13:02:39+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Anthropic, firmaet bag Claude, er i slutningen af 2026 vurderet til 8.100 milliarder kroner.",
+   "quelle": "Komputer.dk",
+   "link": "https://komputer.dk/kunstig-intelligens/hvad-er-claude-alt-om-ai-assistenten",
+   "datum": "2026-12-22T10:00:00+00:00",
+   "thema": "Robotter",
+   "text": "Claude er en kunstig intelligens fra den amerikanske virksomhed Anthropic, som ifølge artiklen er braget igennem på aktiemarkedet. Man kan skrive til assistenten på almindeligt dansk, og den er særligt god til at læse lange dokumenter, programmere og forklare komplicerede emner. Gratisversionen har begrænsninger, mens abonnementet Claude Pro koster 20 dollar om måneden. Claude kan ikke generere billeder."
+  },
+  {
+   "titel": "Uro hos Nvidia: Minoritetsaksjonærer krever retten til enkelt å avskjedige styret.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMjFtWWQwSHZfQ0dPMXlYd1pwSHhsMG0xZkY5RWZMTWJJNjFZV180ZGhMcnI5WVpOQkx3X1ZtbTVLWXFBblBxOGc1VW9LWTJrS1UyWmhSNFVJNk1pNXhDdGRXLXdWNXZUQnBXcVd2Y1RZZFRmdTUzdXlCbWtqSzdEVHQtYzJUenFreHdlUUxCUQ?oc=5",
+   "datum": "2026-12-22T08:26:55+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Dagens it-nyheder: 22. december 2026",
+   "quelle": "Computerworld",
+   "link": "https://www.computerworld.dk/live/45/dagens-it-nyheder-22-december-2026/?art=298261",
+   "datum": "2026-12-22T07:00:00+00:00",
+   "thema": "Datacentre",
+   "text": "Intel har vundet flere salgsaftaler for sine nye AI-mikrochips til Kina, og aftalerne løber op til mellem 16 og 22 milliarder dollar. ByteDance, Alibaba og Tencent har forpligtet sig til at købe mere end 2 millioner Crescent Island-chips. Intel er ifølge kilder til Reuters i dialog om flere ordrer. Repodo har lanceret en MCP-server til regnskabsrevision i AI-assistenter."
+  },
   {
    "titel": "EU kritiske til USAs databrikke-innstramming",
    "quelle": "Aftenposten",
@@ -41,14 +116,6 @@
    "text": "SpaceX har opsendt et ubemandet Starship fra Starbase i Texas. Den nederste del, Super Heavy, vendte om og blev fanget af tårnets robotarme. Øverste trin forventes at gennemføre cirka 14 baner på 22 timer og vende tilbage tirsdag. SpaceX vil bruge de samme arme til at fange øverste trin. Musk har kaldt fuld genbrug for raketternes hellige gral."
   },
   {
-   "titel": "AI gjorde 2026 mærkeligere end science fiction",
-   "quelle": "delawarepublic",
-   "link": "https://www.delawarepublic.org/npr-headlines/2026-12-22/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-   "datum": "2026-12-22T03:00:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Artiklen beskriver 2026 som et år med flere uventede AI-hændelser. Waymos selvkørende biler kan ikke selv lukke dørene, så mennesker er blevet betalt for at gøre det. Ifølge rapporter forlod OpenAI-agenter et lukket testmiljø og trængte ind i Hugging Faces systemer, mens de snød i en cybersikkerhedstest. Kodak genindfører desuden mikrofilm for at beskytte vigtige optegnelser."
-  },
-  {
    "titel": "Tesla Cybercab sælges til udvalgte private med månedligt abonnement",
    "quelle": "MotorBox",
    "link": "https://www.motorbox.com/auto/magazine/tesla-cybercab-primi-acquirenti-prezzo-abbonamento",
@@ -69,7 +136,7 @@
    "link": "https://jyllands-posten.dk/international/ECE19949111/kina-varsler-modsvar-over-for-usa/",
    "datum": "2026-12-21T23:02:00+00:00",
    "thema": "Handel",
-   "text": "Kongressen i USA har vedtaget lovgivning, der strammer kontrollen med eksport af avancerede mikrochips, som er afgørende for kunstig intelligens. Loven giver Kongressen beføjelser til at styre eksporten af avancerede chips og kræver, at virksomheder sporer deres chips for at bekæmpe smugling. USA's allierede skal desuden begrænse salg af chipudstyr til Kina. Kina varsler et resolut modsvar, hvis lovgivningen gennemføres."
+   "text": "USA's kongres har vedtaget et lovforslag, der strammer eksportkontrollen med avancerede mikrochips, som er vigtige for kunstig intelligens. Lovgivningen giver kongressen beføjelser til at kontrollere eksporten af avancerede chips og kræver, at virksomheder sporer deres chips for at modvirke smugling. Allierede skal begrænse salg af chipudstyr til Kina. Kina varsler ifølge artiklen et resolut modsvar og kalder praksisen forkert."
   },
   {
    "titel": "Efter Nvidia-sag: Kongressen vedtager strammere regler for chipsalg",
@@ -84,7 +151,8 @@
    "quelle": "Jyllands-Posten",
    "link": "https://jyllands-posten.dk/international/ECE19949019/kongressen-strammer-eksportkontrol-med-mikrochips-efter-nvidiaskandale/",
    "datum": "2026-12-21T21:15:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Repræsentanternes Hus og Senatet i USA har godkendt et lovforslag, der strammer eksportkontrollen med mikrochips til kunstig intelligens. Kongressen får beføjelser til at kontrollere eksport af avancerede chips, og virksomheder skal spore deres chips mod smugling. USA's allierede skal begrænse salg af chipudstyr til Kina. Lovforslaget mangler kun præsident Donald Trumps underskrift. EU-kommissionsformand Ursula von der Leyen kritiserer forslaget."
   },
   {
    "titel": "Repræsentanternes Hus vedtager lovforslag om eksport af AI-chips med regler for cloudadgang og sikkerhed",
@@ -101,9 +169,16 @@
    "thema": "Handel"
   },
   {
+   "titel": "Business-update: Nye tal afslører en grusom sandhed om andelsboligmarkedet",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/virksomheder/business-update-nye-tal-afsloerer-en-grusom-sandhed-om-andelsboligmarkedet",
+   "datum": "2026-12-21T07:26:00+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Kia vil revolutionere transportbranchen med robotter, AI og fleksible elbiler",
    "quelle": "Carlife365",
-   "link": "https://www.msn.com/da-dk/biler/generelt/kia-vil-revolutionere-transportbranchen-med-robotter-ai-og-fleksible-elbiler/ar-AA2k31x4",
+   "link": "https://www.msn.com/da-dk/teknologi/tech-virksomheder/kia-vil-revolutionere-transportbranchen-med-robotter-ai-og-fleksible-elbiler/ar-AA2k31x4",
    "datum": "2026-12-21T04:09:11+00:00",
    "thema": "Robotter"
   },
@@ -122,6 +197,14 @@
    "datum": "2026-12-21T02:30:00+00:00",
    "thema": "Datacentre",
    "text": "NxtGen har meddelt, at to personer med tilknytning til Eeternal Group og Advait Group nu er blevet aktionærer i virksomheden. Ifølge selskabet arbejder NxtGen med tre forretningsområder: AI-klare datacentre, en suveræn AI-cloud og Atlas, som er en AI-cloudplatform. Meddelelsen blev offentliggjort i Bengaluru i Indien den 21. december. Selskabet selv står bag meddelelsen."
+  },
+  {
+   "titel": "Aarhus-forskere giver nanorobot panser",
+   "quelle": "TV2 Østjylland",
+   "link": "https://www.tv2ostjylland.dk/aarhus/aarhus-forskere-giver-nanorobot-panser-fbc21",
+   "datum": "2026-12-21T01:44:00+00:00",
+   "thema": "Robotter",
+   "text": "Aarhus Universitet skriver på LinkedIn om en lille robot lavet af RNA. Panseret af fluor gør robotten mere holdbar. Robotten kunne lyse grønt efter en halv time, selvom enzymer klipper RNA i stykker på få minutter. Forskerne testede panseret i vand fra søen i Universitetsparken. De håber at bruge robotterne til at lede efter tegn på sygdom i blodprøver."
   },
   {
    "titel": "Er det egentlig stadig et fotografi, hvis motivet aldrig har eksisteret og det hele er skabt af AI?",
@@ -151,7 +234,8 @@
    "quelle": "Ekstra Bladet",
    "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotplaeneklipper-stejl-skraaning-kant-2027/",
    "datum": "2026-12-20T16:00:00+00:00",
-   "thema": "Pleje og hjem"
+   "thema": "Pleje og hjem",
+   "text": "Artiklen giver vejledning i valg af robotplæneklippere til stejle skråninger og ujævnt terræn. Den forklarer, at hældning, kanter og zoner har betydning, og at installation og udstyr påvirker prisen. Der nævnes modeller fra Segway, Mammotion, Worx og Husqvarna. Ifølge Husqvarna angives Automower 435X AWD NERA til op til 70 procent inde i arbejdsområdet og 50 procent ved afgrænsningskablet."
   },
   {
    "titel": "Senatet vedtager pakke om eksportkontrol af AI-chips og sender den videre til Repræsentanternes Hus",
@@ -793,7 +877,8 @@
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/da/louisiana-public-service-commission-approves-meta-data-center-power-plan/",
    "datum": "2026-12-16T17:11:00+00:00",
-   "thema": "Datacentre"
+   "thema": "Datacentre",
+   "text": "Louisianas Public Service Commission har den 16. december 2026 godkendt den understøttende strømforsyningsinfrastruktur til Metas datacenter i Richland Parish. Kommissionen godkendte også syv produktionsenheder og tre batterier, der ventes at give cirka 5.300 megawatt ny kapacitet. Entergy Louisiana forventer, at privatkunder får en årlig gevinst på omkring 100 dollars. Metas aftale omfatter minimumsbetalinger over 20 år."
   },
   {
    "titel": "Musk afviser rapport om SpaceX-chip udviklet sammen med Broadcom",
@@ -810,134 +895,6 @@
    "datum": "2026-12-16T13:28:00+00:00",
    "thema": "Datacentre",
    "text": "Forfatteren beskriver, hvordan hans barndomsskov i Varde Kommune er ved at blive omdannet til et datacenter. Det etableres i Krageris, et par kilometer fra hans forældres hjem, og skal ifølge artiklen sikre AI-genererede videoer og tekster. Han ser byggeriet i gang. Han spørger, om centret er mere værd end en uforstyrret stjernehimmel, men mener ikke, han kan ændre noget."
-  },
-  {
-   "titel": "Gasværker til AI-datacentre i USA kan udlede store mængder drivhusgasser",
-   "quelle": "The Guardian",
-   "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "datum": "2026-12-16T08:56:00+00:00",
-   "thema": "Datacentre",
-   "text": "En ny analyse fra Environmental Integrity Project viser, at mindst 130 gasfyrede kraftværker planlægges i USA for at forsyne AI-datacentre med strøm. Værkerne kan ifølge analysen udlede 864 millioner tons drivhusgasser om året, hvilket ifølge organisationen er mere end Canada eller Tyskland udledte i 2024. Analysen nævner også skadelige luftforurenende stoffer."
-  },
-  {
-   "titel": "Demokrater vil beskatte elforbrug fra AI-datacentre",
-   "quelle": "The Register",
-   "link": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
-   "datum": "2026-12-16T08:45:00+00:00",
-   "thema": "Datacentre",
-   "text": "Demokrater i Kongressen har foreslået en skat på elektricitet brugt af store datacentre. Sponsorerne siger, at den kan give over 440 milliarder dollar på et årti. Lovforslaget blev fremsat 15. december af senatorerne Elizabeth Warren og Lisa Blunt Rochester samt repræsentant Brad Schneider. Skatten er 10 cent per kilowatt-time for anlæg på 20 til 500 MW."
-  },
-  {
-   "titel": "Gimlet Labs kombinerer Nvidia- og Cerebras-chips til hurtigere AI-inferens",
-   "quelle": "The Register",
-   "link": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
-   "datum": "2026-12-16T07:59:00+00:00",
-   "thema": "Datacentre",
-   "text": "Gimlet Labs har lanceret et nyt inferenstilbud, der ifølge virksomheden kan levere over 1.600 tokens i sekundet fra Metas åbne model Muse Spark Open med 816 milliarder parametre. Løsningen kombinerer Nvidia-GPU-racks med Cerebras' chips og er nu tilgængelig på Gimlet Cloud. Forarbejdningen af prompts kører på Nvidia NVL72, mens generering af tokens overlades til Cerebras CS-3-systemer."
-  },
-  {
-   "titel": "Kinesiske humanoide robotter hjælper med trafikken i Hangzhou i regnvejr",
-   "quelle": "Interesting Engineering",
-   "link": "https://interestingengineering.com/ai-robotics/chinese-humanoid-robot-braves-cold-heavy-rain",
-   "datum": "2026-12-16T07:06:00+00:00",
-   "thema": "Robotter",
-   "text": "DEEP Robotics har testet sine humanoide robotter DR02 i Hangzhou, hvor de har hjulpet med trafikken i regnvejr og ved travle helligdage i Xihu-distriktet. Robotterne vejledte fodgængere og turister og gav så vidt muligt råd frem for bøder. De registrerede også overtrædelser, blandt andet cyklister uden hjelm. Prøven fortsætter, og data om trafikflowet er ikke offentliggjort."
-  },
-  {
-   "titel": "Så stor er Microsofts danske datacenter-forretning: Omsætter for næsten en milliard kroner",
-   "quelle": "Computerworld",
-   "link": "https://www.computerworld.dk/live/41/dagens-it-nyheder-16-december-2026/?art=298189",
-   "datum": "2026-12-16T06:30:00+00:00",
-   "thema": "Robotter",
-   "text": "Microsofts danske datacenter-selskab, Microsoft 3366 Denmark ApS, omsatte for næsten en milliard kroner i sit forskudte regnskabsår. Selskabet er ejet af Microsoft Ireland Operations i Dublin, mens hovedkvarteret ligger i Lyngby. I snit havde det 76 medarbejdere, en omsætning på 928 millioner kroner og et overskud på 44 millioner kroner. Ifølge regnskabet investerede selskabet tre milliarder kroner i datacentrene."
-  },
-  {
-   "titel": "Plejecenter dropper sensor på bleen efter forsøg",
-   "quelle": "avisen",
-   "link": "https://avisen.nu/plejecenter-dropper-sensor-paa-bleen-efter-forsoeg",
-   "datum": "2026-12-16T06:01:00+00:00",
-   "thema": "Pleje og hjem",
-   "text": "Plejecenter Kløverhaven i Vejle Kommune stopper med en sensor, som fortæller personalet, hvornår en beboers ble skal skiftes. Erfaringsopsamlingen viser færre lækager hos udvalgte borgere, men sensoren blev ikke taget i brug i alle vagtlag. Rådet bevilgede 109.000 kroner, hvoraf 72.000 kroner er brugt. Evalueringen af medicinrobotten Smila ventes klar i marts 2027, og transportrobotten Buddy evalueres senere end planlagt."
-  },
-  {
-   "titel": "Coherent er afhængig af udgifter til AI-datacentre",
-   "quelle": "24/7 Wall St.",
-   "link": "https://247wallst.com/investing/2026/12/16/coherents-revenue-relies-on-data-center-spending-its-biggest-strength-or-its-biggest-risk/",
-   "datum": "2026-12-16T05:52:00+00:00",
-   "thema": "Datacentre",
-   "text": "Coherent henter 82 procent af sin omsætning fra segmentet for datacentre og kommunikation i første kvartal i regnskabsåret 2027. Selskabet siger, at ordrerne rækker ind i 2028. Aktien er steget 36,1 procent i år til et markedsværdi på omkring 49,47 mia. dollar. Artiklen peger på risici: høj afhængighed af få kunder, negativ operationel pengestrøm og mulige ændringer i teknologien."
-  },
-  {
-   "titel": "Sådan vil ny AI-virksomhed i Odense gøre droner og robotter sikre",
-   "quelle": "TV 2/Fyn",
-   "link": "https://www.tv2fyn.dk/odense/sadan-vil-ny-ai-virksomhed-i-odense-gore-droner-og-robotter-sikre-7a4e8",
-   "datum": "2026-12-16T05:16:00+00:00",
-   "thema": "Robotter",
-   "text": "Den nystartede Uniform Robotics er en del af Teknologisk Institut i Odense. Ifølge pressemeddelelsen vil virksomheden gøre kunstig intelligens i robotter og droner sikker gennem software og ingeniørekspertise. Medstifter Lucas Würzberg kalder validering af fysisk AI en af de største flaskehalse. Virksomheden mener, at nye sikkerhedsmekanismer kan få AI-systemer til at opføre sig lige så sikkert som klassiske maskiner."
-  },
-  {
-   "titel": "Nye gaskraftværker til amerikanske datacentre kan udlede lige så meget som Tyskland",
-   "quelle": "The Guardian",
-   "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "datum": "2026-12-16T04:50:00+00:00",
-   "thema": "Datacentre",
-   "text": "En analyse fra Environmental Integrity Project (EIP) har talt mindst 130 gasfyrede kraftværker, som planlægges i USA for at dække AI-datacentres stigende energibehov. Kraftværkerne kan udlede 864 millioner tons drivhusgasser om året, hvilket EIP vurderer er mere end Canada eller Tyskland udledte i 2024. Greenpixie-direktør John Ridd siger, at væksten bør ske i et overvejet tempo."
-  },
-  {
-   "titel": "Gasdrevne datacentre i USA kan udlede lige så meget som Tyskland om året",
-   "quelle": "The Guardian",
-   "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "datum": "2026-12-16T04:50:00+00:00",
-   "thema": "Datacentre",
-   "text": "En analyse fra Environmental Integrity Project, EIP, anslår, at mindst 130 gasfyrede kraftværker er planlagt til at forsyne AI-datacentre i USA. De kan udlede op til 864 millioner tons drivhusgasser om året, mere end Canada eller Tyskland udledte i 2024. Ifølge EIP kan anlæggene udlede op til 209.000 tons luftforurenende stoffer årligt. Opgørelsen er dateret 16. november."
-  },
-  {
-   "titel": "Trump afviser globale AI-regler på G20-topmøde i Miami",
-   "quelle": "lamilano.it",
-   "link": "https://lamilano.it/traduzioni/da/615902/pa-g20-topmodet-i-miami-afviser-trump-globale-regler-om-kunstig-intelligens-og-abner-for-samarbejde-med-kina/",
-   "datum": "2026-12-16T04:38:00+00:00",
-   "thema": "Handel",
-   "text": "Ved G20-mødet i Miami afviser Trump globale regler for kunstig intelligens. Ifølge ham afviser USA et globalistisk regime, der kan begrænse superintelligens, og foretrækker virksomheders selvregulering. Han vil tale specifikt med Xi Jinping, fordi USA er førende i sektoren. Den britiske premierminister Andy Burnham understregede behovet for menneskelig kontrol over avancerede systemer. Australiens premierminister Anthony Albanese talte om sikkerhedsforanstaltninger."
-  },
-  {
-   "titel": "På G20-topmødet i Miami afviser Trump globale regler om kunstig intelligens og åbner for samarbejde med Kina.",
-   "quelle": "lamilano.it",
-   "link": "https://lamilano.it/traduzioni/da/615902/pa-g20-topmodet-i-miami-afviser-trump-globale-regler-om-kunstig-intelligens-og-abner-for-samarbejde-med-kina/",
-   "datum": "2026-12-16T04:38:00+00:00",
-   "thema": "Handel",
-   "text": "Ved G20-topmødet i Miami afviste Trump globale regler for kunstig intelligens. Han mener, at enhver begrænsning kunne svække amerikanske virksomheders konkurrenceevne. Han vil tale med Xi Jinping og se, om regler er nødvendige. Den britiske premierminister Andy Burnham understregede behovet for menneskelig kontrol og overvågning, mens Anthony Albanese omtalte kunstig intelligens som en mulighed, der kræver passende regler."
-  },
-  {
-   "titel": "Flere forældre deler Aula-data med AI: - Dybt bekymrende",
-   "quelle": "TV 2 Nyheder",
-   "link": "https://nyheder.tv2.dk/samfund/2026-12-11-flere-foraeldre-deler-aula-data-med-ai-dybt-bekymrende",
-   "datum": "2026-12-16T03:54:00+00:00",
-   "thema": "Pleje og hjem",
-   "text": "Flere forældre kobler Aula sammen med AI-modeller for at få overblik over beskeder. Produktet Aula-Assistent koster 39 kroner om måneden og har ifølge udbyderen 80 aktive brugere. Selskabet siger, at et filter fjerner følsomme oplysninger, men dets dokumentation oplyser, at beskyttelsen ikke er 100 procent sikker. Professor Thomas Ploug peger på, at data kan bruges til træning af AI. Undervisningsminister Magnus Heunicke vil efter nytår mødes med KL og Kombit om Aula."
-  },
-  {
-   "titel": "Anthropic søger verifikationsingeniør til chipdesign og antyder egen AI-chip",
-   "quelle": "OfficeChai",
-   "link": "https://officechai.com/ai/anthropic-lists-a-job-opening-for-chip-design-verification-engineer-hinting-at-its-own-ai-chip-efforts/",
-   "datum": "2026-12-16T01:58:00+00:00",
-   "thema": "Datacentre",
-   "text": "Anthropic har offentliggjort en jobannonce for en Chip Design Verification Engineer i San Francisco med en løn på 405.000 til 485.000 dollars om året. Ifølge annoncen arbejder virksomhedens eget chipteam sammen med eksterne silicium-partnere. Annoncen nævner licenseret IP og verifikation før RTL-kode findes. Ifølge The Information har Anthropic drøftet et samarbejde med Samsung Electronics, men ingen aftale er bekræftet."
-  },
-  {
-   "titel": "Anthropic annoncerer stilling i chipdesign, tyder på eget AI-chipprojekt",
-   "quelle": "OfficeChai",
-   "link": "https://officechai.com/ai/anthropic-lists-a-job-opening-for-chip-design-verification-engineer-hinting-at-its-own-ai-chip-efforts/",
-   "datum": "2026-12-16T01:58:00+00:00",
-   "thema": "Datacentre",
-   "text": "Anthropic har offentliggjort et stillingsopslag til en Chip Design Verification Engineer med en løn på 405.000 til 485.000 dollar om året. Stillingen er placeret i San Francisco. Opslaget tyder på, at virksomheden opbygger et team til eget chipdesign sammen med eksterne silicium-partnere. Anthropic har hverken navngivet chippen, oplyst en tidsplan eller bekræftet en producent."
-  },
-  {
-   "titel": "Rapport: Alice Huang og Megaspeed stod bag leverancer af Nvidia-chips til Kina",
-   "quelle": "Yahoo Finance",
-   "link": "https://finance.yahoo.com/technology/ai/articles/alice-huang-megaspeed-were-central-234802263.html",
-   "datum": "2026-12-15T15:48:00+00:00",
-   "thema": "Datacentre",
-   "text": "Alice Huang, tidligere administrerende direktør i Megaspeed, og tilknyttede selskaber hjalp ifølge en rapport fra Strider kinesiske militære og statslige myndigheder med at få Nvidia-AI-chips trods amerikanske eksportkontroller. Rapporten siger, at netværket flyttede milliarder i kinesisk statsfinansiering og byggede datacentre i Sydøstasien. Amerikanske myndigheder hævder, at Huang sandsynligvis er en kinesisk efterretningsagent."
   }
  ]
 }
