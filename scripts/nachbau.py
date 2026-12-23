@@ -134,6 +134,15 @@ def held(s, f, sp):
     return s[: m.end()] + blk + s[m.end():]
 
 
+
+def suche():
+    """Symbol, strukturierte Daten und hreflang für Google und KI-Suchen (scripts/suche.py)"""
+    from suche import ergaenzen
+    dom = open(os.path.join(B, "CNAME")).read().strip()
+    G = [("de", "d-pai.de"), ("de-AT", "at-pai.at"), ("en-US", "usa-pai.com"), ("en-GB", "uk-pai.com"), ("da", "dk-pai.dk"), ("it", "it-pai.com"), ("nb", "no-pai.com"), ("sv", "se-pai.com"), ("en", "eu-pai.eu"), ("x-default", "eu-pai.eu")]
+    ergaenzen(B, dom, dom, thema="Python, AI and robotics" if dom == "us-pyai.com" else "Physical AI, robotics", geschwister={"": [(a, f"https://{b}/") for a, b in G]} if dom in dict((b, a) for a, b in G) else None)
+
+
 def main():
     n = 0
     for f in glob.glob(os.path.join(B, "**", "*.html"), recursive=True):
@@ -154,6 +163,7 @@ def main():
             open(f, "w", encoding="utf-8").write(s)
             n += 1
     print("nachbau:", n, "Seiten")
+    suche()
 
 
 if __name__ == "__main__":
