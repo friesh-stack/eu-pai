@@ -1,6 +1,89 @@
 {
- "aktualisiert": "2026-12-24T11:56:15.733524+00:00",
+ "aktualisiert": "2026-12-25T11:48:05.236489+00:00",
  "meldungen": [
+  {
+   "titel": "Robotstøvsuger-kjempe i trøbbel – får krisehjelp",
+   "quelle": "Tek.no",
+   "link": "https://www.tek.no/nyheter/nyhet/i/Vx1BK1/robotstoevsuger-kjempe-i-troebbel-faar-krisehjelp",
+   "datum": "2026-12-25T03:15:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "Det kinesiske selskapet Dreame, som lager robotstøvsugere, har havnet i økonomiske problemer. JD.com investerer i selskapet for å holde driften i gang og sikre arbeidsplassene, ifølge JD.com. Selskapet mener Dreame har gjort feil, men peker på verdien av patentene. Leveransene falt med 42 prosent fra andre til tredje kvartal, ifølge Reuters. Dreame trakk seg fra teknologimessen CES."
+  },
+  {
+   "titel": "Voldsom økning i dataangrep. Derfor går det så raskt.",
+   "quelle": "Bergens Tidende",
+   "link": "https://www.bt.no/innenriks/i/4EzAXR/voldsom-oekning-i-dataangrep-derfor-gaar-det-saa-raskt",
+   "datum": "2026-12-25T03:05:00+00:00",
+   "thema": "Datasentre"
+  },
+  {
+   "titel": "Stubb: Dronen som ble skutt ned over Finland var russisk",
+   "quelle": "TV 2",
+   "link": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b2e4b41d1073db3a06546b4/stubb-dronen-som-ble-skutt-ned-over-finland-var-russisk",
+   "datum": "2026-12-25T02:53:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Verne og Pony.ai skal teste robotdrosjer i Berlin fra 2027",
+   "quelle": "e-cars.hu",
+   "link": "https://e-cars.hu/2026/12/25/robotaxi-berlin-verne-pony-ai-uber-2000/",
+   "datum": "2026-12-25T02:50:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Det kroatiske selskapet Verne skal teste kinesiske Pony.ai-systemer for selvkjørende biler i Berlin fra tidlig 2027. Ifølge artikkelen planlegger Pony.ai og Uber over 2000 robotaxier i fem europeiske byer. Berlin blir den tredje byen etter Zagreb og Manchester. Den tyske myndigheten KBA har gitt Verne tillatelse til å teste nivå 4-systemer på vei. Tjenesten i Zagreb startet våren 2026."
+  },
+  {
+   "titel": "Slik endrer kunstig intelligens Kinas økonomi",
+   "quelle": "China Economic Net",
+   "link": "http://en.ce.cn/main/latest/202612/t20261225_3342067.shtml",
+   "datum": "2026-12-25T02:00:00+00:00",
+   "thema": "Roboter",
+   "text": "Kinesiske myndigheter vil ha bredere bruk av kunstig intelligens i industrien, fra produksjon til tjenester. Hos NIO i Hefei skal et KI-basert system kontrollere hver ferdige bil på tre minutter, over ti ganger raskere enn manuell kontroll. I Yongnian i Hebei samler en plattform ledig kapasitet fra 312 produsenter. Myndighetene følger med på KI sin effekt på sysselsettingen."
+  },
+  {
+   "titel": "Waymo og Teslas Cybercab i kampen om robottaxier i USA",
+   "quelle": "Insider",
+   "link": "https://www.businessinsider.com/waymo-vs-tesla-cybercab-robotaxi-issues-2027-expansion-plans-2026-12",
+   "datum": "2026-12-25T01:39:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Waymo er fortsatt markedsleder for robottaxier i USA, men Teslas Cybercab fikk stor oppmerksomhet etter at den startet førerløse turer i Austin i september. Tesla registrerte 2 295 kjøretøy i Texas i desember, men har ikke oppgitt hvor mange som er tilgjengelige for passasjerer. Waymo oppgir over 7 000 biler og 925 000 betalte turer i forrige uke."
+  },
+  {
+   "titel": "Trump signerer: – Vil føre til mange problemer",
+   "quelle": "Finansavisen",
+   "link": "https://www.finansavisen.no/politikk/2026/12/25/8406279/trump-signerer-vil-fore-til-mange-problemer",
+   "datum": "2026-12-25T01:01:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Trump om databrikker:Vil ikke legge ned veto mot eksportrestriksjoner",
+   "quelle": "Finansavisen",
+   "link": "https://www.finansavisen.no/politikk/2026/12/25/8406268/trump-om-databrikker-vil-ikke-legge-ned-veto-mot-eksportrestriksjoner",
+   "datum": "2026-12-24T23:48:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Xpeng styrker robotsatsingen før masseproduksjon av Iron",
+   "quelle": "CnEVPost",
+   "link": "https://cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027/",
+   "datum": "2026-12-24T18:39:00+00:00",
+   "thema": "Roboter",
+   "text": "Xpeng-visepresident Jacky Gu har gått av som leder for drivlinesenteret for å jobbe heltid med robotikk. Selskapet jobber mot masseproduksjon av den humanoide roboten Iron i januar 2027. Robotteamet ventes å overstige 1000 personer i 2027, ifølge rapporten fra 21jingji. Enkelte ansatte er mistenkt for å ha overført sentrale tekniske data på feil måte. Selskapet har meldt saken til politiet."
+  },
+  {
+   "titel": "Unitree bruker humanoide roboter i fabrikk for bilinteriør",
+   "quelle": "South China Morning Post",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+   "datum": "2026-12-24T12:59:00+00:00",
+   "thema": "Roboter",
+   "text": "Unitree sier at dets G1-D-humanoider med to armer utfører ulike oppgaver på en produksjonslinje hos en ikke navngitt innenlandsk leverandør av bilinteriør, som seter, nakkestøtter og armlener. Aksjen i Shanghai har steget rundt 80 prosent siden oktober og endte opp 8,27 prosent til 725,37 yuan torsdag. Kina sto for omtrent 97 prosent av forsendelsene av humanoide roboter i tredje kvartal."
+  },
+  {
+   "titel": "Trump vil ikke legge ned veto mot eksportrestriksjoner på databrikker",
+   "quelle": "Altaposten",
+   "link": "https://www.altaposten.no/norgeogverden/n/PvyGrX/trump-vil-ikke-legge-ned-veto-mot-eksportrestriksjoner-paa-databrikker",
+   "datum": "2026-12-24T10:29:00+00:00",
+   "thema": "Handel"
+  },
   {
    "titel": "Tesla Cybercab-eiere kan kjøre bilen med joystick på skjermen",
    "quelle": "Tesla North",
@@ -18,20 +101,20 @@
    "text": "Robotprodusenten Dreame har økonomiske problemer. Ifølge det kinesiske mediet The Paper har den kinesiske e-handelsgiganten JD.com besluttet å investere i selskapet for å hjelpe det gjennom krisen. Analysefirmaet IDC anslår at Dreame leverte 4,2 millioner robotstøvsugere i de første ni månedene av 2026. Fra andre til tredje kvartal falt leveransene med 41,8 prosent."
   },
   {
+   "titel": "JD.com vil investere i kriserammede Dreame",
+   "quelle": "recordere",
+   "link": "https://www.recordere.dk/2026/12/mediamarkt-ejer-vil-redde-kriseramte-dreame/",
+   "datum": "2026-12-24T02:21:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "Den kinesiske netthandelsgiganten JD.com har besluttet å investere i robotprodusenten Dreame, som har økonomiske vanskeligheter. Ifølge JD.com skal investeringen hjelpe selskapet gjennom krisen. Ifølge IDC solgte Dreame omkring 4,2 millioner robotstøvsugere i årets ni første måneder, men leveransene falt med 41,8 prosent fra andre til tredje kvartal. Dreame har også trukket seg fra CES 2027 i Las Vegas."
+  },
+  {
    "titel": "Tesla selger første Cybercab privat, bilen kjørte selv frem til kjøperen",
    "quelle": "Corriere Tv",
    "link": "https://video.corriere.it/video-virali/tesla-cybercab-il-primo-robotaxi-arriva-da-solo-al-proprietario-niente-volante-ne-pedali/cc84c58f-f4a8-4071-8999-3396494adxlk",
    "datum": "2026-12-24T01:32:00+00:00",
    "thema": "Selvkjørende",
    "text": "Tesla har gjennomført det første private salget av Cybercab, en robotaxi uten ratt og pedaler. Bilen kom selv frem til kjøperens bolig i Austin i Texas, uten passasjerer om bord. Prisen er 29 990 dollar, og bilen krever et abonnement på 299 dollar i måneden. Bruken er foreløpig begrenset til enkelte områder i Austin, Dallas og Miami."
-  },
-  {
-   "titel": "Politi stanser Tesla Cybercab uten sjåfør i Miami Beach",
-   "quelle": "Corriere Tv",
-   "link": "https://video.corriere.it/video-virali/la-polizia-ferma-un-tesla-cybercab-senza-conducente-l-agente-non-sa-come-comportarsi/bc1a7c06-2ca6-456c-8c52-0065a2997xlk",
-   "datum": "2026-12-24T01:30:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "En politimann i Miami Beach, Florida, måtte håndtere en Tesla Cybercab uten ratt og pedaler, etter at bilen kjørte inn i et trafikkstengt område. Videoen viser at han ber bilen rygge, men det er ingen sjåfør der. Han titter inn i kupéen for å se hvordan han kan handle. Artikkelen nevner at Tesla har egne prosedyrer for kontakt med politiet."
   },
   {
    "titel": "Renesas og Atom samarbeider om brikker til humanoide roboter",
@@ -217,13 +300,6 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbFFKQ3FsOGNlVjVkVUJPSkFpWDBHUkRVRmMySGVQclc2b3puX01iU1dWbVRua0NNQWNvTmxGTkdFSnBoOC1NVjBwYm1BV2pKbEVsZ3dUanVoZlZSd3dNZkY5bG4tMjZndVZpYy1CWUo5LUVHd01iQklQLTRZaFViSGNEaw?oc=5",
    "datum": "2026-12-22T16:21:42+00:00",
    "thema": "Roboter"
-  },
-  {
-   "titel": "Nvidia-brikker: – Funnet i iranske droner",
-   "quelle": "Finansavisen",
-   "link": "https://www.finansavisen.no/teknologi/2026/12/23/8405930/new-york-times-nvidia-brikker-funnet-i-iranske-droner",
-   "datum": "2026-12-22T16:01:00+00:00",
-   "thema": "Handel"
   },
   {
    "titel": "XPeng åpner robottaxien for alle i Guangzhou, men sikkerhetsføreren blir sittende",
@@ -913,286 +989,6 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS1J0OG1DV19Mc1hCcW9RWmhUZlpXVzd3c2VzdG8zbjF1Ujl0RWRydzdjdWE4dkxtaEdkV3FOTGtpc0Ffemt3SVhCNmVSUVNiR1phMURPdDFxdlNJTWF0WnNYZnZINDBZWDFHX2FkYVFuTVFxTE9FanlEakZIVWhTUExYME5qQTJHSXFaWVVUTGFKTXphSjVGTFI1dw?oc=5",
    "datum": "2026-12-18T13:33:05+00:00",
    "thema": "Datasentre"
-  },
-  {
-   "titel": "Bill Ackman satser på Uber i kampen om robotaxier",
-   "quelle": "Yahoo Finance",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-bets-uber-robotaxis-190006996.html",
-   "datum": "2026-12-18T11:00:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Investoren Bill Ackman mener at Uber kan tjene mest på den voksende robotaxi-sektoren. Han støtter en X-post som sier at flere leverandører av selvkjørende biler kan styrke Ubers plattform. Uber har avtaler med Rivian, Lucid og WeRide, blant andre. I Austin var en Tesla Cybercab-tur på kvelden 13 dollar, mens en Uber-tur kostet 42 dollar på grunn av prisøkning."
-  },
-  {
-   "titel": "Tesla søker om varemerke for Robotaxi i Sveits",
-   "quelle": "TESLARATI",
-   "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
-   "datum": "2026-12-18T09:35:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla har sendt inn en varemerkesøknad i Sveits for navnet «TESLA ROBOT TAXI». Søknaden ble levert 14. desember og venter fortsatt på behandling hos sveitsiske myndigheter. Den dekker blant annet autonome elbiler, bestillingsprogramvare og utleie av biler mellom privatpersoner. Tesla har også tatt Cybercab med til Zürich og søkt om godkjenning av sitt assisterte kjøresystem i Sveits."
-  },
-  {
-   "titel": "Tesla søker om Robotaxi-varemerke i Sveits",
-   "quelle": "TESLARATI",
-   "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
-   "datum": "2026-12-18T09:35:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla har sendt inn en varemerkesøknad i Sveits for navnet TESLA ROBOT TAXI. Søknaden dekker blant annet selvkjørende elbiler, programvare for bestilling av turer og utleie av biler. Den ble levert 14. desember og venter på behandling hos sveitsiske myndigheter. Tesla har bedt om godkjenning av sitt assisterte kjøresystem i Sveits, med avgjørelse ventet innen årets slutt."
-  },
-  {
-   "titel": "Tesla søker om varemerke for robotaxi i Sveits",
-   "quelle": "TESLARATI",
-   "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
-   "datum": "2026-12-18T09:35:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla har sendt inn en varemerkesøknad i Sveits for navnet Tesla Robot Taxi, som dekker selvkjørende elbiler, bestillingsprogramvare, flåtestyring og peer-to-peer bildeling. Søknaden ble levert 14. desember og venter fortsatt på behandling. Tesla har tatt Cybercab til Zürich og søkt om godkjenning av sitt assisterte kjøresystem. Avgjørelse ventes innen årets slutt."
-  },
-  {
-   "titel": "Tesla vil utvide Robotaxi-tjenesten til Sveits",
-   "quelle": "TESLARATI",
-   "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
-   "datum": "2026-12-18T09:35:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla vil utvide Robotaxi til Sveits, ifølge nye registreringer. Selskapet har sendt inn en varemerkesøknad for TESLA ROBOT TAXI, som dekker autonome elbiler, bestillingsprogramvare og styring av bilflåter. Søknaden fra 14. desember venter på behandling. Cybercab er vist i Zürich, og Tesla har bedt om godkjenning av sitt assisterte kjøresystem, med avgjørelse ventet innen årets slutt."
-  },
-  {
-   "titel": "Tesla søker om varemerke for Robotaxi i Sveits",
-   "quelle": "TESLARATI",
-   "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
-   "datum": "2026-12-18T09:35:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla har sendt inn en varemerkesøknad i Sveits for navnet Tesla Robotaxi. Søknaden, datert 14. desember, dekker blant annet selvkjørende biler, programvare for samkjøring og utleie. Den venter fortsatt på godkjenning fra sveitsiske myndigheter. Tesla har også tatt med Cybercab til Zürich og søkt om godkjenning av sitt assistert kjøresystem. Ifølge selskapet har tjenesten passert 15 millioner autonome miles."
-  },
-  {
-   "titel": "Howard Lutnick grilles i ny Nvidia-høring: – Jeg nekter å sitte stille",
-   "quelle": "VG",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGQtTl94My02aldJZWF2UEZiZGJ1UjVHVEdFUkxsN3k3cEFILV9YTTZTTEtneHlHMW13TDQyemtKNWpCM3VkeVJfRDlSQnk1b0gtTU5udTlickRybWMzQk5HZzFVS0FxUGlKY0hXMVVMb0w1R3NxSVdRX0psdERQRklBLU5jc1JzaFNsNkxNWE4wdllFT19RbVp1bzFfVk5faDdQUlpINA?oc=5",
-   "datum": "2026-12-18T07:56:40+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
-   "quelle": "Finansavisen",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRlRlU3hkRnRmM3pIei1LcTVrSUFFVmJReEEzeTZYaHliX0J4X296VkhRNlI2MEtJTFFhUTQxdHNSSUJWTjR2RVpuSDhTbTQ0UWhCNElOMUpfUmV2MTFodU9BOXBaR1RNSHZZblgwT3ZYRHJzSDBRQjRzYURkYlpVc2xTcFFaMkFqU2hVRnNYOVNPUmpKbTJXcDJhRjNaY2h4eWFUa1Mwd00yT0d4aWN5VjN2M25YcmkwdjZDMQ?oc=5",
-   "datum": "2026-12-18T07:42:33+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Hyundai investerer over 4 milliarder dollar i å bygge neste generasjons AI-infrastruktur.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDVtektSSUMwZG9fRnlPV1pRVlZ1dlRGTmVNZEZIc2E0QzZ6ZEQ4eHZ3MUFzSTVxcjZydFA5N2ZHNG1zUHZMNWU4Yk56NE9KakZOYjFRUHZpbmVDR1VQQ0trd2pMUHZyQmIwdXMzM2xMbHZSTmJDRlB2TVZwb2VNZWhPdE00NWVzSjU5Vg?oc=5",
-   "datum": "2026-12-18T06:37:31+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "LionsBot henter US$84,4 millioner i Serie B2 for å utvide utvalget av rengjøringsroboter",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONmlzZjNGdWhZTXhXcF8wQ1R1Vm81QUNaX0MwOXQtLVJHZ1dWUEtROFg3VnBLWnltOWpMcjkwNkZUSWNxQ19SaUx6ZWhQV0IwUkdMZjZwWW40ZmQ0VU1zdnNHZTkxT2RCR3RmYUtNQ2xld0ZnYWtsWmIwNDRzdk5SVjNZSGlWNmJaOHNRdzRuSUxkQUZQUmc?oc=5",
-   "datum": "2026-12-18T05:58:06+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Warren kritiserer Lutnick om Nvidia-brikker til Kina",
-   "quelle": "The Times of India",
-   "link": "https://timesofindia.indiatimes.com/videos/international/and-you-provide-refreshments-warren-rips-lutnick-over-nvidia-china-chip-scandal/videoshow/136840064.cms",
-   "datum": "2026-12-18T02:32:00+00:00",
-   "thema": "Roboter",
-   "text": "Elizabeth Warren kritiserte handelsminister Howard Lutnick under en høring i Senatets bankkomité om Nvidia-brikker som angivelig nådde Kina. Hun mente han skyver skylden fra seg, mens teknologi for milliarder dollar angivelig kom til Kina. Lutnick pekte på finansminister Scott Bessent og handelsrepresentant Jamieson Greer, og sa at andre tok nøkkelbeslutningene. Warren kalte ham en risiko for nasjonal sikkerhet."
-  },
-  {
-   "titel": "Warren kritiserer Lutnick i Nvidia-saken om brikker til Kina",
-   "quelle": "The Times of India",
-   "link": "https://timesofindia.indiatimes.com/videos/international/and-you-provide-refreshments-warren-rips-lutnick-over-nvidia-china-chip-scandal/videoshow/136840064.cms",
-   "datum": "2026-12-18T02:32:00+00:00",
-   "thema": "Roboter",
-   "text": "I Senatets bankkomité kritiserte Elizabeth Warren handelsminister Howard Lutnick for ansvaret for eksportkontrollen av avanserte AI-brikker. Warren hevdet at teknologi for milliarder av dollar angivelig nådde Kina. Lutnick pekte på finansminister Scott Bessent og handelsrepresentant Jamieson Greer og sa at andre tok beslutninger om Kina. Warren mente han var en risiko for nasjonal sikkerhet og spurte hvorfor han ble værende."
-  },
-  {
-   "titel": "WeRide starter produksjon av robotaksi med førerplass på høyre side",
-   "quelle": "The Manila Times",
-   "link": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191",
-   "datum": "2026-12-18T01:48:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "WeRide sier at den første masseproduserte robotaksien med førerplass på høyre side, GXR, har rullet ut fra produksjonslinjen. Første utrulling skal skje i Singapore og Hong Kong. Selskapet forventer 200 til 300 kjøretøy i denne flåten i 2027. Det har også bindende avtaler om over 3000 robotaksier i utlandet de neste to årene, ifølge selskapet."
-  },
-  {
-   "titel": "Endúr gjør svensk storkjøp – Micron bremser AI-festen etter Nvidia-rally",
-   "quelle": "Investornytt",
-   "link": "https://www.investornytt.no/artikkel/end-r-gjor-svensk-storkjop-micron-bremser-ai-festen-etter-nvidia-rally",
-   "datum": "2026-12-18T00:51:00+00:00",
-   "thema": "Handel",
-   "text": "Endúr (ENDUR) kjøper det svenske selskapet Bäckström Anläggning for en selskapsverdi på 620 millioner svenske kroner. Entreprenøren venter en årsomsetning på 1,1 milliarder svenske kroner og et driftsresultat på 110 til 115 millioner. Datasentre står for 50 til 60 prosent av omsetningen. Oppkjøpet ventes gjennomført rundt månedsskiftet januar til februar, forutsatt nødvendige godkjenninger."
-  },
-  {
-   "titel": "Colovore sikrer opptil 600 millioner dollar til utvidelse av KI-datasentre",
-   "quelle": "Securities.io",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZjVWR1pLc0prWlNaeGZLdl9HMXZIVEdMTmhJSHF6TWJuSFRGV0l2LThmY3pIZzhPMERieHVoWS05NUUxaVkwNFlrRTZnTnFCWXg2aTFwcXdoTHJvQl8tUVkxNkpYdnlUb21VQ2FQcEx1aVUwcDFQamJXWGh4cEtUTl9EbGs5M0dyR2FMNXZPS19TR2F1WjJubg?oc=5",
-   "datum": "2026-12-18T00:29:02+00:00",
-   "thema": "Datasentre"
-  },
-  {
-   "titel": "Tesla Cybercab uten ratt skal ha kjørt inn på gangsti i Miami Beach",
-   "quelle": "Interesting Engineering",
-   "link": "https://interestingengineering.com/innovation/errant-tesla-cybercab-in-miami-beach",
-   "datum": "2026-12-18T00:23:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Et Tesla Cybercab uten ratt kjørte ifølge rapporter inn på en gangsti i Miami Beach, og fotgjengere måtte vike. En syklist stoppet bilen ved å stille sykkelen foran den. Politi og parkvakter slo av bilen. Dagen før krasjet en Cybercab i et gjerde i Round Rock i Texas, og ingen ble skadet. NHTSA har bedt Tesla om detaljer."
-  },
-  {
-   "titel": "Roborock rykker ind på Fisketorvet med robotdemoer og ekstra rabat på to modeller",
-   "quelle": "RalleKJ Content",
-   "link": "https://www.msn.com/da-dk/teknologi/forbrugerelektronik/roborock-rykker-ind-p%C3%A5-fisketorvet-med-robotdemoer-og-ekstra-rabat-p%C3%A5-to-modeller/ar-AA2jPCG2",
-   "datum": "2026-12-17T23:16:10+00:00",
-   "thema": "Omsorg og hjem"
-  },
-  {
-   "titel": "Micron leverer rekordkvartal etter at KI-etterspørselen løfter minnesalget",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMEdQRWx0azJZSl92S3c0S1NKMmRzZExoMVQ2SUxXck9pUUIzd21ZdHNIQmx5STVXbWxESWN3QThHZlRjSmZaQzdXeEw0Mkhqam9fNVVtanlQZ0JzVllwV2VmLVBSeFhiWVlSd3BNZ3lKRklUSnFyTDdkU2Fwc2hENU1XVldaeUZDVGRYaQ?oc=5",
-   "datum": "2026-12-17T21:28:08+00:00",
-   "thema": "Datasentre"
-  },
-  {
-   "titel": "Bør bøker bli KI-stemplet?",
-   "quelle": "NRK",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GVDFHQWE3OWY1TURoUm1HR3F4Qlp3d0lRTVJuM2w5RndYdXp6V084OWNiODlwZnZqLVBTV0RUV2cwZ2FBb3dJeXVIQVplcUU0Z2ZlTzFYU0JoLVJGRlg1TTg0OWhLOHJ3ZEpIUGJn?oc=5",
-   "datum": "2026-12-17T20:48:14+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Rivian lanserer Point to Point, et konkurrerende system til Teslas FSD",
-   "quelle": "Martin Cid Magazine",
-   "link": "https://www.martincid.com/analysis/rivian-point-to-point-vs-tesla-fsd-price-hands-free-ceiling/",
-   "datum": "2026-12-17T20:42:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Rivian lanserer Point to Point, som styrer bilen til en valgt adresse mens en fører overvåker. Systemet er et hjelpesystem på nivå 2, så føreren må følge med. Tidlige brukere i California og Florida får det først. Autonomy+ koster 49,99 dollar i måneden, mens Tesla tar 99 dollar for FSD. Rivian sier dagens biler mangler maskinvare for kjøring uten tilsyn."
-  },
-  {
-   "titel": "Rivian annonserer Point to Point, et rival til Teslas FSD",
-   "quelle": "Martin Cid Magazine",
-   "link": "https://www.martincid.com/analysis/rivian-point-to-point-vs-tesla-fsd-price-hands-free-ceiling/",
-   "datum": "2026-12-17T20:42:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Rivian har annonsert Point to Point, der bilen kjører turen etter at en adresse er oppgitt, mens føreren fører tilsyn. Systemet får en første gruppe kunder i California og Florida. Pakken koster 49,99 dollar i måneden, mot 99 dollar for Teslas FSD (Supervised), ifølge CNBC. Rivian sier at dagens biler ikke vil kunne kjøre uten tilsyn, fordi de mangler maskinvare."
-  },
-  {
-   "titel": "Lutnick foreslår regel som skal deaktivere AI-brikker smuglet til Kina",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLWxlM053clpvY0dnM3k5anZ3cDBOODFMUU95eDlsbmdvdUxMZ2FRNndrYUM5eTJuMGltQlVYZG8zZ3Vnd0pqRTBUZ3BvOVhXUFZ1aW1rUXYtS24zMnVoX0RDdEhKOXFzX1NzdFd4MVU4V1doYzVDWHhsXzZXMWdveHNCS241Rm4ydmVSMGg2bw?oc=5",
-   "datum": "2026-12-17T20:17:09+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Hva en suksessrate på 96 % ikke forteller deg om humanoide roboter",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GT0JIbjJ6RThDZnVaY0xNQkN2UmV4cV9KNTBKTTNvcWJBTC1pbWMzaFRFa1hVNGwtUTRnM3pGLTJYNUxQMVVaZkNfZmVFLURCbEJvQzEtckM1b3VRZ2xHdzZWVGJqaXJOa2k0SEhnN3Zydm82cW13eg?oc=5",
-   "datum": "2026-12-17T19:14:31+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Tech-fantasten har testet mange robotstøvsugere – her er hans dom over splitter nye Roomba i3 og I3+.",
-   "quelle": "Aftenposten",
-   "link": "https://www.aftenposten.no/brandstudio/feature/v/witt/roomba-i3/",
-   "datum": "2026-12-17T18:46:00+00:00",
-   "thema": "Omsorg og hjem",
-   "text": "Redaktør Stian Ihle Gulbrandsen på anbefaler.com har testet robotstøvsugerne iRobot Roomba i3 og i3+. Ifølge ham tok oppsettet fem minutter. Den ekstra støvbeholderen i i3+ kan ifølge produsenten tømme seg selv i opptil 60 dager. Produsenten sier også at AllergenLock-posene fanger opp 99 prosent av pollen og skitt. Roboten bruker sensorer til navigering."
-  },
-  {
-   "titel": "Senatorer ber Nvidia-styret vitne om påstått smugling av AI-brikker",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVHdORWF3NTFCOWY2NDUxQlNPNWhYWWdJNWVNeDR4M3B4RnZzaF9IRTR4MEZHNTlHS2l3U1FST0ltaTBuZkhtT0FKY2RNWUFKNzRXSTdIMllsUHJNSlN5NllPSjlFbXVXbXlRdHdNbzVZc3RFMVlDQ2wwak4tMnF5d2hTVlM2bGJxaU1YU0R4c0xWdlJ2?oc=5",
-   "datum": "2026-12-17T18:08:07+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Danske Lolland sier nei til bygging av datasenter – inntil videre",
-   "quelle": "Adresseavisen",
-   "link": "https://www.adressa.no/nyheter/utenriks/i/wd8n2o/danske-lolland-sier-nei-til-bygging-av-datasenter-inntil-videre",
-   "datum": "2026-12-17T17:09:00+00:00",
-   "thema": "Datasentre",
-   "text": "Den danske kommunen Lolland har satt planene om et datasenter på pause. Kommunen venter på regjeringens nasjonale strategi for datasentrene, som skal være klar innen nyttår. Kommunestyret stemte også ned et forslag om totalforbud. Det finnes allerede nesten 60 datasentre i Danmark, og strømbehovet har økt kraftig. Regjeringen har bestemt at datasentre skal komme bakerst i køen for kraft."
-  },
-  {
-   "titel": "Tesla-robotaxi blokkerer reiser i deler av Austin-området etter krasj",
-   "quelle": "Yahoo",
-   "link": "https://www.yahoo.com/news/articles/tesla-robotaxi-app-blocks-austin-010542499.html",
-   "datum": "2026-12-17T17:06:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Et Cybercab uten passasjerer krasjet i Round Rock tirsdag. Politiet sier at bilen utførte en unnvikende manøver for å unngå en mulig kollisjon. Ingen ble skadet, og en representant for Tesla var på stedet. Tesla-appen viser nå at tjenesten er blokkert for reiser til Round Rock og Leander. NHTSA sier de er i kontakt med selskapet."
-  },
-  {
-   "titel": "Hvor bør ladestasjonen til robotstøvsugeren plasseres?",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotstoevsuger-station-plads-lille-hjem-2027/",
-   "datum": "2026-12-17T16:00:00+00:00",
-   "thema": "Omsorg og hjem",
-   "text": "Artikkelen gir råd om hvor en ladestasjon til robotstøvsuger kan plasseres. Den anbefaler å måle frihøjden under møbler og finne et sted for lading, tømming og eventuell vanntank. Roomba 205 DustCompactor Combo komprimerer støvet i robotten, mens Roomba 115 Combo med AutoEmpty tømmer seg selv. Roborock Qrevo S Pro kan samle støvtømning og mopvedlikehold på ett sted."
-  },
-  {
-   "titel": "Slik finner du plass til ladestasjonen for robotstøvsugeren",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotstoevsuger-station-plads-lille-hjem-2027/",
-   "datum": "2026-12-17T16:00:00+00:00",
-   "thema": "Omsorg og hjem",
-   "text": "Artikkelen gir råd om hvor ladestasjonen til en robotstøvsuger bør plasseres. Robotten kan komme under sofaer, mens stasjonen tar mest plass i entréen. Før man måler frihøyden under møbler, bør man finne stedet der roboten skal lades og tømmes. Artikkelen omtaler flere modeller fra Roomba, Eufy og Roborock. Vanntanker, støvposer og stikkontakt påvirker hvor mye plass stasjonen krever."
-  },
-  {
-   "titel": "Robotstøvsugeren under sofaen: Hvor skal ladestationen stå?",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotstoevsuger-station-plads-lille-hjem-2027/",
-   "datum": "2026-12-17T16:00:00+00:00",
-   "thema": "Omsorg og hjem",
-   "text": "Artikkelen gir råd om hvor ladestasjonen til en robotstøvsuger bør plasseres, slik at både robot og station får plass. Den anbefaler å måle frihøjden under møblene og finne et sted for lading, tømming og eventuelt vann. Fire oppsett beskrives, fra enkle ladestasjoner til stasjoner med vanntanker og moppevask. Modeller fra Roomba, Eufy og Roborock nevnes."
-  },
-  {
-   "titel": "Robotstøvsuger under sofaen: Hvor skal ladestasjonen stå?",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotstoevsuger-station-plads-lille-hjem-2027/",
-   "datum": "2026-12-17T16:00:00+00:00",
-   "thema": "Omsorg og hjem",
-   "text": "Artikkelen gir råd om hvor ladestasjonen til en robotstøvsuger kan plasseres. Robotten kan komme under sofaen, mens stationen tar mest plass i entréen. Før man måler frihøjden under møbler, bør man finne stedet der robotten skal lades, tømmes og eventuelt få vann. Teksten viser fire måter å innrette det på, fra en enkel ladestasjon til en med vanntanker og moppevask."
-  },
-  {
-   "titel": "Podkast: Roboter, nye byggeregler og anbudsfall",
-   "quelle": "Bygg.no",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmQxeFljendtQ0NxSTJOa2Jac3Y2Z2ZVVTQxUWIyNDBQdDJKXzFOdjRiQnZsZ0pWMU5ZQzlmSkZnSlRneE5kUk1RUlJpYXQyTnZ2ZExyLWhKSUh6Tm1IcGxFYjBZSG9TS2VqZnlBQnNFRUhab0Rzbm5sdzhvQU1abThSQ3ZiUDdwbzA0cjU2RXc0dEFyeVF4QTJn?oc=5",
-   "datum": "2026-12-17T15:01:50+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Lutnick forsvarer eksportkontroll for KI-brikker mens senatorer krever håndheving",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGpTSGdLb1l5MFpXQ0xER3Jucm83THgwR29SSnk5cFp4NjJNUFQ0bG5JYWxYX3pnWWxBdmIwcDJ5dGtMWGo0ZHNTU3J2cjJYMkQ0bU1YdDBOakh0cDVXZ0FnWkwwbjhaVlVZd3Z3ZksxOXUyUks1VHV4RkJMaHdGMHR2RGtKM2FaeGY3SEZ2aFlTTG9iTllyZG5Bdw?oc=5",
-   "datum": "2026-12-17T14:55:04+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Dow Jones stiger etter oppgang for chipaksjer, Nvidia opp 7%",
-   "quelle": "Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjJLUVZhZXhiVHB6ZjBIVGtHMG9vWUN0ZVpsT2NabkR6OTRYNllVb0RYSTBIeEVTeHdJM2xTa2sxbUotdWVrUnc3ZjkweVh3d1dqUFo1RnBKMTRGVUN6azJaN1FNWGZPNkxnWUJHOEc2WV9tOE5oOV9LQkJhT2dOYzZyaXZDekZpd3E4VUhJc2JWOEVOWW5ieVF5UXJVS2V4WUJTT0pEYjJOVVU?oc=5",
-   "datum": "2026-12-17T14:47:22+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Artly henter 8,8 millioner dollar i en ny finansieringsrunde for å skalere plattformen for robotopplæring",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWozTG4wa2g2VmRrRmhwemhvVXYzdlNJNUtkVEZucXFkaDdzcVNOVG5UX2pKZllrRHlfMGlUbHhPT054S0RiT0hUQzNRZUhQQTREOGhpRUcxVW9nckM1anlRcnlPUl9mY2MzT2VEakhmS1B6dGtBQkhZb1hVVkd1aVY5R2JUMnduX0RVM25xNTNXZw?oc=5",
-   "datum": "2026-12-17T14:23:05+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Lutnick ga andre skylden for Nvidia-brikker sendt til Kina",
-   "quelle": "Politiken",
-   "link": "https://politiken.dk/internationalt/art11103284/Lutnick-gav-de-andre-skylden-for-Nvidia-kaos",
-   "datum": "2026-12-17T13:44:00+00:00",
-   "thema": "Handel",
-   "text": "USAs handelsminister Howard Lutnick pekte på andre enn seg selv da han skulle forklare hvordan Nvidias brikker kom utenom eksportforbudet og inn i Kina. Han møtte opp i Senatet, der han hevdet at andre hadde gjort noe galt. Artikkelen beskriver hans opptreden som høylydt, og han ga andre skylden for hvordan saken utviklet seg."
-  },
-  {
-   "titel": "AI-agenter og roboter får sin egen «svarte boks»",
-   "quelle": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTU41Tl9TQUw4QmVLdDZqaEd4dkwzNnNuYmFXb0h1OVhTTWVXVmJBWEtXZEhMTWsyRXktVmNKLWVibE5IZEVFY1FBZUxtXzJiWHBDdTlJbFpyNDBBcHJiMFBobUROaDRYVlFyT1hGdVp0WXJ5MmN1VlNWYWNmVXdWM2otMFhJS1I1dFR1SDktTnI?oc=5",
-   "datum": "2026-12-17T13:39:29+00:00",
-   "thema": "Roboter"
   }
  ]
 }
