@@ -1,6 +1,46 @@
 {
- "aktualisiert": "2026-12-25T11:48:05.236489+00:00",
+ "aktualisiert": "2026-12-26T11:15:49.925595+00:00",
  "meldungen": [
+  {
+   "titel": "Waymo vil køre i Illinois, men lovgivningen om selvkørende biler er gået i stå",
+   "quelle": "Chicago Tribune",
+   "link": "https://www.chicagotribune.com/2026/12/26/waymo-bill-illinois/",
+   "datum": "2026-12-26T03:00:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Robottaxi-tjenester findes i flere end et dusin amerikanske storbyområder, men Illinois har endnu ikke besluttet, om selvkørende biler må køre på vejene. Waymo, et datterselskab af Alphabet, kortlægger gaderne i Chicago og tester sit system med en uddannet person på forsædet. Lovforslaget om et pilotprogram gik i stå tidligere i år, men senator Michael Hastings vil fremsætte det igen."
+  },
+  {
+   "titel": "Japan fjerner krav om rat og pedaler for førerløse biler fra december",
+   "quelle": "shattered.io",
+   "link": "https://shattered.io/japan-drops-steering-wheel-rule-dec-27-cybercab-not-approved-6-kmh-dec-26/",
+   "datum": "2026-12-26T02:15:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Japans transportministerium MLIT har offentliggjort ændringer, der fjerner krav om rat, pedaler og bakspejle for visse førerløse køretøjer fra 27. december 2026. Ændringen blev annonceret 25. december. Ifølge rapporter godkender den ikke Tesla Cybercab i Japan, og Tesla har ikke oplyst en lanceringsplan for landet. Undtagelserne gælder for køretøjer, der kan flyttes manuelt med højst 6 km/t."
+  },
+  {
+   "titel": "Tesla Cybercab og Waymo testet i Austin: resultaterne er ikke bekræftet",
+   "quelle": "shattered.io",
+   "link": "https://shattered.io/austin-cybercab-vs-waymo-hail-test-detroit-news-three-facts-confirmed-dec-26/",
+   "datum": "2026-12-26T01:15:00+00:00",
+   "thema": "Selvkørende",
+   "text": "En journalist fra The Detroit News tog til Austin i Texas for at bestille ture med en Tesla Cybercab og en Waymo. Journalisten hentede Robotaxi-appen i bykernen. Artiklen oplyser ikke ventetid, pris eller om nogen af bilerne faktisk kom frem. Derfor er selve testen bekræftet, mens resultaterne ikke er det. Artiklen nævner også, at 416 Cybercabs er registreret i Texas."
+  },
+  {
+   "titel": "New York forlænger moratorium for nye datacentre til 2027",
+   "quelle": "The Guardian",
+   "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+   "datum": "2026-12-25T12:14:00+00:00",
+   "thema": "Datacentre",
+   "text": "New Yorks guvernør Kathy Hochul har forlænget statens moratorium for nye store datacentre til udgangen af 2027. Loven kræver, at datacentre bruger 70 procent vedvarende energi i 2040, og den begrænser skatteincitamenter. Hochul kalder den landets stærkeste beskyttelse, og senator Kristen Gonzalez omtaler den som en stor sejr. Miljøgrupper mener dog, at loven ikke går langt nok."
+  },
+  {
+   "titel": "Ericsson udvider AI-datacenterforretning uden at navngive kunder",
+   "quelle": "shattered.io",
+   "link": "https://shattered.io/ericsson-cloud-ai-infrastructure-solutions-hyperscaler-agreements-zero-named-dec-25/",
+   "datum": "2026-12-25T07:27:00+00:00",
+   "thema": "Datacentre",
+   "text": "Ericsson har meddelt, at selskabet udvider forretningsområdet Cloud and AI Infrastructure Solutions, fordi AI-brug driver efterspørgslen på datacentre. Ifølge virksomheden er der indgået aftaler med store globale hyperskalere, men ingen af kunderne er navngivet. Antal aftaler, værdi og tidspunkt oplyses ikke. Jenny Lindqvist, chef for Cloud Software & Services, siger, at virksomheden hjælper kunder med infrastruktur i flere regioner."
+  },
   {
    "titel": "Dreame får økonomisk hjælp fra JD.com",
    "quelle": "Tek.no",
@@ -26,6 +66,13 @@
    "text": "Waymo blev ved årets udgang ved med at være den førende robottaxi-udbyder i USA, men Teslas Cybercab fik stor opmærksomhed. Cybercab begyndte kørsel uden fører i Austin i september. Ifølge Waymo har selskabets flåde over 7.000 biler, og den leverede 925.000 betalte ture i den foregående uge. Tesla havde ved midten af december registreret 2.295 køretøjer i Texas."
   },
   {
+   "titel": "Trump vil ikke legge ned veto mot eksportrestriksjoner på databrikker",
+   "quelle": "Dagens Næringsliv | DN",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX25nOXFJQk1ueGw1dTU1S1lFUzBsQWQyWVpUTWl0bDRJTHQweHlWV0puNWVJLVJmRWZld2dWSGJLTFEtTWp0UUs2Nm14SlVGYnB4V1Zhc1NpekdVcnhBaE9vSjA0OTYwOUVqSEZBaGZ3eVFid3NRZ3pndmc1dFluQjVOYjZ0ei00RVR6QktDc1JodW8wOGpWdEZQaWpvOEFwSkt0NUkzWnk3VjU2ei1KeldzWUdDdUJrWmtUUQ?oc=5",
+   "datum": "2026-12-24T22:22:00+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Lucid bygger robotaxier og privatbiler på samme samlebånd i Arizona",
    "quelle": "Báo điện tử VTC News",
    "link": "https://vtcnews.vn/ben-trong-nha-may-lucid-san-xuat-chung-suv-dien-hang-sang-va-robotaxi-ar1059740.html",
@@ -40,6 +87,13 @@
    "datum": "2026-12-24T20:34:00+00:00",
    "thema": "Selvkørende",
    "text": "Teslas robotaxier har ifølge artiklen øget deres kørte miles med cirka 20 procent om ugen i de seneste to måneder. Tesla oplyser, at tælleren på sin sikkerhedsside anslår de kørte miles ud fra flådens nuværende tempo, og den viste cirka 18 millioner miles. Waymo, der ifølge egne oplysninger kører over 7 millioner miles ugentligt, fører fortsat."
+  },
+  {
+   "titel": "Hochul signerer lov som krever at hyperskala-datasentre bidrar til lokalsamfunn",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU3dxVFhqb3NsN1BidXVIeFY4WF9tVXlIN0hmeHRqeHRjb0d6TEJyS0xlbGVReWxMYUcxUHkzQXloeHRzaHM3N1l5enhPeXZIcmdVMUg1OW9GME9iNzFBWTdrdF8wdHdCdkkxc3lBZXNiQVAyaU5jbVFsZlo2ZW9Dcjk3Y1dUeGRSTHN5a0EyLVFHQVhHZ3dmdA?oc=5",
+   "datum": "2026-12-24T20:18:01+00:00",
+   "thema": "Datacentre"
   },
   {
    "titel": "Trump vil underskrive chiplov trods frygt for handelskrig",
@@ -208,7 +262,7 @@
    "link": "https://www.computerworld.dk/live/45/dagens-it-nyheder-22-december-2026/?art=298261",
    "datum": "2026-12-22T07:00:00+00:00",
    "thema": "Datacentre",
-   "text": "Intel har vundet flere store salgsaftaler for sine AI-chips til det kinesiske marked. Aftalerne har en samlet værdi på mellem 16 og 22 milliarder dollar. Kunderne omfatter ByteDance, Alibaba og Tencent, som alle har forpligtet sig til at købe mere end 2 millioner Crescent Island-chips. Ifølge kilder til Reuters er Intel i dialog med flere kinesiske selskaber om yderligere ordrer."
+   "text": "Intel har vundet flere store salgsaftaler for sine nye AI-chips til det kinesiske marked, med en samlet værdi på mellem 16 og 22 milliarder dollar. Kunderne ByteDance, Alibaba og Tencent har ifølge artiklen forpligtet sig til at købe mere end 2 millioner Crescent Island-chips. Ifølge kilder til Reuters er Intel i dialog med flere kinesiske selskaber om yderligere ordrer."
   },
   {
    "titel": "Strateg om fornyet salgspres: 'AI-usikkerheden ser ikke ud til at gå på juleferie'",
@@ -217,6 +271,13 @@
    "datum": "2026-12-22T06:01:00+00:00",
    "thema": "Handel",
    "text": "Strateg Lars Skovgaard Andersen fra Danske Bank vurderer, at AI-usikkerheden ikke ser ud til at holde juleferie. Den amerikanske Kongres har vedtaget nye restriktioner på eksport af avancerede halvledere og produktionsudstyr til Kina. Nasdaq faldt 1,6 pct. i den udvidede handel, mens S&P 500 faldt 0,6 pct. I Europa presser chipaktier markedet, men det brede Stoxx 600 steg 0,4 pct."
+  },
+  {
+   "titel": "EU kritiske til USAs databrikke-innstramming",
+   "quelle": "Aftenposten",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRk96VnlTVlF5Rzd6WWFEQzJlUXpUUGVHbG9EUkpDMzdUME9sb0h2REJCOXVycEtzQTRuNXFWSFVSRkhFbkNvVFFDaGgtY0x4TldqTFNGMlRsOFM1RFVWNThIX18yM2dxZ2Q5REhBSGV2RjE3VkF3X3FYZDhfNVpRVHZ6WEtNajRWWm5rRHNoSEc?oc=5",
+   "datum": "2026-12-22T06:00:34+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Datatilsynet løfter pegefingeren om AI-brug i det offentlige",
@@ -268,7 +329,7 @@
   {
    "titel": "Tesla lukker Cybertruck-produktionen: Nu er den hurtigst solgte brugte pickup i USA",
    "quelle": "Trend",
-   "link": "https://www.msn.com/da-dk/biler/lastbiler/tesla-lukker-cybertruck-produktionen-nu-er-den-hurtigst-solgte-brugte-pickup-i-usa/ar-AA2k6lYK",
+   "link": "https://www.msn.com/da-dk/nyheder/other/tesla-lukker-cybertruck-produktionen-nu-er-den-hurtigst-solgte-brugte-pickup-i-usa/ar-AA2k6lYK",
    "datum": "2026-12-22T01:47:56+00:00",
    "thema": "Selvkørende"
   },
@@ -301,27 +362,38 @@
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/da/house-passes-ai-chip-export-bill-with-cloud-access-and-security-rules/",
    "datum": "2026-12-21T14:22:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Det amerikanske Repræsentanternes Hus stemte 331-0 den 21. december 2026 for Export Controls Modernization Act of 2026. Lovforslaget skærper kontrollen med eksport af avancerede AI-chips og fjernadgang via cloud. Det kræver licenser til visse datacenterchips til enheder i lande, der giver anledning til bekymring. Senatet havde godkendt samme tekst. Handelsministeriet skal inden for 60 dage udstede regler for fjernadgang."
   },
   {
    "titel": "Jensen Huang til Nvidias ansatte: Jeg svigtede jer",
    "quelle": "Jyllands-Posten",
    "link": "https://jyllands-posten.dk/international/ECE19948887/jensen-huang-til-nvidias-ansatte-jeg-svigtede-jer/",
    "datum": "2026-12-21T11:21:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Nvidias topchef Jensen Huang har i en nytårshilsen til de ansatte erkendt at have svigtet dem og lover at blive en bedre leder. Ifølge New York Times vil Nvidia skærpe indsatsen for at beskytte sin teknologi. Virksomheden ansætter en compliancechef og har oprettet et udvalg under bestyrelsen. Huang måtte tidligere svare på kritiske spørgsmål fra kongresmedlemmer."
   },
   {
    "titel": "Jensen Huang sender besked til ansatte: 'Jeg svigtede jer'",
    "quelle": "B.T.",
    "link": "https://www.bt.dk/udland/jensen-huang-sender-besked-til-ansatte-jeg-svigtede-jer",
    "datum": "2026-12-21T11:17:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Nvidias topchef Jensen Huang har i en nytårshilsen til de ansatte skrevet, at han vil bestræbe sig på at blive en bedre leder og fortryder sine personlige fejl. Ifølge New York Times vil virksomheden skærpe beskyttelsen af sin teknologi. Nvidia ansætter en compliancechef og har oprettet et udvalg under bestyrelsen til tilsyn."
   },
   {
-   "titel": "Business-update: Nye tal afslører en grusom sandhed om andelsboligmarkedet",
-   "quelle": "Berlingske",
-   "link": "https://www.berlingske.dk/virksomheder/business-update-nye-tal-afsloerer-en-grusom-sandhed-om-andelsboligmarkedet",
-   "datum": "2026-12-21T07:26:00+00:00",
+   "titel": "Nvidia skærper kontrol med chipteknologi efter sag om topchefen",
+   "quelle": "SE og HØR",
+   "link": "https://www.seoghoer.dk/nyheder/jensen-huang-efter-utroskabsskandale-jeg-fortryder-inderligt-mine-fejl",
+   "datum": "2026-12-21T11:16:00+00:00",
+   "thema": "Handel",
+   "text": "Nvidias topchef, Jensen Huang, lover skrappere kontrol efter en sag om en affære med en kvinde, der ifølge artiklen er forbundet med en mistænkt kinesisk spion. I en nytårshilsen til de ansatte skriver han, at han fortryder sine fejl. Ifølge New York Times vil virksomheden skærpe beskyttelsen af sin teknologi. Den ansætter en compliancechef og opretter et bestyrelsesudvalg."
+  },
+  {
+   "titel": "Europæiske chipaktier nyder godt af fornyet interesse",
+   "quelle": "Euroinvestor",
+   "link": "https://www.euroinvestor.dk/nyheder/europaeiske-chipaktier-nyder-godt-af-fornyet-interesse",
+   "datum": "2026-12-21T04:47:00+00:00",
    "thema": "Handel"
   },
   {
@@ -353,7 +425,7 @@
    "link": "https://www.tv2ostjylland.dk/aarhus/aarhus-forskere-giver-nanorobot-panser-fbc21",
    "datum": "2026-12-21T01:44:00+00:00",
    "thema": "Robotter",
-   "text": "Aarhus Universitet har udviklet en meget lille robot af RNA med et panser af fluor, der gør den mere holdbar. Ifølge universitetet på LinkedIn kunne robotten stadig lyse grønt efter en halv time, selv om enzymer normalt klipper RNA i stykker på få minutter. Forskerne håber at bruge robotterne til at finde tegn på sygdom i blodprøver."
+   "text": "Aarhus Universitet har fortalt om en lille RNA-robot, der stadig lyser grønt efter en halv time, selvom enzymer ellers klipper RNA over på få minutter. Et panser af fluor gør robotten mere holdbar. Forskerne afprøvede panseret i søvand fra Universitetsparken under Kapsejladsen. På sigt håber de at bruge robotterne til at søge efter tegn på sygdom i blodprøver."
   },
   {
    "titel": "Er det egentlig stadig et fotografi, hvis motivet aldrig har eksisteret og det hele er skabt af AI?",
@@ -486,96 +558,6 @@
    "datum": "2026-12-19T14:48:00+00:00",
    "thema": "Robotter",
    "text": "Den kinesiske virksomhed Astribot vil på CES 2027 vise to selvstyrende demonstrationer med humanoide robotter. T1 skal spille bordhockey mod besøgende, mens S1 skal tilberede drikkevarer. Virksomheden oplyser, at robotternes kabelbaserede design giver eftergivende bevægelser, og påstår en reaktionstid på cirka 0,3 sekunder. Ordrer i tusindeklassen er rapporteret, men antallet af robotter i drift er ikke oplyst."
-  },
-  {
-   "titel": "DeepSeek kombinerer Nvidia- og Huawei-brikker, samtidig som de holder samme pris.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWVBoRHNrSGNjeGVhZ29TRXJvdWRHRWVBV3BOVjR2SVUySEFRbndRRjZ1TzYyU1lEdV9KNW5HX2xWc2VJYVBYZkk2SE1ZRFJHWXpzOTFNYWRtcFVWWkRST3RnYTh6VTlGQ1kxM2Rnd1Q0SkVTemRsRkYxVDdOa1dPMXFBUDFvTi1kRmo0?oc=5",
-   "datum": "2026-12-19T07:01:13+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Kina trapper opp standardiseringen i humanoide robotindustrien.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM00yb1BoR2V3dDZxbnk5dW4tRWZJUE1zZ0pfU3JBRHdXYnZWNEtnUTItOHFCdmI1Wk9KWXM4RUczeEZZNHN2a0xtV0ZSdmYyYURiRkd3RWxIX1IxcmIwRFZaTzJvcVI4MEtNRTRZREtGWjhtX1k0WFl6SXAtMFdyenR5Nm1wX2VKODR0eHpYdHd1OHpYWjQxLW9Ucw?oc=5",
-   "datum": "2026-12-19T07:01:10+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "En historie om AI, krig og renter",
-   "quelle": "Finansavisen",
-   "link": "https://www.finansavisen.no/finans/2026/12/19/8404983/investeringsaret-2026-en-historie-om-ai-krig-og-renter",
-   "datum": "2026-12-19T07:01:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Russisk humanoid robot demonstrerer imponerende evner.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWElTU0pOQlhyekVOZmxKamZ6OWlJck5OaXFDMEV0VC0xdVJfdmVHNXlYLWxJTG16OXBMNkViclFvMmFsYjVnSDFueUJrRG10ZG1HcTc2bkdGN0VfTnJkclVSR2k0eWxZbEJUSzhHMmpjQW5sRl93Vm00Z1JRUnhycGp3WQ?oc=5",
-   "datum": "2026-12-19T02:12:14+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Måske er det hesten Calypso, der afgør menneskehedens fremtid",
-   "quelle": "Berlingske",
-   "link": "https://www.berlingske.dk/kommentatorer/maaske-er-det-hesten-calypso-der-afgoer-menneskehedens-fremtid",
-   "datum": "2026-12-19T01:33:00+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Wayve tester førerløse robottaxaer i London sammen med Uber",
-   "quelle": "Daily Mail",
-   "link": "https://www.dailymail.com/sciencetech/article-16376917/Driverless-taxis-Londons-safety-test.html",
-   "datum": "2026-12-19T00:42:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Wayve og Uber har sat førerløse robottaxaer i drift i London med en flåde på 15 biler, som har kørt rigtige kunder. Ifølge Wayve har over 140.000 londonere tilmeldt sig muligheden for at blive kørt i en autonom bil. Bilerne er Ford Mustang Mach-E med en sikkerhedsfører på forsædet, men AI-føreren styrer dem uden for ekstraordinære situationer."
-  },
-  {
-   "titel": "Selvkørende taxaer fra Wayve kører i London sammen med Uber",
-   "quelle": "Daily Mail",
-   "link": "https://www.dailymail.com/sciencetech/article-16376917/Driverless-taxis-Londons-safety-test.html",
-   "datum": "2026-12-19T00:42:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Wayve har sammen med Uber startet selvkørende taxaer i London, og en journalist fra Daily Mail har prøvet en af dem. Flåden tæller 15 biler, som er Ford Mustang Mach-E. Ifølge Wayve har mere end 140.000 londonere tilmeldt sig muligheden for at køre med. En sikkerhedsfører sidder stadig forrest, mens AI-føreren styrer bilen."
-  },
-  {
-   "titel": "Kina vil fastsætte mindst 100 standarder for humanoide robotter inden 2028",
-   "quelle": "China Daily",
-   "link": "https://www.chinadaily.com.cn/a/202612/19/WS6b25c1a2e4b03ebf851a342c.html",
-   "datum": "2026-12-18T23:28:00+00:00",
-   "thema": "Robotter",
-   "text": "Kina planlægger at udarbejde mindst 100 centrale standarder for humanoide robotter inden 2028. Planen skal støtte landets konkurrence med USA. Ifølge IDC stod kinesiske producenter for over 95 procent af de globale forsendelser i første halvår af 2026. Dog gik 69 procent stadig til forskning, uddannelse og udstillinger. En ny national standard giver hver robot en unik 20-tegns identifikationskode."
-  },
-  {
-   "titel": "NRTG: Robottaxi og førerassistanseteknologi driver nye fremskritt i bilindustrien.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdFNjSHRyUkxpaWtNR3VwbTNST0RNa2xPTEI5MXNqRFNEeTVNZVZtVW1Ha054aWlLUWNoZkM5cVNGd0E5S2EwclhPc2VmVU00RVFmeUtLc1RiMUJsNWJuWElkMWZYQmpEck9JQXpjellvNUpNNjBzQmxlYUQ3OUtTSFFSVlBNM0ZDZjRWT09VY2c5WVA4QlBrak82ejVrcWhseURR?oc=5",
-   "datum": "2026-12-18T16:54:25+00:00",
-   "thema": "Selvkørende"
-  },
-  {
-   "titel": "Robotten kan klippe begge plæner. Kan den komme fra den ene til den anden?",
-   "quelle": "Ekstra Bladet",
-   "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotplaeneklipper-to-plaener-passage-vinterkoeb-2027/",
-   "datum": "2026-12-18T16:00:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Artiklen gennemgår robotplæneklippere, der kan klippe flere græsarealer og køre mellem dem. MOVA ViAX 300 bruger kamera og understøtter kort og flere zoner, og den er beregnet til et samlet areal på højst 300 kvadratmeter. Segway Navimow i105E bruger virtuel afgrænsning. ANTHBOT Genie 800 kombinerer satellitpositionering og kamera. Worx Landroid Vision Cloud WR303E arbejder uden traditionel afgrænsningsledning."
-  },
-  {
-   "titel": "Rørsystemer skal følge med de nye krav til datacentre",
-   "quelle": "DatacenterDynamics",
-   "link": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
-   "datum": "2026-12-18T16:00:00+00:00",
-   "thema": "Datacentre",
-   "text": "Artiklen forklarer, at datacentre har brug for mere avancerede rørsystemer, fordi AI- og HPC-anlæg afgiver meget mere varme. Direkte væskekøling af processorer og grafikkort er blevet vigtigere, og traditionel luftkøling rækker ikke længere. Will Dutcher fra Viega peger på præfabrikerede komponenter og standardisering. Ombygning af ældre anlæg giver også udfordringer med plads og gennemføringer."
-  },
-  {
-   "titel": "Rørsystemer bliver vigtige for væskekøling i datacentre",
-   "quelle": "DatacenterDynamics",
-   "link": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
-   "datum": "2026-12-18T16:00:00+00:00",
-   "thema": "Datacentre",
-   "text": "Artiklen beskriver, at datacentre har brug for mere avancerede rørsystemer, når AI- og HPC-anlæg kræver væskekøling. Direkte væskekøling af processorer og grafikkort bliver vigtigere, fordi luftkøling ikke er tilstrækkelig. Will Dutcher fra Viega nævner, at standardiserede samlinger kan gentages mange gange. Ved ombygning af ældre anlæg giver plads og gennemføringer udfordringer. Viega mener, at tidlig planlægning kan reducere lækagepunkter."
   }
  ]
 }
