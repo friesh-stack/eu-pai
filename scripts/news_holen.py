@@ -121,6 +121,23 @@ def kurzinfos(P, sprache):
     return n
 
 
+# Gleiche Geschichte aus verschiedenen Quellen erkennen (ähnliche Titel, wenige Tage auseinander)
+ALLG = set("""roboter robotik robotics robot robots humanoide humanoider humanoiden humanoid humanoids künstliche intelligenz neue neuer neues nach gegen über unter sollen soll will wollen stellt stellen zeigt zeigen plant planen beim eines einer einem diese dieser mehr erste ersten erster schon jetzt sind wird werden kann können durch unsere warum welche wieder immer heute bald zwei drei china chinas deutschland deutsche deutschen europa europas world with from that this fahren autonomes guida autonoma umanoidi umanoide robot cina europa sfida auto elettriche intelligenza artificiale artificial intelligence power demand jensen huang tesla waymo uber nvidia trade truce target robotter robotar selvkørende självkörande førerløse förarlösa kina chine voitures autonomes conducción autónoma robots humanoïdes humanoides davvero quanto autonomous driving selbstfahrende data center centers going anywhere trade could would have will says über bei zum zur vom ihre seine einen their will about after into what over more than says said new first video""".split())
+def worte(t):
+    return {w for w in re.findall(r"[^\W\d_]{4,}", t.lower()) if w not in ALLG} | {z for z in re.findall(r"\d{3,}", t) if not re.fullmatch(r"20\d\d", z)}
+def gleich(a, b, tage=5):
+    try:
+        if abs((datetime.fromisoformat(a["datum"]) - datetime.fromisoformat(b["datum"])).days) > tage:
+            return False
+    except Exception:
+        pass
+    x, y = worte(a["titel"]), worte(b["titel"])
+    if not x or not y:
+        return False
+    s = len(x & y)
+    return s >= 3 and s / min(len(x), len(y)) >= 0.5 or s >= 2 and s / max(len(x), len(y)) >= 0.6
+
+
 def main():
     c = json.load(open(os.path.join(B, "quellen.json"), encoding="utf-8"))
     jetzt = datetime.now(timezone.utc)
@@ -159,7 +176,7 @@ def main():
             for m in sorted(funde, key=lambda m: not m["_eigen"]):
                 k = re.sub(r"\W+", "", m["titel"].lower())[:80]
                 tag = m["datum"][:10]
-                if k in gesehen or je_tag.get(tag, 0) >= c["max_pro_tag"]:
+                if k in gesehen or je_tag.get(tag, 0) >= c["max_pro_tag"] or any(gleich(x, m) for x in alle):
                     continue
                 gesehen.add(k)
                 alle.append(m)
@@ -171,6 +188,13 @@ def main():
             print(a["datei"], "nichts gefunden, bleibt unveraendert")
             continue
         alle.sort(key=lambda m: m["datum"], reverse=True)
+        # doppelte Geschichten entfernen: Meldung mit Kurzinfo bevorzugt, sonst die neueste
+        rein = []
+        for m in sorted(alle, key=lambda m: (not m.get("text"), [-ord(z) for z in m["datum"]])):
+            if not any(gleich(x, m) for x in rein):
+                rein.append(m)
+        print(a["datei"], "doppelte Geschichten entfernt:", len(alle) - len(rein))
+        alle = sorted(rein, key=lambda m: m["datum"], reverse=True)
         # Kurzinfos: reihum je Thema die neuesten
         je = {}
         for m in alle:
