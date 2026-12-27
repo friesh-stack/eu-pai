@@ -1,6 +1,90 @@
 {
- "aktualisiert": "2026-12-26T11:15:49.925595+00:00",
+ "aktualisiert": "2026-12-27T11:26:30.227810+00:00",
  "meldungen": [
+  {
+   "titel": "Kawasaki-sjefen: Humanoide roboter er nesten meningsløse på fabrikken",
+   "quelle": "Martin Cid Magazine",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY1V0NWR1QWkyZi1CeTlwbWpiZXJWZ3A2RGx1cHJHRVJFU0hvazdXYjhrYXdHcWk4TVlUNmFCUnphVnpPRzZ0WHVaUmU4ZHQ2WWdYTm56RGI3WHBlaVFGTXJWZDR1dUN6Q1BwckRzQUtLUlhWamVzOXhVRkIwb0FxZkRTNEF6aDl1V2VBRERlN3pKcGlXWjA2NDJmbG1xS09CZlJjTzZDNUozZDFx?oc=5",
+   "datum": "2026-12-27T11:08:28+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Sør-Korea avduker en humanoid robot som er i stand til å løfte 600 kg.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMVpwZkw5SWxqQ0JwS3FfdHFQbGpfNkwyMHZ0Nk9wenVOYWpMMWJYZDUxaXVha214dWN4NjRqYWFNeDFzUU5FbW5jTThHT1RNSGJFby1JQ0lRaGQxVWpfaS10bkRCRm9aLTRQOFppaHhJY0lyQmhPYmhVeVhIMU5CQndUQUtKZnZhSFE?oc=5",
+   "datum": "2026-12-27T07:31:37+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Selvkjørende eller autonom? Jalopnik skiller begrepene etter kontroll og førerens rolle",
+   "quelle": "shattered.io",
+   "link": "https://shattered.io/self-driving-vs-autonomous-difference-six-sae-levels-nhtsa-jalopnik-dec-27/",
+   "datum": "2026-12-27T03:12:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Jalopnik skriver at «selvkjørende» og «autonom» ofte brukes om hverandre, men at ordene skiller seg i to forhold: hvor mye kontroll kjøretøyet har, og om en fører må være til stede. Ifølge artikkelen er dette en redaksjonell vinkel, ikke en juridisk standard. Den amerikanske trafikksikkerhetsmyndigheten NHTSA bruker begrepet «automatiserte kjøresystemer» for kjøretøy der en vanlig fører ikke lenger trengs."
+  },
+  {
+   "titel": "California foreslår bot på 2,5 millioner dollar mot Waymo",
+   "quelle": "Báo Mới",
+   "link": "https://baomoi.com/cong-ty-robotaxi-waymo-co-nguy-co-bi-phat-2-5-trieu-usd-c56861224.epi",
+   "datum": "2026-12-27T02:35:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "California-myndighetene (CPUC) har foreslått en bot på 2,5 millioner dollar mot Waymo, et selskap i Alphabet som driver selvkjørende robotdrosjer. Selskapet anklages for å ha brutt reglene om å ta med passasjerer under 18 år uten voksen følge. Undersøkelsen registrerte 387 påståtte tilfeller mellom august 2023 og juli 2025. Waymo sier seg uenig og vil be om høring."
+  },
+  {
+   "titel": "ARK Invest mener robotdrosjer kan gi mer trafikk i amerikanske byer",
+   "quelle": "Stocktwits",
+   "link": "https://stocktwits.com/news-articles/markets/equity/tesla-uber-lyft-robotaxi-traffic-overcrowding-ark-elon-musk-boring-company/cNdAJMHRaBn",
+   "datum": "2026-12-27T01:16:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tasha Keeney, analytiker i ARK Invest, mener at billigere robotdrosjer fra Tesla, Uber og Lyft kan føre til mer trafikk. ARK anslår at kjørte kilometer på amerikanske bykjøreveier kan dobles eller mer innen 2040. Hun mener at dette kan gi The Boring Company en mulighet med tunneler under bakken. Selskapet anslår kostnadene til 5 til 10 millioner dollar per mile."
+  },
+  {
+   "titel": "Humanoide roboter settes sammen av andre roboter ved pilotlinje i Beijing",
+   "quelle": "The Cool Down",
+   "link": "https://www.thecooldown.com/green-tech/beijing-humanoid-robot-assembly-pilot-production/",
+   "datum": "2026-12-27T00:11:00+00:00",
+   "thema": "Roboter",
+   "text": "Et robotfirma i Beijing tester om roboter kan hjelpe med å sette sammen nye humanoide roboter. Hjulbaserte Tianyi-roboter fra X-Humanoid håndterer verktøy og kobler sammen komponenter ved montering av Tiangong 3.0, en tobent modell. Ifølge teknologidirektør Tang Jian kan dette lette produksjonsflaskehalser. Testen kombineres med menneskelig deltakelse på fabrikken. X-Humanoid har annonsert at rundt 1000 roboter skal gis til utvalgte universiteter."
+  },
+  {
+   "titel": "Mistilliten til kunstig intelligens øker i Vesten, og flere vil ha strengere regler",
+   "quelle": "sinjali",
+   "link": "https://sinjali.com/mosbesimi-ndaj-inteligjences-artificiale-po-rritet-ne-perendim-shumica-kerkojne-me-shume-kufizime/",
+   "datum": "2026-12-26T23:01:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "En YouGov-undersøkelse i Danmark, Frankrike, Tyskland, Italia, Storbritannia og USA viser at pessimismen om kunstig intelligens er omtrent dobbelt så stor som optimismen. Mellom 62 og 80 prosent har lite eller ingen tillit til at selskapene utvikler teknologien ansvarlig. Ønsket om strengere regulering finnes i alle landene. Mellom 54 og 61 prosent vil bremse utviklingen, men ikke stoppe den."
+  },
+  {
+   "titel": "Koreanske selskaper satser på humanoide roboter på CES",
+   "quelle": "The Korea Herald",
+   "link": "https://www.koreaherald.com/article/10980937",
+   "datum": "2026-12-26T17:14:00+00:00",
+   "thema": "Roboter",
+   "text": "Samsung, LG og Hyundai skal vise humanoide roboter på CES 2027 i Las Vegas. Ifølge bransjekilder skal Samsung presentere to modeller, der den menneskestore modellen kan testes på produksjonslinjer for hvitevarer og halvledere fra andre halvår 2027. LG viser en tobent versjon av CLOiD. Hyundai vil vise Atlas utenfor bilfabrikken. Kinesiske produsenter står for over halvparten av globale forsendelser."
+  },
+  {
+   "titel": "Kina varsler mottiltak mot USAs brikkelov",
+   "quelle": "E24",
+   "link": "https://e24.no/internasjonal-oekonomi/i/JnE8Eb/kina-varsler-mottiltak-mot-usas-brikkelov",
+   "datum": "2026-12-26T13:28:00+00:00",
+   "thema": "Handel",
+   "text": "Kinas handelsdepartement advarer om at amerikanske regler for eksport av databrikker kan skape forstyrrelser i forsyningskjedene, og mener USA må bære ansvaret. USAs president har sagt at han vil signere lovpakken, med strengere krav til eksporttillatelser og sporing av brikker. Teknologianalytiker Dan Ives anslår at opptil 15 til 20 prosent av Nvidias brikkesalg kan bli berørt i verste fall."
+  },
+  {
+   "titel": "VinMotions MiniMotion-robot gjennomgår utendørstesting: den hopper, saltoer og kommer seg på beina igjen etter å ha blitt sparket.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcHluYUhRX2NJRXVHam1XY1p6Z1hWTkVVdDh2YWZGbmw0dXJtdGFXQWNSRk5tZW1GSTF4cDQ4bVBmOGVRN1puZmhTc3hsUVptOUNLQXpPcDhGYXdkN0kyaUdJRlp0QmNDN2ZQVXdySHdMZ01zRUVzcjFNSjAxSm5Wd1V2aXIyNGJRcE1lbVA0LXVyWVpvVDExRTNJSmM3T0ZCZnRaOV9qSVRaeFNGRFZPT1RSLWtHeVJW?oc=5",
+   "datum": "2026-12-26T11:48:08+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Vil skape «den nye oljen» i havet – med giganter som Nvidia i ryggen",
+   "quelle": "KRS - Avisen Kristiansand",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1QydC0wT2VMSGNjN3Nmc3hpenhLdEI0TUV3UERCY0hJY2VQZzQ2eUxRS2xKWUtvc2J6M3Z1cThpZkFUcnVHbGFQazBFX1ZrQXh5ZDVtTUlNZkZrNDNjcmRRRGs0bVRhSTBtQUxaeGtMY0tuS1NCNDVfRUF4bVdfa3JzQlUyNkRGSDZMWkc5SFVIdnRW?oc=5",
+   "datum": "2026-12-26T09:30:00+00:00",
+   "thema": "Datasentre"
+  },
   {
    "titel": "Waymo risikerer 2,5 millioner dollar i bot for 355 turer bestilt av mindreårige",
    "quelle": "Martin Cid Magazine",
@@ -15,6 +99,13 @@
    "datum": "2026-12-26T03:00:00+00:00",
    "thema": "Selvkjørende",
    "text": "Robotaxi-selskapet Waymo vil ta selvkjørende biler til Illinois, men lovforslaget har stoppet opp. Ifølge selskapet tester det nå i Chicago, med en sjåfør i setet foran. Springfield kartlegges også. Stabssjef Scott Burnham mener mangel på lovverk skaper juridiske bekymringer, men at bruk med en fører som kan ta over, ser ut til å være i tråd med loven."
+  },
+  {
+   "titel": "Hva skal den første AI-roboten «kvinnelige politibetjenten» i Ninh Binh gjøre?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOTNDNGE0a1lJN0h5ald0SVhZTFNCX1pKTVpJaFVZTi15TlpXdHJQTzBzUWRGT09USWpueDNJbkphbmVvSkdnQS1PNmFEdW9wc2x6d0ZlRERsUzdXZUFkVEtleHU3Ml9vWDNvb2NXX2FrMVpSUzBLMlFKdm1vTl9ValI3SzdPZEpGWEVqWWJiVk1RV2tMVzU2cg?oc=5",
+   "datum": "2026-12-26T02:16:11+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Japan dropper krav om ratt for førerløse biler, Cybercab er ikke godkjent",
@@ -38,14 +129,6 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNDU3VUVVc29ZLVVGX3hyMUE1UVNwT1NSN1h4UHRUT3YzUVVKeFdsVjFmaS1rVXVmTnFTVUt3ajlwdDhzeTJIVnVkd2RkLS0zdmRSUFhkbDRUbjVFZGxiVGhyVHJvNXhSZXFGX3JaUE9JbFJyTFNTaTZCYXFBVWtIT0UtUkNtclRQdHNlaVgwYmZiN0lGSDJybW11QQ?oc=5",
    "datum": "2026-12-25T23:30:00+00:00",
    "thema": "Datasentre"
-  },
-  {
-   "titel": "XPENG åpner robotaxi-tjeneste for offentligheten i Guangzhou",
-   "quelle": "Electric Cars Report",
-   "link": "https://electriccarsreport.com/2026/12/xpeng-opens-yoyo-level-4-robotaxi-service-to-the-public-in-guangzhou/",
-   "datum": "2026-12-25T23:29:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Det kinesiske selskapet XPENG har åpnet sin robotaxi-tjeneste YOYO på nivå 4 for offentligheten i utvalgte områder i Guangzhou. Passasjerer kan bestille førerløse turer via et WeChat-miniprogram. Tjenesten opererer innenfor godkjente områder, med en sikkerhetsoperatør i førerseten. Selskapet oppgir at over 10 000 testturer er gjennomført. Lanseringen er et steg mot internasjonal ekspansjon."
   },
   {
    "titel": "Satser stort i Norge – har 473 milliarder i gjeld",
@@ -121,6 +204,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Trump bekrefter at han ikke vil nedlegge veto mot lovforslaget om å stramme inn kontrollen på eksport av chips.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTkdkaEViMG9QYnpmX2s2bThkTm1uUVI2LTN1R3RjRGhxVUdIWTZORWZydlFxX2FVa3V6dUxrdGVJN0ZGdTZiOTRkYVhjYkYycmJhRGE3b2hrVF90YldsTTk1d0c5enZFck43eXQ2cDQ3eVp0M2hwalh3WkVrNFk1WXFuLUNzRlRkaWU1N0lCem9aYVdzUjZ2X0EyYjB3dklVYzFn?oc=5",
+   "datum": "2026-12-25T06:53:38+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Trump vil signere eksportkontroll for KI-brikker til Kina",
    "quelle": "Geopolitika.no",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3g5VXNKeXROWkdoNGNXdmFFdnliYmVGT0hmejhZRm1jcG00OTMzemZoWmYwbzhMRFVGdU5lZG5SMmVJZE1SbUVEZnR2N0k2cWZqb0k0dDhTMGN6NmFHVllyMUI2cTZDQWRSbXgxUG1DODJTb0p0RXlGQUpmMUl4bThhR2hIR1Qy?oc=5",
@@ -165,10 +255,10 @@
    "text": "Waymo er fortsatt markedsleder for robottaxier i USA, men Teslas Cybercab fikk stor oppmerksomhet etter at den startet førerløse turer i Austin i september. Tesla registrerte 2 295 kjøretøy i Texas i desember, men har ikke oppgitt hvor mange som er tilgjengelige for passasjerer. Waymo oppgir over 7 000 biler og 925 000 betalte turer i forrige uke."
   },
   {
-   "titel": "Trump signerer: – Vil føre til mange problemer",
-   "quelle": "Finansavisen",
-   "link": "https://www.finansavisen.no/politikk/2026/12/25/8406279/trump-signerer-vil-fore-til-mange-problemer",
-   "datum": "2026-12-25T01:01:00+00:00",
+   "titel": "Trump vil hindre salg av avanserte databrikker til Kina – Beijing sier de vil svare",
+   "quelle": "Altaposten",
+   "link": "https://www.altaposten.no/norgeogverden/n/vkOjzL/trump-vil-hindre-salg-av-avanserte-databrikker-til-kina-beijing-sier-de-vil-svare",
+   "datum": "2026-12-25T00:35:00+00:00",
    "thema": "Handel"
   },
   {
@@ -244,10 +334,17 @@
    "thema": "Datasentre"
   },
   {
-   "titel": "Renesas og ATOM inngår intensjonsavtale om brikker til humanoide roboter og fabrikktesting",
+   "titel": "Renesas og ATOM inngår intensjonsavtale om humanoidbrikker og fabrikktesting",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS244TUw4elJLMHRvd01vcTc4U2NKaDA2V0tKNUlybzFyX3BGZDlYLTFCTGQ5QWNIWFE4bjk4aHlHYWlVUFhEQnBqd291NlZicFFleXRraWphV2ZMZ2RFUjZic2hmODVjQzFzQ0FSdHZ2b0V5TTV5eXFfcl9yMWtCbjB4RmhQcDAxUmtXS3FfZFdMQQ?oc=5",
    "datum": "2026-12-24T06:00:02+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Hvordan hjelper AI-roboter ved Ninh Binh politistasjon innbyggere med papirarbeid?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeGktaW9YUFJaclF6QzVnN3lsSVZTSmxWMDZ5YjVCeGdjZHBTc1dJLXhxSEtEQ0gzOENiU2NOWWg4QkcxZWlxb2lNUWNVMkFUb3UwR0lpM3pnYkhjRnN0SS1sRFhtVHktQ210QWFqelZGc3VIX09kNDE4YnhkRlNqS0g0bDc0TEVzREpER2dNakEtTFNpbTRaVUMwZw?oc=5",
+   "datum": "2026-12-24T05:16:42+00:00",
    "thema": "Roboter"
   },
   {
@@ -281,6 +378,14 @@
    "datum": "2026-12-24T02:21:00+00:00",
    "thema": "Omsorg og hjem",
    "text": "JD.com har besluttet å tilføre kapital til robotprodusenten Dreame, som er i økonomiske vanskeligheter. Ifølge analysefirmaet IDC leverte Dreame omkring 4,2 millioner robotstøvsugere i de første ni månedene av 2026. Fra andre til tredje kvartal falt leveransene med 41,8 prosent. Selskapet trekker seg fra CES 2027. Ifølge JD.com bygger investeringen på Dreames teknologi og patenter."
+  },
+  {
+   "titel": "JD.com vil investere i robotprodusenten Dreame",
+   "quelle": "recordere",
+   "link": "https://www.recordere.dk/2026/12/mediamarkt-ejer-vil-redde-kriseramte-dreame/",
+   "datum": "2026-12-24T02:21:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "Den kinesiske robotprodusenten Dreame står under økonomisk press. Ifølge The Paper har JD.com besluttet å investere i selskapet for å holde det gående. JD.com overtok i november kontrollen over Ceconomy, som eier MediaMarkt og Saturn. Ifølge analysefirmaet IDC falt Dreames leveranser av robotstøvsugere med 41,8 prosent fra andre til tredje kvartal. Selskapet trekker seg også fra messen CES 2027."
   },
   {
    "titel": "GRAIL-rapport oppfordrer Europa til å skalere banebrytende robotikk utover pilotprosjekter",
@@ -534,6 +639,20 @@
    "thema": "Datasentre"
   },
   {
+   "titel": "Hvor ender verdiskapingen fra datasentrene?",
+   "quelle": "Dagens Næringsliv | DN",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0VxaHBScERwNFRhYTJqM0VDS3MtWXRrRzZlOF9FU2x2dVFuTDZJUzNYOFV3UWFsRHMyYXhnM0tPeWZxajN1THRJb0VaNzNQaWoycjlsN25SUlN3MTlvZk9KckhnRzB1Qm5rOElXSjRkSHk2ZzYtWlBtdUpBcFVEWnVpbGx4SUk?oc=5",
+   "datum": "2026-12-22T08:12:00+00:00",
+   "thema": "Datasentre"
+  },
+  {
+   "titel": "Kappløpet om å tiltrekke seg neste generasjon av utenlandske direkteinvesteringer: Hvilke muligheter gir åpningen av datasentre?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRWJSQU00SlNOZTZrZ2JwQVd4eHhOS3QzYkx2LU1yS3UyZWpYTGhXNDg5aXZselk2RWNfbDZjNV82aFNub1h6WTBTNmg2b2R6X24weTdqdUg5U1llNmNoeWdxeEwtUUJPUTluSThOYTN5ZzFFSUtLMjZsUGVKRVcyS050S0NFRjdSSkE?oc=5",
+   "datum": "2026-12-22T08:00:00+00:00",
+   "thema": "Datasentre"
+  },
+  {
    "titel": "Atea vinner datasenter-oppdrag for Bergen kommune",
    "quelle": "TechWatch",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16Ump5ZTVGc0hwck5DLThZT29PWS16dmR6U3MtVjdrODREa2ZFUUZRZ1RFQXI4SGRxQmo5SnRZSFViNE5uOHg3WnlqWjNrWkJ1T2NMbjM4T3VkcnZwOHpZZTJMaXJSb1Iy?oc=5",
@@ -546,20 +665,6 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1VKUHJsRmlWVzUyNEZsWHNaVzUwVnJqOUhReUtXbGdzdldLZEhESldYb3RUcHZ4UkU3RGJJckNfNnBlNDF2Wk1GYnpRbmwxMzdlcFBmaUVPdDVsbFF5bmZySDJ2a0tkbkdLQm9fdmxqbGYtRVJfbmR1X3cwYlBORVFTY2RNRGdjNFRTNno5d0FKRVB4Q2NDN25n?oc=5",
    "datum": "2026-12-22T06:20:15+00:00",
    "thema": "Handel"
-  },
-  {
-   "titel": "Et verksted om AI, datasenter og energi vil finne sted i morgen i Hanoi.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGRNaFY5ZnlEYmFMd0R6c25iRzBnWWl5YmExTU5QbUR4ZHBWbm9rZjJiRUhOOExlWlh4ZGVXUncwYW03c0twR1hIdnNoME80YXhieG43OU0xM3lqU09VMDVodmpjTElCOWlJNFdZVnJERXhlYUxZNXBnY3REUFVPS2drRzRWc01fOGpwd3I0a2JGV1JhNkZpT2R3?oc=5",
-   "datum": "2026-12-22T06:10:27+00:00",
-   "thema": "Datasentre"
-  },
-  {
-   "titel": "(+) Datasenterselskapet Vaultica ekspanderer",
-   "quelle": "Computerworld",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU2RvVlg3MzJjdHJmcFFONVFXdHQtMnpiTVdHUkZHVlBGYVNUTTItUHZUM25FQ0YtV3NyWHBDdlRkdTZVZzB2OURDQTl5S0Mzc28tY25TbGt5OVFtM0tCWnNoWm5sbWNHYW1KZW1xS0hrTFV5aVdaaU5CQWluYVo5Q2hHWHpEMjdEZG9vM1M2VlQ?oc=5",
-   "datum": "2026-12-22T05:00:00+00:00",
-   "thema": "Datasentre"
   },
   {
    "titel": "SoftBank begynner å teste humanoide roboter for gulvarbeid i bygg og anlegg",
@@ -668,10 +773,10 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Byggingen av et AI-kompleks til nesten 7,6 billioner VND i Hoa Lac starter.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRmtIOVhrT2FNTExVMms5bndvM0Z0LVVZbXk0VThfQk8zbjE2cFJReThsOTVmN2dWeXlFYS1PWW10d3FEUHpUTm5uZ0dYSkxyNkdoQlp1TU9OOXhaR01fQXBiWkxSMlpyYnZ1bmQ5bXlib2psR3N5cW9SNFRmZDdwQw?oc=5",
-   "datum": "2026-12-21T10:04:10+00:00",
+   "titel": "Parallax satser på metall-3D-printing for gassturbiner til strømforsyning av KI-datasentre",
+   "quelle": "3Druck.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM2EtMHRiVGRBcHppR1VObjRJbFpodHFST2xpcmlQS2VHVGoxSnlUNE91UFRFRnQ3eXpmN0VNUEpibnlKVW5wVkw4YUlKdVZXSXV1Sy05TEJJbnNxZERIS29kdUdYTXE1TklBRnMwME1sUkVWblIzSVlDZGIybEdMTjRZeHdjOG1taS1nX3FtcWZLcE5pYi1PWjh1aE4yZUgyYnowemlUaUNMMEpROEtkX0NxWUxoemJCSFF3Q0RqZDZ5djJCZEFLbnJuTTFmcEE?oc=5",
+   "datum": "2026-12-21T10:46:21+00:00",
    "thema": "Datasentre"
   },
   {
@@ -701,6 +806,13 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb3dYSXZkb3BKRGxfWGZuNUpNUE1odHF1LUdyb3RXbFdVeUZVaWtSNDlzUGpGa0pWRDBWODJhd0JDU09tTndobW1IZWtiV0EtRGpXREV0T1JDQS14RmdDVFh2WEV4YTF4OHc3ZzlPZ3dSVVJyOEtzU05ua0tSZW1td3NWUVF0R25RZU1lLWRiUl84dw?oc=5",
    "datum": "2026-12-21T07:35:08+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Flytende datasenter installeres i Norge",
+   "quelle": "Energiwatch.no",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nZzdUQ1l3U2V0cmlBTlBtdDBXLXFuU1RIWl9WXzNXVi12LVY4dG9QanNKNFVkV2Z2dW1DZW9wTDM3dFlKQnBkMEN6Z0JpOXZsUzNvdF9uYnhrUzlCZmxnTXBaVVVnWkhTTE5J?oc=5",
+   "datum": "2026-12-21T07:13:51+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Senatet vedtok lovpakke om eksport av KI-brikker",
@@ -759,13 +871,6 @@
    "datum": "2026-12-21T01:18:00+00:00",
    "thema": "Handel",
    "text": "Kina vil ta kraftfulle grep som svar på at den amerikanske Senatet har godkjent tre lover om ytterligere restriksjoner på eksport av databrikker. Utenriksdepartementets talsperson Guo Jiakun sier Kina vil beskytte sin suverenitet og sikkerhet. Kina mener USA strekker begrepet nasjonal sikkerhet for langt og misbruker eksportkontroll. Lovforslagene må først vedtas i Representantenes hus før de kan tre i kraft."
-  },
-  {
-   "titel": "Uhell under bygging av Nscale-datasenter i USA",
-   "quelle": "Altaposten",
-   "link": "https://www.altaposten.no/norgeogverden/n/4Ez0X9/uhell-under-bygging-av-nscale-datasenter-i-usa",
-   "datum": "2026-12-21T00:05:00+00:00",
-   "thema": "Datasentre"
   },
   {
    "titel": "FT: Delvis kollaps på Nscale-datasenter",
@@ -845,183 +950,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdTBELThjSE84NjhPQnNZbk5IMnJiTFZmQ0l3aEN1LWhpcGVBNjVHQ1FaUDZIZTBRX1k1YlFyZ194R0hocnZvVlFhZk04YlhJVWtBbzdHQ0ZfcXNTcUVYUFZIcUNTQ1pfek42Y3lXUFBVUVA4R1p4MUlZMTBLN3hRamN5aDFIb2NKWUEw?oc=5",
    "datum": "2026-12-20T12:10:41+00:00",
    "thema": "Datasentre"
-  },
-  {
-   "titel": "Hva skal vi leve av når robotene tar jobbene?",
-   "quelle": "Dagbladet",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6aU1yQ0l3RFhLQWF3Zjlqa01UUk1iamxUWGlERlVmVlgxLWk3dzdhN3p2RTNCZXNXMDZrM0NiczRmeU5GUVRYQUx2Vk9mNndCVy1NajQ3amtOQ2VxeXh1TlJqNFFMR24yVWhJWVN5MzduMW9DOUE?oc=5",
-   "datum": "2026-12-20T10:46:09+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Senatet vedtar pakke med eksportkontroll for KI-brikker og sender den til Representantenes hus",
-   "quelle": "Unite.AI",
-   "link": "https://www.unite.ai/no/senate-passes-ai-chip-export-control-package-sending-it-to-house/",
-   "datum": "2026-12-20T10:14:00+00:00",
-   "thema": "Handel",
-   "text": "Den amerikanske Senatet har vedtatt en pakke med tiltak for eksportkontroll av KI-brikker med enstemmig samtykke. Pakken går nå videre til Representantenes hus. Ifølge senator Elizabeth Warrens kontor inneholder den bestemmelser fra flere lovforslag, blant annet om verifisering av brikkers plassering og utstyr til halvlederproduksjon. De nøyaktige kravene er ennå ikke bekreftet, fordi teksten ikke var tilgjengelig umiddelbart."
-  },
-  {
-   "titel": "Varsler mer uro i markedene rundt kunstig intelligens (+)",
-   "quelle": "Dagens Næringsliv | DN",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1h3dTY2aE40SlBjV3BodUIxdllWUnlEOFJiVFNYalVLa1BhN2tULV82Tk9mVEl3dUV4TGJZXzNQSnZYUVVsUEZWOWsyMkhXMnd0eGpycF83cXU3ZWVUV1ZXODdMYzJHclozRFRvLXRyckdzeXE2aWgtUTVwLVdjVWw0eUpkbV9EaFhYaGo3dkdkblZIY2ROaFN5TEFObzFtQVVaNERJMHU?oc=5",
-   "datum": "2026-12-20T09:10:00+00:00",
-   "thema": "Datasentre"
-  },
-  {
-   "titel": "AI, datasenter og energiverksted: Infrastruktur for tosifret vekst",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0hmbG9wRmtsbjVYS3hmY2NfVDNvdVRBRnAxTWJKb3NUOElTT1BRQWktWmdEb2N1dks5SVZ4YmdMS1dNVzlxWlZheTdZV0haa05RUlpPYVRFTXlVMm1tOEFQOGZER3NkSXQzRXBwMWwyZUpkcGlIRndOQ3E2UzBNaGdHQjRMZmxtUmg2ZHNKQVc4aVpELTBRMjI3VjdsMFk?oc=5",
-   "datum": "2026-12-20T08:21:53+00:00",
-   "thema": "Datasentre"
-  },
-  {
-   "titel": "Robotgressklipper uten kantledning: 6 merker, 80 % stigning",
-   "quelle": "shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlJkRGtqWHg0WVgwN1ZBMi15NEFtRDVIWUxBYk5hVDdVZ2dsMjh2QmoxTzRKdjhtcVp1TWZUTUQxbzhRYWZ1SE93ekJkVU5naGZXdmlyNWNIc3RNaUpGMGVYZ3puZTVjdmxOS3NILXY2bVItWUVMNFBuS1FpRGtULWpnSGxEZE1MMUJNNDc5bzlBcDlJLUlEMXR1V3dHQzloZ1BlY2RsNG50djdYT0lNdVJVdzlCUkp1SnJpSW9JTQ?oc=5",
-   "datum": "2026-12-20T06:15:08+00:00",
-   "thema": "Omsorg og hjem"
-  },
-  {
-   "titel": "California krever mer innsyn i selvkjørende biler etter Tesla-striden",
-   "quelle": "TecnoAndroid",
-   "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
-   "datum": "2026-12-20T02:21:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "California-myndigheten CPUC har vedtatt nye regler som pålegger selskaper som driver selvkjørende biler å offentliggjøre sitt operative område, blant annet kartet over betjente områder, tidsrom, veityper og hastighetsgrenser. Tesla hevdet at dette ville avsløre forretningshemmeligheter. Kommisjonen valgte en mellomløsning der bare generelle opplysninger blir offentlige. Tesla er foreløpig ikke med i California-programmene for passasjertransport med autonome kjøretøy."
-  },
-  {
-   "titel": "California krever mer åpenhet om operative områder for selvkjørende biler",
-   "quelle": "TecnoAndroid",
-   "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
-   "datum": "2026-12-20T02:21:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "CPUC i California har vedtatt nye regler for selvkjørende biler. Operatørene må offentliggjøre sitt operative område, blant annet kart over tjenesteområdene, byer, fylker, tidsrom, veityper, vær og tillatt hastighet. Endringer godkjent av DMV må meldes innen én virkedag. Tesla hevdet at dette ville gi konkurrentene strategisk informasjon. Kommisjonen valgte en mellomløsning der bare generelle data offentliggjøres, mens tekniske detaljer forblir skjult."
-  },
-  {
-   "titel": "California krever mer åpenhet om driftsområder for selvkjørende biler",
-   "quelle": "TecnoAndroid",
-   "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
-   "datum": "2026-12-20T02:21:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Kaliforniens kommisjon for offentlige tjenester (CPUC) har godkjent regler som pålegger operatører av selvkjørende transporttjenester å offentliggjøre driftsområdene sine. Endringer skal meldes til DMV innen én arbeidsdag. Tesla hevdet at åpenhet ville gi konkurrentene strategisk informasjon, men kommisjonen valgte en mellomløsning. Tesla Robotaxi LLC har ifølge DMV fra november 2026 kun testtillatelse med sikkerhetssjåfør."
-  },
-  {
-   "titel": "Tesla vil utvide Grünheide-fabrikken for Cybercab-robotaxier",
-   "quelle": "Berliner Kurier",
-   "link": "https://www.berliner-kurier.de/article/1-tesla-gruenheide-ausbau-robotaxis-millionen-jobs-10720285",
-   "datum": "2026-12-20T01:12:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla planlegger å utvide fabrikken i Grünheide utenfor Berlin. Selskapet vil bygge en ny produksjonshall for opptil en million Cybercab-robotaxier, med investeringer på rundt tre milliarder euro. Werksleiter André Thierig forventer flere tusen nye ansatte i tillegg til dagens 13.000. Produksjonen i hallen skal starte i 2029. Et skyttelprosjekt for lærere med Model Y testes med en sikkerhetssjåfør bak rattet."
-  },
-  {
-   "titel": "Tesla vil utvide fabrikken i Grünheide og bygge plass til Robotaxis",
-   "quelle": "Berliner Kurier",
-   "link": "https://www.berliner-kurier.de/article/1-tesla-gruenheide-ausbau-robotaxis-millionen-jobs-10720285",
-   "datum": "2026-12-20T01:12:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla vil utvide fabrikken i Grünheide nær Berlin kraftig. Ifølge selskapet skal en ny produksjonshall koste rundt tre milliarder euro og gi kapasitet til opptil én million Robotaxis. Werksleiter André Thierig venter flere tusen ansatte, og Tesla sikter mot produksjonsstart i 2029. Lokale grupper frykter konsekvenser for vann og trafikk, og deler av området ligger i et vannvernområde."
-  },
-  {
-   "titel": "Tesla planlegger stor utvidelse av fabrikken i Grünheide nær Berlin",
-   "quelle": "Berliner Kurier",
-   "link": "https://www.berliner-kurier.de/article/1-tesla-gruenheide-ausbau-robotaxis-millionen-jobs-10720285",
-   "datum": "2026-12-20T01:12:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla vil bygge ut fabrikken i Grünheide med rundt tre milliarder euro i en ny produksjonshall for opptil én million Cybercabs. Fabrikken har rundt 13.000 ansatte, og fabrikksjefen venter flere. Produksjonsstart er planlagt til 2029. Tesla tester shuttle med sikkerhetssjåfør som frakter lærere mellom to skoler. Deler av området ligger i et vannvernområde, og lokale grupper er bekymret."
-  },
-  {
-   "titel": "Tesla vil bygge ny produksjonshall for robotaxier i Grünheide",
-   "quelle": "DER SPIEGEL",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6",
-   "datum": "2026-12-20T00:31:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla planlegger en ny produksjonshall i Grünheide utenfor Berlin, der det på lang sikt kan produseres opptil én million robotaxier. Selskapet venter å ansette tusenvis av nye medarbeidere, i tillegg til dagens rundt 13.000 ansatte. Werksjef André Thierig sier han er sikker på en vesentlig firesifret tilvekst. Investeringen er på rundt tre milliarder euro. Produksjonen skal starte i 2029."
-  },
-  {
-   "titel": "Tesla vil selge førerløs Cybercab til utvalgte kjøpere, mens krasj reiser spørsmål",
-   "quelle": "Mint",
-   "link": "https://www.livemint.com/companies/news/elon-musk-s-tesla-pushes-through-to-bring-29-990-driverless-cybercab-to-americans-but-crash-clouds-ambitions-11797738295228.html",
-   "datum": "2026-12-19T19:54:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla vil ifølge selskapet gi utvalgte private kjøpere tilgang til Cybercab, som koster 29 990 dollar. Eieren betaler 299 dollar i måneden for førerfunksjonene. Bilene kan bare brukes i områder godkjent av Tesla, og kommersiell bruk er forbudt. En robotaxi krasjet i Round Rock i Texas, men ingen ble skadet, ifølge politiet. Myndigheten NHTSA undersøker bilens samsvar med sikkerhetskravene."
-  },
-  {
-   "titel": "Tesla vil selge førerløse Cybercabs til private, men en krasj skaper tvil",
-   "quelle": "Mint",
-   "link": "https://www.livemint.com/companies/news/elon-musk-s-tesla-pushes-through-to-bring-29-990-driverless-cybercab-to-americans-but-crash-clouds-ambitions-11797738295228.html",
-   "datum": "2026-12-19T19:54:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla forbereder å gi utvalgte private kjøpere tilgang til førerløse Cybercabs, ifølge The Wall Street Journal. En kjøper i Austin betaler 29 990 dollar for bilen og 299 dollar i måneden for selvkjøringsfunksjonene. Bilene kan bare brukes i områder Tesla har godkjent. En krasj i Round Rock og en pågående undersøkelse fra NHTSA reiser spørsmål om sikkerheten."
-  },
-  {
-   "titel": "Tesla forbereder salg av selvkjørende Cybercab til private kjøpere",
-   "quelle": "Mint",
-   "link": "https://www.livemint.com/companies/news/elon-musk-s-tesla-pushes-through-to-bring-29-990-driverless-cybercab-to-americans-but-crash-clouds-ambitions-11797738295228.html",
-   "datum": "2026-12-19T19:54:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla forbereder salg av Cybercab, en selvkjørende bil uten ratt og pedaler, til utvalgte privatkunder. Bilen koster 29 990 dollar, og selvkjøringsfunksjonene krever et månedlig abonnement på 299 dollar. Eierne kan ikke bruke bilen kommersielt, men kan gi opptil fire andre tilgang via appen. Bilen kan bare kjøre i deler av Austin. Trafikksikkerhetsmyndigheten NHTSA undersøker bilens samsvar med sikkerhetskrav."
-  },
-  {
-   "titel": "Tesla forbereder salg av førerløs Cybercab, men et uhell skaper tvil",
-   "quelle": "Mint",
-   "link": "https://www.livemint.com/companies/news/elon-musk-s-tesla-pushes-through-to-bring-29-990-driverless-cybercab-to-americans-but-crash-clouds-ambitions-11797738295228.html",
-   "datum": "2026-12-19T19:54:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Ifølge The Wall Street Journal forbereder Tesla salg av den førerløse Cybercab til utvalgte private kjøpere. Prisen er 29.990 dollar, pluss 299 dollar i måneden for de selvkjørende funksjonene. Bilene kan bare brukes i godkjente områder i Austin, og eierne kan ikke bruke dem kommersielt. Trafikksikkerhetsmyndigheten NHTSA undersøker siden september om bilen oppfyller sikkerhetskravene."
-  },
-  {
-   "titel": "Cybertruck: Ingen bekreftet beskrivelse av Collectible mode, avvikling mot 2027",
-   "quelle": "shattered.io",
-   "link": "https://shattered.io/tesla-cybertruck-collectible-mode-zero-specs-mid-2027-wind-down-dec-20/",
-   "datum": "2026-12-19T16:00:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Flere medier har omtalt en såkalt Collectible mode for Cybertruck, men analysen fant ingen produktbeskrivelse som bekrefter hva funksjonen gjør. Det som er bekreftet, er et innlegg Elon Musk skrev på X 6. november. Han skrev at Tesla vil avvikle Cybertruck-produksjonen ved fabrikken i Texas rundt midten av neste år for å gi plass til økt produksjon av Cybercab."
-  },
-  {
-   "titel": "Cybertruck-produksjon avsluttes midt neste år, mens Collectible-modus er uklar",
-   "quelle": "shattered.io",
-   "link": "https://shattered.io/tesla-cybertruck-collectible-mode-zero-specs-mid-2027-wind-down-dec-20/",
-   "datum": "2026-12-19T16:00:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla's Cybertruck har en Collectible-modus som er omtalt i overskrifter, men artikkelen fant ingen kilde som beskriver hva den gjør. Den eneste bekreftede opplysningen er et innlegg fra Elon Musk på X 6. november, der han sier at Tesla vil avslutte produksjonen av Cybertruck ved Gigafactory Texas rundt midten av neste år for å gi plass til Cybercab-produksjon."
-  },
-  {
-   "titel": "Cybertruck-modus uten bekreftet beskrivelse, produksjon skal avvikles i 2027",
-   "quelle": "shattered.io",
-   "link": "https://shattered.io/tesla-cybertruck-collectible-mode-zero-specs-mid-2027-wind-down-dec-20/",
-   "datum": "2026-12-19T16:00:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Ingen Collectible-modus for Cybertruck er bekreftet, og artikkelen fant ingen teknisk beskrivelse av den. Ifølge et innlegg fra Elon Musk på X vil Tesla avvikle produksjonen av Cybertruck ved fabrikken i Texas rundt midten av 2027. Innlegget knytter dette til økt produksjon av Cybercab. Medierapporter om modusen er ikke bekreftet, og slike påstander er derfor usikre."
-  },
-  {
-   "titel": "Flytende datasenter installeres i Norge",
-   "quelle": "digi.no",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajNSdWNRNTFJVC1IYUlzVTBNaW9FQ0xLd3F3UGpjS0Iwend2QmcyT2FRTncydXdfSnNwV2c0UEY0YWp1QTcxRjRwSkFaYmZ0YmNOUkEweHAtdXI5YjcxVlZQT2hCR3JFZ3ZiVXh1ZjN3bGVQRDBsdGNkcjdSak4tUzZaTU4?oc=5",
-   "datum": "2026-12-19T12:33:41+00:00",
-   "thema": "Datasentre"
-  },
-  {
-   "titel": "Tesla Cybercab-hendelser i Texas og Miami, og ulykker med motorsykler",
-   "quelle": "InSella.it",
-   "link": "https://www.insella.it/news/robotaxi-tesla-2-incidenti-24-ore-tutti-motociclisti-vittime-della-guida-assistita-81611",
-   "datum": "2026-12-19T12:00:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "En Tesla Cybercab kjørte inn i et veirekkverk i Round Rock i Texas 15. desember. Dagen etter kjørte en annen inn på en gangvei i Miami Beach. Ingen ble skadd, og Tesla har ikke kommentert. Artikkelen skiller robotaxier fra førerstøttesystemene Autopilot og FSD, som krever oppmerksomhet fra sjåføren. I tre motorsykkelulykker involverte slike systemer, og flere mistet livet."
-  },
-  {
-   "titel": "Må neste generasjon kunstig intelligens bli et strømsluk?",
-   "quelle": "digi.no",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcDRVVzEyX2M0WTFIY1htYXlVVU1XbF91VWxWaDZVSWxJMkk3cFdCcHZrRFdXWTM4WVBWR2RWSjdfd3NzczRvamFSYVZQUS1aTVVhMWt3SjMxSDZDUHprYTBEempJc21DTTdJU2N6ZzF4bW9HdmZvTnVia3M2UzJmTXVoY3Q1VXR4dDBLa1kxdVRjSC10bGc?oc=5",
-   "datum": "2026-12-19T12:00:00+00:00",
-   "thema": "Datasentre"
-  },
-  {
-   "titel": "Gia Lai-provinsen bruker milliarder av dong på å støtte bedrifter som investerer i roboter og produksjonsautomatisering.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZU1lT0FOcWNTRTdOcjdzOEJTX213UG44VC1ZRUdiMGN5Ni1RTDc0dVdTeDNDT3hlcHRKeWN3YWRHM29lQl83WEJZVU5JYmptR0N5SmVld1dTUy1idmFoRnNtMndXZWZJeWdXbkdjQVowVGZPWXlDa0FWZ19VcmlncWc5QWZLdG90SzBFb3NQalMtTjduUngwN2ZFUUxXQ2lE?oc=5",
-   "datum": "2026-12-19T11:53:21+00:00",
-   "thema": "Roboter"
   }
  ]
 }
