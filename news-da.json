@@ -1,6 +1,46 @@
 {
- "aktualisiert": "2026-12-27T21:50:41.038373+00:00",
+ "aktualisiert": "2026-12-28T13:41:25.074884+00:00",
  "meldungen": [
+  {
+   "titel": "Lucid sender første robotaxier til Californien med Uber og Nuro",
+   "quelle": "The Motley Fool",
+   "link": "https://www.fool.com/investing/2026/12/28/lucid-is-surprisingly-about-to-get-a-head-start-on-rivian-in-a-key-strategy/",
+   "datum": "2026-12-28T04:57:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Lucid har ifølge en udtalelse til TechCrunch sendt første batch produktionsklare Gravity-robotaxier til Californien. Sammen med Uber og Nuro planlægger selskabet kørsler i San Francisco-området i første kvartal 2027, med Houston senere på året. Bilerne samles på samme linje som private modeller og køres derefter til en anden fabrik, hvor selvkørende udstyr monteres. Lucid oplyser, at monteringstiden er halveret."
+  },
+  {
+   "titel": "Tesla færdiggør håndtag til Cybercab for lettere ind- og udstigning",
+   "quelle": "Tesla North",
+   "link": "https://teslanorth.com/2026/12/28/tesla-cybercab-grab-bars-accessibility/",
+   "datum": "2026-12-28T04:00:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Tesla er tæt på at færdiggøre et håndtag til Cybercab, som skal hjælpe passagerer med at stige ind og ud af den førerløse toseter. Ingeniør Eric Earley, der leder Robotaxi-udviklingen, skrev på X, at han har gennemgået den seneste prototype. Tesla har arbejdet på det siden august og nævnt handicaptilgængelighed. Det er uklart, hvornår nye biler får håndtaget."
+  },
+  {
+   "titel": "Test: Roomba Max 875 Combo fra iRobot",
+   "quelle": "lydogbillede",
+   "link": "https://www.lydogbillede.dk/test/smart-home/irobot-roomba-max-875-combo/",
+   "datum": "2026-12-28T01:10:00+00:00",
+   "thema": "Pleje og hjem",
+   "text": "Testen omhandler Roomba Max 875 Combo, en robotstøvsuger, der både støvsuger og vasker gulv i samme omgang. Dockingstationen tømmer, vasker og tørrer moppen og doserer selv rengøringsmiddel. Producenten oplyser en sugeeffekt på 35.000 Pa. I testen var så godt som alle spor af hunden væk efter én tur på en smudsmåtte. Vejledende pris er 8.999 kr."
+  },
+  {
+   "titel": "Trump advarer: Chiplov kan føre til tredje verdenskrig",
+   "quelle": "Ekstra Bladet",
+   "link": "https://ekstrabladet.dk/nyheder/politik/trump-advarer-chiplov-kan-foere-til-tredje-verdenskrig/11395809",
+   "datum": "2026-12-27T21:30:00+00:00",
+   "thema": "Handel",
+   "text": "USA's præsident, Donald Trump, har meddelt, at en lov om begrænsning af Kinas adgang til avancerede AI-chips træder i kraft uden hans underskrift. Han kalder loven unødvendig og farlig. Ifølge Axios advarede han Kongressen om, at loven i værste fald kan føre til en tredje verdenskrig. Ifølge AP træder loven i kraft 1. januar."
+  },
+  {
+   "titel": "Trump vil lade lov om AI-chips træde i kraft uden underskrift",
+   "quelle": "B.T.",
+   "link": "https://www.bt.dk/udland/trump-vil-lade-lov-om-ai-chips-traede-i-kraft-uden-underskrift",
+   "datum": "2026-12-27T16:30:00+00:00",
+   "thema": "Handel",
+   "text": "USA's præsident Donald Trump har meddelt, at en lov, der begrænser Kinas adgang til avancerede AI-chips, skal træde i kraft uden hans underskrift. Loven skal styrke eksportkontrollen og pålægger virksomheder at spore chips for at forhindre smugling. Den strammer også eksporten af chipudstyr fra allierede som Holland og Japan. Kina har lovet resolutte modforanstaltninger."
+  },
   {
    "titel": "Skal blogger klippe sig skaldet? Viral strid om Musk-væddemål",
    "quelle": "TV 2 Nyheder",
@@ -8,14 +48,6 @@
    "datum": "2026-12-27T13:25:00+00:00",
    "thema": "Selvkørende",
    "text": "Ifølge Elon Musk skal den selvkørende Cybercab koste under 30.000 dollars og være klar inden 2027. Tech-bloggeren Marques Brownlee satte et væddemål om at barbere sit hoved, hvis det ikke skete. En Cybercab er leveret i Texas til lederen af en Tesla-ejerklub. Brownlee mener, at bilen ikke er reelt tilgængelig, da den kun må køres privat i godkendte områder."
-  },
-  {
-   "titel": "Tesla-ejer viser Cybercab køre alene for at lade op",
-   "quelle": "TESLARATI",
-   "link": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
-   "datum": "2026-12-27T10:39:00+00:00",
-   "thema": "Selvkørende",
-   "text": "En privatejet Tesla Cybercab kørte alene af sted for at lade op, mens ejeren gik tur. Ifølge ejeren lader bilen ved en supercharger bemandet af Tesla-medarbejdere. Privatejede biler må ifølge Teslarati ikke indgå i taxanetværk uden skriftlig tilladelse. Tesla har ikke sagt, hvornår ejere kan tilmelde biler. Musk har beskrevet, at biler kan tjene penge, når ejeren ikke bruger dem."
   },
   {
    "titel": "Brian Wang forudsiger en afgørende 2027 for AI, SpaceX og Tesla",
@@ -40,6 +72,13 @@
    "datum": "2026-12-27T08:51:00+00:00",
    "thema": "Robotter",
    "text": "Amazons enhed Fauna Robotics tester Sprout, en menneskelignende robot til 50.000 dollar, men ledelsen siger, at massemarkedet til hjemmebrug ligger flere år ude i fremtiden. Robotten kan gå trapper, gribe legetøj og danse, men den kollapsede flere gange under en demonstration for Bloomberg News, da motorerne blev for varme. Fauna har sendt hundreder af robotter til forskere og udviklere."
+  },
+  {
+   "titel": "Sør-Korea avduker en humanoid robot som er i stand til å løfte 600 kg.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMVpwZkw5SWxqQ0JwS3FfdHFQbGpfNkwyMHZ0Nk9wenVOYWpMMWJYZDUxaXVha214dWN4NjRqYWFNeDFzUU5FbW5jTThHT1RNSGJFby1JQ0lRaGQxVWpfaS10bkRCRm9aLTRQOFppaHhJY0lyQmhPYmhVeVhIMU5CQndUQUtKZnZhSFE?oc=5",
+   "datum": "2026-12-27T07:31:37+00:00",
+   "thema": "Robotter"
   },
   {
    "titel": "Californien foreslår bøde på 2,5 millioner USD til Waymo for robotaxier",
@@ -82,12 +121,20 @@
    "text": "En ingeniør hos Anthropic argumenterede på X for, at overdragelse af kontrol til superintelligens ligner den overdragelse, mennesker allerede foretager i moderne samfund. Han skrev, at den elite, der har kontrollen, ikke behøver at være menneskelig. Andre brugere kritiserede synspunktet og pegede på, at mennesker ved et sådant skifte mister muligheden for at tage magten tilbage."
   },
   {
-   "titel": "Datacentre i rummet kan nå 240 til 320 milliarder dollar årligt",
+   "titel": "Anthropic-ingeniør mener, at styre af superintelligens ligner nutidens samfund",
+   "quelle": "OfficeChai",
+   "link": "https://officechai.com/ai/the-elite-who-are-in-control-dont-need-to-be-human-anthropic-employee-michael-graczyk/",
+   "datum": "2026-12-26T16:00:00+00:00",
+   "thema": "Datacentre",
+   "text": "En ingeniør hos Anthropic argumenterede i en tråd på X for, at overdragelse af styret til en tilpasset superintelligens ikke er grundlæggende forskellig fra den overdragelse, mennesker allerede gør i det moderne samfund. Han sluttede med, at de elite, der har kontrollen, ikke behøver at være mennesker. Indlægget er set over 284.000 gange."
+  },
+  {
+   "titel": "SpaceX får betinget godkendelse til op til en million satellitter",
    "quelle": "Yahoo Finance",
    "link": "https://finance.yahoo.com/technology/ai/articles/data-centers-space-could-worth-150000077.html",
    "datum": "2026-12-26T07:00:00+00:00",
    "thema": "Datacentre",
-   "text": "En pressemeddelelse fra James Altucher, hedgefondforvalter, handler om datacentre i rummet. Ifølge Boston Consulting Group kan satellitter i 2040 få 10 til 15 procent af det globale marked for AI-datacentre, svarende til 240 til 320 milliarder dollar årligt. FCC har givet SpaceX betinget godkendelse til op til en million satellitter. Altucher mener, at leverandører af kommunikationsforbindelser spiller afgørende rolle."
+   "text": "FCC har givet SpaceX betinget godkendelse til op til en million satellitter, kaldet Starmind. Boston Consulting Group anslår, at satellitter kan tage 10 til 15 procent af det globale marked for AI-datacentre i 2040, svarende til 240 til 320 milliarder dollars årligt. Datacentre i rummet bliver dyrere at drive og bruges derfor til særlige opgaver. Kommunikationsforbindelser er en nødvendig del."
   },
   {
    "titel": "Waymo vil køre i Illinois, men lovgivningen om selvkørende biler er gået i stå",
@@ -121,12 +168,20 @@
    "text": "En journalist fra The Detroit News tog til Austin i Texas for at bestille ture med en Tesla Cybercab og en Waymo. Journalisten hentede Robotaxi-appen i bykernen. Artiklen oplyser ikke ventetid, pris eller om nogen af bilerne faktisk kom frem. Derfor er selve testen bekræftet, mens resultaterne ikke er det. Artiklen nævner også, at 416 Cybercabs er registreret i Texas."
   },
   {
-   "titel": "Ericsson udvider datacenter-forretning med AI-fokus uden at nævne kunder",
+   "titel": "New York forlænger moratorium på nye datacentre til 2027",
+   "quelle": "The Guardian",
+   "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+   "datum": "2026-12-25T12:14:00+00:00",
+   "thema": "Datacentre",
+   "text": "Guvernør Kathy Hochul har forlænget delstatens moratorium på store datacentre til udgangen af 2027. Loven kræver, at datacentre bruger 70 procent vedvarende energi inden 2040. Grænsen sænkes fra 50 MW til 36 MW. Hochul omtaler ifølge et opslag på X loven som landets stærkeste værn. Miljøaktivister mener, at loven ikke går langt nok, da den ikke tillader et forbud."
+  },
+  {
+   "titel": "Ericsson udvider AI-datacenterforretning uden at navngive kunder",
    "quelle": "shattered.io",
    "link": "https://shattered.io/ericsson-cloud-ai-infrastructure-solutions-hyperscaler-agreements-zero-named-dec-25/",
    "datum": "2026-12-25T07:27:00+00:00",
    "thema": "Datacentre",
-   "text": "Ericsson siger, at virksomheden udvider forretningsenheden Cloud and AI Infrastructure Solutions, fordi efterspørgslen efter datacentre stiger med AI-udbredelsen. Ericsson oplyser, at selskabet har indgået aftaler med store globale hyperskalere, men hverken antal, navne, værdier eller tidspunkt er offentliggjort. Enheden leverer planlægning, indkøb, installation og drift af infrastruktur, ikke blot et enkelt produkt."
+   "text": "Ericsson har ifølge virksomheden udvidet forretningsenheden Cloud and AI Infrastructure Solutions, fordi AI øger efterspørgslen efter datacentre. Ericsson siger, at virksomheden har indgået aftaler med store globale hyperscalere, men ingen af kunderne er navngivet. Antal, værdi og tidspunkt er ikke oplyst. Jenny Lindqvist, leder af forretningsområdet Cloud Software & Services, siger, at Ericsson arbejder med kunder i flere regioner."
   },
   {
    "titel": "Dreame får økonomisk hjælp fra JD.com",
@@ -270,6 +325,14 @@
    "text": "Micron og SanDisk har overgået forventningerne for AI-hukommelse, men SanDisk faldt mere 22. december. Micron rapporterede en omsætning på 63,61 mia. dollar og en bruttomargin på 86,7 pct. mod 56,0 pct. året før. Direktør Sanjay Mehrotra siger, at HBM er udsolgt for 2027. SanDisks datacenteromsætning steg 61 pct. til 4,80 mia. dollar, mens forbrugersalget faldt til 397 mio. dollar."
   },
   {
+   "titel": "Offers AI-bot holdt tale ved sin morders domsafsigelse",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/nyheder/dr-lyd/reels/offers-ai-bot-holdt-tale-ved-sin-morders-domsafsigelse",
+   "datum": "2026-12-23T04:10:00+00:00",
+   "thema": "Robotter",
+   "text": "Ifølge artiklen bliver det stadig nemmere at skabe AI-kopier, der ligner mennesker. Teknologien kan også bruges til at genskabe afdøde familiemedlemmer og venner og til at bearbejde sorg. I USA brugte en kvinde den til at få sin afdøde bror til at tale ved selve domsafsigelsen i sagen mod hans morder."
+  },
+  {
    "titel": "Nyt forskningprojekt om datacentre ser dagens lys – får millionbeløb fra fond",
    "quelle": "Computerworld",
    "link": "https://www.computerworld.dk/live/46/dagens-it-nyheder-23-december-2026/?art=298286",
@@ -390,14 +453,6 @@
    "thema": "Selvkørende"
   },
   {
-   "titel": "Kina varsler modsvar over for USA",
-   "quelle": "Jyllands-Posten",
-   "link": "https://jyllands-posten.dk/international/ECE19949111/kina-varsler-modsvar-over-for-usa/",
-   "datum": "2026-12-21T23:02:00+00:00",
-   "thema": "Handel",
-   "text": "Den amerikanske kongres har vedtaget lovgivning, der strammer kontrollen med eksport af avancerede mikrochips, som er afgørende for kunstig intelligens. Loven kræver, at virksomheder sporer deres chips for at bekæmpe smugling. USA's allierede skal begrænse salg af chipproduktionsudstyr til Kina. Kina varsler et resolut modsvar, og Handelsministeriet opfordrer USA til at stoppe."
-  },
-  {
    "titel": "Efter Nvidia-sag: Kongressen vedtager strammere regler for chipsalg",
    "quelle": "DR",
    "link": "https://www.dr.dk/nyheder/udland/efter-nvidia-sag-kongressen-vedtager-strammere-regler-chipsalg",
@@ -428,108 +483,6 @@
    "datum": "2026-12-21T14:22:00+00:00",
    "thema": "Handel",
    "text": "Det amerikanske Repræsentanternes Hus stemte 331-0 den 21. december 2026 for Export Controls Modernization Act of 2026. Lovforslaget skærper kontrollen med eksport af avancerede AI-chips og fjernadgang via cloud. Det kræver licenser til visse datacenterchips til enheder i lande, der giver anledning til bekymring. Senatet havde godkendt samme tekst. Handelsministeriet skal inden for 60 dage udstede regler for fjernadgang."
-  },
-  {
-   "titel": "Jensen Huang til Nvidias ansatte: Jeg svigtede jer",
-   "quelle": "Jyllands-Posten",
-   "link": "https://jyllands-posten.dk/international/ECE19948887/jensen-huang-til-nvidias-ansatte-jeg-svigtede-jer/",
-   "datum": "2026-12-21T11:21:00+00:00",
-   "thema": "Handel",
-   "text": "Nvidias topchef Jensen Huang har i en nytårshilsen til de ansatte erkendt at have svigtet dem og lover at blive en bedre leder. Ifølge New York Times vil Nvidia skærpe indsatsen for at beskytte sin teknologi. Virksomheden ansætter en compliancechef og har oprettet et udvalg under bestyrelsen. Huang måtte tidligere svare på kritiske spørgsmål fra kongresmedlemmer."
-  },
-  {
-   "titel": "Jensen Huang sender besked til ansatte: 'Jeg svigtede jer'",
-   "quelle": "B.T.",
-   "link": "https://www.bt.dk/udland/jensen-huang-sender-besked-til-ansatte-jeg-svigtede-jer",
-   "datum": "2026-12-21T11:17:00+00:00",
-   "thema": "Handel",
-   "text": "Nvidias topchef Jensen Huang har i en nytårshilsen til de ansatte skrevet, at han vil bestræbe sig på at blive en bedre leder og fortryder sine personlige fejl. Ifølge New York Times vil virksomheden skærpe beskyttelsen af sin teknologi. Nvidia ansætter en compliancechef og har oprettet et udvalg under bestyrelsen til tilsyn."
-  },
-  {
-   "titel": "Nvidia skærper kontrol med chipteknologi efter sag om topchefen",
-   "quelle": "SE og HØR",
-   "link": "https://www.seoghoer.dk/nyheder/jensen-huang-efter-utroskabsskandale-jeg-fortryder-inderligt-mine-fejl",
-   "datum": "2026-12-21T11:16:00+00:00",
-   "thema": "Handel",
-   "text": "Nvidias topchef, Jensen Huang, lover skrappere kontrol efter en sag om en affære med en kvinde, der ifølge artiklen er forbundet med en mistænkt kinesisk spion. I en nytårshilsen til de ansatte skriver han, at han fortryder sine fejl. Ifølge New York Times vil virksomheden skærpe beskyttelsen af sin teknologi. Den ansætter en compliancechef og opretter et bestyrelsesudvalg."
-  },
-  {
-   "titel": "Jensen Huang efter utroskabsskandale: - Jeg fortryder inderligt mine fejl",
-   "quelle": "SE og HØR",
-   "link": "https://www.seoghoer.dk/nyheder/jensen-huang-efter-utroskabsskandale-jeg-fortryder-inderligt-mine-fejl",
-   "datum": "2026-12-21T11:16:00+00:00",
-   "thema": "Handel",
-   "text": "Nvidias topchef Jensen Huang har i en nytårshilsen til de ansatte lovet skærpet kontrol og beklaget sine fejl. Han skriver, at Nvidia vil skærpe indsatsen for at beskytte sin teknologi. Nvidia ansætter en compliancechef og har oprettet et nyt udvalg under bestyrelsen til tilsyn. USA indførte i 2022 restriktioner på eksport af avancerede AI-chips til Kina."
-  },
-  {
-   "titel": "Kina varsler kraftig svar på USAs nye databrikkerestriksjoner",
-   "quelle": "Aftenposten",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRkZITU9jTWhHZ0x1dkRZYU1VcTcxV2plN2wtc0lFMnpSWmM5SDNndldNMS1fSFZSWG1SWXBULXVtYXhuZWsxZ3FZX1dBRDZFWU53Q2R3V0VkSk9KUUVoSnFkZDFxX05RUVRfWDdlVmRRSkZScnlISHlwWldvM3FzVzFuMWVsbUNydU5RemdXLTVKX2tWbXdGUTlQd1REQm5vdktFa01ZYVE?oc=5",
-   "datum": "2026-12-21T08:19:38+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Kommune undskylder til 39 borgere efter brug af AI i strid med egne regler",
-   "quelle": "DR",
-   "link": "https://www.dr.dk/nyheder/indland/kommune-undskylder-til-39-borgere-efter-brug-af-ai-i-strid-med-egne-regler",
-   "datum": "2026-12-21T08:02:00+00:00",
-   "thema": "Pleje og hjem",
-   "text": "Nyborg Kommune har undskyldt over for 39 borgere, efter kunstig intelligens i flere tilfælde blev brugt i sagsbehandlingen i strid med kommunens egne regler. Kommunens databeskyttelsesrådgiver har konstateret fejl i efteråret, og kommunen har registreret 49 enkeltstående databrud. Kommunaldirektør Tim Jeppesen beklager, at interne retningslinjer ikke blev fulgt. Kommunen har skærpet sine interne procedurer."
-  },
-  {
-   "titel": "Europæiske chipaktier nyder godt af fornyet interesse",
-   "quelle": "Euroinvestor",
-   "link": "https://www.euroinvestor.dk/nyheder/europaeiske-chipaktier-nyder-godt-af-fornyet-interesse",
-   "datum": "2026-12-21T04:47:00+00:00",
-   "thema": "Handel",
-   "text": "Chipselskaberne Infineon og STMicroelectronics steg med næsten 2 procent i handlen. Ifølge AL Sydbank skyldes stigningen, at investorerne vender tilbage til AI-aktier, der har haft kraftige kursfald siden oktober. Samtidig har den amerikanske Senat stemt for regulering, der skal begrænse eksport af avancerede mikrochips til Kina. Lovforslaget skal stadig igennem Repræsentanternes Hus og have præsident Donald Trumps underskrift."
-  },
-  {
-   "titel": "Kia vil revolutionere transportbranchen med robotter, AI og fleksible elbiler",
-   "quelle": "Carlife365",
-   "link": "https://www.msn.com/da-dk/biler/generelt/kia-vil-revolutionere-transportbranchen-med-robotter-ai-og-fleksible-elbiler/ar-AA2k31x4",
-   "datum": "2026-12-21T04:09:11+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Zoomlion leverer 12 hold med humanoide robotter til RoboCup i Changsha",
-   "quelle": "PR Newswire",
-   "link": "https://www.prnewswire.com/news-releases/all-12-teams-use-zoomlions-z01-humanoid-robots-and-robotops-at-robocup-asia-pacific-changsha-invitational-2026-302972724.html",
-   "datum": "2026-12-21T03:06:00+00:00",
-   "thema": "Robotter",
-   "text": "Zoomlion leverede ifølge virksomheden sine Z01-humanoide robotter til 12 hold ved RoboCup Asia-Pacific Changsha Invitational 2026 på Hunan University 17. til 20. december 2026. Robotterne skulle løse opgaver inden for industri, husholdning og fodbold uden menneskelig styring. Hold fra Brasilien vandt både 3-mod-3- og 5-mod-5-konkurrencen, mens malaysiske hold kom på andenpladsen. Professor Flavio Tonidandel roste robotternes pålidelighed og hurtighed."
-  },
-  {
-   "titel": "NxtGen får nye aktionærer, mens selskabet satser på tre AI-forretninger",
-   "quelle": "Business Standard",
-   "link": "https://www.business-standard.com/content/press-releases-ani/nxtgen-welcomes-new-shareholders-as-it-scales-three-businesses-for-the-ai-era-126122100234_1.html",
-   "datum": "2026-12-21T02:30:00+00:00",
-   "thema": "Datacentre",
-   "text": "NxtGen har meddelt, at to personer med tilknytning til Eeternal Group og Advait Group nu er blevet aktionærer i virksomheden. Ifølge selskabet arbejder NxtGen med tre forretningsområder: AI-klare datacentre, en suveræn AI-cloud og Atlas, som er en AI-cloudplatform. Meddelelsen blev offentliggjort i Bengaluru i Indien den 21. december. Selskabet selv står bag meddelelsen."
-  },
-  {
-   "titel": "Aarhus-forskere giver nanorobot panser",
-   "quelle": "TV2 Østjylland",
-   "link": "https://www.tv2ostjylland.dk/aarhus/aarhus-forskere-giver-nanorobot-panser-fbc21",
-   "datum": "2026-12-21T01:44:00+00:00",
-   "thema": "Robotter",
-   "text": "En meget lille robot lavet af RNA kunne stadig lyse grønt efter en halv time med enzymer, der normalt klipper RNA i stykker på få minutter. Et panser af fluor gør robotten mere holdbar. Forskerne testede den i vand fra søen i Universitetsparken under Kapsejladsen. De håber på sigt at bruge robotterne til at finde tegn på sygdom i blodprøver."
-  },
-  {
-   "titel": "Er det egentlig stadig et fotografi, hvis motivet aldrig har eksisteret og det hele er skabt af AI?",
-   "quelle": "Computerworld",
-   "link": "https://www.computerworld.dk/art/298153/er-det-egentlig-stadig-et-fotografi-hvis-motivet-aldrig-har-eksisteret-og-det-hele-er-skabt-af-ai",
-   "datum": "2026-12-21T01:04:00+00:00",
-   "thema": "Handel",
-   "text": "Kunsthistoriker Amanda Wasielewski mener, at mange AI-genererede billeder kan betragtes som fotografier, hvis de efterligner fotografiet og bygger på fotografisk træningsmateriale. I sin bog Digital Photography After AI ser hun generativ AI som en naturlig fortsættelse af fotografiets 200 år lange udvikling. Hun peger på, at spørgsmål om manipulation og autenticitet fulgte de digitale kameraer i 1980'erne og 90'erne."
-  },
-  {
-   "titel": "New Relic-chef Nandini Ramani satser på overvågning af AI-agenter",
-   "quelle": "Moneycontrol",
-   "link": "https://www.moneycontrol.com/artificial-intelligence/ai-optimist-but-have-infinite-faith-in-human-beings-new-relic-s-indian-origin-ceo-nandini-ramani-on-its-agentic-ai-shift-article-14108395.html",
-   "datum": "2026-12-21T00:35:00+00:00",
-   "thema": "Robotter",
-   "text": "Nandini Ramani er administrerende direktør i New Relic, et softwarefirma i San Francisco der laver overvågningsværktøjer. Hun overtog posten fra Ashan Willy i oktober 2026 og siger, at overvågning af autonome AI-agenter er næste skridt. Næsten en tredjedel af medarbejderne er i Indien. Virksomheden blev i 2023 taget privat af et konsortium ledet af Francisco Partners og TPG."
   }
  ]
 }
