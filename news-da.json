@@ -1,6 +1,44 @@
 {
- "aktualisiert": "2026-12-31T12:43:30.950669+00:00",
+ "aktualisiert": "2027-01-01T13:12:06.890255+00:00",
  "meldungen": [
+  {
+   "titel": "Kronik: 30 år med ældreråd - fra græsrod til robotter og kampen for nærdemokratiet",
+   "quelle": "Nordjyske",
+   "link": "https://nordjyske.dk/nyheder/nordjylland/kronik-30-aar-med-aeldreraad-fra-graesrod-til-robotter-og-kampen-for-naerdemokratiet/6291823",
+   "datum": "2027-01-01T03:30:00+00:00",
+   "thema": "Robotter"
+  },
+  {
+   "titel": "Elon Musks nedtur på Wall Street: Næstværste nogensinde",
+   "quelle": "Ekstra Bladet",
+   "link": "https://ekstrabladet.dk/penge/elon-musks-nedtur-paa-wall-street-naestvaerste-nogensinde/11399019",
+   "datum": "2027-01-01T01:58:00+00:00",
+   "thema": "Robotter",
+   "text": "Tesla-aktien er faldet over 13 procent i 2026, ifølge Yahoo Finance. Kun i 2022 har det gået værre siden børsnoteringen i 2010. Fusionsplanerne med SpaceX blev droppet i december, fordi parterne ikke kunne enes om opkøbsprisen. Analytikerne venter, at Tesla melder om cirka 482.000 leverede biler i fjerde kvartal. Planen er, at fabrikkens linjer i Fremont skal bygge Optimus-robotter."
+  },
+  {
+   "titel": "Kig på robotplæneklipper før sæsonen. Her er de store prisforskelle",
+   "quelle": "Ekstra Bladet",
+   "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/vinter-robotplaeneklipper-worx-gardena-dreame-pris/",
+   "datum": "2027-01-01T00:15:00+00:00",
+   "thema": "Pleje og hjem"
+  },
+  {
+   "titel": "Flere læger bruger nu AI i deres arbejde: ’Jeg får mere tid med patienten’",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/nyheder/viden/teknologi/flere-laeger-bruger-nu-ai-i-deres-arbejde-jeg-faar-mere-tid-med-patienten",
+   "datum": "2026-12-31T23:45:00+00:00",
+   "thema": "Pleje og hjem",
+   "text": "Flere praktiserende læger bruger nu AI-værktøjer dagligt, ifølge PLO. Værktøjerne bruges især til kalender og journalnotater. Med patientens samtykke kan en samtale optages og omsættes til et journaludkast, som lægen gennemgår. Morten Svenning Nielsen, praktiserende læge i Odense, oplever at få mere tid med patienten. Det Etiske Råd vil have teknologien evalueret, så lægernes erfaring ikke går tabt."
+  },
+  {
+   "titel": "Planerne om robottaxier i London er blevet forsinket",
+   "quelle": "Yahoo",
+   "link": "https://www.yahoo.com/news/politics/articles/khan-holding-london-robotaxi-revolution-070000009.html",
+   "datum": "2026-12-31T22:59:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Waymo ville i januar 2026 starte i London inden årets udgang, men tidsplanen er skredet. Selskabet mangler stadig godkendelse til at køre uden sikkerhedsfører og til at tage betaling. Virksomheden mener dog selv, at teknologien er klar. Londons borgmester, Lord Khan, har udtrykt skepsis over for teknologien. I Zagreb kan man allerede køre i fuldt selvkørende biler."
+  },
   {
    "titel": "VinDynamics utplasserer den humanoide roboten Dyno på Vincom kjøpesentre.",
    "quelle": "Vietnam.vn",
@@ -15,6 +53,21 @@
    "datum": "2026-12-31T03:31:00+00:00",
    "thema": "Selvkørende",
    "text": "Analytikere, som Visible Alpha følger, venter, at Tesla kan øge elbilsalget i 2026 efter tre års fald, især på grund af en fremgang i Europa. De forventer cirka 479.000 leverede biler i fjerde kvartal, en stigning på 14,6 procent. For hele året ventes cirka 1,8 millioner biler. Samtidig presser Kina resultaterne, mens USA ventes at få lavere salg."
+  },
+  {
+   "titel": "Jensen Huang til Nvidias ansatte: Jeg svigtede jer",
+   "quelle": "Avisen Danmark",
+   "link": "https://avisendanmark.dk/udland/jensen-huang-til-nvidias-ansatte-jeg-svigtede-jer",
+   "datum": "2026-12-31T01:12:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Foldemobilen imponerede mig ikke – AI blev den ægte revolution i 2026",
+   "quelle": "meremobil",
+   "link": "https://meremobil.dk/2026/12/foldemobilen-imponerede-ikke-ai-2026/",
+   "datum": "2026-12-31T01:00:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Skribenten mener, at kunstig intelligens i 2026 blev den største teknologiske revolution. Han synes ikke, at foldemobilerne som iPhone Duo og Galaxy Z Fold8 giver mening i hverdagen, og han peger på høje priser. Han fortæller, at AI hjælper hans medie med korrektur, billeder og læsertal, og at assistenten Claude gennemgik hele sitet på omkring en weekend."
   },
   {
    "titel": "AI-forskerens bedste gæt: Hvad sker der med kunstig intelligens i 2027 – og de næste mange år?",
@@ -81,8 +134,7 @@
    "quelle": "Bornholm.nu",
    "link": "https://bornholm.nu/nyheder/kommunale-robotter-udbetaler-loentilskud/145197",
    "datum": "2026-12-29T17:27:00+00:00",
-   "thema": "Robotter",
-   "text": "En del af arbejdet med at beregne og udbetale fleksløntilskud og løntilskud til virksomheder på Bornholm er nu overtaget af robotter. Det fremgår af en orientering fra den kommunale administration til Social- og Beskæftigelsesudvalget. Artiklen giver ikke flere konkrete oplysninger om, hvordan robotterne arbejder, eller hvor mange virksomheder på Bornholm der er berørt."
+   "thema": "Robotter"
   },
   {
    "titel": "Over 22 000 humanoide roboter er produsert, men deres økonomiske effektivitet er fortsatt et debattemne.",
@@ -113,6 +165,14 @@
    "thema": "Robotter"
   },
   {
+   "titel": "Selvkørende taxaer blokerede trafikken 1.126 gange på blot tre måneder",
+   "quelle": "Boosted.dk",
+   "link": "https://www.boosted.dk/trafik-og-lovgivning/selvkoerende-taxaer-blokerede-trafikken-1-126-gange-paa-blot-tre-maaneder/",
+   "datum": "2026-12-29T00:03:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Boosted har gennemgået indberetninger fra Amazons selskab Zoox til California Public Utilities Commission. Ifølge selskabets indberetninger blokerede selvkørende taxaer kørebaner 1.126 gange fra 1. juli til 30. september 2026, over tolv gange om dagen. Der var ingen dag uden blokeringer. Den bil, der optrådte flest gange, blokerede 60 gange, og bilerne stod samlet stille i 65 timer."
+  },
+  {
    "titel": "Professor: Her er ti ting om kunstig intelligens, jeg vil huske 2026 for",
    "quelle": "Altinget",
    "link": "https://www.altinget.dk/artikel/professor-her-er-ti-ting-om-kunstig-intelligens-jeg-vil-huske-2026-for",
@@ -125,13 +185,6 @@
    "link": "https://politiken.dk/debat/debatindlaeg/art11074124/Forsker-Vi-mennesker-har-en-finjusteret-sans-som-kun-bliver-endnu-vigtigere-i-en-fremtid-med-kunstig-intelligens",
    "datum": "2026-12-28T13:27:00+00:00",
    "thema": "Datacentre"
-  },
-  {
-   "titel": "DR Verificerer undersøger: Var der virkelig en paddehattesky og specialstyrker i Cuba?",
-   "quelle": "DR",
-   "link": "https://www.dr.dk/verificerer/dr-verificerer-undersoeger-var-der-virkelig-en-paddehattesky-og-specialstyrker-i-cuba",
-   "datum": "2026-12-28T11:00:00+00:00",
-   "thema": "Robotter"
   },
   {
    "titel": "Business-update: AI-topchef bygger løs på sit californiske dommedagsanlæg",
@@ -164,6 +217,14 @@
    "thema": "Robotter"
   },
   {
+   "titel": "Kinas udkast til KI-lov om sikkerhedstilsyn og ansvar",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/no/chinas-draft-ai-law-proposes-lifecycle-oversight-and-safety-liability/",
+   "datum": "2026-12-28T03:35:00+00:00",
+   "thema": "Handel",
+   "text": "Kinas lovudkast om kunstig intelligens blev første gang behandlet i den stående komité i den 14. nationale folkekongres den 28. december 2026. Ifølge et sammendrag fra Xinhua består lovforslaget af 81 artikler og skal kombinere støtte til udvikling med sikkerhedstilsyn gennem hele livscyklussen. Det er ikke vedtaget, og den fulde tekst er ikke offentliggjort. Sammendraget nævner ingen bødestørrelser."
+  },
+  {
    "titel": "Tapos robotstøvsugere har et alvorligt hul, og noterne tier om det",
    "quelle": "da.martincid",
    "link": "https://da.martincid.com/technology-da/tapos-robotstovsugere-har-et-alvorligt-hul-og-noterne-tier-om-det/",
@@ -186,6 +247,13 @@
    "datum": "2026-12-27T21:30:00+00:00",
    "thema": "Handel",
    "text": "USA's præsident, Donald Trump, har meddelt, at en lov om begrænsning af Kinas adgang til avancerede AI-chips træder i kraft uden hans underskrift. Han kalder loven unødvendig og farlig. Ifølge Axios advarede han Kongressen om, at loven i værste fald kan føre til en tredje verdenskrig. Ifølge AP træder loven i kraft 1. januar."
+  },
+  {
+   "titel": "DR Verificerer undersøger: Var der virkelig en paddehattesky og specialstyrker i Cuba?",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/verificerer/dr-verificerer-undersoeger-var-der-virkelig-en-paddehattesky-og-specialstyrker-i-cuba",
+   "datum": "2026-12-27T20:29:00+00:00",
+   "thema": "Robotter"
   },
   {
    "titel": "Trump vil lade lov om AI-chips træde i kraft uden underskrift",
@@ -289,14 +357,6 @@
    "thema": "Robotter"
   },
   {
-   "titel": "Kina varsler modtiltag mod USA's brikkelov",
-   "quelle": "E24",
-   "link": "https://e24.no/internasjonal-oekonomi/i/JnE8Eb/kina-varsler-mottiltak-mot-usas-brikkelov",
-   "datum": "2026-12-26T13:39:00+00:00",
-   "thema": "Handel",
-   "text": "Kina lover at beskytte sine interesser efter USA's kongres har vedtaget strengere eksportkontrol med databrikker. Ifølge det kinesiske handelsministerium vil lovgivningen skabe store forstyrrelser i internationale forsyningskæder. Reglerne omfatter strengere eksporttilladelser, sporing af brikkernes placering og øget kontrol med produktionsudstyr. Analytiker Dan Ives anslår, at 15 til 20 procent af Nvidias brikkesalg kan blive berørt i værste fald."
-  },
-  {
    "titel": "SpaceX får betinget godkendelse til op til en million satellitter",
    "quelle": "Yahoo Finance",
    "link": "https://finance.yahoo.com/technology/ai/articles/data-centers-space-could-worth-150000077.html",
@@ -334,75 +394,6 @@
    "datum": "2026-12-26T01:15:00+00:00",
    "thema": "Selvkørende",
    "text": "En journalist fra The Detroit News tog til Austin i Texas for at bestille ture med en Tesla Cybercab og en Waymo. Journalisten hentede Robotaxi-appen i bykernen. Artiklen oplyser ikke ventetid, pris eller om nogen af bilerne faktisk kom frem. Derfor er selve testen bekræftet, mens resultaterne ikke er det. Artiklen nævner også, at 416 Cybercabs er registreret i Texas."
-  },
-  {
-   "titel": "New York forlænger moratorium på nye datacentre til 2027",
-   "quelle": "The Guardian",
-   "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
-   "datum": "2026-12-25T12:14:00+00:00",
-   "thema": "Datacentre",
-   "text": "Guvernør Kathy Hochul har forlænget delstatens moratorium på store datacentre til udgangen af 2027. Loven kræver, at datacentre bruger 70 procent vedvarende energi inden 2040. Grænsen sænkes fra 50 MW til 36 MW. Hochul omtaler ifølge et opslag på X loven som landets stærkeste værn. Miljøaktivister mener, at loven ikke går langt nok, da den ikke tillader et forbud."
-  },
-  {
-   "titel": "Trump om databrikker: Vil ikke legge ned veto mot eksportrestriksjoner",
-   "quelle": "Finansavisen",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmx3eWVOS3J5THI1R2ZMdS1Cc1pGcHZtOEF6SnJMNzFVM0M1TGFnQVRUdDF6eWdxWW1iUTRac296QnB4WDFuYVBkZ0JDaGdvVGhjRkRRMDNrTmN0Umh4NC1GcWtzTDNlUk12ampSTU1HNzN4Zkx1YTRHUmlZcU1HWFI5UzBtRnI5Z3lzVW0weTRJM2NJeHNpLXRvNHN6eVMtN2NvUDFGQktia29teHpIcm1TcmYyZkRjQ0o4WGtLalpFZFk?oc=5",
-   "datum": "2026-12-25T07:48:28+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Dreame får økonomisk hjælp fra JD.com",
-   "quelle": "Tek.no",
-   "link": "https://www.tek.no/nyheter/nyhet/i/Vx1BK1/robotstoevsuger-kjempe-i-troebbel-faar-krisehjelp",
-   "datum": "2026-12-25T03:15:00+00:00",
-   "thema": "Pleje og hjem",
-   "text": "Den kinesiske robotstøvsugerproducent Dreame er havnet i økonomiske problemer, og JD.com investerer nu i selskabet. Ifølge JD.com skal pengene holde driften i gang og støtte leverandører. Ifølge analysefirmaet IDC solgte Dreame 4,2 millioner enheder i årets første ni måneder, men leveringerne faldt med 42 procent fra andet til tredje kvartal. Det er uvist, om norske kunder bliver berørt."
-  },
-  {
-   "titel": "Verne og Pony.ai skal teste robotaxier i Berlin fra 2027",
-   "quelle": "e-cars.hu",
-   "link": "https://e-cars.hu/2026/12/25/robotaxi-berlin-verne-pony-ai-uber-2000/",
-   "datum": "2026-12-25T02:50:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Pony.ai og Uber vil ifølge artiklen sætte over 2000 robotaxier i drift i fem europæiske byer, og Berlin er den næste. Verne, der driver flåden, begynder test i den tyske hovedstad tidligt i 2027 med Pony.ai's selvkørende system, mens Uber fungerer som bookingkanal. Tyske KBA har givet Verne tilladelse til test. I Zagreb kører tjenesten allerede."
-  },
-  {
-   "titel": "Waymo overskygget af Teslas Cybercab i 2026",
-   "quelle": "Insider",
-   "link": "https://www.businessinsider.com/waymo-vs-tesla-cybercab-robotaxi-issues-2027-expansion-plans-2026-12",
-   "datum": "2026-12-25T01:39:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Waymo blev ved årets udgang ved med at være den førende robottaxi-udbyder i USA, men Teslas Cybercab fik stor opmærksomhed. Cybercab begyndte kørsel uden fører i Austin i september. Ifølge Waymo har selskabets flåde over 7.000 biler, og den leverede 925.000 betalte ture i den foregående uge. Tesla havde ved midten af december registreret 2.295 køretøjer i Texas."
-  },
-  {
-   "titel": "Lucid bygger robotaxier og privatbiler på samme samlebånd i Arizona",
-   "quelle": "Báo điện tử VTC News",
-   "link": "https://vtcnews.vn/ben-trong-nha-may-lucid-san-xuat-chung-suv-dien-hang-sang-va-robotaxi-ar1059740.html",
-   "datum": "2026-12-24T20:34:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Lucid bygger både Gravity-elbiler til privatkunder og robotaxier til Uber på samme samlebånd i Casa Grande i Arizona. Forskellene er få, blandt andet et hul til kamera i forskærmen og kabelsæt til sensorer. Lucid siger, at bilen ikke kræver store ændringer for at kunne køre selv på niveau 4. Gratis kørsel for offentligheden forventes at åbne i første kvartal 2027."
-  },
-  {
-   "titel": "Er Teslas robotaxi-vækst stadig cirka 20 procent om ugen to måneder senere?",
-   "quelle": "CleanTechnica",
-   "link": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/",
-   "datum": "2026-12-24T20:34:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Teslas robotaxier har ifølge artiklen øget deres kørte miles med cirka 20 procent om ugen i de seneste to måneder. Tesla oplyser, at tælleren på sin sikkerhedsside anslår de kørte miles ud fra flådens nuværende tempo, og den viste cirka 18 millioner miles. Waymo, der ifølge egne oplysninger kører over 7 millioner miles ugentligt, fører fortsat."
-  },
-  {
-   "titel": "Hochul signerer lov som krever at hyperskala-datasentre bidrar økonomisk til lokalsamfunn",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU3dxVFhqb3NsN1BidXVIeFY4WF9tVXlIN0hmeHRqeHRjb0d6TEJyS0xlbGVReWxMYUcxUHkzQXloeHRzaHM3N1l5enhPeXZIcmdVMUg1OW9GME9iNzFBWTdrdF8wdHdCdkkxc3lBZXNiQVAyaU5jbVFsZlo2ZW9Dcjk3Y1dUeGRSTHN5a0EyLVFHQVhHZ3dmdA?oc=5",
-   "datum": "2026-12-24T20:18:01+00:00",
-   "thema": "Datacentre"
-  },
-  {
-   "titel": "Trump dropper veto mot databrikke-lov",
-   "quelle": "Nettavisen",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFNoSU1MTnN2VjQ3Q1hVTWpBQVdqQ3JIRU9BcXk4cVNIUHd4UjVVT3ZGbjhZMmM1bUxaQ29BNkl1U045QXY3ZzFfTm5QUThtTHp4aWZDcnpPd1Y5eXlQNXdRTURLRnFZSGpJN2pTZmd1a293c2k0S0JaSkFTeHhvbnpicmJ1SDVaUWRQNmxSYm5hOHAyMjZ5LU5NMHFhUHdCdnpIelM2cldLVmxSZnRUVXZKOFFwODM0Y3c?oc=5",
-   "datum": "2026-12-24T19:50:41+00:00",
-   "thema": "Handel"
   }
  ]
 }
