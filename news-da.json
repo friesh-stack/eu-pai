@@ -1,6 +1,30 @@
 {
- "aktualisiert": "2027-01-01T13:12:06.890255+00:00",
+ "aktualisiert": "2027-01-02T11:45:14.840854+00:00",
  "meldungen": [
+  {
+   "titel": "Datacentre overvejer 800 volt jævnstrøm for at dække AI-servernes strømbehov",
+   "quelle": "The Register",
+   "link": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+   "datum": "2027-01-02T02:15:00+00:00",
+   "thema": "Datacentre",
+   "text": "Datacentre planlægger at skifte til 800 volt jævnstrøm, fordi AI-servere øger strømbehovet i hvert rack. Nvidias Blackwell-chips kan ifølge artiklen bruge op til 1.200 W hver, mod traditionelle racks typisk 10 kW eller derunder. Nvidia hævder, at jævnstrøm forenkler fordelingen. Schneider Electric nævner en mellemløsning med strømforsyninger i separate skabe. Infineon mener, at racks kan nå 600 kW."
+  },
+  {
+   "titel": "Microsoft AI-chef Mustafa Suleyman forudser en AI-pause i 2027 efter en katastrofe",
+   "quelle": "da.martincid",
+   "link": "https://da.martincid.com/technology-da/microsoft-ai-chef-mustafa-suleyman-forudser-en-ai-pause-i-2027-efter-en-katastrofe/",
+   "datum": "2027-01-01T20:41:00+00:00",
+   "thema": "Datacentre",
+   "text": "Microsoft AI-chefen Mustafa Suleyman har offentliggjort 15 forudsigelser for 2027. Han forventer, at regeringerne inden for tolv måneder vil blive enige om at sætte AI på pause, men mener, at det først sker efter en katastrofe. Han ser også risiko for et større cyberangreb på kritisk infrastruktur. Brad Smith bad i december om lovgivning, der kan standse farlige modeller."
+  },
+  {
+   "titel": "Vi cruiser direkte mod afgrunden, mens vi laver sjove billeder af os selv",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/synspunkter/vi-cruiser-direkte-mod-afgrunden-mens-vi-laver-sjove-billeder-af-os-selv",
+   "datum": "2027-01-01T16:00:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Skribenten peger på, at AI er let at bruge, selvom folk, der er klogere end ham, har advaret om, at teknologien kan slå os ihjel. Han erkender selv, at han ryger og flyver. Hvis AI bliver menneskehedens undergang, er det ifølge ham os selv, der har kørt bilen ud over afgrunden. Science fiction har længe spået det."
+  },
   {
    "titel": "Kronik: 30 år med ældreråd - fra græsrod til robotter og kampen for nærdemokratiet",
    "quelle": "Nordjyske",
@@ -38,6 +62,21 @@
    "datum": "2026-12-31T22:59:00+00:00",
    "thema": "Selvkørende",
    "text": "Waymo ville i januar 2026 starte i London inden årets udgang, men tidsplanen er skredet. Selskabet mangler stadig godkendelse til at køre uden sikkerhedsfører og til at tage betaling. Virksomheden mener dog selv, at teknologien er klar. Londons borgmester, Lord Khan, har udtrykt skepsis over for teknologien. I Zagreb kan man allerede køre i fuldt selvkørende biler."
+  },
+  {
+   "titel": "FCC’s rumafdeling godkender Starclouds orbitale datacenter",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/da/fcc-space-bureau-authorizes-starclouds-orbital-data-center/",
+   "datum": "2026-12-31T12:22:00+00:00",
+   "thema": "Datacentre",
+   "text": "FCC’s rumafdeling har givet Starcloud en betinget tilladelse til op til 88.000 satellitter i lavt kredsløb som distribueret datacenter. Første satellit skal være i drift senest 30. december 2033. Kommunikationen skal primært ske via optiske forbindelser mellem satellitterne. Starcloud oplyser, at højst 200 satellitter vil sende samtidig. Rumafdelingen afviste krav om bredere undersøgelser af miljø og sikkerhed."
+  },
+  {
+   "titel": "Ekspert om roboter i Norge: – Interessen øker",
+   "quelle": "NRK",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbHZWY0N0Y2NYTXJZbkhWM0RRRGs5SUlQaFlsUXlNMi1hRG05TWdrTlpTcHZEZENjdTZFWXZKMmh6dUZtWEZlWnNQblh0WDRmTTBobXFVSlZZU2MxbF9rbWs2LXhQbnBtLWJqa0tMVDJmYnpSUmkwSGdBSndCRDBmN08yenJvMTV2YURMY2dYZ2xCaHF0ZHYwRmJ5ZjVIWG9IU0MzeFFSY0Q?oc=5",
+   "datum": "2026-12-31T10:55:31+00:00",
+   "thema": "Robotter"
   },
   {
    "titel": "VinDynamics utplasserer den humanoide roboten Dyno på Vincom kjøpesentre.",
@@ -85,6 +124,14 @@
    "thema": "Selvkørende"
   },
   {
+   "titel": "Microsofts AI-chef er 'dybt rystet' og kommer med spådomme for AI for næste år",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/nyheder/viden/teknologi/microsofts-ai-chef-er-dybt-rystet-og-kommer-med-spaadomme-ai-naeste-aar",
+   "datum": "2026-12-30T11:32:00+00:00",
+   "thema": "Selvkørende",
+   "text": "Mustafa Suleyman, chef for Microsofts AI-forretning, mener, at AI vil overgå menneskets intelligens i 2027. Han beskriver AI som en fremmed intelligens, der kan gavne menneskeheden, men også blive et problem, hvis den opererer uden for menneskets kontrol. Han opfordrer regeringer, blandt andet i USA og Kina, til at samarbejde. Han forudsiger over 100.000 AI-robotter i fabrikker næste år."
+  },
+  {
    "titel": "Godt nyt til danske Tesla-ejere, der skal til Sverige",
    "quelle": "meremobil",
    "link": "https://meremobil.dk/2026/12/godt-nyt-tesla-ejere-sverige/",
@@ -108,11 +155,18 @@
    "thema": "Robotter"
   },
   {
+   "titel": "I 2026 fandt AI sin killer-app. Hvor skal it-branchen nu tjene sine penge?",
+   "quelle": "Computerworld",
+   "link": "https://www.computerworld.dk/art/298187/i-2026-fandt-ai-sin-killer-app-hvor-skal-it-branchen-nu-tjene-sine-penge",
+   "datum": "2026-12-30T04:00:00+00:00",
+   "thema": "Selvkørende"
+  },
+  {
    "titel": "Robotstøvsugeren kunne aldrig klare trappen: Nu kommer der en der går op selv",
    "quelle": "Trend",
-   "link": "https://www.msn.com/da-dk/nyheder/other/robotst%C3%B8vsugeren-kunne-aldrig-klare-trappen-nu-kommer-der-en-der-g%C3%A5r-op-selv/ar-AA2kBhBi",
+   "link": "https://www.msn.com/da-dk/teknologi/robotteknologi/robotst%C3%B8vsugeren-kunne-aldrig-klare-trappen-nu-kommer-der-en-der-g%C3%A5r-op-selv/ar-AA2kBhBi",
    "datum": "2026-12-30T03:32:54+00:00",
-   "thema": "Robotter"
+   "thema": "Pleje og hjem"
   },
   {
    "titel": "XPENGs administrerende direktør tror humanoidroboter vil gi større overskudd enn bilvirksomheten innen fire år",
@@ -128,13 +182,6 @@
    "datum": "2026-12-29T22:06:00+00:00",
    "thema": "Selvkørende",
    "text": "Det asiatiske taxiselskab Green SM har kørt med hundredvis af eltaxier i hovedstadsområdet til lave priser. Folketingsmedlem Mikkel Dencker (DF) frygter, at danske selskaber bliver presset ud af markedet, og han vil have erhvervsministeren til at vurdere, om konkurrenceloven kan bruges. Selskabet oplyser, at priserne ligger inden for prisloftet. Direktør Tran Thi Thu Thuy vil ikke kommentere spørgsmålet."
-  },
-  {
-   "titel": "Computerprogrammer udfører en række rutineprægede administrative opgaver",
-   "quelle": "Bornholm.nu",
-   "link": "https://bornholm.nu/nyheder/kommunale-robotter-udbetaler-loentilskud/145197",
-   "datum": "2026-12-29T17:27:00+00:00",
-   "thema": "Robotter"
   },
   {
    "titel": "Over 22 000 humanoide roboter er produsert, men deres økonomiske effektivitet er fortsatt et debattemne.",
@@ -187,6 +234,14 @@
    "thema": "Datacentre"
   },
   {
+   "titel": "DR Verificerer undersøger: Var der virkelig en paddehattesky og specialstyrker i Cuba?",
+   "quelle": "DR",
+   "link": "https://www.dr.dk/verificerer/dr-verificerer-undersoeger-var-der-virkelig-en-paddehattesky-og-specialstyrker-i-cuba",
+   "datum": "2026-12-28T11:00:00+00:00",
+   "thema": "Robotter",
+   "text": "DR Verificerer har undersøgt videoer om USA's angreb i Havana. Én video, der angiveligt viser angrebet, stammer ifølge DR fra et iransk missilangreb mod Israel i 2024. En anden, der skulle vise amerikanske specialstyrker i Cuba, er tidligere delt i forbindelse med et angreb i Venezuela og minder om Arma 3. Et billede af en paddehattesky er også tvivlsomt."
+  },
+  {
    "titel": "Business-update: AI-topchef bygger løs på sit californiske dommedagsanlæg",
    "quelle": "Berlingske",
    "link": "https://www.berlingske.dk/business/business-update-ai-topchef-bygger-loes-paa-sit-californiske-dommedagsanlaeg",
@@ -225,6 +280,14 @@
    "text": "Kinas lovudkast om kunstig intelligens blev første gang behandlet i den stående komité i den 14. nationale folkekongres den 28. december 2026. Ifølge et sammendrag fra Xinhua består lovforslaget af 81 artikler og skal kombinere støtte til udvikling med sikkerhedstilsyn gennem hele livscyklussen. Det er ikke vedtaget, og den fulde tekst er ikke offentliggjort. Sammendraget nævner ingen bødestørrelser."
   },
   {
+   "titel": "Tesla klar med 2027-nyheder: Cybercab og stor Model Y",
+   "quelle": "meremobil",
+   "link": "https://meremobil.dk/2026/12/tesla-klar-med-2027-nyheder-cybercab-og-stor-model-y/",
+   "datum": "2026-12-28T03:15:00+00:00",
+   "thema": "Robotter",
+   "text": "Tesla ændrer sit amerikanske modelprogram i 2027, ifølge Engadget. Cybertruck produceres til sommerens udgang, hvorefter fabrikken i Texas skal give plads til den selvkørende Cybercab. Den første private Cybercab blev leveret i Austin den 23. december til 29.990 dollars. Bilen kan kun leveres i udvalgte byer i Florida og Texas og kræver et abonnement på 299 dollars om måneden."
+  },
+  {
    "titel": "Tapos robotstøvsugere har et alvorligt hul, og noterne tier om det",
    "quelle": "da.martincid",
    "link": "https://da.martincid.com/technology-da/tapos-robotstovsugere-har-et-alvorligt-hul-og-noterne-tier-om-det/",
@@ -247,13 +310,6 @@
    "datum": "2026-12-27T21:30:00+00:00",
    "thema": "Handel",
    "text": "USA's præsident, Donald Trump, har meddelt, at en lov om begrænsning af Kinas adgang til avancerede AI-chips træder i kraft uden hans underskrift. Han kalder loven unødvendig og farlig. Ifølge Axios advarede han Kongressen om, at loven i værste fald kan føre til en tredje verdenskrig. Ifølge AP træder loven i kraft 1. januar."
-  },
-  {
-   "titel": "DR Verificerer undersøger: Var der virkelig en paddehattesky og specialstyrker i Cuba?",
-   "quelle": "DR",
-   "link": "https://www.dr.dk/verificerer/dr-verificerer-undersoeger-var-der-virkelig-en-paddehattesky-og-specialstyrker-i-cuba",
-   "datum": "2026-12-27T20:29:00+00:00",
-   "thema": "Robotter"
   },
   {
    "titel": "Trump vil lade lov om AI-chips træde i kraft uden underskrift",
@@ -355,45 +411,6 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWFVlckhpdmN2VnhrME1KUjZsU0dHVXVMWTZQcEFKRDRQajVpUDJWaFZiSzVTZl90YXl6YUJVNVZZRDJET0x3UHpZa0xpaUlqOUVMc3ZHRi12WjZMMl9sakF0SXE3STJNdnlNb1RGMVJ0VFFTY2h0SnBrS0VHcGlJWUgyenljZGZBVmxyd2hHS1Y3VnFqeWc?oc=5",
    "datum": "2026-12-26T14:30:08+00:00",
    "thema": "Robotter"
-  },
-  {
-   "titel": "SpaceX får betinget godkendelse til op til en million satellitter",
-   "quelle": "Yahoo Finance",
-   "link": "https://finance.yahoo.com/technology/ai/articles/data-centers-space-could-worth-150000077.html",
-   "datum": "2026-12-26T07:00:00+00:00",
-   "thema": "Datacentre",
-   "text": "FCC har givet SpaceX betinget godkendelse til op til en million satellitter, kaldet Starmind. Boston Consulting Group anslår, at satellitter kan tage 10 til 15 procent af det globale marked for AI-datacentre i 2040, svarende til 240 til 320 milliarder dollars årligt. Datacentre i rummet bliver dyrere at drive og bruges derfor til særlige opgaver. Kommunikationsforbindelser er en nødvendig del."
-  },
-  {
-   "titel": "Waymo vil køre i Illinois, men lovgivningen om selvkørende biler er gået i stå",
-   "quelle": "Chicago Tribune",
-   "link": "https://www.chicagotribune.com/2026/12/26/waymo-bill-illinois/",
-   "datum": "2026-12-26T03:00:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Robottaxi-tjenester findes i flere end et dusin amerikanske storbyområder, men Illinois har endnu ikke besluttet, om selvkørende biler må køre på vejene. Waymo, et datterselskab af Alphabet, kortlægger gaderne i Chicago og tester sit system med en uddannet person på forsædet. Lovforslaget om et pilotprogram gik i stå tidligere i år, men senator Michael Hastings vil fremsætte det igen."
-  },
-  {
-   "titel": "Hva skal den første AI-roboten «kvinnelige politibetjenten» i Ninh Binh gjøre?",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOTNDNGE0a1lJN0h5ald0SVhZTFNCX1pKTVpJaFVZTi15TlpXdHJQTzBzUWRGT09USWpueDNJbkphbmVvSkdnQS1PNmFEdW9wc2x6d0ZlRERsUzdXZUFkVEtleHU3Ml9vWDNvb2NXX2FrMVpSUzBLMlFKdm1vTl9ValI3SzdPZEpGWEVqWWJiVk1RV2tMVzU2cg?oc=5",
-   "datum": "2026-12-26T02:16:11+00:00",
-   "thema": "Robotter"
-  },
-  {
-   "titel": "Japan fjerner krav om rat og pedaler for førerløse biler fra december",
-   "quelle": "shattered.io",
-   "link": "https://shattered.io/japan-drops-steering-wheel-rule-dec-27-cybercab-not-approved-6-kmh-dec-26/",
-   "datum": "2026-12-26T02:15:00+00:00",
-   "thema": "Selvkørende",
-   "text": "Japans transportministerium MLIT har offentliggjort ændringer, der fjerner krav om rat, pedaler og bakspejle for visse førerløse køretøjer fra 27. december 2026. Ændringen blev annonceret 25. december. Ifølge rapporter godkender den ikke Tesla Cybercab i Japan, og Tesla har ikke oplyst en lanceringsplan for landet. Undtagelserne gælder for køretøjer, der kan flyttes manuelt med højst 6 km/t."
-  },
-  {
-   "titel": "Tesla Cybercab og Waymo testet i Austin: resultaterne er ikke bekræftet",
-   "quelle": "shattered.io",
-   "link": "https://shattered.io/austin-cybercab-vs-waymo-hail-test-detroit-news-three-facts-confirmed-dec-26/",
-   "datum": "2026-12-26T01:15:00+00:00",
-   "thema": "Selvkørende",
-   "text": "En journalist fra The Detroit News tog til Austin i Texas for at bestille ture med en Tesla Cybercab og en Waymo. Journalisten hentede Robotaxi-appen i bykernen. Artiklen oplyser ikke ventetid, pris eller om nogen af bilerne faktisk kom frem. Derfor er selve testen bekræftet, mens resultaterne ikke er det. Artiklen nævner også, at 416 Cybercabs er registreret i Texas."
   }
  ]
 }

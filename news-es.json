@@ -1,26 +1,203 @@
 {
- "aktualisiert": "2027-01-01T13:12:06.890255+00:00",
+ "aktualisiert": "2027-01-02T11:45:14.840854+00:00",
  "meldungen": [
+  {
+   "titel": "El Tesla Cybercab se quedaría en 80 km/h y dependería del clima, según sus propietarios",
+   "quelle": "Motor16",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HTGhYUkd2bmpRQmJPZmE4UC1lYWVCenVxTTZmNXFFMjQ0NTd0RXJ2OS1pNkdJc25TS2lUeVoya1hYa0g1WjIzQmFZLUdsNDU2X3YydUJ2VWRCU0d6My1PS3NQRXNVSGJaa01jSFJYNGZxWkU?oc=5",
+   "datum": "2027-01-02T08:15:56+00:00",
+   "thema": "Conducción autónoma"
+  },
+  {
+   "titel": "Dos robots humanoides de Elon Musk ya juegan al fútbol de manera autónoma",
+   "quelle": "PINAMAR 24",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdDBtUDZpTnIySHMzUWM5X0htdEN5cWJEbFl6THZNY2pncFpMa1Y5MFd4ZHg3QTJING1OeGlqUUpCM0FBQjRIZnFHaWxSUEVpa0ZPY0Z4dXNaYzFNQ3lwcmtsdk9wREdQZERVV0hHbHFxN2VPY0RsakxuNWhFcHBUUEl5SlF1TlpnUUh5RElJcFA0T0lCMGM1MDF0YWVkc0tsaThzOE5VejBjd0VZLW00MnUwWndmWXV4WVVLZg?oc=5",
+   "datum": "2027-01-02T07:42:48+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "Audi logra la autorización para probar conducción autónoma nivel 4 en Alemania y lidera la autonomía del Grupo VW",
+   "quelle": "Motor16",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KZkp0Y0FGcEVNVlV0alFXVjhlOHBtLXJqSm5IM19WMXRvSElfdlBTYk0weVAtdHlLNFg1c3R6bUptWTdnVmtkSENCUi1xRnh4N1B3RmFFSDdXQ1cwbFBZdlN0UEt5UG9aVnNFTDBFSUJ5WmxoTndSSg?oc=5",
+   "datum": "2027-01-02T05:40:56+00:00",
+   "thema": "Conducción autónoma"
+  },
+  {
+   "titel": "El Ejército de EE.UU. busca iniciar en 2027 su primer centro de datos en una base",
+   "quelle": "DiarioBitcoin",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ3drTGs0OUlER2lrTS1ZcEJkdktySDVEYmQyZE5GYXBoRkx3STBMV1otNW9kLTgzVFhPV3R4RGQycFJGZ1RrZmRuTlpFZ3M3N3g5S19CaklWSU1ERTVEZ1h0a0JGLWd2UjdRejltV0lhZjFaSHQtTWxfVDgxb1RkcVd0amkwaVRHWUhERE9TczBTY2dXYUlYaTNiM0MtWVA0dVhxY3Y2RmsyRmZCTXZQTnY3TVdha3FfZXVjMFFXMUViQ1Rl?oc=5",
+   "datum": "2027-01-02T03:12:21+00:00",
+   "thema": "Centros de datos"
+  },
+  {
+   "titel": "Atenea, la IA que acompaña a los mayores: \"Me recuerda la medicación y me da los buenos días; es como vivir con alguien\"",
+   "quelle": "El Periódico",
+   "link": "https://www.elperiodico.com/es/sociedad/20270102/ia-atenea-mayores-voz-medicacion-buenos-dias-soledad-137884584",
+   "datum": "2027-01-02T03:00:00+00:00",
+   "thema": "Cuidados y hogar"
+  },
+  {
+   "titel": "De detectar caídas a anticipar problemas de salud: la revolución de la IA para envejecer en casa",
+   "quelle": "El Periódico",
+   "link": "https://www.elperiodico.com/es/sociedad/20270102/ia-caidas-salud-soledad-envejecimiento-envejecer-casa-autonomia-dependencia-137813753",
+   "datum": "2027-01-02T03:00:00+00:00",
+   "thema": "Cuidados y hogar"
+  },
+  {
+   "titel": "Suspenden una exención fiscal para el centro de datos de Oracle en Michigan",
+   "quelle": "remio",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ1BhTnZaUFAyY2xILTlOYk41aWxzRld0R3J1YWM1V1NKUHdTZnZhVFplNGFzdG5qaVlhNjBONUVDRGtzYlNNbHRfU2FzVGgzbDFOSkE3S2tKRlcyLVJ0eDgxeHhfRlBYN2JXWEdSU0stb0RGLTdGZHhXa0NhYXFPaXF4bzdhTUdQ?oc=5",
+   "datum": "2027-01-02T02:50:39+00:00",
+   "thema": "Centros de datos"
+  },
+  {
+   "titel": "Yandex construye en la Rusia europea un centro de datos de 110 MW",
+   "quelle": "Foro3D",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ3M5SjdYNXU4R2NaOHUzWUZkZGRCMjUyQWpFTm9sUldUc0ZPRXZKa3k1WFllMXlTWG5BZHZCbDltOUYwazdIekw3SGVZT0ZSRmNTVUhESXRZWlM5ZXhXcFlXSFZaMDRHTG1UTHFWM3M4NS15MzV1TWJKRGp1bldXLWwyOTBoRTdoYUtOUDNkQ2Rkc1BPellUZUpDZlg0N3picVE?oc=5",
+   "datum": "2027-01-02T02:18:26+00:00",
+   "thema": "Centros de datos"
+  },
+  {
+   "titel": "BYD responde al FSD de Tesla con su propio 'Ojo de Dios' para la conducción autónoma urbana en 3 millones de coches, sin suscripción y gratis de por vida",
+   "quelle": "Híbridos y Eléctricos",
+   "link": "https://www.hibridosyelectricos.com/coches/byd-responde-al-fsd-de-tesla-con-su-propio-ojo-de-dios-para-la-conduccion-autonoma-urbana-en-3-millones-de-coches-sin-suscripcion-y-gratis-de-por-vida_91470_102.html",
+   "datum": "2027-01-02T02:01:00+00:00",
+   "thema": "Conducción autónoma",
+   "text": "Según BYD, su sistema God's Eye llegará a más de 3 millones de coches en China con una actualización gratuita de por vida y sin suscripción. La versión God's Eye C no tendrá la cobertura de responsabilidad en ciudad que sí ofrecen las versiones A y B. La marca recuerda que sigue siendo un sistema de nivel 2."
+  },
+  {
+   "titel": "¿Cuánta agua usa la IA? Por mensaje, al día y al año (2027)",
+   "quelle": "Fello AI",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvX3p2dU54RVdBREZ6QmlZU3hOem1yRGFZdEQyN3gtbVFZSlNkNGFSVV9IdU1lZjA2c0VTZ29GV0NLd19VamVTY2tIT0ItWV9nd2VxTVhjUXI?oc=5",
+   "datum": "2027-01-02T01:57:29+00:00",
+   "thema": "Centros de datos"
+  },
+  {
+   "titel": "La oposición al macrocentro de datos de Gibraltar reúne más de 6.600 firmas contra el proyecto Pelagos",
+   "quelle": "Europa Sur",
+   "link": "https://www.europasur.es/gibraltar/oposicion-macrocentro-datos-firmas-proyecto-pelagos_0_2008859081.html",
+   "datum": "2027-01-02T01:46:00+00:00",
+   "thema": "Centros de datos",
+   "text": "La campaña No Mega Data Centre in Gibraltar ha reunido 6.628 firmas contra el proyecto Pelagos, un macrocentro de datos de inteligencia artificial en North Mole. El proyecto contempla 250 megavatios y una inversión estimada de unos 1.800 millones de libras. Los colectivos citan el consumo de electricidad y agua, el ruido y las emisiones. Piden estudios independientes."
+  },
+  {
+   "titel": "Estados Unidos Abre Otro Frente: Restringe Acceso a China a Chips de IA",
+   "quelle": "N+ Noticias",
+   "link": "https://www.nmas.com.mx/economia/estados-unidos-abre-otro-frente-restringe-acceso-a-china-a-chips-de-ia/",
+   "datum": "2027-01-02T01:23:00+00:00",
+   "thema": "Comercio",
+   "text": "El presidente Donald Trump dejó que entrara en vigor, sin firmarla, una ley que endurece las restricciones al acceso de China a la tecnología estadounidense de chips. El Congreso la aprobó por unanimidad en diciembre. La norma obliga a seguir los chips para evitar el contrabando. Empresas como Advanced Micro Devices, Broadcom y ASML podrían verse afectadas."
+  },
+  {
+   "titel": "iRobot promete 90 días de limpieza autónoma con la base del Roomba Max 875, que se vacía, lava la mopa y la seca",
+   "quelle": "La Razón",
+   "link": "https://www.larazon.es/compras/irobot-promete-90-dias-limpieza-autonoma-base-roomba-max-875-que-vacia-lava-mopa-seca-3v3r_202701026b3685fe182d56027dbe665d.html",
+   "datum": "2027-01-02T00:59:00+00:00",
+   "thema": "Cuidados y hogar",
+   "text": "Tras un mes de uso, el autor analiza el Roomba Max 875 de iRobot, un robot que aspira y friega, con base que vacía la suciedad, lava el rodillo con agua a 80 ºC y lo seca con aire a 55 ºC. La marca promete hasta 90 días de limpieza autónoma. El agua limpia se rellena a mano."
+  },
+  {
+   "titel": "CES 2027: la gran feria tecnológica en Las Vegas abre sus puertas",
+   "quelle": "Vanguardia",
+   "link": "https://www.vanguardia.com/mundo/tecnologia/2027/01/02/ces-2027-la-gran-feria-tecnologica-en-las-vegas-abre-sus-puertas/",
+   "datum": "2027-01-01T22:18:00+00:00",
+   "thema": "Cuidados y hogar",
+   "text": "El CES 2027 se celebrará en Las Vegas del 6 al 9 de enero. La feria, organizada por la Consumer Technology Association, pondrá el foco en la inteligencia artificial, los robots humanoides y los vehículos autónomos. No está abierta al público general, sino a especialistas y medios. Fabricantes de componentes como NVIDIA, Intel o Qualcomm cierran acuerdos allí."
+  },
+  {
+   "titel": "Hyundai une robótica y conducción autónoma: Atlas conoce al robotaxi IONIQ 5 de Motional",
+   "quelle": "Motor16",
+   "link": "https://www.motor16.com/las-ultimas-noticias/hyundai-robotaxi-humanoide/",
+   "datum": "2027-01-01T22:02:00+00:00",
+   "thema": "Conducción autónoma",
+   "text": "Hyundai Motor Group ha difundido un vídeo promocional, previo al CES 2027 de Las Vegas, en el que el robot Atlas, de Boston Dynamics, se despide de un IONIQ 5 robotaxi de Motional. Después, el coche arranca sin conductor. Laura Major, de Motional, considera que estos robotaxis reflejan el crecimiento del grupo en inteligencia artificial física."
+  },
+  {
+   "titel": "Por qué faltan miles de conductores de camión, taxi y VTC y qué soluciones propone el sector",
+   "quelle": "EL PAÍS",
+   "link": "https://elpais.com/expres/2027-01-02/por-que-faltan-miles-de-conductores-de-camion-taxi-y-vtc-y-que-soluciones-propone-el-sector.html",
+   "datum": "2027-01-01T21:55:00+00:00",
+   "thema": "Conducción autónoma"
+  },
+  {
+   "titel": "Los robots humanoides Optimus Gen 3 de Tesla progresan adecuadamente",
+   "quelle": "Microsiervos",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDJSTlJHMWwwVTJYdldUSkpqMzVvSWZlYmRpQUVWTVR5M05keXh2b1o4eTIxZTZSMmtWTWJKRWVVal81NGx4QkRQRWFJZFFIOElwS1piLU9zUzgyMjU0Sno1X0NGM0l2MTAwejg2ay1uT01ibVZuUFVBUy1QR251cUNpaG5OdnZ3V3FHX2ZWdWRHX1FsN1hUTmU4LXE?oc=5",
+   "datum": "2027-01-01T19:10:26+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "NORA: el robot humanoide chino que habla y baila",
+   "quelle": "» Cholila Online",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2I1VVZrRjNCV044V1NHaUVpU09yRlYzTWZQazJzWTZGal9MZFI5X044dmVIX0habFNEbVpXVWM1MnhFNU5QalJ6bDNhM0Eyc2E1bnp4akFxWU1zYWE0Ulk5SUxCWllGTlMyTmNVNTJNVTFEaEp1RE1LTnNmb2x0NENaLURiTmIxMGZYdk5wczkyb3Az?oc=5",
+   "datum": "2027-01-01T19:00:26+00:00",
+   "thema": "Robots"
+  },
+  {
+   "titel": "Super Micro: chips de Nvidia a China por US$2.500M",
+   "quelle": "El Ecosistema Startup",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV2hVY0IzVXREVGRvaGQxSzFidVpWNk9GU2tWcnFZSTl1WEZORzl0SlZlRXlWXzRYN1lLaDM1NlJFckdWR0t5OWprY2FhTXNPMjhVU05kcF9JMnc1YnJlVW5RSDdpRTF6ZUpSZnIxYW5jeWhxVFNiNGlzdmdhWWJvcWtOcVlDdw?oc=5",
+   "datum": "2027-01-01T18:21:28+00:00",
+   "thema": "Comercio"
+  },
+  {
+   "titel": "La flota de Tesla acumula 32 millones de kilómetros autónomos",
+   "quelle": "www.movilidadelectrica.es",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT3JTOWFidURNVl9WRklqX25FbmJETHhkRGdkLTVsQTFmWWxDeE1FM0xvVGZMWFptRWdpbTVsWUR5TmlDY2dhQVdjRy1XdjhCSWJYV3hsZjVDXy1NaTcyUVVCakpvWm9vSjBlX1cybVd0WUp5ZTd3NlFWTm5YOU9kNmJyMGVRXzA5MnMyQ0xKVGhoby1NbS1CWi1DZHRpZGZEMDlQZkotbw?oc=5",
+   "datum": "2027-01-01T18:17:00+00:00",
+   "thema": "Conducción autónoma"
+  },
   {
    "titel": "Un robot humanoide aprende solo a encestar una bola en un vaso en menos de 24 horas, según la startup Vesoma",
    "quelle": "WWWhat's new",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdUpxaFdpN1lRc2xUbXgxd2RqWDNGeDdUN2J6WF9RTXF4Ym5mRG1fdlQ4UlI0LUtaUFJwc1hnRlc4VGhlTURHN1oxMjRuaFZjbkJEMjB3bnV2SGpqb1djWUFCS285VHpyWmhnZERVYlNMMGhjeDFoMUlnOXcydWFZVmc3VWM2dGJydEczWFV1UVV0amhQSmdEeDdMc2V4NFU?oc=5",
-   "datum": "2027-01-01T13:05:35+00:00",
+   "datum": "2027-01-01T17:00:00+00:00",
    "thema": "Robots"
   },
   {
-   "titel": "IA física: 2026 récord de robots y señales de freno",
-   "quelle": "El Ecosistema Startup",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU0hjM0J4LUpJblVwLXVkdXFId1NuLUZ4ZDVoTnR6R2pEUVAzbzg1cVcyeXk1WGxCaU9tTU9SNDhPbl94MHFyZ2ktQzBZNVRnbHhNaVRpQ0JTNDZoN3RVR1FGdUV1dk5JZXUzUFlGY2Q4a0ItUGJLcDhmbHBVODZ3Q3dxa1VDREhz?oc=5",
-   "datum": "2027-01-01T12:24:24+00:00",
-   "thema": "Robots"
-  },
-  {
-   "titel": "Sobornos en efectivo y etiquetas despegadas con secador de pelo: así desviaban chips de Nvidia a China por USD 2.500 millones",
-   "quelle": "Infobae",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMnFaRWJOQkJCNE9ta21ER01rSnFsblNxVzNQc0NTbnlHUUxOOEtWZHJsaGFxZE5oRzMtVHMzNjE3R2M2TElyOXA0bTZKZm5VNVR1WDIxMVVJaG9uUktrdC1kQ25yMjZyR2d5XzF0Ujg5YmZtVDBfTWpDcTJESHVkbjRDUDBUQ1ZYV3dUYXJIUDVUU3pTVjhkSEtlMkNFb0t5LWs1VVNEQ0xDR29ONXp0a2tTNnRRTHo2VjFFT2JPdFg3X0lwR2gtcE9SRjlkWmFJS2RJUE8xdlRDejE5alVLWmpaUHFweF9KVDgwUG1tR0VHdExlZkkxbC1sVVh3N3JoOHFoc9IBnwJBVV95cUxPbkxZVEExSk1relQxTllONndLNmZYLTRNbDVxd1ZCTDFXOW9wOEppc3YyNlFoQzhjWVRfQk5JVzJ4R1dsSEFWZ2pnNFE5Z05BZEVIbDBzOEdkeDgtMlJDcktieElxQ3NCNmt5M1BzTEdOZ2hFYXQ3UWVHbXBTaVhDRlh0LVZFVV8xdGt1NWg0UzlaTGJqRlFmMXN5N09VdzBKY1NNSUkwS0ZSd21yQVdYMGNwQkxpZURjaERnUUxuX25mV0xseWxvb1JPZkNlUVBPbnhMZjQ5SkEta3EzVlBEdGYxU3FzM0N4SUUzQU5yRUluTXNkN1RLWXhla09hbTVEeDZsNmZtUXFYYjgzNTRGM29WVjdpcEVQbjNVMnZ2QQ?oc=5",
-   "datum": "2027-01-01T10:46:00+00:00",
+   "titel": "Así desviaban a China chips de Nvidia por USD 2.500 millones entre sobornos y secador de pelo",
+   "quelle": "N Digital",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmVIRTRYZzRzSXNzdTBKbVpiaUNZZktlWFNTbTZLTlJkbGdhLVpWbUZmbHRDRTVTQS1FTlctZGx5ckx1Nk9BV1g0Zm9wc2xyenNpRFpEUkxnMzJscnYxZ0h4eE05Z1ZNem42blA3TkZGSUs4TnZkVDI5OHU5Y2hEZlZfMERSOW9aWmlqOXMwUmVZc3gxX1BHNGxHNk82M1BKTGdldHUzak9SWklLcnAwMTN0M3owV01GSU9aVlFxMA?oc=5",
+   "datum": "2027-01-01T14:42:14+00:00",
    "thema": "Comercio"
+  },
+  {
+   "titel": "Bueno, bonito y barato: el robot aspirador que te recomiendo para casa ofrece una gran experiencia por menos de 300 euros",
+   "quelle": "La Razón",
+   "link": "https://www.larazon.es/tecnologia-consumo/hogar/bueno-bonito-barato-robot-aspirador-te-recomiendo-casa-ofrece-gran-experiencia-menos-300-euros_202701016b340180ca3ee244ee0f81f6.html",
+   "datum": "2027-01-01T14:15:00+00:00",
+   "thema": "Cuidados y hogar"
+  },
+  {
+   "titel": "Tesla Cybercab: Texas autoriza 2.128 vehículos",
+   "quelle": "www.movilidadelectrica.es",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUk1rMXFCLXU0dVBUeFc0eVFXT3hRc0RWYUVnbndCSVlpQS1kRFF5N2NKbGEwbkpXVzdrSW41X1NtdnlIaTZpX2ZCRkhocWNuVDg0Ml9ucE9tTjdZWXAzRFVwZzdfb3RWU3I3R21weFFCeTNFVVA0Z1ZON1VvMUk4aU81R1RTbFN5SDhEQWFoeDI?oc=5",
+   "datum": "2027-01-01T13:13:00+00:00",
+   "thema": "Conducción autónoma"
+  },
+  {
+   "titel": "China publica el borrador completo de una ley de IA con disposiciones sobre restricciones extranjeras",
+   "quelle": "Mezha",
+   "link": "https://mezha.net/es/news/mezha-7ae67e82a3c08e956c267219_china-publica-el-borrador-completo-de/",
+   "datum": "2027-01-01T12:07:00+00:00",
+   "thema": "Comercio",
+   "text": "China ha publicado un borrador de ley de IA, con consulta pública abierta hasta el 29 de enero de 2027. La propuesta exigiría a desarrolladores y proveedores impedir la generación de contenido prohibido y se aplicaría a empresas y personas extranjeras que presten servicios de IA en el país. El Congreso estadounidense aprobó una ley que endurece controles sobre chips."
+  },
+  {
+   "titel": "Robotaxis en Madrid y gafas con IA: lo que llega en 2027",
+   "quelle": "ElPeriodico.digital",
+   "link": "https://www.elperiodico.digital/tecnologia/robotaxis-en-madrid-y-gafas-con-ia-lo-que-llega-en-2027-558711.html",
+   "datum": "2027-01-01T10:28:00+00:00",
+   "thema": "Conducción autónoma",
+   "text": "Madrid aparece como posible escenario de pruebas de robotaxis, que hasta ahora operan en zonas acotadas. Las gafas con inteligencia artificial podrían llegar en una segunda generación más ligera. Los rumores sobre un iPhone de aniversario aún no están confirmados. Desde febrero de 2027, las baterías portátiles deberán poder ser sustituidas por el usuario, según una norma europea."
+  },
+  {
+   "titel": "¿El fútbol corre peligro con la IA? Tesla pone a jugar a sus robots y no lo hacen nada mal",
+   "quelle": "ESdiario",
+   "link": "https://www.esdiario.com/chismografo/tendencias/270101/207008/futbol-corre-peligro-ia-tesla-pone-jugar-robots-mal.html",
+   "datum": "2027-01-01T09:00:00+00:00",
+   "thema": "Robots",
+   "text": "Tesla ha publicado imágenes de un partido de fútbol entre dos robots humanoides Optimus. Según la compañía, las unidades actuaron sin control remoto, guiándose por cámaras, sensores y un ordenador integrado. Las imágenes muestran cómo las máquinas corren, se giran, conducen el balón y disparan a puerta. Tesla afirma que Optimus A ganó por 4-1."
   },
   {
    "titel": "Datos clave: Las ventas de NVIDIA suben un 103%; su consejo investiga a Huang y EE. UU. indaga sobre el presunto desvío de chips a China",
@@ -30,11 +207,27 @@
    "thema": "Comercio"
   },
   {
-   "titel": "Xpeng: robots humanoides más rentables que los coches",
-   "quelle": "El Ecosistema Startup",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSEZRWS1aUlBsNDRic3BnWGJfUVRoXzBmVlVHelcyUnktWG42bzBPTUMzbGpSY1RRWDlEX1pSczV3SWdmY0hUamhPMXh1VDdaLThySTc3b2h5NHR0TmpIblVMdlh5RjM0R1FmLTZOWmVCSDlkeEUtUUFUeW94eVZYbHVBdzQ5U1lWUm1n?oc=5",
-   "datum": "2027-01-01T06:06:30+00:00",
-   "thema": "Robots"
+   "titel": "Consumen 4 veces más electricidad que toda una ciudad: el brutal coste energético de los centros de datos de IA",
+   "quelle": "Meteored",
+   "link": "https://www.meteored.cl/noticias/actualidad/consumen-4-veces-mas-electricidad-que-toda-una-ciudad-el-brutal-coste-energetico-de-los-centros-de-datos-de-ia.html",
+   "datum": "2027-01-01T07:02:00+00:00",
+   "thema": "Centros de datos",
+   "text": "Un estudio publicado en Nature Sustainability, con investigadores de la UCLA y Harvard, sitúa a unas 400 instalaciones tecnológicas consumiendo cuatro veces más electricidad que la ciudad de Los Ángeles. El 54 % de la energía de los centros de datos a hiperescala procede de combustibles fósiles. Virginia, Oregón, Ohio e Iowa concentran más de la mitad del consumo."
+  },
+  {
+   "titel": "Sylvia Earle, oceanógrafa: «No valoramos a los especímenes marinos como lo hacemos con otros animales salvajes»",
+   "quelle": "Xataka Ciencia",
+   "link": "https://www.xatakaciencia.com/medio-ambiente/sylvia-earle-oceanografa-no-valoramos-a-especimenes-marinos-como-hacemos-otros-animales-salvajes",
+   "datum": "2027-01-01T06:01:00+00:00",
+   "thema": "Cuidados y hogar"
+  },
+  {
+   "titel": "IA en 2027: 7 predicciones, de la pérdida de empleos a los robots humanoides",
+   "quelle": "Euronews",
+   "link": "https://es.euronews.com/2027/01/01/ia-en-2027-expertos-preven-cambios-en-empleo-robots-y-soberania-digital",
+   "datum": "2027-01-01T05:12:00+00:00",
+   "thema": "Robots",
+   "text": "Mustafa Suleyman, director ejecutivo de Microsoft AI, publicó 15 predicciones sobre la IA para 2027. Según él, los sistemas autónomos podrían gestionar empresas y automatizar buena parte del trabajo de oficina, aunque distingue entre tareas y empleos. Un estudio de Stanford constató que el empleo juvenil en ocupaciones muy expuestas era un 19% inferior."
   },
   {
    "titel": "Los niños que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo está aprovechando",
@@ -57,13 +250,6 @@
    "datum": "2027-01-01T03:10:00+00:00",
    "thema": "Centros de datos",
    "text": "La FCC ha autorizado a Starcloud a desplegar hasta 88.000 satélites para un centro de datos de IA en órbita baja. La empresa podrá empezar en 2033 y tiene hasta 2040. Según el argumento comercial, la energía solar evitaría el agua y la electricidad de los centros terrestres. Los críticos advierten de colisiones, basura orbital y contaminación lumínica."
-  },
-  {
-   "titel": "La demanda global de chips de IA impulsa el mayor auge exportador de Corea del Sur en 53 años",
-   "quelle": "Euronews",
-   "link": "https://www.msn.com/es-mx/tecnolog%C3%ADa/empresas-de-tecnolog%C3%ADa/la-demanda-global-de-chips-de-ia-impulsa-el-mayor-auge-exportador-de-corea-del-sur-en-53-a%C3%B1os/ar-AA2kJ5ki",
-   "datum": "2027-01-01T02:55:01+00:00",
-   "thema": "Robots"
   },
   {
    "titel": "Tesla enfrenta en un partido de fútbol a dos robots Optimus de tercera generación: sus movimientos parecen casi humanos",
@@ -104,6 +290,13 @@
    "text": "El consumo eléctrico del sector de infraestructura informática, tratamiento de datos y hosting en España aumentó un 50,4% entre diciembre de 2025 y noviembre de 2026, según datos provisionales de Red Eléctrica. Fue el mayor crecimiento de la industria en ese periodo. El Observatorio Español de Data Centers contabiliza 236 centros en distintas fases de desarrollo."
   },
   {
+   "titel": "Tesla muestra a su robot humanoide Optimus Gen 3 jugando futbol",
+   "quelle": "MVS Noticias",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMjF5OUU5cHl5UTJsOWxnOVI0bDY5Z0tHcWVKaVdPdTQxOHgyQk1BNUF3WWJXODB1Z2pMek51RXBCbFRZS2hRbmlIT0VPbmxhbWk2T2QzYkZqd2RGOW9KQk5kdWp2Tk5SN2V1dEdpZjNHbmZmaXFLVl82S0R6bnYxTWhXdDBYd1NEMWlFZGpCZVBlTmwtclJmcVNUdG9YeUFNcVBHd0RhcXhLNVNIMTFfWjcxVE5vbHFjN3lVMVVyNExnbXJt?oc=5",
+   "datum": "2026-12-31T23:08:56+00:00",
+   "thema": "Robots"
+  },
+  {
    "titel": "Trump deja pasar sin firma la ley que frena los chips de IA a China",
    "quelle": "El Tiempo Latino",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZnBVZXhOTVE2dzBKQk9taTVFVjFMbWxZQWlOb2xfREU0b3dtV2lCR0loNmhxc25JWGE4MkpKRmIxcVFNeVB1LTRhR1RLVFd3T0ozLVJRcFp3M1pWdXJCTHlGczFWcUp3ekwyX2xPZVVkd3d1SWdlUWdXVFZndkhCY0dVekhkXzFsQkpmcFlKM2k3a01KSGQxNXR5endSeTVIalRBRWVnVHZTMExuT0pxV2M3YmFwcVVxSXdHYQ?oc=5",
@@ -113,8 +306,8 @@
   {
    "titel": "El mapa del robotaxi en Europa: Uber, Bolt, Waymo y Cabify aceleran sus planes para 2027",
    "quelle": "Merca2",
-   "link": "https://www.msn.com/es-es/motor/general/el-mapa-del-robotaxi-en-europa-uber-bolt-waymo-y-cabify-aceleran-sus-planes-para-2027/ar-AA2kIILW",
-   "datum": "2026-12-31T20:35:00+00:00",
+   "link": "https://www.merca2.es/2027/01/01/uber-weride-robotaxi-2593949/",
+   "datum": "2026-12-31T21:35:00+00:00",
    "thema": "Conducción autónoma"
   },
   {
@@ -153,35 +346,22 @@
    "thema": "Comercio"
   },
   {
-   "titel": "AGIBOT presenta NORA, robot humanoide para shows y retail",
-   "quelle": "ecosistemastartup",
-   "link": "https://ecosistemastartup.com/agibot-presenta-nora-robot-humanoide-para-shows-y-retail/",
-   "datum": "2026-12-31T17:21:00+00:00",
-   "thema": "Robots"
-  },
-  {
    "titel": "Robots humanoides preparan su salto al mercado doméstico para el próximo año",
    "quelle": "La República",
    "link": "https://www.larepublica.co/internet-economy/robots-humanoides-preparan-su-salto-al-mercado-domestico-para-el-proximo-ano-4555864",
    "datum": "2026-12-31T16:00:00+00:00",
+   "thema": "Robots",
+   "text": "Los robots humanoides se acercan al hogar, aunque su llegada masiva sigue lejos. Empresas estadounidenses y chinas ofrecen modelos en preventa, con precios de US$4.900 a US$50.000. Sprout, de Fauna Robotics, se dirige a desarrolladores. El NEO, de 1X, cuesta US$20.000 o US$499 mensuales y puede recibir ayuda remota de un operador. Ubtech declaró 13.361 reservas para su U1."
+  },
+  {
+   "titel": "Tesla presenta el robot Optimus de tercera generación: \"Todo lo que ven es autónomo, sin control remoto\"",
+   "quelle": "Infobae",
+   "link": "https://www.infobae.com/tecno/2026/12/31/tesla-presenta-el-robot-optimus-de-tercera-generacion-todo-lo-que-ven-es-autonomo-sin-control-remoto/",
+   "datum": "2026-12-31T15:20:00+00:00",
    "thema": "Robots"
   },
   {
-   "titel": "De fabricar coches a lanzar robots humanoides: Xpeng confía en ganar más dinero fabricando robots en el corto plazo",
-   "quelle": "AUTOBILD.ES",
-   "link": "https://www.autobild.es/tecnologia/fabricar-coches-lanzar-robots-humanoides-xpeng-confia-ganar-mas-dinero-fabricando-robots-corto-plazo_7079091_0.html",
-   "datum": "2026-12-31T16:00:00+00:00",
-   "thema": "Robots"
-  },
-  {
-   "titel": "Tesla muestra a Optimus V3 en acción, pero las entregas a empresas esperarían hasta 2027",
-   "quelle": "DiarioBitcoin",
-   "link": "https://www.diariobitcoin.com/tecnologia/tesla-muestra-a-optimus-v3-en-accion-pero-las-entregas-a-empresas-esperarian-hasta-2027/",
-   "datum": "2026-12-31T15:41:00+00:00",
-   "thema": "Robots"
-  },
-  {
-   "titel": "China acelera su revolución de chips de IA: Huawei y DeepSeek dan un salto tecnológico",
+   "titel": "China da un salto en chips de IA y fortalece su industria tecnológica",
    "quelle": "TN8",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM2dnT3dhajlmYm03UHBha2hZbTgyWjlTSXZXa01nTGhLb2MzSXFsdnVtTElSS29rcWh4R2ZZS29fQ3ZCbE9KQzZNR0V1M295SUtlWmNGSHlnQ3ltVzl4dk5qb3RLbEREUEFZUzBsZTViRVE5Yjk1YjV5a0hxZjBWSVdRSGpDekVxMGZSdHpYYmhrV3dhOVhEUmxMRQ?oc=5",
    "datum": "2026-12-31T15:02:40+00:00",
@@ -202,6 +382,13 @@
    "thema": "Centros de datos"
   },
   {
+   "titel": "Nvidia anuncia que cancela el envío a clientes chinos de Chips que cumplen con la regulación de exportaciones de EE.UU",
+   "quelle": "Bankinter",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vX200SU1VM1pXWjIzaWFUZGQyOEZGdy1LbFhSMVpfNU5VMHVaWm4wNVBsNXNOR1l0NkJrVVhZTUhzVFJyOHNoWlViVWVhS2FoSmt5amlEbXdVZHNjTDhSSXJYX1pncUktUENKT0dDQUVpdnpnNmFnaFZ5YWpyZw?oc=5",
+   "datum": "2026-12-31T13:00:13+00:00",
+   "thema": "Comercio"
+  },
+  {
    "titel": "Tesla busca patentar un sistema que detenga el auto si falla uno de los chips de conducción autónoma",
    "quelle": "Pisapapeles",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLdXB0LXcwU29GcjlaLUxkUGk5YWZvb1lHSlBvem40cXFYbXF6QTZHVVBhcGE0TS1abjJDQ3VRQ0tENU5EUkJOU2xoejFGNjdLbi1Makphc29JckpiYmh1ei0yT0tsdlRmeDRiQVVPbU9pd9IBd0FVX3lxTE1jTlpHRXJBeDVVOFBmcU1Mc3FGSVFDUkVZU3J1dnQ2SmVjYVBFMEdHb0FrNmxQczB2dDRGY245OS1lbnpxbDR2Tl9tRHVUdEh3cjdadk12ZmR3ZVA4R3RBTjJCNFNsMk5YQVJYYmg3bjRGSkxHeHdv?oc=5",
@@ -217,11 +404,11 @@
    "text": "Anthropic afirma que este verano podría llegar la llamada RSI completa, una inteligencia artificial capaz de mejorarse a sí misma sin intervención humana. Según la compañía, estos sistemas podrían automatizar gran parte de la investigación en IA en pocos años. Se trata de una previsión, no de un hecho. Preocupa sobre todo la desalineación de estos sistemas."
   },
   {
-   "titel": "Una ley de Estados Unidos prohíbe vender a China los chips de IA más avanzados",
-   "quelle": "Infobae",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZG9zOWdjUlZMWEw4VGFMNHVPZW5pSWRhWlJZR0I1WFZld1hiVHZGTksxYXQ4blFJcnVVZG1KaHZQOHByb1NCU1VQSGhTY1E2N1p5VTdjTndsWVFZMDVEdW9ZOWwwbXY4RG9oaUFwa19oYTk5VHk0bkNBZVlqekVCOEpJaVFLdUh3WVNqaHJoM1FCb2x0elB4SkdkUEZRUkNwaUR5MHc1MGlMQ01zbHo2cGtWQkR1N0tna0ZIZ241SHBZVUhFNFV3RdIB4wFBVV95cUxOZ3U0dzNvSnQ3MmJmTmE3c3UtUnZManlTWHdzaXJoUVBCZGdEck8wZGxtS1lZX0pQUFl0N2FycXA3X0RvVzdTUkE3MHdKRXlWSXRBUGtaVVNVQ0tHbGdodzh5YTFUeWlsVGFPSVZtdUFwUUV0ckJnZWM5RWw2VTZ5clNQVEdpRjB2TElKZGE0RVRpSkVCWDE4S0E3c2QzeHVHdVVHaFFhLWdVOTB0ZW1fSVY0Sk5uLUUtQk92MUlGeDBiSTdSQW05dXE0S09QeEpkR2ZydUFzLXZrUFN0YWZDdWhnWQ?oc=5",
-   "datum": "2026-12-31T11:11:00+00:00",
-   "thema": "Comercio"
+   "titel": "Un cliente de Hyperscale Data (GPUS) instala servidores NVIDIA B300 en su centro de datos de Michigan",
+   "quelle": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zd09VMC13RjR6MmwzV3ZKMmg4eVhSbm1FRENyY1Q3akhCX0VXbnU1NmpWN0JGelBhNlV6ZjRYYU9PWklWUE50UG03N3hyVmJQcHZJN3ZQZGplVVZScmEzVWR5cHc5Y1BFZWpXdw?oc=5",
+   "datum": "2026-12-31T11:45:00+00:00",
+   "thema": "Centros de datos"
   },
   {
    "titel": "Tesla Cybercab: precio y límites de conducción autónoma",
@@ -238,6 +425,13 @@
    "thema": "Conducción autónoma"
   },
   {
+   "titel": "Lucid Gravity: la primera flota de robotaxis de Uber está lista",
+   "quelle": "www.movilidadelectrica.es",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFNwdWR0SlBlajRnVm93b2FYcmQ1SzVwenk3YVhvSlpOTzd4STlJMFQzUTU4WUptMEI3SHlYbnllV3NGWFpVelpldlRhVDhJZUV4a3l4ekNRWlp5Z3VscHVQZzJhdjRsOC1MMGZzWEFRMkFDZVYwMnFSSWhKRkRGYTVOYXhVaFN1cXpRZ19NY0tOX2NYSmlaMzRhYk5GRk9ZSExLQ0pSeFk?oc=5",
+   "datum": "2026-12-31T08:14:00+00:00",
+   "thema": "Conducción autónoma"
+  },
+  {
    "titel": "Datos clave: NVIDIA prevé un crecimiento del 75%; las ventas de chips en China alcanzan $2.4 mil millones; proyecta un margen de entre el 71% y el 72%",
    "quelle": "TradingView",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QZ1VaM2VGczllc05EN3FLc3JfZEc3MU9pM0FEMmtKdEYzeENPV2daZmlWbE1TbkczamRFTTkyQXZ3UUloN2ZyYVJRZ2xUVGRiQmtBeUtYd25wN0VwdzFnX3p1SklNRjdHbHNKVQ?oc=5",
@@ -250,6 +444,13 @@
    "link": "https://www.mundodeportivo.com/elrecomendador/ofertas/20261231/1004267423/94-euros-hay-robots-aspiradores-vuelven-cargarse-solos-181-vacian-deposito-mkt-alie.html",
    "datum": "2026-12-31T05:00:00+00:00",
    "thema": "Cuidados y hogar"
+  },
+  {
+   "titel": "China presenta NORA, un robot humanoide con inteligencia artificial quiere convertirse en estrella",
+   "quelle": "Revista Mercado",
+   "link": "https://revistamercado.do/technology/china-presenta-nora-un-robot-humanoide-con-inteligencia-artificial-quiere-convertirse-en-estrella/",
+   "datum": "2026-12-31T03:47:00+00:00",
+   "thema": "Robots"
   },
   {
    "titel": "Advierten sobre los peligros de la inteligencia artificial, que da consejos sexuales a menores sin supervisión",
@@ -306,13 +507,6 @@
    "text": "El Ayuntamiento de Tres Cantos, gobernado por el Partido Popular, ha concedido a Merlin Properties la licencia de construcción de un centro de datos. Según Vozpópuli, la concesión llega antes de lo previsto por la compañía, que la situaba en el primer trimestre de 2027. El centro sería la subsede madrileña de la gigafactoría de IA."
   },
   {
-   "titel": "Robbyant capta 6,000 millones de yuanes para construir cerebros de robots humanoides",
-   "quelle": "TLC Magazine México",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNm1WaVZkVXV4S211RzRWNXNuT0NaYWkzY00wSlpGVUt6WUMyZHZxTThYUkU4M21tTUowVmFLbjMwd201T0pwZ3R5OFNGZ0xRUE1nNzgyazh2VkZyLWJwY1d1cUJqek9HcndSUjB6dkdYSC1EQkU4akhBSmVSbFBUcXpBVVBFWmtNRHZ4b0dlallpMVBFYnIwZGJkSkhUUEU4bk96M0NpWkJVeU1XNjIxZFNIZWZCbXBMdE9oT2xNdzBCajVkdDdobTdfekVKNXBiZUdiMFI2OVpUZTdaRkg0Vm9qTQ?oc=5",
-   "datum": "2026-12-30T21:43:52+00:00",
-   "thema": "Robots"
-  },
-  {
    "titel": "Todas esas 'apps' que la IA ha jubilado sin que te des cuenta (y que deberías borrar de tu móvil)",
    "quelle": "El Confidencial",
    "link": "https://www.elconfidencial.com/tecnologia/2026-12-31/movil-apps-zombies-ia-que-hacer-memoria_4488831/",
@@ -321,10 +515,10 @@
    "text": "El artículo explica que las aplicaciones zombi son programas instalados que hace tiempo no se usan. Según el texto, ocupan almacenamiento y pueden exponer datos personales. Muchas funciones ya están integradas en el sistema operativo. El autor señala que modelos de lenguaje como Gemini están sustituyendo funciones como el OCR y los traductores."
   },
   {
-   "titel": "Corea del Sur fija en una guía voluntaria cuándo un robot humanoide puede trabajar junto a personas sin valla",
-   "quelle": "WWWhat's new",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmM5d19SZ0ZwN0daVTVLWFhoTDl1YUdjbUJWcmxfc2c0dlhzaV9CaFRWU1hVaF9vTWZjS2d0VVVQZ2lsOGFDai1udlZkSDNUTmNzZXMxamJuZ01ycjdtVnlhY08zcmlOeHdUZXp0RS1YOE90S2diV0hsQXNPbkt2Q1dqN2xPNnZiTUJycDVrdldUQ3o2aFpLUDFGZ2hVOXNzNXVF?oc=5",
-   "datum": "2026-12-30T21:00:00+00:00",
+   "titel": "Aviones híbridos, microbios útiles y compañeros robots: lo que podría traer 2027",
+   "quelle": "EL PAÍS",
+   "link": "https://elpais.com/ciencia/2026-12-31/aviones-hibridos-microbios-utiles-y-companeros-robots-lo-que-podria-traer-2027.html",
+   "datum": "2026-12-30T20:30:00+00:00",
    "thema": "Robots"
   },
   {
@@ -349,25 +543,11 @@
    "thema": "Comercio"
   },
   {
-   "titel": "Nvidia anuncia que cancela el envío a clientes chinos de Chips que cumplen con la regulación de exportaciones de EE.UU",
-   "quelle": "Bankinter",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vX200SU1VM1pXWjIzaWFUZGQyOEZGdy1LbFhSMVpfNU5VMHVaWm4wNVBsNXNOR1l0NkJrVVhZTUhzVFJyOHNoWlViVWVhS2FoSmt5amlEbXdVZHNjTDhSSXJYX1pncUktUENKT0dDQUVpdnpnNmFnaFZ5YWpyZw?oc=5",
-   "datum": "2026-12-30T16:38:17+00:00",
-   "thema": "Comercio"
-  },
-  {
    "titel": "Este robot de Roborock aspira, friega y se vacía solo por poco más de 100 euros",
    "quelle": "La Razón",
    "link": "https://www.larazon.es/compras/nuestra-eleccion/este-robot-roborock-aspira-friega-vacia-solo-poco-mas-100-euros_202612316b34ea4c182d56027dbd05a7.html",
    "datum": "2026-12-30T16:30:00+00:00",
    "thema": "Cuidados y hogar"
-  },
-  {
-   "titel": "OpenAI alquilaría sus propios chips Jalapeño a Oracle",
-   "quelle": "Tecnología Geek",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3RVRwM1JRREVEYXRkTkRkWEJhYzZvZ2o0RERSRHNnZDlteDRxdmVpMVVZSlREZW1sYUpwM2d3V09FcGVMUDRsWHZlVXF6dXZrbkxmVnN1UkxydkJuNHV6YmtRLTNYSmpLTVdILTlXRmxPNFh6?oc=5",
-   "datum": "2026-12-30T16:22:51+00:00",
-   "thema": "Centros de datos"
   },
   {
    "titel": "Viettel IDC opera el primer centro de datos en obtener la certificación internacional DCOS-4.",
@@ -390,6 +570,13 @@
    "datum": "2026-12-30T15:00:00+00:00",
    "thema": "Centros de datos",
    "text": "Un consorcio con el Estado, la Generalitat y empresas como Telefónica registró en Bruselas una candidatura para una gigafactoría europea de inteligencia artificial. Según la Agencia EFE, el proyecto pasa a tener una sola sede, en Móra la Nova, Tarragona, en lugar de dos. El Gobierno autorizó hasta 719,85 millones de euros de inversión pública."
+  },
+  {
+   "titel": "NRG firma un acuerdo para abastecer 1 GW de centros de datos de IA en Texas",
+   "quelle": "DiarioBitcoin",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0tEYlhnVDRxRHRwTmQxejdtWnQxeUZtYVFsa0NpeDVpT2Jwb0xDdkJxLTBVU1BzeUw2Y0VjN0xPNGhfT0xqT2RYUVlIQzByNmFNdml1dHk3eG9sNmE4eW01YlRRSFdDUXQyTTE4VXZXV0JFMjZ0bjJab0RJVjNMSVFPem5BejRvSE85MHhfN3g3d1lFOVhjTVdDdWxyYzhQWWI5WDBmUi1mdk5FVjkwMWFWM3Q4WXlFRzJIb0g0WmNmTVU?oc=5",
+   "datum": "2026-12-30T14:54:41+00:00",
+   "thema": "Centros de datos"
   },
   {
    "titel": "¿Qué multas puede recibir un Tesla con el sistema de conducción autónoma? Esto dicen las entidades",
@@ -452,11 +639,18 @@
    "thema": "Cuidados y hogar"
   },
   {
-   "titel": "Fotografía de archivo de la construcción de la gigafactoría de baterías de PowerCo, en Sagunto (Valencia). EFE/ Kai Forsterling",
-   "quelle": "Agencia EFE",
-   "link": "https://efe.com/espana/2026-12-30/espana-candidatura-albergar-gigafactoria-ia/",
-   "datum": "2026-12-30T02:18:00+00:00",
+   "titel": "Así es la sede de la Fundación para a Investigación Contra o Cancro en Galicia: dos decenas de trabajadores y un centro de datos en 400 metros cuadrados",
+   "quelle": "El Correo Gallego",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQVlPRnl2NzZ5TXNxUU9vdEpuRDJ1R2VYSk02SzFPY0pvWi16NUFOYTZPdi01ODByRmtOX3FTWWctUWpGVWxvZG5jeHFhWThWUEtqOXlnUEJaclNRTFFHOGt4cjZhYnVaYVFUUXRSMVNaMlFqSmxNX1J2dkwweGVvTlk4OHNJOExpUGVpeG9kRjFURmZ2dGxQaFJXOUtOcmpPY2s1ctIBqgFBVV95cUxOT3VZaUpEeTZBTDNwVzZEWXlhNjZYYVRHaFRxb0lZRkVJeXV2MVNXdXdEVEphQURZU0c4OFVuT1k0eW0tZHowS2UtMzdMbXkyNnNhV09wT25FYUJTT3JUOGo5c2Y0bEtxSFVfTGxmZ0hBN0otbDNGNGhOM0VUdmZqMVEtMnhGOXpuNGs2dktPalA4Z1VRZEo4SGNDZG9yNDdrMWhoVXctZzhnUQ?oc=5",
+   "datum": "2026-12-30T05:00:41+00:00",
    "thema": "Centros de datos"
+  },
+  {
+   "titel": "Las 15 predicciones del CEO de Microsoft AI para 2027: robots humanoides, avances médicos y empleo",
+   "quelle": "Portafolio",
+   "link": "https://www.portafolio.co/tecnologia/las-15-predicciones-del-ceo-de-microsoft-ai-para-2027-robots-humanoides-avances-medicos-y-empleo-509260",
+   "datum": "2026-12-30T03:06:00+00:00",
+   "thema": "Robots"
   },
   {
    "titel": "España presenta su candidatura para acoger una de las gigafactorías de IA de la Unión Europea",
@@ -481,10 +675,10 @@
    "thema": "Cuidados y hogar"
   },
   {
-   "titel": "Madrid quiere convertirse en uno de los cerebros de la inteligencia artificial en Europa",
-   "quelle": "Telemadrid",
-   "link": "https://www.telemadrid.es/noticias/madrid/madrid-cerebro-inteligencia-artificial-gigafactoria-europea-san-fernando-henares_1_2897865.html",
-   "datum": "2026-12-29T23:46:00+00:00",
+   "titel": "Refrigeración líquida: el centro de datos que necesita la IA",
+   "quelle": "Revista Byte TI",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BZ3F5ZGhOUFIwN2FMRWExV1Nva3lobTRNMnl6VmwxNkhwN01JaHBtMEZZWXJfWkFiOTVQc2tXR1B1MmpGT0k3c2loNkNzX01CeTRfcjZ4bDFwMUxpVk1mdmR0TW9wUUZD?oc=5",
+   "datum": "2026-12-30T00:05:00+00:00",
    "thema": "Centros de datos"
   },
   {
@@ -586,20 +780,6 @@
    "thema": "Conducción autónoma"
   },
   {
-   "titel": "Nvidia duplica ingresos y afronta presión en Washington por China",
-   "quelle": "Foro3D",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcVZqaV80UXVvbXRoVkNqWG42QzZUSGJEQlZHTWtMTFhBTGptemFkeWc5RE1mT0NMWUN2NktxR1BFMUQxbDVrTVJ1QnhyWFZQbldBb2paU1dyOTdHLUw4eDVwZVlKVzVEbDQtcXRLUGhZMHhYdTM5MHY1X0l5WGNJaGpQbjNSY1dpMUhUaGFpQVVyc0VnT0RHMzJvZmV1djc4X2dZYVBoYw?oc=5",
-   "datum": "2026-12-29T10:00:00+00:00",
-   "thema": "Comercio"
-  },
-  {
-   "titel": "Lo que se está construyendo en España mientras hablamos de inteligencia artificial",
-   "quelle": "Blogthinkbig.com",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYm91eERrTjRDNjdXWnNVOUt1bUpvTy1vZVRqUnJlOWdMcm94M2k4Ql9oVUpEUzczYmMxQzNzVy1JcDNoS1NvQXk3ZzZJbHZaQktyRGZsR1Z2Y2s1WGVCRmxDalpxNUJ1QVV5TnpIMXlBcjJXT2hBT01YaWR5TDR2ZjhBTWlseHJfTDBKeWFYQXFXeURvQXc0TDQ3ZXA4MXdqeHNBaGt4QTJGc1U?oc=5",
-   "datum": "2026-12-29T09:41:31+00:00",
-   "thema": "Centros de datos"
-  },
-  {
    "titel": "Un regulador estadounidense extiende a 3,7 millones de vehículos Tesla la investigación por las manijas electrónicas",
    "quelle": "Infobae",
    "link": "https://www.infobae.com/estados-unidos/2026/12/29/un-regulador-estadounidense-extiende-a-37-millones-de-vehiculos-tesla-la-investigacion-por-las-manijas-electronicas/",
@@ -614,11 +794,11 @@
    "thema": "Conducción autónoma"
   },
   {
-   "titel": "Hyundai reúne al robot Atlas y su robotaxi autónomo antes del CES 2027",
-   "quelle": "Motorpoint",
-   "link": "https://www.motorpoint.com/hyundai-atlas-robotaxi-ioniq-5-motional-ces-2027",
-   "datum": "2026-12-29T07:37:00+00:00",
-   "thema": "Conducción autónoma"
+   "titel": "La nueva ley de chips de EE. UU. restringe las ventas de Nvidia a China de varias maneras.",
+   "quelle": "es.qz.com",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlUGZzX2NkQWF0UTdKTVZfODk0Ul8zNnFCc3pSc1RfZFNMZDhKaXh1c0ZzSEQ2X0lnLXJEZmh5OUozeGRIdlkta1hRRUFDbHdWNjl0dnBWU0t1dGlTN3Jic2xqWUZrOTFGODlwRkE3S01iU0dYTWJaRA?oc=5",
+   "datum": "2026-12-29T08:00:00+00:00",
+   "thema": "Comercio"
   },
   {
    "titel": "Mañana, 30 de diciembre, llega a Aldi este robot aspirador silencioso por 59,99 euros",
@@ -628,10 +808,24 @@
    "thema": "Cuidados y hogar"
   },
   {
+   "titel": "El revés más inquietante del bum de la inteligencia artificial",
+   "quelle": "Cinco Días",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ29rdTM3bDF6VVRQWk1JMTFWRUpQNDFnbmdMZy1VQ0E3aGVuOUQyNkc4VnlHQjJUb0VHNjhCTzExYkNVQmw4NzZFamVrLTEtc0sxQW5iTzFEUjBOM1JHMExrUFZJbEc3UG16bVNpeTMyTnJZZ0F0c3dzU193a1BiemJINGV6UDZmLVV0YUZrTV80S2M5MFRNZGZHOE4wSTNobnNNSm5mc0x1N0FjMlFOYkNaX3l5Z9IBygFBVV95cUxNSVl1Zkxwc1NLdnlhdXFkTmpIMzh4U2pMN3B2UG1rT3BhUW5vMk1WWENncU94MFQzdTZxZWJjdVp2aUFvdGlmYjhZNzFMSlk0cklzbmo2dVRha2E2VlRQWEM4NC1iVldJNWtxVWtoX0p1Ni13WjZycFZMOUZOR0R3RnBvdXlfMFVubDVBZ19mazFFXy13TndSOVhOdWpyVFRiUXZDUG81MHV2RU9HZHZYV0hHbTdvazlIYWtiWi1pcndmWE02NVBrT2NR?oc=5",
+   "datum": "2026-12-29T04:40:00+00:00",
+   "thema": "Centros de datos"
+  },
+  {
    "titel": "Forestalia hace caja con la venta a Amazon de 200 hectáreas para un centro de datos en Zaragoza",
    "quelle": "El Periódico",
    "link": "https://www.elperiodico.com/es/economia/20261229/forestalia-caja-venta-amazon-200-137896130",
    "datum": "2026-12-29T03:32:00+00:00",
+   "thema": "Centros de datos"
+  },
+  {
+   "titel": "El Sosneado: Varsavsky negó que vaya a instalar un centro de datos de inteligencia artificial y explicó sus planes",
+   "quelle": "Canal 9 Televida",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOc29TZGN0YU5oODhsbFJ3WXhpYUZFV0N5YmwzYldZVDhtaTNhRU1sY2lnLWhqWGRPeWV5TlVsXzhiZ3ZhWmljR3hTQ2dEbTluZ2VFTUhxUk5NV1FydGdHdXF3UnFnS1BkZVYxbEVtWTFpSlROeTk0aV9FTm10UllFWHRhNGFlYjI4bHRqaDNZeXVBQlJleEpVUHFWT1pkeDFFdkdkeFZrWDdWS3BHbElWUnZzS29rUGQzUHdVczRIUXNtRjJKMUI0OWVGNXl6MTE5X3RsTlNuc0I3d2FZZFBfaEtwRmtKZw?oc=5",
+   "datum": "2026-12-29T01:18:39+00:00",
    "thema": "Centros de datos"
   },
   {
@@ -676,6 +870,13 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQXdoYWV6MlBRQ3h5STVvX0FGVFhucXlJZlRhcDdrTkZjQlB1WGwzWVVhNEhsdGpRRGNUb1dGNi0wVkowWl9EblI2d2lBMmNiUlpBckVZeFNGLUNBbnM5cXRaaFBpcFdNdGhGamh4dHN5Zk1zRGZaWmcyUUxMV2J0bDZDd25MM1Ffci1jNlpCYw?oc=5",
    "datum": "2026-12-28T21:03:50+00:00",
    "thema": "Centros de datos"
+  },
+  {
+   "titel": "Un vídeo muestra a un Robotaxi de Tesla circulando sin un neumático trasero y soltando chispas",
+   "quelle": "WWWhat's new",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOS1ISDBTSkk0c1JNc0FTUnFOR2V4VHg1SUp6ZmJOcGVkRkJIN1ItdEx5ek5tNnhPS2tMck1vY3hyc1RTby1fMFRWY2R5T0FQSzNvOWFIMEFNUl90ZExwM0FNOFJfY1BmNTNlUnN5TDJhcDFPMXBVN0FYUzI3X3pVeW1EV1RDdlF5RFltbzJB?oc=5",
+   "datum": "2026-12-28T19:00:00+00:00",
+   "thema": "Conducción autónoma"
   },
   {
    "titel": "Xiaomi lanza impresionante robot humanoide, que detecta emociones",
@@ -734,6 +935,13 @@
    "thema": "Conducción autónoma"
   },
   {
+   "titel": "Resumen semanal: Se prohíben las licencias de exportación de NVIDIA Blackwell a China y se rebaja su calificación crediticia",
+   "quelle": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16UC1tVENsemhobDJkM0xqYmJrNDhRNER6TDh2TFJTU3BhTVJtQnkxTkhQZjBDVGgzbkozMjFvUW9oR2w1NEJMc3N3ZC1mVjY0VFQwS0dLY1JZVmlhcEt4MmhyQVpsZGtrU2Zmdw?oc=5",
+   "datum": "2026-12-28T11:00:00+00:00",
+   "thema": "Comercio"
+  },
+  {
    "titel": "Tesla vende el Cybercab por 29990 dólares con abono mensual obligatorio",
    "quelle": "Foro3D",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR0swb0FQVG5KeVd6VDltQ2F2TXNGT1Y1R2pBdlh4MEZPbU5iUkt2blFHRnlReTVxX0VXb04wbmg1MHF3NjBaUjJwNlE5MGZlWTF0b192WUlRSndmZnVhai1xaGhLR2VjRmw5TVprUUZJTkxBSVE1UTRKX3RGMUNXOWQzbkx2MGJrNFBaejlqeGo0MGUzeWNiMENRUE9fak5xWFI3MVhYQkhtZ1dUcFE?oc=5",
@@ -755,13 +963,6 @@
    "thema": "Conducción autónoma"
   },
   {
-   "titel": "Tesla Cybercab: los compradores particulares se enfrentan a normas estrictas",
-   "quelle": "www.movilidadelectrica.es",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWmxYYUpmZzJ2Wk1yLW9veV9hSEkwNUtuMkdScTRjZmtYWGV4czdYbVdfQ3MtU0cxMmRjMzVTWjR5TGVraEttMlRkMTJFZ1dkWHZlVGZpNEdNWkowTFhWaFZJdURmTW45VEd6ZXFyYjlHSEtocWRnTUpoVVVXTEVUeEpwZExLRWg4dFBzYlowNXhoT0h3OXBfaFRhbngzalkwLUxpTFQ3TUNISF9hdERld250aFZ0VjlTdkE?oc=5",
-   "datum": "2026-12-28T08:06:00+00:00",
-   "thema": "Conducción autónoma"
-  },
-  {
    "titel": "K Bank inaugura un centro de datos de IA en Guro, Seúl",
    "quelle": "remio",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONkdjRmJiU1NSSmRqUVE0b1kydDRGcTVhZHVCSHNBS19UQ2RfcEtOdURiUHRsMUppTnplTm9rTGFjSFFOTEJ5OUl1dHZfVWRhMXd5d1Bxb1lVUGxmZDJBRDdXZDd3eGQyb1F1R2x5ckNiUU5URnUtQ2JMZVQxRVl2Rg?oc=5",
@@ -777,18 +978,18 @@
    "text": "Donald Trump anunció que no firmará la ley aprobada por el Congreso que amplía las restricciones a la exportación de chips, pero permitirá que entre en vigor. Según el artículo, regirá desde el 2 de enero, porque el Congreso celebrará sesiones breves. China afirmó que la norma perjudica gravemente sus relaciones con Estados Unidos y amenazó con represalias."
   },
   {
-   "titel": "Kazajistán y EE. UU. firman acuerdos sobre reactores modulares pequeños, exención de tasas para aeronaves de Estado y un centro de datos de IA de 100 MW",
-   "quelle": "Avi-Go",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxQzNjN052bXYxWE9JcWljclpPM045eE1IRWdpS01WN2tma2R4VklGQmRfREM3LUN1aVF1SjJhS3hpUnpuOHhXbmYzdFREdFUtOEtDT2RWdFU3b0NxdkxicDdPOUY3Y25NXzYxOFZ5eVRJTVRkTG9GR0xVRTFEQQ?oc=5",
-   "datum": "2026-12-28T05:00:00+00:00",
-   "thema": "Centros de datos"
-  },
-  {
    "titel": "Donald Trump endurece restricciones a China en chips de IA, tras atacar a Cuba",
    "quelle": "Urgente24",
    "link": "https://urgente24.com/dinero/donald-trump-endurece-restricciones-china-chips-ia-atacar-cuba-n639306",
    "datum": "2026-12-28T04:59:00+00:00",
    "thema": "Comercio"
+  },
+  {
+   "titel": "Vaca Muerta atrae inversiones en centros de datos: construirán una planta de 20 MW para criptomonedas e inteligencia artificial",
+   "quelle": "InfoEnergía",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxON3I4eExQOGpQa1FpOERuMEkzc3ZjeUVyeVhaSE8yUnJVX1FJeHZKRlAxNzdCWm5fYUlkTHVKRnFGNW54ZEttOWZ1UTZMXzBad3k4dW96UEJzNkZTblF2OHNfYXM4dEFxMjhCY3owakhuN3duZzNZZ1g4NThnZG5OelFJdVNkc1c0QTZPaENJUzI1UVZBM1NOdE52TlJrQ1VOaVpLNDFFSFhPckJEMl9RSklsWmN3Rzl5cDRRbTdQTEE3S0VMRDNfajZNN0t2eU1SVmFCN0lKbHhCVWN4SGp5cmFmWUxRM1lQRlNtV2xkLS0wMkdPanfSAf8BQVVfeXFMT2dFSWcxWFFPcjNvMHJiWEJ4MGdBLUZwZ1hqOWtaZ2h3dVNKRTVfbUtZMjRBMV9Fa19mRlpneXJVa2NYWmNFRHN0T3VwaXpBRnMweDdiZV9YcmtmT0l3NnlyTWNxSjBhcURiWWJsSW82QzlDLURhSk9CNHFnbUcyVHVxanBIemtuakVFUzY4LVM0TWZpQTY0OTBMalc1ZWV3V1dDNUt2dDhvaDU2RDJNRnlRdUNCTGdYcnBZczNpZmFyNEdCakdFSmpuTVZwUk44c01FajgtaFBNQW10WUpVNnZic1lkU0ZQSXlqdkVYTXpVS2w0OW1LYjktc2dQVzhr?oc=5",
+   "datum": "2026-12-28T03:19:23+00:00",
+   "thema": "Centros de datos"
   },
   {
    "titel": "China es el líder mundial en la exportación de robots humanoides",
@@ -947,19 +1148,19 @@
    "thema": "Robots"
   },
   {
-   "titel": "WeRide fabrica un taxi autónomo con volante a la derecha, pero, ¿para qué lo necesita si no hay conductor?",
-   "quelle": "Motor EL PAÍS",
-   "link": "https://motor.elpais.com/tecnologia/weride-fabrica-un-taxi-autonomo-con-volante-a-la-derecha-pero-para-que-lo-necesita-si-no-hay-conductor/",
-   "datum": "2026-12-27T14:01:00+00:00",
-   "thema": "Conducción autónoma"
-  },
-  {
    "titel": "El coste medioambiental de la IA: macrocentros de datos que disparan el consumo de agua y luz y llenan de ruido los barrios",
    "quelle": "laSexta",
    "link": "https://www.lasexta.com/noticias/sociedad/coste-medioambiental-macrocentros-datos-que-disparan-consumo-agua-luz-llenan-ruido-barrios_202612276b316b51182d56027dba5977.html",
    "datum": "2026-12-27T11:48:00+00:00",
    "thema": "Centros de datos",
    "text": "España tiene 159 centros de datos para inteligencia artificial operativos y prevé 82 más para 2027. Su consumo energético e hídrico ha provocado protestas vecinales y frenos urbanísticos, como en Barcelona. En San Blas-Canillejas, Madrid, los vecinos denuncian una instalación de 24.000 metros cuadrados que requiere 70 megavatios y registra 60 decibelios, frente al máximo legal de 45."
+  },
+  {
+   "titel": "Europa frena más de 70 proyectos de centros de datos de IA en cuatro meses",
+   "quelle": "Foro3D",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRnFIOEtfRDZ4eUdnX2VzOUVERUVDNkUxNUxOR0duM3V5TUV1eFAxUE91TWxhTHc0bXE1WkhRZWs0eEl5VUhMNkJnbDg3VXNoT3NRdzBRYUtWYzBRdHhIb1g2ZG5jZnRUV1dJcnlkRTQ4UVdEOFptYjV3MUp0eEdobWRaVXdsOGJ3U0lublBlUzJyYjAxZ1cyOU8zd1RacjA3VGgyVHk5RTMwREc3Znc?oc=5",
+   "datum": "2026-12-27T10:00:00+00:00",
+   "thema": "Centros de datos"
   },
   {
    "titel": "Trump se retracta de firmar ley contra exportación de chips de Nvidia a China, pero entrará en vigor",
@@ -1088,6 +1289,13 @@
    "thema": "Conducción autónoma"
   },
   {
+   "titel": "Tesla entregó el primer Cybercab a un particular: llegó solo a la puerta de su casa",
+   "quelle": "La Gaceta",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFBMMVZBWDA2R0ZMaXlGNEJwYUZZNXpRWENVRXVhMi1COVFsQ0xGbGhza0xxZEZWd3cwb0FaSzloTS15a0xzaXNlYXI4eVB4VlcwYkxjSnNvRG1FcWZTbkhtS0gxX2hlc2wtOVpTbnB5SUg3RmdLdjBDOFF5Vlo4M2RNN0pseks3WWVGanhYOU5JbG9KUDY1aVpxLUJOOENwNjB2dzA1MTJOR3BZcmRuOGM3TzM5NjdtM2fSAb8BQVVfeXFMTVo4OXIxazVUUVBIRmhoVjZEckxJb2NEYm8xNTEybEcwYUlUWUdFTTNPaFBHSGM2OUdsc1BFaUE1d3dtbjFsYS1NS0ZPS3hXQzZ6bGdqTUVmWTlKWUFFTTBGbFpxLVhPOXMyVy0zSFU1M3ZfdjhldkQ1MXdpQ3JJUWFkOG5TWVlWX3M5VlNxQTN0ZlZjcDVoNkhmdEdjZkJjRm5xbnAyZlhVQ3Z4X3hEX09ETl9MSTlXMHNxdEpDSEU?oc=5",
+   "datum": "2026-12-26T16:58:14+00:00",
+   "thema": "Conducción autónoma"
+  },
+  {
    "titel": "Robots humanoides llegarán a fábricas alemanas en 2027",
    "quelle": "Jambalaya News Louisiana",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRmo5eEtRUXVJQ3NXb19HdzBWUG9sLVJEalJKTm9mdGFFR2owMVdSZVJ6WU1VR1AtNmxjN0d4b2Y5a2JHRGVyUVBKVUcxYXVfMXAxaVBYcmlfSTdGNUVSSVF2Uk5UZzlWdnA5S2lCeWFadjB1dFlYNlJJSGZZOVl4MVVQRXJ5WE5NYWVkS2ViNGdqbnBkSTVmS0wzd3dRcE05eG1jZUEycmFmZHM0MjVQRmhmbl9RdHk2Q0tyclV6V1VnX3NpZzJxQ2cxY3E2QVk1TmZ3QUp1RXFKdHE3RzN4RFptd04tZUVOSzhn?oc=5",
@@ -1153,160 +1361,6 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEF3UVBjMWdBVUE0NkF5UURqQXh1Y1E1QWJNMWpXbEt0YndqU3lzVk9mYXhuU2RCaVVQc1Q0TUhJbkdzR3RYMHc2aldjSVhPc2tnQTFoejNaeXgyOGowMlRLcG1GMm1uTzFmYlBhTS1rTGxYaXhFblVFcE9FcGtZOGc5MnZxVnE1WnY0THFaR2h1ZGsxTnVyaFNQX0hCeFpleGd6cjVYRG04T1g4aGNYWg?oc=5",
    "datum": "2026-12-26T12:11:29+00:00",
    "thema": "Robots"
-  },
-  {
-   "titel": "Xpeng Yoyo se pone en marcha y ahora busca ampliar su servicio de robotaxis",
-   "quelle": "www.movilidadelectrica.es",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb01kazItMzhNWlBfT2RYd3o5N3dzZ0g5UnFRVnBQNEFncnl5ejNiWVZ1QkhnVTdpTHNxQ0xPa1RmTTRyYVkwLXN2NVhNMl9mN0RyWFZoUXd1dFNMYkpXTm1wbnNMMjZOWDFOVy02VWlMTExwSjVFcVNlRnJkQjY4aldaLTJ1Nl9CTVJCLWhpSGE4aFM3RzF6YzJScXhLWGl0UWVtelR5YzFNYTZVeDYtNmswMjFHeFFvenc?oc=5",
-   "datum": "2026-12-26T11:16:00+00:00",
-   "thema": "Conducción autónoma"
-  },
-  {
-   "titel": "Efectos de la posible entrada Cabify o Alsa en Gran Canaria: el sector del taxi plantea tarifas fijas para competir en igualdad",
-   "quelle": "La Provincia - Diario de Las Palmas",
-   "link": "https://www.laprovincia.es/gran-canaria/2026/12/26/efectos-posible-entrada-cabify-o-137800016.html",
-   "datum": "2026-12-26T11:00:00+00:00",
-   "thema": "Conducción autónoma"
-  },
-  {
-   "titel": "Tesla entrega el primer Cybercab sin volante: un robotaxi biplaza de 30.000 dólares que llega solo a casa",
-   "quelle": "Motor16",
-   "link": "https://www.motor16.com/tecnologia/cybercab-sin-volante-robotaxi-tesla/",
-   "datum": "2026-12-26T10:14:00+00:00",
-   "thema": "Conducción autónoma",
-   "text": "Tesla afirma que entregó en Texas, el 23 de diciembre, la primera unidad de su Cybercab a un cliente particular, un biplaza sin volante ni pedales que, según la compañía, llegó solo a su domicilio. El precio parte de 29.990 dólares y exige una suscripción mensual de 299 dólares para circular, solo dentro de zonas de servicio de robotaxi."
-  },
-  {
-   "titel": "Centros de datos electricistas: la IA en España no encuentra soldadores para construirlos",
-   "quelle": "Merca2",
-   "link": "https://www.merca2.es/2026/12/26/centros-datos-electricistas-cuello-botella-ia-2590796/",
-   "datum": "2026-12-26T10:05:00+00:00",
-   "thema": "Centros de datos",
-   "text": "Los centros de datos para IA en España afrontan un nuevo cuello de botella: faltan electricistas y soldadores. Según La Vanguardia, la patronal Spain DC advierte de que los problemas de acceso a la red y las exigencias burocráticas ponen en riesgo 67.000 millones de euros en inversiones y 16.000 empleos. Qiro apunta a la falta de relevo generacional."
-  },
-  {
-   "titel": "Amodei sitúa en 2027 la llegada del país de genios en un centro de datos",
-   "quelle": "Foro3D",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkRHN1pYdFlSYzc2REs2Z3dQZW9xM3Jva2JVZ1NvLTNZWnpvN3RfZTRRdmktd3pIWXdDRDV5VXE1Q2U0V2VPYWlMbndnTnBCakU1dHpOX3FZOFZBN2VpVU9DckZOS0NsXy1IS0dvSC1hYjRlTnFPM2szU3gwaUJBVGt2V1VDdmVRR3JaT2VNT2xrZTgwQ29sc3doQ2tkSkR0ZzFrSFREaEtTZnlQWUE?oc=5",
-   "datum": "2026-12-26T10:00:00+00:00",
-   "thema": "Centros de datos"
-  },
-  {
-   "titel": "Tuzi renuncia al centro de datos en la llanura de Montenegro donde crían entre 40 y 60 parejas de alcaraván",
-   "quelle": "ECOticias.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY245MlMyR2d2OWNiQ0NOSVlGR1hmZkJvS2Q1Z2dFdW9MbTlaNm5IMGdXN0QxQm9GZGJVVXgxQzNQTjJvZFMzczJpUFAtUUNLMkppU2owN2hnMHk5VUh6QkxFRnhDay1xV2padEFVM3ZDb0tQYnJGQjc5bDFQaXhsaDlNOWlteEhxV2FmSDNaZXh1WnRa?oc=5",
-   "datum": "2026-12-26T09:26:00+00:00",
-   "thema": "Centros de datos"
-  },
-  {
-   "titel": "Tesla acerca su conducción asistida a España: cuánto costará y qué coches podrán utilizarla",
-   "quelle": "Motor EL PAÍS",
-   "link": "https://motor.elpais.com/tecnologia/tesla-acerca-su-conduccion-asistida-a-espana-cuanto-costara-y-que-coches-podran-utilizarla/",
-   "datum": "2026-12-26T08:31:00+00:00",
-   "thema": "Conducción autónoma",
-   "text": "Tesla ofrece en España una suscripción llamada Tesla Assisted Driving Basic por 99 euros al mes, IVA incluido, con ayudas para cambiar de carril, aparcar y recorrer algunos tramos de autopista. La versión más avanzada aún se prepara. Según la marca, quienes contraten Basic podrán recibirla mediante actualización sin coste adicional si el coche cumple las condiciones."
-  },
-  {
-   "titel": "China advirtió que la ley de chips de EE.UU. provocará “caos” en el comercio internacional",
-   "quelle": "Montevideo Portal",
-   "link": "https://www.montevideo.com.uy/Ciencia-y-Tecnologia/China-advirtio-que-la-ley-de-chips-de-EE-UU-provocara-caos-en-el-comercio-internacional-uc986831",
-   "datum": "2026-12-26T08:09:00+00:00",
-   "thema": "Comercio",
-   "text": "China advirtió que los nuevos controles de Estados Unidos a la exportación de chips provocarían una gran interrupción en las cadenas de suministro internacionales si entran en vigor. Pekín anticipó contramedidas firmes y, según Reuters, estudia un veto total a la venta de tierras raras al exterior. El presidente Donald Trump dijo que firmará la norma."
-  },
-  {
-   "titel": "Renesas y Atom planean desarrollar chips para robots humanoides",
-   "quelle": "remio",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUUI2Q2htM0hELTJtbURaLUtNdDc3VldfNnJGUGdNejR2ZldlZ1VDc1pSTVVmQkMtcDdnWW14b1VqeThHbHpaMFNjeFhibDFlRXBmUERvRncwS05kczU5SFZaeV9CMWlrbXBobks0czdCRjVwZHE2eTBVcWUwdjNhWQ?oc=5",
-   "datum": "2026-12-26T08:00:00+00:00",
-   "thema": "Robots"
-  },
-  {
-   "titel": "El tiempo de construcción de un centro de datos de IA es de 31 meses; Musk fue 7 veces más rápido.",
-   "quelle": "FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV1kybEx1OWlBS0dzRVVkcUFrdHR2dXloM1lRcjVfMzdEZUp4aW9wRFJpQU9zMDhqSHVQR1dFZ2lOQ1hoU240SWpGSDdiLTUwRnpGRnZGQ2VyaXVnWUhSWFNmYTdsWEhsNGhDYWhObm9rZjQ3Q2RIQ2RHSnd5dk1jSDFR?oc=5",
-   "datum": "2026-12-26T08:00:00+00:00",
-   "thema": "Centros de datos"
-  },
-  {
-   "titel": "Video: 400 robots humanoides de Figure aprenden a lavar platos juntos",
-   "quelle": "Notebookcheck.org",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjBMeXFvUnJJMzlmZnN2MDc3VVotV0JSbHAzRlZzMnRqNWpNc291S18wTS02UkxwYTVHYVJiSW1tZ0Q0ekxuZFQyWHBMcFNhQ0E2MzVVZHp4eVhuc3hGdzg1X2NZYVExXzNyT3E3eDRrVGI4a05Wd3daQzJjQkt1T2kwSlBSRUQybFhvOEFUbmc5aXBWN2ktazhEZWhQTDl3bHlsdF9LQ0x4WjBMN2tGenA3SQ?oc=5",
-   "datum": "2026-12-25T23:46:00+00:00",
-   "thema": "Robots"
-  },
-  {
-   "titel": "Sin volante ni pedales: ¿qué es el Cybercab y qué condiciones impone Tesla para venderlo?",
-   "quelle": "C5N",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJiU1JqOFVDZjBqbHdvalc1ZUE1X1ViRkppTmFJVG95QVdlRWRNS1JEWVYyd2t0V20yWEljLUIwTDV4c0hQV3ktd0R2bHpyRkQtUkQxOURFN1hzV0R4M0k3MkFuZGVhUS1IbklOQi1OOEFNRWE3VEoydVQwSC1xWmY2d0dZMVhvVm10Y2RSNmV3ckl3N1FSTW81NTlSQ18zSmpzYVlYRUctTHhyaW13b2kwLW9lSXBlZ0NYddIBwgFBVV95cUxNUnIxTlJ3anFvTThUWlRKODNGOXRnakVBa3k1V1JOcnoxTnpMV2tfOHpKSk4xTXllVDZQM2NCeTB2Rk55VlFQRG5CTUZhUHFNRUJDUUhpNG1aR3FRbVdxM1A1NklQb2U3WllfRmVxYjVrQzFvRnFGUXcwcE95eHpJOF9zZTRqWWFsRm5vWVZwTUJDejJOV3k2Q0haRFVIU0xuOTZFU3BGLUx6LWk2ZGhoTkgyQmhPZ1U2V0NXcmdZUjd5dw?oc=5",
-   "datum": "2026-12-25T23:26:00+00:00",
-   "thema": "Conducción autónoma"
-  },
-  {
-   "titel": "Europa planta cara a los centros de datos: más de 70 proyectos frenados o rechazados en 2026",
-   "quelle": "Euronews",
-   "link": "https://es.euronews.com/2026/12/26/los-europeos-que-frenan-los-planes-de-centros-de-datos-en-2026",
-   "datum": "2026-12-25T22:02:00+00:00",
-   "thema": "Centros de datos",
-   "text": "Según el Observatorio Europeo de Centros de Datos, más de 70 proyectos fueron rechazados o restringidos entre enero y abril de 2026, más que en todo 2025. Un tribunal de Grenoble suspendió el permiso de un superordenador de IA en Alixan por falta de evaluación ambiental. En Finlandia, los reguladores ordenaron a Google detener dos centros en Muhos y Kajaani."
-  },
-  {
-   "titel": "Conversan, entrenan la memoria y detectan caídas: estos loros robóticos con IA acompañarán a mayores que viven solos en España",
-   "quelle": "20 minutos",
-   "link": "https://www.20minutos.es/tecnologia/emprendimiento/conversan-entrenan-memoria-detectan-caidas-estos-loros-roboticos-con-ia-acompanaran-mayores-que-viven-solos-espana_7076835_0.html",
-   "datum": "2026-12-25T21:59:00+00:00",
-   "thema": "Cuidados y hogar",
-   "text": "El Ayuntamiento de Estepona, en Málaga, prepara una prueba piloto con mascotas robóticas con forma de loro y dotadas de IA para personas mayores que viven solas. Buscan combatir la soledad no deseada. Podrán mantener conversaciones, proponer ejercicios de memoria, recordar tareas y detectar posibles caídas enviando alertas. Los dispositivos seguirán siendo del Ayuntamiento y se cederán temporalmente."
-  },
-  {
-   "titel": "Cuando la inteligencia artificial causa daños: quién responde y por qué España aún debe adaptar su legislación",
-   "quelle": "Demócrata",
-   "link": "https://www.democrata.es/politicas/inteligencia-artificial-danos-responsabilidad-directiva-europea/",
-   "datum": "2026-12-25T21:00:00+00:00",
-   "thema": "Cuidados y hogar"
-  },
-  {
-   "titel": "La falta de electricidad amenaza con desenchufar la fiebre de la IA",
-   "quelle": "Cinco Días",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
-   "datum": "2026-12-25T20:40:00+00:00",
-   "thema": "Centros de datos",
-   "text": "La Agencia Internacional de la Energía calculó que la demanda de los centros de datos podría duplicarse para 2030, hasta 1.000 teravatios hora. Un estudio de Jones Lang LaSalle cifra en cuatro años la espera media para conectar a la red un centro de 50 megavatios, y en el norte de Virginia puede llegar a siete."
-  },
-  {
-   "titel": "Cómo podrían reaccionar los inversores ante la puesta en marcha del centro de datos de IA de TeraWulf (WULF)",
-   "quelle": "Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS2dNQUdEZkJvTHBuT281N0pFdS1XZlBmekpaQmxkNGhuMzZsV2lnNk9qdEZCUnJCMlU3LVBxTEd3T3FJWjZldHpsTXpCTzZWVVZScmMwX3h3YVdWMHJyME1QN2wtX3VEX1dVZDkwT1hOeU81aC1Xd2VQVmlHQzZEWkg3LTFkQWRZQVN3NG9KckhPYS1ET0lTVkZYWTdkSEtkNGhDT2hQZjV1VE4wbWgyTGdYTFEwM1ozSTh2SXBkM1UxZ3pYY3c4RXBB0gHPAUFVX3lxTFAtZnkzZllIWHJ0WHV0MExPSXZCU19kSDJwdUgzOXhFN1p3OEhHR0U4a2xFRmlTODJxQ2t0WS1FTkJNMUNENU5RdjN3U19fTzR4NTdPOWJDVDM4UUc4V2JQQkgyeEJPbWZKS1hYQUU5ME40RGhCOXRTeFJKaXpTSkZzUS1VUU5YaEdiMC1Wdy02OUNWWGVDbFB5VzBUdWkzTlBFaWUxM2Q0UFJhR3RYS3dBOGYtdG1GWjdVeDRKb3hDenRsMVdWNC1nd1NWejVJZw?oc=5",
-   "datum": "2026-12-25T20:08:51+00:00",
-   "thema": "Centros de datos"
-  },
-  {
-   "titel": "Residentes de Japón demandan por un centro de datos de 52 metros junto a sus viviendas",
-   "quelle": "DiarioBitcoin",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUWlCQVYwSEEzVllvbWpydm1zU3NmRzQwdl96UldObzJUanE5Y3J3Ui1aREpxZEJWWE5QZ0VJazY1QkxvUFVuWl9CdWdxTjZ2RGNmVlk3V1NzMUgwUFdMMW9Sa2U0eXlNTEJJWExXYm5nQWRaMFpSNGFyOWhnNUpWVlZSOWs3OEJsNG9Zd2I1YjA5dmdfa3JtdWNuUzEtRzFPZUVkQ29hNnVDUlZULVRnYXh4UG1YYlAzSXJNbkg4NHlGVVVTRHk4?oc=5",
-   "datum": "2026-12-25T19:34:03+00:00",
-   "thema": "Centros de datos"
-  },
-  {
-   "titel": "Volvo VNL Autonomous: 39 puntos de carga en 11 estados de EE.UU. para camiones sin conductor",
-   "quelle": "Transporte Mundial",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQalR0YlkzSFd1SnZkTWRIcDFFNzJLbEtzRmN6RTdXVHJoTWxOSWdvZF9STFZmaC1JLVM0S3lRM3M0dmdtTFNEMjJNc1I2cGhER3BCdEY1UjBNbzkxVkNNZFdqUjdKQ1lJYWRmUmNBVWMwREt3eE1lSHlRTmpKMnNyTXhuYnpsWEtsdEozWmpFeGlrcnF3LXJLMkN4bEFEMThrZHBOaWFNZXJ2S0VZTURabHdNYWNpRC1ySGdKVmhDVkN4bE1KYWFqTEJjZVNvYWc?oc=5",
-   "datum": "2026-12-25T15:59:17+00:00",
-   "thema": "Conducción autónoma"
-  },
-  {
-   "titel": "España, entre los países más expuestos ante un ciberataque masivo de la IA según el \"índice del Apocalipsis\"",
-   "quelle": "El Observador",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdWlwU2N2eG03dDJtMGVaU1BzUUFiOHZucHlhY0lSZ0xRTU5ScGx4SC1ZY09lT3RVYU9CR3MyX05ISzZwMWlvWEpHVTQ0bGtoOXI0SENBV3RNRkI5Y2x0NGRBU2ZHV0xMbllndWEzUF8wbHI5UTRSNml2ZVNxQUV0YWhoQV8zWG43OUQ0MVNNV2huWGNycXFIX0tfM0syME5xUWhGSHhJMEtCVEhNSWFDbEY1c0NzR3VmMS1aNFJNb0I5bDgzaU96UXhwODdFa0hTcU0zaE9VdGFwT3RxNkc40gHkAUFVX3lxTE01MF9fbVNCdVB5ejVucm0zNXREUm05YkFNMVFyVG1ZZ3kzTzZ1YUJqRXByaDVXdkZ4Sl9oZm9xTmVzNXBueG1JYmttLWZBQ2pDWTlPVGdtN01ObUx6Qmw0Y0VkT0pPS2I2ODlHRTY2Sk1hOWdMdjg4YW8zLTU3cUhFR29aemtfYjJRMWZMdFJTVnRra000N2xEMEktRjJwZGVFVkVxd2xQNFNMWGZIN19kNjA5eTYwQ2ctTllPYTcxMGtfRFZsSVNmQnlsNUxsRm1OVHFBOTFhQ3kxc2hNY3NXMURscg?oc=5",
-   "datum": "2026-12-25T14:53:00+00:00",
-   "thema": "Centros de datos"
-  },
-  {
-   "titel": "Pillan a un robotaxi de Tesla circulando sin un neumático y soltando chispas por el asfalto: Mira el vídeo",
-   "quelle": "Somos Eléctricos",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMHVqdHVOVmsyWDdSYTNVUVdPN1RUeGtxbk8wbHR3SzBlR1A1eUVlczB6c2RTcW9vblR1WGN2TUxaaTJPQmxCQk9xN3plblNaZU5rRGRrOWMxRERNdm4xeXh1aFY3MFc0TFg3UkRKT25iVmZYdlJLcm1POE4tVkMwMTBYX09qbVROa3lpOG1ZOE5RRTZ0V2NGX0dXQ2hPX1lGalEwWW5vUTM3R055RnNudlpVTDhBYk0zQktZREpBblVlc0RBTEN5dHRWM19hamlobW9jUTZON2Q4V2lQdl95U0MwNGd2ZU5YTjZiTldhek1yMnBNc18tbDZ3?oc=5",
-   "datum": "2026-12-25T14:10:09+00:00",
-   "thema": "Conducción autónoma"
   }
  ]
 }
